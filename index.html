@@ -1557,6 +1557,7 @@ if("serviceWorker" in navigator && location.protocol.startsWith("http")){ try{ n
 function installSteps(){
   const ua=navigator.userAgent, ios=/iphone|ipad|ipod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints>1), android=/android/i.test(ua);
   const inApp=/FBAN|FBAV|Instagram|Line\/|TikTok|Snapchat|musical_ly|Twitter|LinkedInApp|GSA\//i.test(ua) || (android && /; wv\)/.test(ua));
+  if(/GSA\//.test(ua)) return {name:"the Google app", steps:["The Google app can't add things to your home screen","Tap the Share button, then Open in Safari (or Open in Chrome)","In Safari or Chrome, tap Share → Add to Home Screen"]};
   if(inApp) return {name:"this app's built-in browser", steps:["Tap the ⋯ or ⋮ menu","Choose Open in browser (or Open in Safari / Chrome)","Then add Currents to your home screen from there"]};
   if(ios){
     if(/CriOS/.test(ua)) return {name:"Chrome", steps:["Tap the Share button (square with an arrow) next to the address bar","Scroll down and tap Add to Home Screen","Tap Add"]};
