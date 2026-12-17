@@ -43,7 +43,7 @@ service cloud.firestore {
           && d.private is bool
           && d.code is string && d.code.size() <= 16
           && d.avatar is map
-          && (!('data' in d.avatar) || (d.avatar.data is string && d.avatar.data.size() < 60000));
+          && !('data' in d.avatar);
       }
       allow read: if signedIn();
       allow create: if signedIn() && me() == uid && validUser(request.resource.data) && !('banned' in request.resource.data)
@@ -58,6 +58,13 @@ service cloud.firestore {
         allow read: if signedIn() && (me() == uid || isAdmin() || userDoc(uid).data.private == false || friends(uid));
         allow write: if signedIn() && me() == uid;
         allow delete: if isAdmin();
+      }
+      // Profile photo: only you, your friends and the admin.
+      match /photo/{doc} {
+        allow read: if signedIn() && (me() == uid || isAdmin() || friends(uid));
+        allow write: if signedIn() && me() == uid
+          && request.resource.data.keys().hasOnly(['data']) && request.resource.data.data is string && request.resource.data.data.size() < 60000;
+        allow delete: if signedIn() && (me() == uid || isAdmin());
       }
       // Grade, your group list and a backup of your progress: only you.
       match /private/{doc} {

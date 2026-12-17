@@ -719,7 +719,7 @@
 <div class="overlay" id="signup">
   <div class="sheet">
     <h2 id="suTitle">Make your profile</h2>
-    <p id="suSub">Your name and picture show next to your takes and poll votes, for everyone on Currents. Use your first name, and an emoji if you'd rather not show your face. Under 18? Check with a parent or guardian that it's okay.</p>
+    <p id="suSub">Your name shows next to your takes and poll votes, for everyone on Currents. A photo only shows to your friends; everyone else sees your first letter. Use your first name. Under 18? Check with a parent or guardian that it's okay.</p>
     <div class="pic">
       <span id="suPreview"></span>
       <div class="opts2">
@@ -2134,7 +2134,7 @@ function paintEmojis(){
 })();
 function openSignup(edit=false){
   document.getElementById("suTitle").textContent = edit?"Edit your profile":"Make your profile";
-  document.getElementById("suSub").textContent = edit?"Change your picture, name or where you're at.":"Your name and picture show next to your takes and poll votes, for everyone on Currents. Use your first name, or an emoji if you'd rather not show your face. Under 18? Check with a parent or guardian that it's okay.";
+  document.getElementById("suSub").textContent = edit?"Change your picture, name or where you're at.":"Your name shows next to your takes and poll votes, for everyone on Currents. A photo only shows to your friends; everyone else sees your first letter. Use your first name. Under 18? Check with a parent or guardian that it's okay.";
   document.getElementById("suSave").textContent = edit?"Save":"Let's go";
   document.getElementById("suName").value = state.profile?state.profile.name:"";
   document.getElementById("suGrade").value = state.profile?state.profile.grade:"";
@@ -3302,7 +3302,7 @@ const FB_CONFIG = {
   appId: "1:741604000931:web:af14ded0f4583c28672b16"
 };
 const EMU = /[?&]emu=1/.test(location.search);
-const NET = { ready:false, uid:null, me:null, admin:false, google:null, groups:[], follows:{out:{}, in:{}}, nudges:[],
+const NET = { photos:{}, ready:false, uid:null, me:null, admin:false, google:null, groups:[], follows:{out:{}, in:{}}, nudges:[],
   users:{}, userWait:{}, stats:{}, comments:{}, votes:{}, tallies:{}, subs:{}, failed:false };
 let FBX=null, fdb=null, fauth=null;
 const sk = k => String(k).replace(/[\/.#$\[\]]/g,"_");
@@ -3356,7 +3356,8 @@ async function netSignedIn(u){
   NET.me=me; if(me) NET.users[u.uid]=me;
   if(me && (!state.profile || state.uid!==u.uid)){
     // Signing in on a new phone: bring the profile back.
-    state.profile={name:me.name, grade:(priv&&priv.grade)||"", avatar:me.avatar && me.avatar.type ? me.avatar : null};
+    state.profile={name:me.name, grade:(priv&&priv.grade)||"", avatar:me.avatar && me.avatar.type && me.avatar.type!=="photo" ? me.avatar : null};
+    if(me.avatar && me.avatar.type==="photo"){ try{ const ph=await FBX.getDoc(D("users",u.uid,"photo","main")); if(ph.exists()) state.profile.avatar={type:"photo", data:ph.data().data, src:ph.data().data, crop:{z:1,x:0,y:0}}; }catch(e){} }
     if(priv && priv.save){ try{ const sv=JSON.parse(priv.save); for(const k of ["days","engaged","badges","votes","recap","fake","bank","interests"]) if(sv[k]!=null) state[k]=sv[k]; }catch(e){} }
   }
   state.uid=u.uid;
@@ -3366,7 +3367,7 @@ async function netSignedIn(u){
   try{ const a=await FBX.getDoc(D("admins",u.uid)); NET.admin=a.exists(); }catch(e){ NET.admin=false; }
   NET.ready=true;
   if(state.profile && !me) await netSaveProfile();
-  else if(me && state.profile){ if(!!me.admin!==NET.admin) await netSaveProfile(); netSyncStats(); }
+  else if(me && state.profile){ if(!!me.admin!==NET.admin || (me.avatar && me.avatar.data)) await netSaveProfile(); netSyncStats(); }
   netDevice();
   netWatchInbox();
   netFlushLocal();
@@ -3403,7 +3404,10 @@ async function netSaveProfile(){
     if(!state.code || state.codeUid!==NET.uid){
       for(let i=0;i<5;i++){ const c=makeCode(); const d=await FBX.getDoc(D("handles",c)); if(!d.exists()){ await FBX.setDoc(D("handles",c), {uid:NET.uid}); state.code=c; state.codeUid=NET.uid; break; } }
     }
-    const avatar=await slimAvatar(state.profile.avatar);
+    const full=await slimAvatar(state.profile.avatar);
+    const avatar=full.type==="photo" ? {type:"photo"} : full;
+    if(full.type==="photo") await FBX.setDoc(D("users",NET.uid,"photo","main"), {data:full.data});
+    else FBX.deleteDoc(D("users",NET.uid,"photo","main")).catch(()=>{});
     const data={name:state.profile.name.slice(0,30), avatar, private:state.private!==false, code:state.code||"", at:FBX.serverTimestamp()};
     if(NET.admin) data.admin=true;
     if(NET.me && NET.me.banned) data.banned=true;
@@ -3441,7 +3445,15 @@ function uname(uid, fallback){ if(uid===NET.uid) return myName(); const u=NET.us
 function avU(uid, name, cls="av"){
   if(uid && uid===NET.uid) return av(ME, cls);
   const u=NET.users[uid], a=u && u.avatar, nm=uname(uid, name);
-  if(a && a.type==="photo" && a.data) return h("span",{class:cls, style:"--c:#ffe9de"}, h("img",{src:a.data, alt:""}));
+  if(a && a.type==="photo"){
+    // Profile photos are only shown to friends (and the admin). Everyone else sees the first letter.
+    if(isFriend(uid) || NET.admin){
+      const ph=NET.photos[uid];
+      if(ph===undefined && NET.ready){ NET.photos[uid]=null; FBX.getDoc(D("users",uid,"photo","main")).then(d=>{ NET.photos[uid]=d.exists()?d.data().data:""; repaint(); }).catch(()=>{ NET.photos[uid]=""; }); }
+      if(ph) return h("span",{class:cls, style:"--c:#ffe9de"}, h("img",{src:ph, alt:""}));
+    }
+    return h("span",{class:cls+" av-hidden", style:"--c:hsl("+hashHue(uid||nm)+" 42% 52%)", title:"Photo hidden until you're friends"}, (nm[0]||"?").toUpperCase());
+  }
   if(a && a.type==="emoji") return h("span",{class:cls, style:"--c:"+avBg(a)}, a.e);
   return h("span",{class:cls, style:"--c:hsl("+hashHue(uid||nm)+" 42% 52%)"}, (nm[0]||"?").toUpperCase());
 }
@@ -3626,7 +3638,7 @@ commentsBox = function(s){
   paint(); live(list, paint);
   box.append(list, h("div",{class:"compose"}, input, h("button",{class:"pill", onclick:post},U("post","Post"))),
     NET.groups.length ? h("div",{class:"where-row"}, h("span",{},"Who can see it:"), where) : null,
-    h("div",{class:"hint"}, "Takes are public: everyone on Currents sees your name and picture. "+U("hint","The most-liked take becomes the Top take.")+" ", h("button",{class:"linkish", onclick:()=>openRules()},U("rules","House rules"))));
+    h("div",{class:"hint"}, "Takes are public: everyone on Currents sees your name. "+U("hint","The most-liked take becomes the Top take.")+" ", h("button",{class:"linkish", onclick:()=>openRules()},U("rules","House rules"))));
   return box;
 };
 async function toggleLike(c, liked){
@@ -4058,6 +4070,7 @@ async function deleteAccount(){
     if(state.code) await FBX.deleteDoc(D("handles",state.code)).catch(()=>{});
     await FBX.deleteDoc(D("users",NET.uid,"stats","main")).catch(()=>{});
     await FBX.deleteDoc(D("users",NET.uid,"private","main")).catch(()=>{});
+    await FBX.deleteDoc(D("users",NET.uid,"photo","main")).catch(()=>{});
     await FBX.deleteDoc(D("users",NET.uid));
     try{ await fauth.currentUser.delete(); }catch(e){ await FBX.signOut(fauth); }
     state=fresh(); _saveLocal(); toast("Account deleted"); setTimeout(()=>location.reload(), 900);
@@ -4095,6 +4108,7 @@ async function adminDeleteAccount(uid){
     if(u && u.code) await del(D("handles",u.code));
     await del(D("users",uid,"stats","main"));
     await del(D("users",uid,"private","main"));
+    await del(D("users",uid,"photo","main"));
     await FBX.deleteDoc(D("users",uid));
     NET.users[uid]={name:"Someone", gone:true};
     toast(name+"'s account was deleted");
@@ -4168,7 +4182,7 @@ mePage = function(){
   if(NET.admin) extra.unshift(h("button",{class:"box ideas-card admin-card", onclick:()=>setView(adminPage(),"me")}, ic("shield"), h("div",{style:"flex:1"}, h("b",{},"Admin"), h("small",{},"Reports, takes, polls and numbers")), h("span",{class:"chev"},"›")));
   if(settings) settings.after(...extra); else page.append(...extra);
   const note=page.querySelector(".proto-note");
-  if(note) note.textContent="Your name, picture, takes and poll votes are public on Currents. Your grade stays private. Currents also counts anonymous stats, like visits, to improve the app.";
+  if(note) note.textContent="Your name, takes and poll votes are public on Currents. Your photo only shows to friends, and your grade stays private. Currents also counts anonymous stats, like visits, to improve the app.";
   return page;
 };
 /* The old "who can see my profile" setting is replaced by Private account. */
