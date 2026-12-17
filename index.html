@@ -663,6 +663,20 @@
   .acct-more code { font-size:11px; word-break:break-all; }
   .more.danger { color:#c0392b; }
   .admin-card { border:2px dashed rgba(15,76,92,.3); }
+
+  .topic-bar { margin:14px 0 4px; }
+  .topic-bar .tb-head { display:flex; flex-direction:column; gap:2px; margin-bottom:8px; }
+  .topic-bar .tb-head b { display:flex; align-items:center; gap:6px; font-size:15px; }
+  .topic-bar .tb-head small { color:var(--muted); font-size:13px; }
+  .topic-bar .tb-row { display:flex; gap:8px; overflow-x:auto; padding:2px 2px 8px; margin:0 -2px; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+  .topic-bar .tb-row::-webkit-scrollbar { display:none; }
+  .topic-bar .tchip { flex:none; white-space:nowrap; }
+  .tchip.all.on { background:var(--sea,#0f4c5c); color:#fff; border-color:transparent; }
+  .fcounts { display:flex; gap:8px; margin:14px 0 4px; }
+  .fcounts button { flex:1; background:#fff; border:1px solid var(--line); border-radius:14px; padding:10px 4px; font:inherit; cursor:pointer; }
+  .fcounts b { display:block; font-size:20px; }
+  .fcounts span { font-size:12px; color:var(--muted); font-weight:700; }
+  .people-search { width:100%; box-sizing:border-box; margin:0 0 8px; border:1.5px solid var(--line); border-radius:999px; padding:10px 16px; font:inherit; font-size:15px; background:#fff; outline:none; }
 </style>
 </head>
 <body>
@@ -1706,6 +1720,20 @@ function topicChips(onChange){
     } };
   paint(); return wrap;
 }
+function topicBar(pt){
+  const mine=myTopics(), all=!mine.length || state.everyoneTop;
+  const redraw=()=>{ const y=window.scrollY; setView(today(),"today"); window.scrollTo(0,y); };
+  const bar=h("div",{class:"topic-bar"},
+    h("div",{class:"tb-head"}, h("b",{}, ic("star"), "Pick the topics you like"), h("small",{}, mine.length?"Your top 5 leans towards these":"Tap a few to make your top 5 yours")),
+    h("div",{class:"tb-row"},
+      h("button",{class:"tchip all"+(all?" on":""), onclick:()=>{ if(!mine.length) return; state.everyoneTop=!state.everyoneTop; save(); redraw(); }}, mine.length&&state.everyoneTop?"✓ Everyone's top 5":(mine.length?"Everyone's top 5":"✓ Everything")),
+      ...Object.entries(TOPICS).map(([k,t])=>{ const on=mine.includes(k);
+        return h("button",{class:"tchip"+(on?" on":""), style:"--c:"+t.c, onclick:()=>{
+          state.interests = on ? mine.filter(x=>x!==k) : [...mine,k]; state.everyoneTop=false; save();
+          track("topics/"+(myTopics().join("+")||"none"),"Topics: "+(myTopics().map(x=>TOPICS[x].label).join(", ")||"none"));
+          redraw(); }}, on?"✓ ":"", t.label); })));
+  return bar;
+}
 function topicsSheet(){
   openSheet(h("h2",{},"Pick your topics"),
     h("p",{style:"color:var(--muted);margin:0 0 14px"},"Your top 5 will lean towards these. The day's biggest story always stays at number 1, so you never miss the must-know news."),
@@ -1733,6 +1761,7 @@ function today(){
   const page=h("div",{class:"page"},
     h("div",{class:"hello"}, state.profile ? "Hey "+state.profile.name+"!" : "Hey there!"),
     h("div",{class:"date"}, (edDate()? new Date(edDate()+"T12:00:00") : new Date()).toLocaleDateString("en-ZA",{weekday:"long", day:"numeric", month:"long"})),
+    topicBar(pt),
     installCard(),
     timeTravel(),
     h("div",{class:"streak-card"}, seaWaves(), h("div",{class:"big"}, ic("wave","ico-lg"), String(st)),
@@ -1748,7 +1777,7 @@ function today(){
       ? h("div",{class:"foryou"}, h("span",{}, pt.personal ? "Picked for you: "+myTopics().map(t=>TOPICS[t].label).join(", ") : "Showing everyone's top 5"),
           h("button",{onclick:()=>{ state.everyoneTop=!state.everyoneTop; save(); setView(today(),"today"); }}, pt.personal?"Everyone's top 5":"My top 5"),
           h("button",{onclick:topicsSheet},"Edit topics"))
-      : h("button",{class:"foryou pick", onclick:topicsSheet}, ic("star"), "Pick your topics to make your top 5 yours"),
+      : null,
     h("div",{class:"list"}, top.map((s,i)=>storyItem(s,i))));
   if(!rest.length){}
   else if(showAll){
@@ -3757,6 +3786,15 @@ friendsPage = function(){
   if(friendsMode==="groups") return groupsPage();
   const page=h("div",{class:"page"}, h("div",{class:"hello"},"Your pod"), h("div",{class:"date"},"Follow people to become friends. Dolphins swim in pods."), friendsTabs());
   if(!state.profile){ page.append(h("div",{class:"box"}, h("p",{}, "Make a profile to follow people and get your own friend code."), h("button",{class:"pill", onclick:()=>openSignup()},"Make my profile"))); return page; }
+  const counts=h("div",{});
+  const paintCounts=()=>{ counts.innerHTML="";
+    const fo=Object.values(NET.follows.in).filter(f=>f.status==="accepted").length, fg=Object.values(NET.follows.out).length;
+    const go=id=>()=>document.getElementById(id)?.scrollIntoView({behavior:"smooth", block:"start"});
+    counts.append(h("div",{class:"fcounts"},
+      h("button",{onclick:go("sec-followers")}, h("b",{},String(fo)), h("span",{},"Followers")),
+      h("button",{onclick:go("sec-following")}, h("b",{},String(fg)), h("span",{},"Following")),
+      h("button",{onclick:go("sec-people")}, h("b",{},String(friendIds().length)), h("span",{},"Friends")))); };
+  paintCounts(); page.append(live(counts, paintCounts));
   const inbox=h("div",{});
   const paintInbox=()=>{
     inbox.innerHTML="";
@@ -3776,6 +3814,7 @@ friendsPage = function(){
       h("button",{class:"pill ghost", onclick:()=>{ const t="Follow me on Currents! My code is "+code+"\n"+location.href.split(/[?#]/)[0]; if(navigator.share) navigator.share({text:t}).catch(()=>{}); else navigator.clipboard?.writeText(t).then(()=>toast("Copied"),()=>toast("Code: "+code)); }},"Share")),
     h("div",{class:"compose",style:"margin:0 0 10px"}, input, h("button",{class:"pill", onclick:()=>{ followByCode(input.value); input.value=""; }},"Follow")),
     h("p",{class:"g-intro"}, "Tip: tap anyone's name on a take or a poll to see their profile and follow them."));
+  page.append(peopleBox());
   const board=h("div",{class:"box"});
   const paintBoard=()=>{
     board.innerHTML="";
@@ -3798,7 +3837,7 @@ friendsPage = function(){
   const paintLists=()=>{
     lists.innerHTML="";
     const following=Object.values(NET.follows.out), followers=Object.values(NET.follows.in).filter(f=>f.status==="accepted");
-    const sec=(title, arr, idf, sub)=>{ const b=h("div",{class:"box"}, h("h4",{}, title+" ("+arr.length+")"));
+    const sec=(title, arr, idf, sub)=>{ const b=h("div",{class:"box", id:"sec-"+title.toLowerCase()}, h("h4",{}, title+" ("+arr.length+")"));
       for(const f of arr){ const id=idf(f); b.append(h("div",{class:"row", onclick:()=>openUser(id)}, avU(id,"","av lg"), h("div",{class:"nm"}, uname(id), h("small",{}, sub(f))), h("span",{class:"chev"},"›"))); }
       if(!arr.length) b.append(h("p",{class:"muted"}, title==="Following"?"You're not following anyone yet.":"No followers yet. Share your code!"));
       return b; };
@@ -3808,6 +3847,29 @@ friendsPage = function(){
   page.append(privacyRow());
   return page;
 };
+let peopleQ="";
+function peopleBox(){
+  if(!NET.subs.people) NET.subs.people=FBX.onSnapshot(FBX.query(C("users"), FBX.orderBy("at","desc"), FBX.limit(200)), snap=>{ snap.forEach(d=>{ NET.users[d.id]=d.data(); }); NET.comments.people=snap.docs.map(d=>d.id); repaint(); }, e=>console.warn("people", e));
+  const box=h("div",{class:"box", id:"sec-people"}, h("h4",{}, h("span",{}, ic("users"), "People on Currents")));
+  const search=h("input",{class:"people-search", placeholder:"Search by name", value:peopleQ, maxlength:"30"});
+  const list=h("div",{});
+  let showN=8;
+  const paint=()=>{ list.innerHTML="";
+    const q=peopleQ.trim().toLowerCase();
+    const fr=new Set(friendIds());
+    const ids=(NET.comments.people||[]).filter(id=>id!==NET.uid && NET.users[id] && !NET.users[id].gone && (!q || String(NET.users[id].name||"").toLowerCase().includes(q)))
+      .sort((a,b)=>(fr.has(a)-fr.has(b)));
+    for(const id of ids.slice(0,showN)){ const u=NET.users[id];
+      list.append(h("div",{class:"row", onclick:()=>openUser(id)}, avU(id,u.name,"av lg"),
+        h("div",{class:"nm"}, u.name, h("small",{}, fr.has(id)?"Friends":(u.private?"Private account":"Public account"))),
+        h("span",{onclick:e=>e.stopPropagation()}, followBtn(id, true)))); }
+    if(ids.length>showN) list.append(h("button",{class:"more", onclick:()=>{ showN+=20; paint(); }}, "Show more people ("+(ids.length-showN)+")"));
+    if(!ids.length) list.append(h("p",{class:"muted"}, q?"No one with that name yet.":"No one else has a profile yet. Share Currents with friends!"));
+  };
+  search.addEventListener("input", ()=>{ peopleQ=search.value; paint(); });
+  paint(); box.append(search, live(list, paint));
+  return box;
+}
 function privacyRow(){
   const on=state.private!==false;
   return h("div",{class:"box settings"}, h("div",{class:"set-row"},
@@ -4039,6 +4101,13 @@ mePage = function(){
   const page=_mePage();
   if(!state.profile) { page.append(accountBox()); return page; }
   const settings=page.querySelector(".box.settings");
+  if(NET.ready){ const head=page.querySelector(".prof-head");
+    const fo=Object.values(NET.follows.in).filter(f=>f.status==="accepted").length, fg=Object.values(NET.follows.out).length;
+    const goF=id=>()=>{ friendsMode="friends"; setView(friendsPage(),"friends"); setTimeout(()=>document.getElementById(id)?.scrollIntoView({block:"start"}),60); };
+    if(head) head.after(h("div",{class:"fcounts"},
+      h("button",{onclick:goF("sec-followers")}, h("b",{},String(fo)), h("span",{},"Followers")),
+      h("button",{onclick:goF("sec-following")}, h("b",{},String(fg)), h("span",{},"Following")),
+      h("button",{onclick:goF("sec-people")}, h("b",{},"＋"), h("span",{},"Find people")))); }
   const extra=[accountBox()];
   if(NET.ready) extra.unshift(privacyRow());
   if(NET.admin) extra.unshift(h("button",{class:"box ideas-card admin-card", onclick:()=>setView(adminPage(),"me")}, ic("shield"), h("div",{style:"flex:1"}, h("b",{},"Admin"), h("small",{},"Reports, takes, polls and numbers")), h("span",{class:"chev"},"›")));
