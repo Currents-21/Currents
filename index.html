@@ -682,6 +682,20 @@
   .fcounts b { display:block; font-size:20px; }
   .fcounts span { font-size:12px; color:var(--muted); font-weight:700; }
   .people-search { width:100%; box-sizing:border-box; margin:0 0 8px; border:1.5px solid var(--line); border-radius:999px; padding:10px 16px; font:inherit; font-size:15px; background:#fff; outline:none; }
+
+  .bell-btn { position:relative; width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,.16); color:#fff; display:inline-flex; align-items:center; justify-content:center; border:0; cursor:pointer; flex:none; }
+  @media (max-width:400px){ .top { gap:6px !important; padding-left:14px !important; padding-right:14px !important; } .chip-stat { padding:5px 8px !important; font-size:13px !important; } .bell-btn { width:32px; height:32px; } }
+  @media (max-width:375px){ .top .wordmark { font-size:19px !important; } }
+  @media (max-width:345px){ .top .wordmark { display:none; } }
+  .bell-btn .ico { width:20px; height:20px; }
+  .bell-dot { position:absolute; top:-3px; right:-3px; min-width:17px; height:17px; padding:0 4px; border-radius:9px; background:#f26a57; color:#fff; font-size:10px; font-weight:900; line-height:17px; text-align:center; border:2px solid var(--sea,#0f4c5c); }
+  .notif-list { display:flex; flex-direction:column; gap:6px; max-height:60vh; overflow:auto; }
+  .notif-row { display:flex; align-items:center; gap:12px; text-align:left; padding:10px 12px; border-radius:14px; background:#fff; border:1px solid var(--line); font:inherit; cursor:pointer; }
+  .notif-row.unread { background:#fff4ef; border-color:rgba(242,106,87,.35); }
+  .notif-row .n-ic { width:34px; height:34px; border-radius:50%; background:rgba(15,76,92,.08); display:flex; align-items:center; justify-content:center; flex:none; color:var(--sea,#0f4c5c); }
+  .notif-row .n-tx { flex:1; font-size:14px; font-weight:600; }
+  .notif-row .n-tx small { display:block; color:var(--muted); font-weight:600; font-size:12px; margin-top:2px; }
+  .notif-row .n-new { width:9px; height:9px; border-radius:50%; background:#f26a57; flex:none; }
 </style>
 </head>
 <body>
@@ -702,6 +716,7 @@
     <div class="grow"></div>
     <div class="chip-stat pts"><span class="ico" data-ic="pearl"></span><span id="ptsTop">0</span></div>
     <div class="chip-stat fire"><span class="ico" data-ic="wave"></span><span id="streakTop">0</span></div>
+    <button class="bell-btn" id="bellBtn" aria-label="Notifications"></button>
     <button class="me-btn" id="meBtn" aria-label="Your profile"></button>
     <svg class="top-wave" viewBox="0 0 400 16" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H400V7C375 16 350 16 325 7S275-2 250 7 200 16 175 7 125-2 100 7 50 16 25 7 0 4 0 4Z" fill="currentColor"/></svg>
   </div>
@@ -3270,6 +3285,7 @@ async function loadLive(first){
   LIVE.days = LIVE.days.filter(d=>d.date!==today.date).concat([{date:today.date, top:today.top, more:today.more}]);
   LIVE.on=true; LIVE.updated=today.updated;
   buildLiveEditions();
+  try{ notifNews(today); }catch(e){}
   const onToday = !document.querySelector("#view .page[data-story]") && document.querySelector(".nav button.on")?.dataset.tab==="today";
   if(onToday) setView(today_page(),"today");
   if(wasOn){
@@ -4220,6 +4236,108 @@ function pendingFresh(c){ return !c.seenOld; }
 /* Mark takes made before the shared version, so they're never posted publicly by surprise. */
 for(const arr of Object.values(state.comments||{})) for(const c of arr) if(c.sent==null) c.seenOld=true;
 _saveLocal();
+
+
+/* =========================================================
+   NOTIFICATIONS (inside the app: the bell at the top)
+   ========================================================= */
+function nState(){ state.notifs ||= []; state.nseen ||= {}; state.ninit ||= {}; state.nlikes ||= {}; return state; }
+function notify(key, n, quiet){
+  nState(); if(state.nseen[key]) return; state.nseen[key]=1;
+  const item={key, at:Date.now(), read:false, ...n};
+  state.notifs.unshift(item); state.notifs=state.notifs.slice(0,60);
+  const ks=Object.keys(state.nseen); if(ks.length>800) for(const k of ks.slice(0,200)) delete state.nseen[k];
+  _saveLocal(); paintBell();
+  if(!quiet) toast(notifText(item));
+}
+function notifText(n){
+  const who=n.uid?uname(n.uid,n.name):(n.name||"Someone");
+  switch(n.kind){
+    case "news": return n.text||"Today's news is in";
+    case "req": return who+" wants to follow you";
+    case "acc": return who+" accepted your request. You're friends now!";
+    case "fol": return who+" followed you. You're friends now!";
+    case "nudge": return who+" nudged you to keep your wave going";
+    case "like": return "Someone liked your take"+(n.story?" on “"+n.story+"”":"");
+    case "idea": return "Your idea is now “"+n.status+"”: "+(n.x||"");
+    default: return n.text||"";
+  }
+}
+const notifIcon = k => ({news:"bolt", req:"users", acc:"users", fol:"users", nudge:"wave", like:"heart-fill", idea:"bulb"})[k]||"bell";
+function unreadCount(){ return (nState().notifs).filter(n=>!n.read).length; }
+function paintBell(){
+  const b=document.getElementById("bellBtn"); if(!b) return;
+  const n=unreadCount();
+  b.innerHTML=""; b.append(ic("bell"));
+  if(n) b.append(h("span",{class:"bell-dot"}, n>9?"9+":String(n)));
+  try{ if(navigator.setAppBadge){ n?navigator.setAppBadge(n):navigator.clearAppBadge(); } }catch(e){}
+}
+function openNotif(n){
+  closeSheet();
+  if(n.go==="story" && n.id && getStory(n.id)) { openStory(n.id, n.kind==="like"?"comments":undefined); return; }
+  if(n.go==="today"){ setView(today(),"today"); return; }
+  if(n.go==="ideas"){ setView(ideasPage(),"me"); return; }
+  friendsMode="friends"; openGroupId=null; setView(friendsPage(),"friends");
+}
+function notifSheet(){
+  const list=nState().notifs;
+  const box=h("div",{class:"notif-list"});
+  if(!list.length) box.append(h("p",{class:"muted"},"Nothing yet. You'll see new stories, friend requests, nudges and likes here."));
+  for(const n of list) box.append(h("button",{class:"notif-row"+(n.read?"":" unread"), onclick:()=>openNotif(n)},
+    h("span",{class:"n-ic"}, ic(notifIcon(n.kind))), h("span",{class:"n-tx"}, notifText(n), h("small",{}, ago(n.at)+(ago(n.at)==="now"?"":" ago"))), n.read?null:h("i",{class:"n-new"})));
+  openSheet(h("h2",{},"Notifications"), box,
+    list.length ? h("div",{class:"btns",style:"margin-top:12px"}, h("button",{class:"pill ghost", onclick:()=>{ state.notifs=[]; _saveLocal(); paintBell(); closeSheet(); }},"Clear all"), h("button",{class:"pill", onclick:closeSheet},"Done")) : h("button",{class:"pill", onclick:closeSheet},"Done"));
+  setTimeout(()=>{ for(const n of list) n.read=true; _saveLocal(); paintBell(); }, 400);
+}
+document.getElementById("bellBtn").onclick=()=>{ track("/notifications","Notifications opened",false); notifSheet(); };
+
+/* news */
+function notifNews(today){
+  nState();
+  const key="news:"+(today.updated||today.date);
+  if(!state.ninit.news){ state.nseen[key]=1; state.ninit.news=1; _saveLocal(); return; }
+  if(state.nseen[key]) return;
+  const first=getStory(today.top[0]);
+  const sameDay=state.nNewsDate===today.date; state.nNewsDate=today.date;
+  notify(key, {kind:"news", go:sameDay&&first?"story":"today", id:first&&first.id, text: sameDay ? "The news was just updated"+(first?": "+first.short:"") : "Today's stories are in"+(first?": "+first.short:"")}, true);
+}
+
+/* friends, nudges, likes, ideas (needs the shared mode) */
+function notifSocial(src){
+  if(!NET.ready) return; nState();
+  const seed=!state.ninit[src+NET.uid];
+  const n=(key, obj)=>{ if(seed){ state.nseen[key]=1; } else notify(key, obj); };
+  if(src==="fin"){
+    for(const f of Object.values(NET.follows.in)){
+      if(f.status==="pending") notify("req:"+f.from+":"+tsMs(f.at), {kind:"req", uid:f.from, go:"friends"}, seed);
+      else if(!Object.keys(state.nseen).some(k=>k.startsWith("req:"+f.from+":"))) n("fol:"+f.from, {kind:"fol", uid:f.from, go:"friends"});
+    }
+  }
+  if(src==="fout") for(const f of Object.values(NET.follows.out)) if(f.status==="accepted") n("acc:"+f.to, {kind:"acc", uid:f.to, go:"friends"});
+  if(src==="nudge") for(const x of NET.nudges) n("nudge:"+x.id, {kind:"nudge", uid:x.from, name:x.name, go:"friends"});
+  if(src==="mine") for(const c of (NET.comments.mine||[])){
+    const cnt=(c.likedBy||[]).filter(u=>u!==NET.uid).length, was=state.nlikes[c.id]||0;
+    if(cnt>was && !seed){ const s=STORIES.find(x=>(x.key||x.id)===c.k); notify("like:"+c.id+":"+cnt, {kind:"like", story:c.story||(s&&s.short)||"", id:s&&s.id, go:"story"}); }
+    state.nlikes[c.id]=cnt;
+  }
+  if(src==="ideas") for(const i of (NET.comments.myIdeas||[])) if(i.status && i.status!=="New") n("idea:"+i.id+":"+i.status, {kind:"idea", status:i.status, x:String(i.x||"").slice(0,60), go:"ideas"});
+  if(seed){ state.ninit[src+NET.uid]=1; }
+  _saveLocal(); paintBell();
+}
+const _netWatchInbox = netWatchInbox;
+netWatchInbox = function(){
+  _netWatchInbox();
+  const wrap=(key, after)=>{ const old=NET.subs[key]; if(!old) return; };
+  // re-subscribe the three inbox feeds so they also feed notifications
+  for(const k of ["fin","fout","nudge"]){ try{ NET.subs[k](); }catch(e){} }
+  const on=(key, q, fn)=>{ NET.subs[key]=FBX.onSnapshot(q, fn, e=>console.warn(key, e)); };
+  on("fin", FBX.query(C("follows"), FBX.where("to","==",NET.uid)), snap=>{ NET.follows.in={}; snap.forEach(d=>{ const x=d.data(); NET.follows.in[x.from]=x; }); fetchUsers(Object.keys(NET.follows.in)); notifSocial("fin"); repaint(); });
+  on("fout", FBX.query(C("follows"), FBX.where("from","==",NET.uid)), snap=>{ NET.follows.out={}; snap.forEach(d=>{ const x=d.data(); NET.follows.out[x.to]=x; }); fetchUsers(Object.keys(NET.follows.out)); notifSocial("fout"); repaint(); });
+  on("nudge", FBX.query(C("nudges"), FBX.where("to","==",NET.uid)), snap=>{ NET.nudges=snap.docs.map(d=>({id:d.id, ...d.data()})); notifSocial("nudge"); repaint(); });
+  on("mine", FBX.query(C("comments"), FBX.where("uid","==",NET.uid)), snap=>{ NET.comments.mine=snap.docs.map(d=>({id:d.id, ...d.data()})); notifSocial("mine"); });
+  on("myIdeas", FBX.query(C("ideas"), FBX.where("uid","==",NET.uid)), snap=>{ NET.comments.myIdeas=snap.docs.map(d=>({id:d.id, ...d.data()})); notifSocial("ideas"); });
+};
+paintBell();
 
 /* ---------- Final version: no made-up people or numbers ---------- */
 FRIENDS.length=0; FEED.length=0; DEMO_IDEAS.length=0;
