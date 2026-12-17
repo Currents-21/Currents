@@ -594,6 +594,17 @@
   .inst-t p { margin:0; color:var(--muted); line-height:1.45; }
   .inst-x { position:absolute; top:4px; right:8px; font-size:20px; color:var(--faint); padding:4px; }
   @media (display-mode: standalone) { .top { padding-top:max(12px, env(safe-area-inset-top)) !important; } .nav { padding-bottom:max(8px, env(safe-area-inset-bottom)); } }
+  .crop { display:flex; gap:14px; align-items:center; margin:6px 0 14px; }
+  .crop-view { position:relative; flex:none; width:180px; height:180px; border-radius:50%; overflow:hidden; background:var(--soft); border:3px solid var(--edge); touch-action:none; cursor:grab; }
+  .crop-view img { position:absolute; max-width:none; user-select:none; -webkit-user-drag:none; pointer-events:none; }
+  .crop-side { flex:1; min-width:0; }
+  .crop .zoom { width:100%; accent-color:var(--rasp); }
+  @media (max-width:420px) { .crop { flex-direction:column; align-items:stretch; } .crop-view { align-self:center; } }
+  .teacher .t-intro { margin:0 0 12px; font-size:14px; color:var(--muted); line-height:1.5; }
+  .teacher .t-btns { display:flex; gap:8px; flex-wrap:wrap; }
+  .teacher .t-disc { margin-top:14px; padding-top:14px; border-top:1px solid var(--line); }
+  .teacher .t-disc p { margin:6px 0 10px; font-size:14px; line-height:1.5; }
+  .teacher .t-story { font-weight:700; color:var(--plum); }
 </style>
 </head>
 <body>
@@ -635,6 +646,14 @@
         <div class="pick-note">or make one with an emoji</div>
       </div>
     </div>
+    <div class="crop" id="suCrop" hidden>
+      <div class="crop-view" id="suCropView"><img id="suCropImg" alt="" draggable="false"></div>
+      <div class="crop-side">
+        <div class="pick-label">Zoom</div>
+        <input type="range" class="zoom" id="suZoom" min="1" max="4" step="0.01" value="1" aria-label="Zoom">
+        <div class="pick-note">Drag the photo to move it. Pinch or use the slider to zoom.</div>
+      </div>
+    </div>
     <div class="picker">
       <div class="pick-label">Emoji</div>
       <div class="emo-tabs" id="suEmoTabs"></div>
@@ -649,6 +668,7 @@
       <select id="suGrade"><option value="">Choose…</option>
         <optgroup label="At school"><option>Grade 8</option><option>Grade 9</option><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option></optgroup>
         <optgroup label="After school"><option>Gap year</option><option>University / college</option><option>Working</option><option>Finished school</option></optgroup>
+        <optgroup label="Adults"><option>Teacher</option><option>Parent</option></optgroup>
         <option>Other</option></select>
     </label>
     <div class="btns"><button class="pill ghost" id="suCancel">Later</button><button class="pill" id="suSave">Let's go</button></div>
@@ -1804,6 +1824,28 @@ function friendsPage(){
 /* =========================================================
    PROFILE
    ========================================================= */
+
+/* ---------- Teacher tools ---------- */
+function teacherBox(){
+  if(!state.profile || state.profile.grade!=="Teacher") return "";
+  const ed=EDITIONS.find(e=>e.d==="today")||EDITIONS[EDITIONS.length-1];
+  const s=ed && getStory(ed.top[0]);
+  const classes=state.groups.length;
+  const box=h("div",{class:"box teacher"}, h("h4",{}, h("span",{}, ic("users"), "Teacher tools")),
+    h("p",{class:"t-intro"},"Make a class, share its code with your learners, and follow your class leaderboard. Each day there's a ready-made discussion question."),
+    h("div",{class:"t-btns"},
+      h("button",{class:"pill", onclick:()=>{ friendsMode="groups"; openGroupId=null; setView(friendsPage(),"friends"); setTimeout(()=>{ const i=document.querySelector('input[placeholder^="Group name"]'); if(i){ i.placeholder="Class name, e.g. 10B History"; i.focus(); } },100); }}, classes?"Your classes ("+classes+")":"Make a class")));
+  if(s){
+    const text="Today on Currents: "+s.short+". "+s.why+"\nDiscuss: "+s.poll.q+"\n"+location.href.split("#")[0];
+    box.append(h("div",{class:"t-disc"}, h("b",{},"Today's class discussion"),
+      h("p",{}, h("span",{class:"t-story"}, s.short), " · ", s.poll.q),
+      h("div",{class:"t-btns"},
+        h("button",{class:"pill ghost small", onclick:()=>openStory(s.id)},"Open the story"),
+        h("button",{class:"pill ghost small", onclick:()=>{ navigator.clipboard?.writeText(text).then(()=>toast("Copied for your class"),()=>toast("Couldn't copy")); }},"Copy for class"))));
+  }
+  return box;
+}
+
 function mePage(){
   if(!state.profile) return h("div",{class:"page"}, h("div",{class:"hello"},"Your profile"),
     h("p",{style:"color:var(--muted)"},"Make a profile to save your wave streak, pearls and badges, and build your pod."),
@@ -1819,6 +1861,7 @@ function mePage(){
       h("div",{class:"stat"}, h("b",{}, ic("wave"), String(streak())), h("span",{},"day streak")),
       h("div",{class:"stat"}, h("b",{}, ic("pearl"), String(points())), h("span",{},"pearls")),
       h("div",{class:"stat"}, h("b",{}, state.badges.length+"/"+BADGES.length), h("span",{},"badges"))),
+    teacherBox(),
     h("div",{class:"box"}, h("h4",{},"Badges"),
       h("div",{class:"badges"}, BADGES.map(b=>h("div",{class:"badge"+(state.badges.includes(b.id)?" on":"")}, h("span",{class:"e"}, ic(b.e,"ico-badge")), b.name, h("small",{},b.how))))),
     h("div",{class:"box"}, h("h4",{},"Your news spectrum"),
@@ -1858,6 +1901,7 @@ function paintPreview(){
   if(a.type==="photo") p.append(h("span",{class:"av xl"}, h("img",{src:a.data, alt:""})));
   else p.append(h("span",{class:"av xl",style:"--c:"+avBg(a)}, a.e));
   document.querySelectorAll("#suEmojis .emo").forEach(b=>b.classList.toggle("on", a.type==="emoji" && b.textContent===a.e));
+  const cb=document.getElementById("suCrop"); if(cb && a.type!=="photo") cb.hidden=true;
   const hue=document.getElementById("suHue"), sh=document.getElementById("suShade");
   hue.value=a.hue; sh.value=a.light;
   sh.style.background="linear-gradient(90deg, hsl("+a.hue+" 78% 28%), hsl("+a.hue+" 78% 58%), hsl("+a.hue+" 78% 88%))";
@@ -1873,9 +1917,12 @@ function paintEmojis(){
   document.getElementById("suFile").onchange=e=>{
     const f=e.target.files[0]; if(!f) return;
     const img=new Image(), url=URL.createObjectURL(f);
-    img.onload=()=>{ const c=document.createElement("canvas"); c.width=c.height=200; const sz=Math.min(img.width,img.height);
-      c.getContext("2d").drawImage(img,(img.width-sz)/2,(img.height-sz)/2,sz,sz,0,0,200,200);
-      draftAvatar={...draftAvatar, type:"photo", data:c.toDataURL("image/jpeg",0.82)}; URL.revokeObjectURL(url); paintPreview(); };
+    img.onload=()=>{ // keep a smaller copy of the original so the crop can be changed later
+      const k=Math.min(1, 900/Math.max(img.width,img.height)), c=document.createElement("canvas");
+      c.width=Math.round(img.width*k); c.height=Math.round(img.height*k);
+      c.getContext("2d").drawImage(img,0,0,c.width,c.height);
+      draftAvatar={...draftAvatar, type:"photo", src:c.toDataURL("image/jpeg",0.85), crop:{z:1,x:0,y:0}};
+      URL.revokeObjectURL(url); startCrop(); };
     img.src=url; e.target.value="";
   };
   document.getElementById("suEmojiAny").addEventListener("input",e=>{ const g=firstGrapheme(e.target.value); if(g && /\p{Extended_Pictographic}/u.test(g)){ draftAvatar={...draftAvatar, type:"emoji", e:g}; paintPreview(); } });
@@ -1890,9 +1937,52 @@ function openSignup(edit=false){
   document.getElementById("suGrade").value = state.profile?state.profile.grade:"";
   draftAvatar = Object.assign({type:"emoji", e:"🙂", hue:205, light:62}, (state.profile && state.profile.avatar) || {});
   document.getElementById("suEmojiAny").value=""; paintEmojis();
-  paintPreview();
+  paintPreview(); startCrop();
   document.getElementById("signup").classList.add("show");
 }
+
+/* ---------- Profile photo: zoom and move ---------- */
+const CROP_VIEW=180, CROP_OUT=256;
+let cropImg=null;
+function cropBox(){ const c=draftAvatar.crop, w=cropImg.naturalWidth, hh=cropImg.naturalHeight;
+  const sc=CROP_VIEW/Math.min(w,hh)*c.z, W=w*sc, H=hh*sc;
+  const mx=(W-CROP_VIEW)/2, my=(H-CROP_VIEW)/2;
+  c.x=Math.max(-mx,Math.min(mx,c.x)); c.y=Math.max(-my,Math.min(my,c.y));
+  return {W,H,left:(CROP_VIEW-W)/2+c.x, top:(CROP_VIEW-H)/2+c.y}; }
+function drawCrop(final){
+  if(!cropImg || !cropImg.complete) return;
+  const b=cropBox(), el=document.getElementById("suCropImg");
+  Object.assign(el.style,{width:b.W+"px",height:b.H+"px",left:b.left+"px",top:b.top+"px"});
+  document.getElementById("suZoom").value=draftAvatar.crop.z;
+  if(final){ const cv=document.createElement("canvas"), k=CROP_OUT/CROP_VIEW; cv.width=cv.height=CROP_OUT;
+    cv.getContext("2d").drawImage(cropImg, b.left*k, b.top*k, b.W*k, b.H*k);
+    draftAvatar={...draftAvatar, data:cv.toDataURL("image/jpeg",0.85)}; paintPreview(); }
+}
+function startCrop(){
+  const box=document.getElementById("suCrop");
+  if(draftAvatar.type!=="photo"){ box.hidden=true; return; }
+  if(!draftAvatar.src){ draftAvatar={...draftAvatar, src:draftAvatar.data, crop:{z:1,x:0,y:0}}; }
+  draftAvatar.crop=draftAvatar.crop||{z:1,x:0,y:0};
+  box.hidden=false;
+  cropImg=document.getElementById("suCropImg");
+  cropImg.onload=()=>drawCrop(true);
+  if(cropImg.getAttribute("src")!==draftAvatar.src) cropImg.src=draftAvatar.src; else drawCrop(true);
+}
+(function cropControls(){
+  const view=document.getElementById("suCropView"), pts=new Map(); let last=null, pinch=null, timer=null;
+  const commit=()=>{ clearTimeout(timer); timer=setTimeout(()=>drawCrop(true),120); };
+  view.addEventListener("pointerdown",e=>{ view.setPointerCapture(e.pointerId); pts.set(e.pointerId,{x:e.clientX,y:e.clientY}); last={x:e.clientX,y:e.clientY};
+    if(pts.size===2){ const [a,b]=[...pts.values()]; pinch={d:Math.hypot(a.x-b.x,a.y-b.y), z:draftAvatar.crop.z}; } });
+  view.addEventListener("pointermove",e=>{ if(!pts.has(e.pointerId)) return; pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(pts.size===2 && pinch){ const [a,b]=[...pts.values()]; draftAvatar.crop.z=Math.max(1,Math.min(4,pinch.z*Math.hypot(a.x-b.x,a.y-b.y)/pinch.d)); }
+    else if(pts.size===1 && last){ draftAvatar.crop.x+=e.clientX-last.x; draftAvatar.crop.y+=e.clientY-last.y; last={x:e.clientX,y:e.clientY}; }
+    drawCrop(false); });
+  const up=e=>{ pts.delete(e.pointerId); if(pts.size<2) pinch=null; last=pts.size?[...pts.values()][0]:null; commit(); };
+  view.addEventListener("pointerup",up); view.addEventListener("pointercancel",up);
+  view.addEventListener("wheel",e=>{ e.preventDefault(); draftAvatar.crop.z=Math.max(1,Math.min(4,draftAvatar.crop.z*(e.deltaY<0?1.08:0.93))); drawCrop(false); commit(); },{passive:false});
+  document.getElementById("suZoom").addEventListener("input",e=>{ draftAvatar.crop.z=+e.target.value; drawCrop(false); commit(); });
+})();
+
 function closeSignup(){ document.getElementById("signup").classList.remove("show"); }
 document.getElementById("suCancel").onclick=closeSignup;
 document.getElementById("signup").onclick=e=>{ if(e.target.id==="signup") closeSignup(); };
@@ -2849,7 +2939,8 @@ const INTRO=[
   {ic:"ballot", t:"Have your say", b:"Every story ends with a poll. In Debates, you get the best case from both sides of the big arguments, then pick a side anonymously. Nobody sees how you voted.", tip:"Read both sides before you vote."},
   {ic:"book", t:"History that explains today", b:"The History tab covers big moments, from 1913 to Nepal and Serbia, and links each one to today's news, so the news actually makes sense.", tip:"Each card has a quick question for pearls."},
   {ic:"trophy", t:"Play", b:"Daily news games: a recap quiz, Real or fake headlines, Connections and a Wordle-style word game, all about this week's news.", tip:"Find them in the Play tab."},
-  {ic:"heart", t:"Your pod", b:"Add friends or join your school or class group to compare streaks, see what they read and swap takes in the comments. There are no private messages, and every comment can be reported.", tip:"Be kind: disagree with ideas, not people."},
+  {ic:"heart", t:"Your pod", b:"Add friends with their friend code to compare streaks, see what they read and swap takes in the comments. There are no private messages, and every comment can be reported.", tip:"Be kind: disagree with ideas, not people."},
+  {ic:"users", t:"Classes and groups", b:"Start a group for your friends or club, or join your class with a code from your teacher. Groups share a weekly leaderboard. Teachers can choose 'Teacher' in their profile to make a class and get a daily discussion question.", tip:"Find groups in the Friends tab, under Groups."},
   {ic:"lang", t:"Your way", b:"Read stories in 14 languages, pick a colour theme, and set a daily reminder in your Profile. There's also an Ideas board where you can suggest what we add next.", tip:"You can replay this intro from your Profile."},
   {ic:"check", t:"Ready to dive in?", b:"Make a profile to save your streak and pearls, or just look around first.", last:true}
 ];
