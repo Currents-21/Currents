@@ -2871,7 +2871,7 @@ function debatesPage(){
       h("h3",{}, d.title),
       h("p",{}, d.intro.split(". ")[0]+"."),
       h("div",{class:"d-sides"}, h("span",{class:"side a"}, d.sides[0].name.replace(/ say$/,"")), h("span",{class:"vs"},"vs"), h("span",{class:"side b"}, d.sides[1].name.replace(/ say$/,""))),
-      h("div",{class:"pmeta"}, h("span",{}, total+" votes"), h("span",{},"·"), h("span",{}, takes+" takes"), (mine!=null||state.votes["side-"+d.id]!=null)?h("span",{class:"vote-hint",style:"color:var(--ok)"},"You voted"):h("span",{class:"vote-hint"},"Have your say ›"))));
+      h("div",{class:"pmeta"}, h("span",{}, (()=>{ const n=counts.reduce((a,b)=>a+b,0); return n+(n===1?" vote":" votes"); })()), h("span",{},"·"), h("span",{}, takes+(takes===1?" take":" takes")), (mine!=null||state.votes["side-"+d.id]!=null)?h("span",{class:"vote-hint",style:"color:var(--ok)"},"You voted"):h("span",{class:"vote-hint"},"Have your say ›"))));
   }
   page.append(h("p",{class:"proto-note"},"Debates are picked from what people are arguing about most. Each side is summed up in the strongest way its own supporters would put it."));
   return page;
@@ -3089,9 +3089,491 @@ HISTORY.push(
     quiz:{q:"About what share of the vote did the ANC get in 2024?", options:["About 40%","About 70%","About 10%"], a:0},
     sources:[{o:"wiki",t:"2024 South African general election",url:W("2024_South_African_general_election")}] }
 );
+/* ---------- Even more history: South Africa, Africa and the world ---------- */
+HISTORY.push(
+  // ===== South Africa =====
+  { id:"diamonds", year:"1867–1886", place:"South Africa", title:"Diamonds, gold and the birth of Johannesburg",
+    teaser:"Two discoveries that turned South Africa into a mining country, and built the migrant labour system.",
+    then:["In 1867 a child found a shiny stone near Hopetown. It was a diamond, and within a few years thousands of diggers had rushed to the area that became Kimberley.",
+          "In 1886 gold was found on the Witwatersrand, and Johannesburg was founded almost overnight. Mining companies needed huge numbers of cheap workers, so they built a system of migrant labour, compounds and pass laws that shaped apartheid later."],
+    steps:[{d:"1867",x:"First diamond found near Hopetown"},{d:"1871",x:"Diamond rush to Kimberley"},{d:"1886",x:"Gold found on the Witwatersrand; Johannesburg founded"},{d:"1899",x:"Gold is a big reason for the South African War"}],
+    now:"Mining is still one of South Africa's biggest industries. Migrant labour, mining towns and the wealth gap all trace back to these discoveries. Johannesburg's nickname, Egoli, means 'place of gold'.",
+    quiz:{q:"Which city was founded after gold was found in 1886?", options:["Johannesburg","Durban","Cape Town"], a:0},
+    sources:[{o:"wiki",t:"Witwatersrand Gold Rush",url:W("Witwatersrand_Gold_Rush")},{o:"wiki",t:"Kimberley diamond rush",url:W("Kimberley,_Northern_Cape")}] },
+
+  { id:"isandlwana", year:"1879", place:"South Africa", title:"Isandlwana: the Zulu victory that shocked an empire",
+    teaser:"The day the Zulu army defeated the British, at the height of their empire.",
+    then:["In January 1879, Britain invaded the Zulu kingdom of King Cetshwayo. On 22 January, a Zulu army of about 20,000 attacked a British camp at Isandlwana and destroyed it. It was one of the worst defeats the British army ever suffered against an African force.",
+          "Britain sent more troops and defeated the Zulu army at Ulundi in July 1879. The kingdom was split up and later taken over."],
+    steps:[{d:"Jan 1879",x:"Britain invades the Zulu kingdom"},{d:"22 Jan 1879",x:"Zulu victory at Isandlwana; battle at Rorke's Drift"},{d:"4 Jul 1879",x:"British win at Ulundi"},{d:"1887",x:"Zululand becomes a British colony"}],
+    now:"Isandlwana is remembered with pride as proof that colonial armies could be beaten. The battle site in KwaZulu-Natal is a memorial, and the war still shapes Zulu identity today.",
+    quiz:{q:"Who won the Battle of Isandlwana?", options:["The Zulu army","The British army","The Boer republics"], a:0},
+    sources:[{o:"wiki",t:"Battle of Isandlwana",url:W("Battle_of_Isandlwana")},{o:"wiki",t:"Anglo-Zulu War",url:W("Anglo-Zulu_War")}] },
+
+  { id:"boerwar", year:"1899–1902", place:"South Africa", title:"The South African War",
+    teaser:"A war over gold and power, and the concentration camps that killed thousands of women and children.",
+    then:["From 1899 to 1902, Britain fought the two Boer republics, the Transvaal and the Orange Free State, which sat on the world's richest gold fields. To defeat Boer guerrilla fighters, the British burned farms and forced civilians into camps.",
+          "About 26,000 Boer women and children died in the camps, mostly from disease. At least 14,000 Black South Africans died in separate camps, a part of the story that was ignored for a long time."],
+    steps:[{d:"Oct 1899",x:"War begins"},{d:"1900",x:"British capture Pretoria; guerrilla war starts"},{d:"1901",x:"Concentration camps spread"},{d:"31 May 1902",x:"Treaty of Vereeniging ends the war"},{d:"1910",x:"Union of South Africa formed"}],
+    now:"The war led to the Union of South Africa in 1910, which left most South Africans without a vote. The memory of the camps shaped Afrikaner nationalism, and the Black war dead are only now properly remembered.",
+    quiz:{q:"Which two republics fought Britain in the South African War?", options:["Transvaal and Orange Free State","Natal and the Cape","Lesotho and Eswatini"], a:0},
+    sources:[{o:"wiki",t:"Second Boer War",url:W("Second_Boer_War")}] },
+
+  { id:"mendi", year:"1917", place:"South Africa", title:"The sinking of the SS Mendi",
+    teaser:"More than 600 South Africans died on their way to World War I, and were nearly forgotten.",
+    then:["In World War I, thousands of Black South Africans joined the South African Native Labour Corps to work in France. On 21 February 1917, their ship, the SS Mendi, was hit by another ship in thick fog near England and sank.",
+          "616 South Africans died, 607 of them Black volunteers. Survivors said Reverend Isaac Dyobha called on the men to face death bravely in what became known as the 'death dance'. Black soldiers got no medals for their service."],
+    steps:[{d:"1916",x:"Black South Africans join the Native Labour Corps"},{d:"21 Feb 1917",x:"SS Mendi sinks in the English Channel"},{d:"1995",x:"Queen Elizabeth and Mandela honour the Mendi"},{d:"Today",x:"SA's highest bravery award is the Order of Mendi"}],
+    now:"South Africa's top award for bravery is called the Order of Mendi for Bravery, and a navy ship is named SAS Mendi. The story shows how Black South Africans' sacrifices were left out of history.",
+    links:[{history:"ww1",t:"History: World War I"}],
+    quiz:{q:"What is named after the SS Mendi today?", options:["South Africa's top bravery award","A rugby trophy","A city in Limpopo"], a:0},
+    sources:[{o:"wiki",t:"SS Mendi",url:W("SS_Mendi")}] },
+
+  { id:"black1948", year:"1948", place:"South Africa & World", title:"1948: apartheid and human rights, in the same year",
+    teaser:"South Africa voted in apartheid the same year the world wrote down everyone's human rights.",
+    then:["In May 1948, the National Party won South Africa's whites-only election and began building apartheid: laws that classified people by race and controlled where they could live, love, work and study.",
+          "In December 1948, the United Nations adopted the Universal Declaration of Human Rights, saying all people are 'born free and equal in dignity and rights'. South Africa was one of eight countries that didn't vote for it."],
+    steps:[{d:"May 1948",x:"National Party wins the election"},{d:"10 Dec 1948",x:"UN adopts the Universal Declaration of Human Rights"},{d:"1950",x:"Population Registration and Group Areas Acts"},{d:"1994",x:"Apartheid ends"}],
+    now:"10 December is World Human Rights Day. South Africa's own Bill of Rights, in the 1996 Constitution, is one of the strongest in the world, partly because of what apartheid did.",
+    links:[{history:"sharpeville",t:"History: Sharpeville"},{history:"1994",t:"History: the first democratic election"}],
+    quiz:{q:"What did South Africa do when the UN voted on the Declaration of Human Rights?", options:["It didn't vote for it","It wrote it","It voted for it first"], a:0},
+    sources:[{o:"wiki",t:"Universal Declaration of Human Rights",url:W("Universal_Declaration_of_Human_Rights")},{o:"wiki",t:"1948 South African election",url:W("1948_South_African_general_election")}] },
+
+  { id:"freedomcharter", year:"1955", place:"South Africa", title:"The Freedom Charter",
+    teaser:"'The people shall govern!' A people's wish list that shaped the Constitution.",
+    then:["In 1955, activists travelled the country asking ordinary people what freedom would mean to them. On 26 June, about 3,000 delegates met at the Congress of the People in Kliptown, Soweto, and adopted the Freedom Charter.",
+          "It began: 'South Africa belongs to all who live in it, black and white.' The government called it treason and arrested 156 leaders. The Treason Trial dragged on until 1961, when all were found not guilty."],
+    steps:[{d:"26 Jun 1955",x:"Freedom Charter adopted in Kliptown"},{d:"Dec 1956",x:"156 leaders arrested for treason"},{d:"1961",x:"All accused found not guilty"},{d:"1996",x:"Many of its ideas appear in the new Constitution"}],
+    now:"Many of the Charter's ideas, like equal rights and a vote for everyone, are now in the Constitution. Its lines about sharing the land and wealth are still debated today.",
+    links:[{debate:"land",t:"Debate: land and 'nil compensation'"}],
+    quiz:{q:"Where was the Freedom Charter adopted?", options:["Kliptown, Soweto","Robben Island","Pretoria"], a:0},
+    sources:[{o:"wiki",t:"Freedom Charter",url:W("Freedom_Charter")}] },
+
+  { id:"womensmarch", year:"1956", place:"South Africa", title:"The Women's March of 1956",
+    teaser:"20,000 women marched to the Union Buildings against the pass laws.",
+    then:["On 9 August 1956, about 20,000 women of all races marched to the Union Buildings in Pretoria to protest a law forcing Black women to carry passes. Led by Lilian Ngoyi, Helen Joseph, Rahima Moosa and Sophia Williams-De Bruyn, they left thousands of petitions at the prime minister's office.",
+          "They stood in silence for 30 minutes, then sang a song with the line 'Wathint' abafazi, wathint' imbokodo': you strike the women, you strike a rock."],
+    steps:[{d:"1952",x:"Pass laws extended to Black women"},{d:"9 Aug 1956",x:"20,000 women march to the Union Buildings"},{d:"1995",x:"9 August becomes National Women's Day"}],
+    now:"9 August is National Women's Day, and August is Women's Month. 'You strike a rock' is still used as a rallying cry for women's rights and against gender-based violence.",
+    quiz:{q:"Which public holiday remembers the 1956 march?", options:["National Women's Day","Freedom Day","Heritage Day"], a:0},
+    sources:[{o:"wiki",t:"1956 Women's March",url:W("Women%27s_March_(South_Africa)")}] },
+
+  { id:"rivonia", year:"1963–1964", place:"South Africa", title:"The Rivonia Trial",
+    teaser:"'An ideal for which I am prepared to die.' The trial that sent Mandela to Robben Island.",
+    then:["In July 1963, police raided Liliesleaf Farm in Rivonia and arrested leaders of the ANC's armed wing, uMkhonto we Sizwe. Nelson Mandela, already in prison, was put on trial with them for sabotage.",
+          "On 20 April 1964, Mandela gave a three-hour speech from the dock, ending that a free and democratic society was 'an ideal for which I am prepared to die'. On 12 June 1964, he and seven others were sentenced to life in prison."],
+    steps:[{d:"11 Jul 1963",x:"Raid on Liliesleaf Farm"},{d:"Oct 1963",x:"Trial begins"},{d:"20 Apr 1964",x:"Mandela's speech from the dock"},{d:"12 Jun 1964",x:"Life sentences; most sent to Robben Island"}],
+    now:"Mandela spent 27 years in prison, 18 of them on Robben Island, which is now a museum and World Heritage Site. His speech is one of the most famous ever made in a courtroom.",
+    links:[{history:"mandela1990",t:"History: Mandela walks free"}],
+    quiz:{q:"Where did the police raid in 1963?", options:["Liliesleaf Farm in Rivonia","Union Buildings","Sharpeville police station"], a:0},
+    sources:[{o:"wiki",t:"Rivonia Trial",url:W("Rivonia_Trial")}] },
+
+  { id:"district6", year:"1966", place:"South Africa", title:"District Six",
+    teaser:"A whole lively neighbourhood in Cape Town, flattened by apartheid.",
+    then:["District Six was a busy, mixed neighbourhood near the centre of Cape Town, home to families of many backgrounds. On 11 February 1966, the government declared it a 'whites only' area under the Group Areas Act.",
+          "Over the next 15 years, about 60,000 people were forced out to the Cape Flats, far from their jobs and schools, and their homes were bulldozed. Much of the land was left empty for decades."],
+    steps:[{d:"1950",x:"Group Areas Act passed"},{d:"11 Feb 1966",x:"District Six declared 'white'"},{d:"1968–1982",x:"About 60,000 people removed"},{d:"1994",x:"District Six Museum opens"}],
+    now:"Former residents are still waiting for homes on the land after decades of land claims. The forced removals help explain why Cape Town is still so divided by race and wealth.",
+    links:[{debate:"land",t:"Debate: land and 'nil compensation'"}],
+    quiz:{q:"Which law was used to clear District Six?", options:["The Group Areas Act","The Freedom Charter","The Natives Land Act"], a:0},
+    sources:[{o:"wiki",t:"District Six",url:W("District_Six")}] },
+
+  { id:"sportboycott", year:"1968–1992", place:"South Africa", title:"Apartheid and the sports boycott",
+    teaser:"How cricket and rugby helped isolate apartheid South Africa.",
+    then:["In 1968, South Africa refused to let England bring Basil D'Oliveira, a Cape Town-born cricketer of colour, on tour. England cancelled the tour. The 'D'Oliveira affair' helped start a worldwide sports boycott.",
+          "South Africa was kept out of the Olympics from 1964 and expelled in 1970. For about 20 years, most countries refused to play against its teams, which hurt a sport-loving country."],
+    steps:[{d:"1964",x:"Banned from the Tokyo Olympics"},{d:"1968",x:"The D'Oliveira affair"},{d:"1970",x:"Expelled from the Olympic movement"},{d:"1992",x:"Back at the Barcelona Olympics"}],
+    now:"Sports boycotts are still used as protest today, for example against Russia since its invasion of Ukraine. The question of whether sport and politics should mix is still hotly debated.",
+    links:[{history:"rugby1995",t:"History: the 1995 Rugby World Cup"}],
+    quiz:{q:"Which cricketer's case helped start the sports boycott?", options:["Basil D'Oliveira","Hansie Cronje","Makhaya Ntini"], a:0},
+    sources:[{o:"wiki",t:"Sporting boycott of South Africa",url:W("Sporting_boycott_of_South_Africa_during_the_apartheid_era")},{o:"wiki",t:"Basil D'Oliveira",url:W("Basil_D%27Oliveira")}] },
+
+  { id:"mandela1990", year:"1990", place:"South Africa", title:"Mandela walks free",
+    teaser:"After 27 years in prison, Nelson Mandela walked out to cheering crowds.",
+    then:["On 2 February 1990, President F.W. de Klerk told Parliament he was unbanning the ANC, the PAC and other organisations, and would free political prisoners.",
+          "Nine days later, on 11 February 1990, Nelson Mandela walked out of Victor Verster Prison near Paarl, hand in hand with Winnie Mandela. That evening he spoke to a huge crowd from the balcony of Cape Town City Hall."],
+    steps:[{d:"2 Feb 1990",x:"De Klerk unbans liberation movements"},{d:"11 Feb 1990",x:"Mandela released"},{d:"1993",x:"Mandela and De Klerk share the Nobel Peace Prize"},{d:"1994",x:"Mandela elected president"}],
+    now:"Mandela's release started the negotiations that led to democracy in 1994. 18 July, his birthday, is Mandela Day, when people do 67 minutes of service for his 67 years of public life.",
+    links:[{history:"1994",t:"History: the first democratic election"}],
+    quiz:{q:"How long was Mandela in prison?", options:["27 years","7 years","40 years"], a:0},
+    sources:[{o:"wiki",t:"Nelson Mandela",url:W("Nelson_Mandela")}] },
+
+  { id:"rugby1995", year:"1995", place:"South Africa", title:"The 1995 Rugby World Cup",
+    teaser:"Mandela in a Springbok jersey, and a moment that united a country.",
+    then:["In 1995, a year after the first democratic election, South Africa hosted the Rugby World Cup. For many Black South Africans, the Springboks had been a symbol of apartheid.",
+          "On 24 June 1995, the Springboks beat New Zealand 15–12 in the final at Ellis Park. President Mandela came onto the field wearing a Springbok jersey with captain Francois Pienaar's number 6, and the mostly white crowd chanted 'Nelson! Nelson!'"],
+    steps:[{d:"1992",x:"South Africa returns to world rugby"},{d:"24 Jun 1995",x:"Springboks win the World Cup at home"},{d:"2019",x:"Siya Kolisi becomes the first Black captain to lift the trophy"},{d:"2023",x:"Springboks win a record fourth title"}],
+    now:"The Springboks have now won four World Cups (1995, 2007, 2019 and 2023). The story was made into the film Invictus, and Siya Kolisi's 2019 win gave it a new meaning.",
+    links:[{history:"sportboycott",t:"History: the sports boycott"}],
+    quiz:{q:"Whose jersey number did Mandela wear at the 1995 final?", options:["Francois Pienaar's","Siya Kolisi's","Joel Stransky's"], a:0},
+    sources:[{o:"wiki",t:"1995 Rugby World Cup",url:W("1995_Rugby_World_Cup")}] },
+
+  { id:"tac", year:"1998–2002", place:"South Africa", title:"The fight for HIV medicine",
+    teaser:"How activists took the government to court, and won life-saving medicine.",
+    then:["By the early 2000s, millions of South Africans had HIV, but the government was slow to provide medicines, and some leaders questioned the science. The Treatment Action Campaign, started in 1998, fought back with protests and court cases.",
+          "In July 2002, the Constitutional Court ordered the government to provide a medicine called nevirapine to stop mothers passing HIV to their babies. The case showed that the rights in the Constitution can be enforced."],
+    steps:[{d:"1998",x:"Treatment Action Campaign founded"},{d:"2001",x:"Drug companies drop their case against cheaper medicines"},{d:"Jul 2002",x:"Constitutional Court rules for TAC"},{d:"2004",x:"Public HIV treatment programme begins"}],
+    now:"South Africa now runs the biggest HIV treatment programme in the world. It's a famous example of ordinary people using the courts and the Constitution to change government policy.",
+    quiz:{q:"Which court ordered the government to provide HIV medicine in 2002?", options:["The Constitutional Court","The International Court of Justice","The High Court in London"], a:0},
+    sources:[{o:"wiki",t:"Treatment Action Campaign",url:W("Treatment_Action_Campaign")}] },
+
+  // ===== Africa =====
+  { id:"berlin1884", year:"1884–1885", place:"Africa", af:true, title:"The Berlin Conference and the Scramble for Africa",
+    teaser:"European leaders carved up Africa on a map, without a single African in the room.",
+    then:["From November 1884 to February 1885, European powers met in Berlin to agree on rules for taking African land. No Africans were invited.",
+          "Over the next 30 years, Europe colonised almost the whole continent. Borders were drawn with rulers, often cutting through kingdoms and communities. By 1914, only Ethiopia and Liberia were independent."],
+    steps:[{d:"1884–85",x:"Berlin Conference"},{d:"1890s",x:"The 'Scramble for Africa' speeds up"},{d:"1914",x:"About 90% of Africa is under European rule"},{d:"1957 onwards",x:"African countries win independence"}],
+    now:"Many of Africa's borders still follow those colonial lines, which helps explain some conflicts and the push for African unity. Debates about returning stolen artefacts and paying reparations go back to this period.",
+    links:[{history:"adwa",t:"History: the Battle of Adwa"},{history:"ghana1957",t:"History: Ghana's independence"}],
+    quiz:{q:"Which two African countries were still independent in 1914?", options:["Ethiopia and Liberia","Egypt and Kenya","Ghana and Nigeria"], a:0},
+    sources:[{o:"wiki",t:"Berlin Conference",url:W("Berlin_Conference")},{o:"wiki",t:"Scramble for Africa",url:W("Scramble_for_Africa")}] },
+
+  { id:"adwa", year:"1896", place:"Ethiopia", af:true, title:"The Battle of Adwa",
+    teaser:"The African victory that kept Ethiopia free from colonisation.",
+    then:["In 1896, Italy tried to take over Ethiopia. Emperor Menelik II and Empress Taytu gathered a huge army, and on 1 March 1896 they defeated the Italians at Adwa.",
+          "It was one of the biggest defeats a European army suffered in Africa. Italy had to recognise Ethiopia's independence. Ethiopia was occupied by Italy from 1936 to 1941, but was never made a colony."],
+    steps:[{d:"1889",x:"Disputed treaty between Italy and Ethiopia"},{d:"1 Mar 1896",x:"Ethiopia defeats Italy at Adwa"},{d:"1936–41",x:"Italian occupation"},{d:"1963",x:"Addis Ababa becomes home of African unity"}],
+    now:"Adwa became a symbol of African pride and resistance. The green, yellow and red of Ethiopia's flag inspired the flags of many African countries, and the African Union is based in Addis Ababa.",
+    links:[{history:"oau1963",t:"History: the birth of the OAU"}],
+    quiz:{q:"Which country did Ethiopia defeat at Adwa?", options:["Italy","Britain","France"], a:0},
+    sources:[{o:"wiki",t:"Battle of Adwa",url:W("Battle_of_Adwa")}] },
+
+  { id:"ghana1957", year:"1957", place:"Ghana", af:true, title:"Ghana's independence",
+    teaser:"'Ghana, your beloved country, is free forever!' The start of Africa's independence wave.",
+    then:["On 6 March 1957, the Gold Coast became Ghana, one of the first African countries south of the Sahara to win independence from colonial rule. Its leader, Kwame Nkrumah, said Ghana's freedom meant nothing unless all of Africa was free.",
+          "Three years later came the 'Year of Africa': in 1960, 17 African countries became independent."],
+    steps:[{d:"6 Mar 1957",x:"Ghana becomes independent"},{d:"1960",x:"The 'Year of Africa': 17 countries independent"},{d:"1963",x:"Organisation of African Unity founded"},{d:"1966",x:"Nkrumah overthrown in a coup"}],
+    now:"Nkrumah's dream of a united Africa lives on in the African Union and the African free trade area. His story also shows how hard it was for new countries, which faced coups and Cold War pressure.",
+    links:[{history:"oau1963",t:"History: the birth of the OAU"},{history:"berlin1884",t:"History: the Scramble for Africa"}],
+    quiz:{q:"Who led Ghana to independence?", options:["Kwame Nkrumah","Jomo Kenyatta","Julius Nyerere"], a:0},
+    sources:[{o:"wiki",t:"Ghana",url:W("History_of_Ghana")},{o:"wiki",t:"Year of Africa",url:W("Year_of_Africa")}] },
+
+  { id:"oau1963", year:"1963", place:"Africa", af:true, title:"The birth of African unity",
+    teaser:"Why 25 May is Africa Day.",
+    then:["On 25 May 1963, leaders of 32 independent African countries met in Addis Ababa, Ethiopia, and founded the Organisation of African Unity (OAU). Its goals were to end colonialism, defend independence and bring Africa together.",
+          "The OAU supported liberation movements fighting apartheid in South Africa. In 2002 it was replaced by the African Union, which was launched in Durban."],
+    steps:[{d:"25 May 1963",x:"OAU founded in Addis Ababa"},{d:"1994",x:"South Africa joins the OAU"},{d:"Jul 2002",x:"African Union launched in Durban"},{d:"2021",x:"African free trade area starts trading"}],
+    now:"25 May is celebrated every year as Africa Day. The African Union now has 55 members and is part of the G20. Pan-Africanism, the idea that Africans should stand together, is still a big debate.",
+    quiz:{q:"Which day is Africa Day?", options:["25 May","16 June","27 April"], a:0},
+    sources:[{o:"wiki",t:"Organisation of African Unity",url:W("Organisation_of_African_Unity")},{o:"wiki",t:"African Union",url:W("African_Union")}] },
+
+  { id:"rwanda1994", year:"1994", place:"Rwanda", af:true, title:"The genocide against the Tutsi in Rwanda",
+    teaser:"About 800,000 people were killed in 100 days, while the world looked away.",
+    then:["Between April and July 1994, extremists from Rwanda's Hutu majority killed about 800,000 people, mostly Tutsi, along with Hutu who opposed the killings. Radio stations spread hate, calling Tutsi 'cockroaches'.",
+          "UN peacekeepers were in the country but were not allowed to stop it. The genocide ended when the Rwandan Patriotic Front took control in July 1994."],
+    steps:[{d:"6 Apr 1994",x:"President's plane shot down; killings begin"},{d:"Apr–Jul 1994",x:"About 800,000 killed in 100 days"},{d:"Jul 1994",x:"RPF takes control"},{d:"2002–2012",x:"Community 'gacaca' courts hold trials"}],
+    now:"Every year from 7 April, Rwanda and the world remember the victims. The genocide changed how the world thinks about hate speech and about stepping in to protect people. It's also why the word 'genocide' is taken so seriously.",
+    quiz:{q:"About how long did the genocide in Rwanda last?", options:["About 100 days","About 10 years","About 1 week"], a:0},
+    sources:[{o:"wiki",t:"Rwandan genocide",url:W("Rwandan_genocide")}] },
+
+  { id:"djibouti", year:"2002–2017", place:"Djibouti", af:true, title:"Djibouti: the tiny country full of foreign bases",
+    teaser:"Why the USA, China, France and Japan all have soldiers in one small African country.",
+    then:["Djibouti sits next to one of the busiest shipping routes on Earth, where the Red Sea meets the Gulf of Aden. That makes it very useful for armies that want to protect ships or fight pirates.",
+          "The USA set up Camp Lemonnier there in the early 2000s, Japan opened its first overseas base since World War II in 2011, and China opened its first ever overseas military base there in 2017. France and Italy have troops there too."],
+    steps:[{d:"1977",x:"Djibouti independent from France"},{d:"2002",x:"US base at Camp Lemonnier"},{d:"2011",x:"Japan's base opens"},{d:"2017",x:"China's first overseas base opens"}],
+    now:"Djibouti earns rent from its foreign bases, but critics ask whether so many foreign armies make Africa safer or turn it into a playground for big powers. It's a classic debate topic.",
+    links:[{history:"sahel",t:"History: coups and foreign troops in the Sahel"}],
+    quiz:{q:"Which country opened its first overseas military base in Djibouti in 2017?", options:["China","Brazil","India"], a:0},
+    sources:[{o:"wiki",t:"Djibouti",url:W("Djibouti")},{o:"wiki",t:"Chinese base in Djibouti",url:W("People%27s_Liberation_Army_Support_Base_in_Djibouti")}] },
+
+  { id:"sahel", year:"2020–2025", place:"Mali, Burkina Faso & Niger", af:true, title:"Coups and foreign troops in the Sahel",
+    teaser:"Soldiers took over three countries, sent French troops home and turned to Russia.",
+    then:["The Sahel, the region just south of the Sahara, has faced years of attacks by armed groups. Frustrated with the violence, soldiers took power in Mali (2020 and 2021), Burkina Faso (twice in 2022) and Niger (2023).",
+          "The new military governments told French troops to leave and brought in Russian fighters, first the Wagner Group and later Russia's 'Africa Corps'. In 2023 the three countries formed the Alliance of Sahel States, and in January 2025 they left the West African bloc ECOWAS."],
+    steps:[{d:"2020–21",x:"Two coups in Mali"},{d:"2022",x:"Two coups in Burkina Faso; French troops leave Mali"},{d:"Jul 2023",x:"Coup in Niger"},{d:"Sep 2023",x:"Alliance of Sahel States formed"},{d:"Jan 2025",x:"The three leave ECOWAS"}],
+    now:"The violence has not ended, and many people have been forced from their homes. The Sahel is at the centre of debates about foreign military bases, Russia's role in Africa, and whether coups can ever be justified.",
+    links:[{history:"djibouti",t:"History: foreign bases in Djibouti"}],
+    quiz:{q:"Which bloc did Mali, Burkina Faso and Niger leave in 2025?", options:["ECOWAS","The African Union","The UN"], a:0},
+    sources:[{o:"wiki",t:"Alliance of Sahel States",url:W("Alliance_of_Sahel_States")},{o:"wiki",t:"Wagner Group in Mali",url:W("Wagner_Group_activities_in_Mali")}] },
+
+  // ===== World =====
+  { id:"blackdeath", year:"1347–1351", place:"Europe, Asia & Africa", title:"The Black Death",
+    teaser:"A plague that killed up to half of Europe, and changed how people worked.",
+    then:["In 1347, a deadly plague arrived in Europe on trading ships. It was caused by bacteria carried by fleas on rats, and spread across Europe, the Middle East and North Africa.",
+          "Historians think it killed between a third and a half of Europe's population in just a few years. With so few workers left, survivors could demand higher wages."],
+    steps:[{d:"1347",x:"Plague reaches Europe by ship"},{d:"1348–50",x:"Spreads across Europe"},{d:"1351",x:"The worst wave ends"},{d:"1894",x:"Scientists identify the plague bacteria"}],
+    now:"The Black Death is why we use the word 'quarantine', from the Italian for 'forty days' that ships had to wait. It's often compared to Covid-19 when people talk about pandemics.",
+    links:[{history:"covid2020",t:"History: Covid-19"}],
+    quiz:{q:"What spread the Black Death?", options:["Fleas on rats","Mosquitoes","Polluted rivers"], a:0},
+    sources:[{o:"wiki",t:"Black Death",url:W("Black_Death")}] },
+
+  { id:"printing", year:"c. 1440", place:"Germany", title:"The printing press",
+    teaser:"The invention that let ideas spread faster than ever before.",
+    then:["Around 1440, Johannes Gutenberg in Germany built a printing press with movable metal letters. Before this, books were copied by hand, so they were rare and expensive.",
+          "His famous Bible was printed around 1455. Soon presses spread across Europe, and millions of books, pamphlets and newspapers followed."],
+    steps:[{d:"c. 1440",x:"Gutenberg's printing press"},{d:"c. 1455",x:"The Gutenberg Bible"},{d:"1517",x:"Martin Luther's ideas spread through print"},{d:"1600s",x:"The first newspapers appear"}],
+    now:"The printing press led to newspapers, and so to the news. People often compare it to the internet and social media: both spread knowledge, and both spread rumours.",
+    links:[{history:"www",t:"History: the World Wide Web"}],
+    quiz:{q:"Who built the famous printing press around 1440?", options:["Johannes Gutenberg","Leonardo da Vinci","Isaac Newton"], a:0},
+    sources:[{o:"wiki",t:"Printing press",url:W("Printing_press")}] },
+
+  { id:"frenchrev", year:"1789", place:"France", title:"The French Revolution",
+    teaser:"'Liberty, equality, fraternity!' The revolution that ended a king and inspired the world.",
+    then:["In 1789, France was broke and ordinary people were hungry and taxed heavily, while nobles and the Church paid little. On 14 July 1789, crowds stormed the Bastille prison in Paris.",
+          "The revolutionaries wrote the Declaration of the Rights of Man, ended the monarchy and executed King Louis XVI in 1793. Then came the Reign of Terror, when thousands were beheaded. In 1799 Napoleon Bonaparte took power."],
+    steps:[{d:"14 Jul 1789",x:"Storming of the Bastille"},{d:"Aug 1789",x:"Declaration of the Rights of Man"},{d:"Jan 1793",x:"King Louis XVI executed"},{d:"1793–94",x:"The Reign of Terror"},{d:"1799",x:"Napoleon takes power"}],
+    now:"14 July is still France's national day. Ideas from the revolution, like human rights and the split between 'left' and 'right' in politics, are still used everywhere.",
+    links:[{history:"haiti",t:"History: the Haitian Revolution"}],
+    quiz:{q:"What was stormed on 14 July 1789?", options:["The Bastille","The Eiffel Tower","Buckingham Palace"], a:0},
+    sources:[{o:"wiki",t:"French Revolution",url:W("French_Revolution")}] },
+
+  { id:"haiti", year:"1791–1804", place:"Haiti", title:"The Haitian Revolution",
+    teaser:"Enslaved people rose up, beat Napoleon's army and founded a free country.",
+    then:["In 1791, enslaved people in the French colony of Saint-Domingue, now Haiti, rose up against their enslavers. Led by figures like Toussaint Louverture and Jean-Jacques Dessalines, they fought French, Spanish and British armies.",
+          "On 1 January 1804, Haiti became the first country founded by people who had freed themselves from slavery. In 1825, France forced Haiti to pay a huge sum in return for recognising its independence, which kept Haiti poor for over a century."],
+    steps:[{d:"Aug 1791",x:"Uprising begins"},{d:"1794",x:"France abolishes slavery (later brought back by Napoleon)"},{d:"1 Jan 1804",x:"Haiti declares independence"},{d:"1825",x:"France demands payment for recognition"}],
+    now:"Haiti is still one of the poorest countries in the Americas, and many link that to the debt it was forced to pay. The revolution is now seen as one of the most important freedom struggles in history.",
+    links:[{history:"frenchrev",t:"History: the French Revolution"}],
+    quiz:{q:"What made Haiti's independence in 1804 so special?", options:["It was founded by people who freed themselves from slavery","It was the first country with women voters","It was the first country with a parliament"], a:0},
+    sources:[{o:"wiki",t:"Haitian Revolution",url:W("Haitian_Revolution")}] },
+
+  { id:"suffrage", year:"1893–1994", place:"World", title:"Votes for women",
+    teaser:"How women around the world won the right to vote, one country at a time.",
+    then:["In 1893, New Zealand became the first self-governing country to let women vote. In Britain, the suffragettes protested, went on hunger strikes and were jailed. Some British women got the vote in 1918, and equal voting came in 1928.",
+          "In South Africa, white women got the vote in 1930. Black women, like Black men, had to wait until 1994."],
+    steps:[{d:"1893",x:"New Zealand: women can vote"},{d:"1918",x:"Britain: some women over 30 can vote"},{d:"1930",x:"South Africa: white women can vote"},{d:"1994",x:"South Africa: every adult can vote"}],
+    now:"Today women can vote in almost every country, but there are still fewer women than men in most parliaments. Debates about gender quotas in politics and business come from this history.",
+    links:[{debate:"vote16",t:"Debate: should 16-year-olds get the vote?"}],
+    quiz:{q:"Which was the first self-governing country to give women the vote?", options:["New Zealand","USA","France"], a:0},
+    sources:[{o:"wiki",t:"Women's suffrage",url:W("Women%27s_suffrage")}] },
+
+  { id:"ww1", year:"1914–1918", place:"World", title:"World War I",
+    teaser:"One gunshot in Sarajevo, and a war that killed about 20 million people.",
+    then:["On 28 June 1914, Archduke Franz Ferdinand of Austria-Hungary was shot in Sarajevo. Because of alliances between countries, the crisis quickly pulled in most of Europe and their empires.",
+          "Soldiers fought for years in muddy trenches, and new weapons like machine guns, tanks and poison gas killed on a huge scale. South Africa fought on Britain's side, in Africa and in Europe."],
+    steps:[{d:"28 Jun 1914",x:"Franz Ferdinand assassinated"},{d:"1916",x:"South Africans fight at Delville Wood"},{d:"1917",x:"USA joins; Russia has a revolution"},{d:"11 Nov 1918",x:"Armistice ends the fighting"}],
+    now:"The war redrew the map of Europe and the Middle East, and the harsh peace deal helped cause World War II. 11 November is remembered as Armistice Day.",
+    links:[{history:"mendi",t:"History: the SS Mendi"},{history:"russianrev",t:"History: the Russian Revolution"}],
+    quiz:{q:"Whose assassination started World War I?", options:["Archduke Franz Ferdinand","Queen Victoria","Napoleon"], a:0},
+    sources:[{o:"wiki",t:"World War I",url:W("World_War_I")}] },
+
+  { id:"russianrev", year:"1917", place:"Russia", title:"The Russian Revolution",
+    teaser:"How Lenin's Bolsheviks took over Russia and created the Soviet Union.",
+    then:["In February 1917, hungry, war-weary Russians forced Tsar Nicholas II to give up his throne. In October, Vladimir Lenin's Bolsheviks seized power, promising 'peace, land and bread'.",
+          "A brutal civil war followed. Lenin first used 'War Communism', taking food from farmers, which caused famine. In 1921 he switched to the New Economic Policy, which allowed some small private businesses. In 1922 the Soviet Union was created."],
+    steps:[{d:"Feb 1917",x:"The tsar steps down"},{d:"Oct 1917",x:"Bolsheviks seize power"},{d:"1918–21",x:"Civil war and War Communism"},{d:"1921",x:"New Economic Policy"},{d:"1922",x:"Soviet Union created"}],
+    now:"The Soviet Union lasted until 1991 and shaped the whole 20th century through the Cold War. Russia's leaders today still talk about the Soviet past, which matters for the war in Ukraine.",
+    links:[{history:"ukraine",t:"History: Russia's invasion of Ukraine"},{history:"berlin",t:"History: the fall of the Berlin Wall"}],
+    quiz:{q:"What did Lenin's New Economic Policy allow?", options:["Some small private businesses","Free elections","A return of the tsar"], a:0},
+    sources:[{o:"wiki",t:"Russian Revolution",url:W("Russian_Revolution")},{o:"wiki",t:"New Economic Policy",url:W("New_Economic_Policy")}] },
+
+  { id:"spanishflu", year:"1918", place:"World & South Africa", title:"The 1918 flu",
+    teaser:"A flu that killed about 50 million people, including about 300,000 South Africans in weeks.",
+    then:["In 1918, as World War I ended, a deadly flu spread around the world with returning soldiers. It killed an estimated 50 million people, more than the war itself.",
+          "It hit South Africa in September and October 1918, so hard that it became known as 'Black October'. About 300,000 South Africans died in a few weeks, around 6% of the population."],
+    steps:[{d:"Early 1918",x:"First cases"},{d:"Sep–Oct 1918",x:"'Black October' in South Africa"},{d:"1919",x:"Public health law changes in South Africa"},{d:"1920",x:"The pandemic fades"}],
+    now:"It was the worst pandemic of the 20th century. Lessons from 1918, like masks, closing schools and isolating the sick, were used again during Covid-19.",
+    links:[{history:"covid2020",t:"History: Covid-19"}],
+    quiz:{q:"What was the 1918 flu called in South Africa?", options:["Black October","Red Winter","The Long Fever"], a:0},
+    sources:[{o:"wiki",t:"Spanish flu",url:W("Spanish_flu")}] },
+
+  { id:"prohibition", year:"1920–1933", place:"USA", title:"Prohibition in America",
+    teaser:"The USA banned alcohol for 13 years. It didn't go to plan.",
+    then:["From January 1920, it became illegal to make, sell or transport alcohol across the USA. Supporters hoped it would cut crime, violence and poverty.",
+          "Instead, people drank in secret bars called 'speakeasies', and gangsters like Al Capone grew rich smuggling alcohol. In 1933 the ban was ended."],
+    steps:[{d:"Jan 1920",x:"Prohibition begins"},{d:"1920s",x:"Speakeasies and gangsters boom"},{d:"1929",x:"Al Capone's gang war peaks"},{d:"Dec 1933",x:"Prohibition repealed"}],
+    now:"Prohibition is the classic example used when people debate banning things, from drugs to vapes. South Africa had its own alcohol and cigarette bans during Covid lockdown in 2020.",
+    links:[{debate:"socials",t:"Debate: ban social media for under-16s?"}],
+    quiz:{q:"What were secret bars during Prohibition called?", options:["Speakeasies","Saloons","Taverns"], a:0},
+    sources:[{o:"wiki",t:"Prohibition in the United States",url:W("Prohibition_in_the_United_States")}] },
+
+  { id:"crash1929", year:"1929", place:"USA & World", title:"The Wall Street Crash and the Great Depression",
+    teaser:"The stock market crash that led to the worst economic slump in modern history.",
+    then:["In October 1929, share prices on the New York stock market collapsed. On 'Black Tuesday', 29 October, panicked investors sold millions of shares. Banks failed and businesses closed.",
+          "By 1933, about a quarter of American workers had no job. The Great Depression spread around the world, including South Africa, where many poor families lost their farms."],
+    steps:[{d:"24 Oct 1929",x:"'Black Thursday'"},{d:"29 Oct 1929",x:"'Black Tuesday' crash"},{d:"1933",x:"About 25% unemployed in the USA; the New Deal begins"},{d:"1939",x:"World War II begins"}],
+    now:"The Depression is why governments now try to step in during crises, as they did in 2008 and during Covid. It also helped bring Hitler to power in Germany.",
+    links:[{history:"crash2008",t:"History: the 2008 financial crisis"}],
+    quiz:{q:"What is 29 October 1929 known as?", options:["Black Tuesday","Freedom Day","Victory Day"], a:0},
+    sources:[{o:"wiki",t:"Wall Street crash of 1929",url:W("Wall_Street_crash_of_1929")}] },
+
+  { id:"wc1930", year:"1930", place:"Uruguay", title:"The first football World Cup",
+    teaser:"13 teams, one tiny country and the start of the world's biggest sports event.",
+    then:["The first FIFA World Cup was held in Uruguay in 1930. Only 13 teams took part, because most European teams didn't want to make the three-week boat trip to South America.",
+          "Uruguay beat neighbours Argentina 4–2 in the final in Montevideo. Since then, the tournament has grown to 48 teams in 2026."],
+    steps:[{d:"1930",x:"First World Cup in Uruguay"},{d:"1950",x:"Uruguay wins again in Brazil"},{d:"2010",x:"South Africa hosts Africa's first World Cup"},{d:"2026",x:"48 teams in the USA, Canada and Mexico"}],
+    now:"The 2030 World Cup will mark 100 years by holding its opening games in Uruguay, Argentina and Paraguay. Who should host, and how big it should be, is still argued about.",
+    links:[{debate:"wchost",t:"Debate: one permanent home for the World Cup?"},{history:"worldcup2010",t:"History: the 2010 World Cup"}],
+    quiz:{q:"Who won the first World Cup in 1930?", options:["Uruguay","Brazil","England"], a:0},
+    sources:[{o:"wiki",t:"1930 FIFA World Cup",url:W("1930_FIFA_World_Cup")}] },
+
+  { id:"ww2", year:"1939–1945", place:"World", title:"World War II and the Holocaust",
+    teaser:"The deadliest war in history, and the murder of six million Jews.",
+    then:["World War II began when Nazi Germany invaded Poland on 1 September 1939. It spread across Europe, Africa, Asia and the Pacific, and between 70 and 85 million people died.",
+          "The Nazis murdered six million Jews in the Holocaust, along with Roma, disabled people and others. The war ended in 1945 after the USA dropped atomic bombs on the Japanese cities of Hiroshima and Nagasaki."],
+    steps:[{d:"1 Sep 1939",x:"Germany invades Poland"},{d:"1942",x:"South Africans fight at El Alamein"},{d:"May 1945",x:"Germany surrenders"},{d:"Aug 1945",x:"Atomic bombs on Hiroshima and Nagasaki"},{d:"Oct 1945",x:"United Nations founded"}],
+    now:"The war led to the United Nations and to international laws against genocide. Holocaust Remembrance Day is 27 January. The fear of nuclear weapons started here.",
+    links:[{history:"black1948",t:"History: 1948, apartheid and human rights"}],
+    quiz:{q:"About how many Jews were murdered in the Holocaust?", options:["Six million","Sixty thousand","Six hundred"], a:0},
+    sources:[{o:"wiki",t:"World War II",url:W("World_War_II")},{o:"wiki",t:"The Holocaust",url:W("The_Holocaust")}] },
+
+  { id:"civilrights", year:"1955–1965", place:"USA", title:"The US civil rights movement",
+    teaser:"A bus seat, a dream and laws that ended legal segregation in America.",
+    then:["On 1 December 1955, Rosa Parks refused to give up her bus seat to a white man in Montgomery, Alabama. Black residents then boycotted the buses for over a year, led by a young pastor, Martin Luther King Jr.",
+          "In 1963, more than 200,000 people joined the March on Washington, where King gave his 'I Have a Dream' speech. The Civil Rights Act of 1964 and the Voting Rights Act of 1965 banned segregation and protected Black Americans' right to vote."],
+    steps:[{d:"1 Dec 1955",x:"Rosa Parks arrested"},{d:"1955–56",x:"Montgomery bus boycott"},{d:"Aug 1963",x:"'I Have a Dream' speech"},{d:"1964–65",x:"Civil Rights and Voting Rights Acts"}],
+    now:"The movement inspired anti-apartheid activists and later movements like Black Lives Matter. Arguments about voting rights in the USA still come up at every election.",
+    links:[{debate:"senate",t:"Debate: the US Senate flipped"}],
+    quiz:{q:"Where did the famous bus boycott happen?", options:["Montgomery, Alabama","New York","Los Angeles"], a:0},
+    sources:[{o:"wiki",t:"Civil rights movement",url:W("Civil_rights_movement")},{o:"wiki",t:"Montgomery bus boycott",url:W("Montgomery_bus_boycott")}] },
+
+  { id:"cuba1962", year:"1962", place:"USA, USSR & Cuba", title:"The Cuban Missile Crisis",
+    teaser:"13 days when the world came closer than ever to nuclear war.",
+    then:["In October 1962, US spy planes found that the Soviet Union was building nuclear missile sites in Cuba, just 145 km from Florida. President John F. Kennedy ordered a naval 'quarantine' around the island.",
+          "For 13 days, the world waited. In the end, Soviet leader Nikita Khrushchev agreed to remove the missiles, and the USA secretly agreed to remove its own missiles from Turkey."],
+    steps:[{d:"14 Oct 1962",x:"US spy plane photographs missile sites"},{d:"22 Oct 1962",x:"Kennedy announces a naval blockade"},{d:"28 Oct 1962",x:"Khrushchev agrees to remove the missiles"},{d:"1963",x:"A 'hotline' set up between Washington and Moscow"}],
+    now:"It's the closest the Cold War came to nuclear war. Today, nuclear threats around the war in Ukraine and tensions between the USA and China bring back the same fears.",
+    links:[{history:"berlin",t:"History: the fall of the Berlin Wall"}],
+    quiz:{q:"Which island was at the centre of the 1962 crisis?", options:["Cuba","Jamaica","Iceland"], a:0},
+    sources:[{o:"wiki",t:"Cuban Missile Crisis",url:W("Cuban_Missile_Crisis")}] },
+
+  { id:"moon1969", year:"1969", place:"The Moon", title:"The Moon landing",
+    teaser:"'One small step for man.' The day humans first walked on the Moon.",
+    then:["On 20 July 1969, the American Apollo 11 mission landed on the Moon. Neil Armstrong was the first person to step onto the surface, followed by Buzz Aldrin.",
+          "About 600 million people around the world watched on TV. The landing was the high point of the 'Space Race' between the USA and the Soviet Union."],
+    steps:[{d:"1957",x:"Soviet Union launches Sputnik, the first satellite"},{d:"1961",x:"Yuri Gagarin becomes the first person in space"},{d:"20 Jul 1969",x:"Apollo 11 lands on the Moon"},{d:"1972",x:"The last Moon landing (so far)"}],
+    now:"Only 12 people have ever walked on the Moon. Now the USA and China are racing to send people back, and private companies like SpaceX are building rockets.",
+    quiz:{q:"Who was the first person to walk on the Moon?", options:["Neil Armstrong","Yuri Gagarin","Buzz Aldrin"], a:0},
+    sources:[{o:"wiki",t:"Apollo 11",url:W("Apollo_11")}] },
+
+  { id:"chernobyl", year:"1986", place:"Ukraine (then USSR)", title:"Chernobyl",
+    teaser:"The world's worst nuclear accident, and a ghost town that's still empty.",
+    then:["On 26 April 1986, a reactor exploded at the Chernobyl nuclear power plant in Soviet Ukraine during a safety test. Radioactive material spread across Europe.",
+          "The nearby city of Pripyat was evacuated, and more than 300,000 people eventually had to leave their homes. The Soviet government at first tried to hide what had happened."],
+    steps:[{d:"26 Apr 1986",x:"Reactor 4 explodes"},{d:"27 Apr 1986",x:"Pripyat evacuated"},{d:"2000",x:"The last reactor shut down"},{d:"2016",x:"A giant new cover placed over the reactor"}],
+    now:"Chernobyl still shapes the argument about nuclear power, which South Africa uses at Koeberg near Cape Town. The area was briefly occupied by Russian troops in 2022.",
+    links:[{history:"loadshedding",t:"History: load shedding"}],
+    quiz:{q:"Which nearby city was evacuated after Chernobyl?", options:["Pripyat","Moscow","Kyiv"], a:0},
+    sources:[{o:"wiki",t:"Chernobyl disaster",url:W("Chernobyl_disaster")}] },
+
+  { id:"www", year:"1989–1993", place:"Switzerland", title:"The World Wide Web",
+    teaser:"How a scientist's idea at a physics lab became the web you use every day.",
+    then:["In 1989, Tim Berners-Lee, a British scientist working at the CERN lab in Switzerland, suggested a way to link documents together over the internet. He called it the World Wide Web.",
+          "The first website went online in 1991. In 1993, CERN made the web free for anyone to use, which is a big reason it grew so fast."],
+    steps:[{d:"1989",x:"Berners-Lee proposes the web"},{d:"1991",x:"The first website goes live"},{d:"1993",x:"CERN makes the web free for all"},{d:"2004",x:"Facebook launches; social media takes off"}],
+    now:"The web changed how we get the news, including apps like this one. Today's arguments about social media, fake news and AI all started here.",
+    links:[{debate:"socials",t:"Debate: ban social media for under-16s?"},{history:"printing",t:"History: the printing press"}],
+    quiz:{q:"Where was the World Wide Web invented?", options:["At CERN in Switzerland","At Google in the USA","At a university in Japan"], a:0},
+    sources:[{o:"wiki",t:"World Wide Web",url:W("World_Wide_Web")}] },
+
+  { id:"sept11", year:"2001", place:"USA", title:"The 11 September attacks",
+    teaser:"The attacks that led to 20 years of war, and changed air travel forever.",
+    then:["On 11 September 2001, members of the terrorist group al-Qaeda hijacked four planes in the USA. Two hit the World Trade Center towers in New York, one hit the Pentagon, and one crashed in a field in Pennsylvania.",
+          "Nearly 3,000 people were killed. The USA then invaded Afghanistan, starting a war that lasted 20 years, and later invaded Iraq."],
+    steps:[{d:"11 Sep 2001",x:"Attacks on New York and Washington"},{d:"Oct 2001",x:"USA invades Afghanistan"},{d:"2003",x:"USA invades Iraq"},{d:"Aug 2021",x:"USA leaves Afghanistan; the Taliban return"}],
+    now:"Airport security, like taking off shoes and limits on liquids, comes from 9/11. The wars that followed still shape the Middle East and debates about foreign military bases.",
+    links:[{history:"arabspring",t:"History: the Arab Spring"}],
+    quiz:{q:"How long did the war in Afghanistan that followed 9/11 last?", options:["About 20 years","About 2 years","About 50 years"], a:0},
+    sources:[{o:"wiki",t:"September 11 attacks",url:W("September_11_attacks")}] }
+);
+
 const YEARNUM={nepal:2025.7,serbia:2024.8,floods:2022.3,gaza:2023.8,ukraine:2022.1,capture:2016.9,fees:2015.8,"1994":1994.3,dec16:1838};
 HISTORY.forEach(x=>{ x.y = YEARNUM[x.id] || parseFloat(x.year.match(/\d{4}/)[0]); x.sa = /South Africa/.test(x.place); });
 HISTORY.sort((a,b)=>b.y-a.y);
+/* ---------- Lighter debates (fun ones first) ---------- */
+(function(){
+  const gi=DEBATES.findIndex(d=>d.id==="gaza"); if(gi>=0) DEBATES.splice(gi,1);
+  const FUN=[
+  { id:"pineapple", tag:"Food fight", title:"Pineapple on pizza: yes or no?",
+    intro:"Few food arguments get people this heated. The 'Hawaiian' pizza wasn't invented in Hawaii at all, but in Canada in 1962. Since then it's become one of the most loved and most hated pizzas in the world.",
+    sides:[
+      {name:"Pineapple fans say", points:["Sweet and salty is a classic combo. Think ham with a pineapple glaze, or sweet chilli on chips.","Food is always changing. Pizza itself changed hugely when it left Naples and travelled the world.","Taste is personal. If you enjoy it, nobody else's rules should matter."]},
+      {name:"Pizza purists say", points:["Pizza has proper traditions. The art of the Neapolitan pizza maker is even on UNESCO's cultural heritage list.","Juicy fruit makes the base soggy and the sweetness drowns out the tomato and cheese.","If anything goes, it stops being pizza and becomes just 'bread with stuff on it'."]}
+    ],
+    facts:["The Hawaiian pizza was created in 1962 by Sam Panopoulos, a Greek-Canadian cook in Ontario, Canada.","He named it after the brand of tinned pineapple he used.","In 2017, UNESCO added the art of Neapolitan pizza making to its list of cultural heritage."],
+    poll:{q:"Pineapple on pizza?", options:["Yes, it's delicious","No way","Only sometimes"], seed:[0,0,0]},
+    takes:[], sources:[{o:"wiki",t:"Hawaiian pizza",url:W("Hawaiian_pizza")},{o:"wiki",t:"Neapolitan pizza",url:W("Neapolitan_pizza")}] },
+
+  { id:"latestart", tag:"School", title:"Should school start at 9am or later?",
+    intro:"Lots of South African schools start before 8am. Sleep scientists say teenagers' body clocks are wired to fall asleep and wake up later than adults' and younger kids'. So should school start later?",
+    sides:[
+      {name:"Later-start fans say", points:["During puberty, the body releases the sleep hormone melatonin later at night, so teens struggle to fall asleep early.","Tired learners concentrate less, and sleep loss is linked to worse moods and more accidents.","In the US, doctors' groups recommend high schools start no earlier than 8:30am, and California made it the law."]},
+      {name:"Early-start fans say", points:["A later start means a later finish, leaving less time for sport, part-time jobs, homework and family.","Parents' work hours and school transport are built around early starts, and changing them is hard.","Teens might just go to bed even later, so the extra sleep could disappear."]}
+    ],
+    facts:["The American Academy of Pediatrics recommended in 2014 that middle and high schools start at 8:30am or later.","California passed a law in 2019 saying most high schools can't start before 8:30am.","Teenagers need about 8 to 10 hours of sleep a night, according to sleep experts."],
+    poll:{q:"What time should school start?", options:["Before 8am is fine","8 to 9am","9am or later"], seed:[0,0,0]},
+    takes:[], sources:[{o:"wiki",t:"School start times",url:W("School_start_times")}] },
+
+  { id:"var", tag:"Sport", title:"Has VAR ruined football?",
+    intro:"The Video Assistant Referee, or VAR, lets officials watch replays to check goals, penalties and red cards. It was meant to end unfair calls. Instead, it has become one of the most argued-about things in football.",
+    sides:[
+      {name:"VAR's fans say", points:["Big mistakes, like goals that should never have counted, are fixed far more often now.","It's fairer for smaller teams, who used to lose out to bad calls in big games.","Semi-automated offside, used at the 2022 World Cup, makes offside calls quicker and more exact."]},
+      {name:"VAR's critics say", points:["Long checks kill the excitement. You can't celebrate a goal properly in case it's ruled out.","Many calls, like handballs, are still a matter of opinion, so the arguments haven't stopped.","Fans in the stadium often have no idea what's being checked or why."]}
+    ],
+    facts:["VAR was used at a men's World Cup for the first time in Russia in 2018.","England's Premier League started using VAR in the 2019/20 season.","Tennis and cricket use similar tech, like Hawk-Eye, to check line calls and LBWs."],
+    poll:{q:"Has VAR made football better?", options:["Better","Worse","No real difference"], seed:[0,0,0]},
+    takes:[], sources:[{o:"wiki",t:"Video assistant referee",url:W("Video_assistant_referee")},{o:"wiki",t:"Hawk-Eye",url:W("Hawk-Eye")}] },
+
+  { id:"wchost", tag:"Sport", title:"Should the World Cup have one permanent home?",
+    intro:"Every four years, a different country (or group of countries) hosts the FIFA World Cup. That can mean billions spent on new stadiums. Some people say it's time to pick one permanent host.",
+    sides:[
+      {name:"Permanent-host fans say", points:["Countries wouldn't have to build huge stadiums that sit empty after the tournament.","One well-prepared host would be cheaper, safer and better organised every time.","It would stop the bidding races, which have been linked to scandals and bribery claims."]},
+      {name:"Rotating-host fans say", points:["Hosting spreads the excitement. 2010 gave Africa its first World Cup and left lasting memories.","It brings tourism, new transport and global attention to different parts of the world.","A single permanent host would give one country an unfair home advantage, forever."]}
+    ],
+    facts:["South Africa hosted the 2010 World Cup, the first in Africa.","The 2026 World Cup is hosted by the USA, Canada and Mexico, with 48 teams for the first time.","The 2030 World Cup will be held mainly in Spain, Portugal and Morocco, with opening games in Uruguay, Argentina and Paraguay."],
+    poll:{q:"One permanent home for the World Cup?", options:["Yes, one host","No, keep rotating","Rotate between a few set hosts"], seed:[0,0,0]},
+    takes:[], sources:[{o:"wiki",t:"FIFA World Cup hosts",url:W("FIFA_World_Cup_hosts")}] },
+
+  { id:"esports", tag:"Gaming", title:"Are esports real sports?",
+    intro:"Millions of people watch pro gamers compete in games like League of Legends, FIFA and Fortnite, sometimes for prize money worth millions. But does gaming count as a sport?",
+    sides:[
+      {name:"Esports fans say", points:["Top players train for hours every day and need lightning reactions, strategy and teamwork.","Esports was a medal event at the Asian Games held in Hangzhou in 2023.","Chess is widely seen as a sport, and it isn't physical either."]},
+      {name:"Traditional sports fans say", points:["Sport should involve real physical effort and fitness, not sitting in a chair.","Games are owned by companies that can change the rules or shut them down.","Calling gaming a sport could make it harder to get young people moving."]}
+    ],
+    facts:["Esports was a full medal event at the Asian Games in Hangzhou, China, in 2023.","Some universities around the world give scholarships to esports players.","Big esports events fill stadiums and are streamed to millions of viewers online."],
+    poll:{q:"Are esports real sports?", options:["Yes","No","Kind of"], seed:[0,0,0]},
+    takes:[], sources:[{o:"wiki",t:"Esports",url:W("Esports")},{o:"wiki",t:"Esports at the 2022 Asian Games",url:W("Esports_at_the_2022_Asian_Games")}] },
+
+  { id:"homework", tag:"School", title:"Should homework be scrapped?",
+    intro:"Homework is a normal part of school life, but people disagree about whether it helps. Some schools have cut it back, especially for younger learners.",
+    sides:[
+      {name:"Scrap-it fans say", points:["After a full school day, young people need time to rest, play sport, see friends and sleep.","Learners with a quiet home and help from parents get more out of homework, which makes school less fair.","Research finds homework does little to improve marks in primary school."]},
+      {name:"Keep-it fans say", points:["Practice at home helps lessons stick, especially in maths and languages.","Research finds homework is linked to better results in high school.","It builds habits like planning and working alone that you need for university and work."]}
+    ],
+    facts:["A large review of studies by researcher Harris Cooper in 2006 found homework was linked to better results in high school, but much less in primary school.","Many schools now set less homework for younger learners.","How much homework is set varies a lot between countries and schools."],
+    poll:{q:"What should happen to homework?", options:["Scrap it","Less of it","Keep it as it is"], seed:[0,0,0]},
+    takes:[], sources:[{o:"wiki",t:"Homework",url:W("Homework")}] },
+
+  { id:"aiart", tag:"Tech & you", title:"Is AI art real art?",
+    intro:"AI tools can now make pictures, music and videos from a few typed words. Some people love the creativity it unlocks. Others say it isn't real art, and that it copies human artists' work.",
+    sides:[
+      {name:"AI art fans say", points:["Coming up with the idea, the words and the choices still takes creativity.","Photography was also called 'not real art' when it was new.","It lets people who can't draw or paint bring their ideas to life."]},
+      {name:"AI art critics say", points:["AI learns from millions of artists' pictures, often without asking or paying them.","Art is about human skill and feeling, and typing a sentence isn't the same.","It could take paid work away from illustrators and designers."]}
+    ],
+    facts:["In 2022, an AI-made picture won first prize in the digital art category at the Colorado State Fair in the US.","The US Copyright Office has said a work needs a human author to be protected by copyright.","Several artists have taken AI companies to court over the use of their work."],
+    poll:{q:"Is AI art real art?", options:["Yes","No","Depends how it's made"], seed:[0,0,0]},
+    takes:[], sources:[{o:"wiki",t:"AI art",url:W("Artificial_intelligence_art")}] },
+
+  { id:"fourday", tag:"School", title:"A four-day school week?",
+    intro:"Imagine a three-day weekend, every weekend. Some schools already do it by making the other four days a bit longer. Would it work here?",
+    sides:[
+      {name:"Four-day fans say", points:["Learners and teachers get more rest, which could mean better focus and fewer sick days.","Schools save money on transport, electricity and cleaning.","The extra day could be used for sport, family, part-time work or catching up."]},
+      {name:"Five-day fans say", points:["Longer school days are tiring, especially for younger children.","Working parents would need childcare on the fifth day, which costs money.","Some studies found learners in four-day schools learned a bit less over time."]}
+    ],
+    facts:["Hundreds of school districts in the US, mostly in the countryside, already run four-day weeks.","Iceland tested a shorter working week for adults between 2015 and 2019 and found workers were less stressed.","Most four-day schools make the other days longer, so total teaching time stays similar."],
+    poll:{q:"Would you want a four-day school week?", options:["Yes!","No","Only if the days aren't longer"], seed:[0,0,0]},
+    takes:[], sources:[{o:"wiki",t:"Four-day school week",url:W("Four-day_school_week_in_the_United_States")}] },
+
+  { id:"truecrime", tag:"Media", title:"Is watching true crime okay?",
+    intro:"True crime podcasts and shows are some of the most popular things to watch and listen to. Fans say they're gripping and can even help solve cases. Critics say they turn real people's pain into entertainment.",
+    sides:[
+      {name:"True crime fans say", points:["Good true crime can uncover mistakes. The podcast Serial drew new attention to Adnan Syed's case, and he was released in 2022.","It teaches people how the justice system works, and how to spot danger.","Humans have always been curious about crime. Think of detective novels."]},
+      {name:"True crime critics say", points:["Victims' families often aren't asked, and some have said shows forced them to relive the worst day of their lives.","Some shows make killers seem cool or famous.","Online 'detectives' sometimes accuse innocent people."]}
+    ],
+    facts:["The podcast Serial, first released in 2014, was downloaded hundreds of millions of times.","In 2022, relatives of victims criticised Netflix's series about Jeffrey Dahmer for not asking them first.","Adnan Syed, whose case Serial covered, was released from prison in 2022."],
+    poll:{q:"Is true crime okay to watch?", options:["Yes","Only if families agree","No"], seed:[0,0,0]},
+    takes:[], sources:[{o:"wiki",t:"Serial (podcast)",url:W("Serial_(podcast)")},{o:"wiki",t:"True crime",url:W("True_crime")}] }
+  ];
+  FUN.forEach(d=>{ d.sideQ="Which side are you on?"; d.sideSeed=[0,0,0]; });
+  // fun first, then the teen ones, then the heavier ones
+  const order=["socials","phones","vote16","senate","usa","land"];
+  const rest=order.map(id=>DEBATES.find(d=>d.id===id)).filter(Boolean);
+  const others=DEBATES.filter(d=>!order.includes(d.id));
+  DEBATES.length=0; DEBATES.push(...FUN, ...rest, ...others);
+  // the Gaza history card no longer links to a debate
+  const gh=HISTORY.find(x=>x.id==="gaza"); if(gh && gh.links) gh.links=gh.links.filter(l=>l.debate!=="gaza");
+})();
+
 
 /* ---------- Anonymous pick-a-side vote ---------- */
 function sideBox(d){
@@ -3125,9 +3607,9 @@ function historyPage(){
     h("div",{class:"hello"},"History"),
     h("div",{class:"date"},"The past that shapes today's news"),
     h("p",{class:"g-intro",style:"margin-top:12px"},"Big moments from the past that still affect us now. Each one links to the stories and debates it explains."));
-  page.append(h("div",{class:"tabs",style:"margin:0 0 14px"}, [["all","All ("+HISTORY.length+")"],["sa","South Africa"],["world","World"]].map(([k,l])=>h("button",{class:histFilter===k?"on":"", onclick:()=>{ histFilter=k; setView(historyPage(),"history"); }}, l))));
+  page.append(h("div",{class:"tabs",style:"margin:0 0 14px"}, [["all","All ("+HISTORY.length+")"],["sa","South Africa"],["africa","Africa"],["world","World"]].map(([k,l])=>h("button",{class:histFilter===k?"on":"", onclick:()=>{ histFilter=k; setView(historyPage(),"history"); }}, l))));
   const list=h("div",{class:"hist-list"});
-  for(const x of HISTORY.filter(x=>histFilter==="all"||(histFilter==="sa")===x.sa)){
+  for(const x of HISTORY.filter(x=>histFilter==="all"||(histFilter==="sa"&&x.sa)||(histFilter==="africa"&&x.af&&!x.sa)||(histFilter==="world"&&!x.sa&&!x.af))){
     const done=!!state.engaged["hist-"+x.id];
     list.append(h("button",{class:"hcard", onclick:()=>{ openHistId=x.id; setView(historyPage(),"history"); window.scrollTo(0,0); }},
       h("div",{class:"h-year"}, x.year),
