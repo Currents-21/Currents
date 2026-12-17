@@ -663,6 +663,9 @@
   .acct-more code { font-size:11px; word-break:break-all; }
   .more.danger { color:#c0392b; }
   .pill.danger-pill { background:#c0392b; }
+  .admin-a { display:inline-flex; align-items:center; justify-content:center; width:16px; height:16px; margin-left:5px; border-radius:50%; background:#f26a57; color:#fff; font-size:10px; font-weight:900; line-height:1; vertical-align:middle; }
+  .hello .admin-a { width:20px; height:20px; font-size:12px; margin-left:8px; vertical-align:4px; }
+  .who-wrap { display:inline-flex; align-items:center; }
   .admin-card { border:2px dashed rgba(15,76,92,.3); }
 
   .topic-bar { margin:14px 0 4px; }
@@ -3363,13 +3366,23 @@ async function netSignedIn(u){
   try{ const a=await FBX.getDoc(D("admins",u.uid)); NET.admin=a.exists(); }catch(e){ NET.admin=false; }
   NET.ready=true;
   if(state.profile && !me) await netSaveProfile();
-  else if(me && state.profile){ netSyncStats(); }
+  else if(me && state.profile){ if(!!me.admin!==NET.admin) await netSaveProfile(); netSyncStats(); }
+  netDevice();
   netWatchInbox();
   netFlushLocal();
   repaint();
   const on=document.querySelector(".nav button.on"); const tab=on?on.dataset.tab:"today";
   if(currentStory) { const y=window.scrollY; openStory(currentStory); window.scrollTo(0,y); }
   else if(PAGES[tab]) setView(PAGES[tab](), tab);
+}
+
+/* ---- count devices (no names: just that this phone or browser has opened Currents) ---- */
+function netDevice(){
+  if(state.devDay===ds()+NET.uid) return;
+  const ua=navigator.userAgent, sys=/iphone|ipad|ipod/i.test(ua)?"ios":/android/i.test(ua)?"android":"other";
+  const data={last:FBX.serverTimestamp(), day:ds(), home:!!isInstalled(), sys};
+  if(!state.devFirst){ data.first=FBX.serverTimestamp(); }
+  FBX.setDoc(D("devices",NET.uid), data, {merge:true}).then(()=>{ state.devDay=ds()+NET.uid; state.devFirst=true; _saveLocal(); }).catch(e=>console.warn("device", e));
 }
 
 /* ---- your profile, shared ---- */
@@ -3392,6 +3405,7 @@ async function netSaveProfile(){
     }
     const avatar=await slimAvatar(state.profile.avatar);
     const data={name:state.profile.name.slice(0,30), avatar, private:state.private!==false, code:state.code||"", at:FBX.serverTimestamp()};
+    if(NET.admin) data.admin=true;
     if(NET.me && NET.me.banned) data.banned=true;
     await FBX.setDoc(D("users",NET.uid), data);
     NET.me={...data}; NET.users[NET.uid]=NET.me;
@@ -3431,7 +3445,9 @@ function avU(uid, name, cls="av"){
   if(a && a.type==="emoji") return h("span",{class:cls, style:"--c:"+avBg(a)}, a.e);
   return h("span",{class:cls, style:"--c:hsl("+hashHue(uid||nm)+" 42% 52%)"}, (nm[0]||"?").toUpperCase());
 }
-function whoBtn(uid, name){ return h("button",{class:"who-link", onclick:e=>{ e.stopPropagation(); openUser(uid); }}, uname(uid,name)); }
+const isAdminUid = uid => (uid===NET.uid && NET.admin) || !!(NET.users[uid] && NET.users[uid].admin);
+function adminTag(uid){ return isAdminUid(uid) ? h("span",{class:"admin-a", title:"Currents admin"},"A") : null; }
+function whoBtn(uid, name){ return h("span",{class:"who-wrap"}, h("button",{class:"who-link", onclick:e=>{ e.stopPropagation(); openUser(uid); }}, uname(uid,name)), adminTag(uid)); }
 const friendIds = () => { const s=new Set(); for(const [u,f] of Object.entries(NET.follows.out)) if(f.status==="accepted") s.add(u); for(const [u,f] of Object.entries(NET.follows.in)) if(f.status==="accepted") s.add(u); return [...s]; };
 const isFriend = uid => friendIds().includes(uid);
 
@@ -3501,7 +3517,7 @@ function userPage(uid){
   const page=h("div",{class:"page"},
     h("button",{class:"back", onclick:()=>userBack?userBack.back():setView(today(),"today")}, "← Back"),
     h("div",{class:"prof-head"}, avU(uid,u.name,"av xl"),
-      h("div",{style:"flex:1"}, h("div",{class:"hello",style:"margin:0"}, uname(uid,u.name)), h("div",{class:"date"}, f?"Friends":(u.private?"Private account":"Public account"))),
+      h("div",{style:"flex:1"}, h("div",{class:"hello",style:"margin:0"}, uname(uid,u.name), adminTag(uid)), h("div",{class:"date"}, f?"Friends":(u.private?"Private account":"Public account"))),
       followBtn(uid, true)));
   if(canSee && !NET.stats[uid]) FBX.getDoc(D("users",uid,"stats","main")).then(d=>{ NET.stats[uid]=d.exists()?d.data():{streak:0,pts:0,badges:0}; repaint(); }).catch(()=>{ NET.stats[uid]={hidden:true}; });
   if(!canSee){
@@ -3864,7 +3880,7 @@ function peopleBox(){
       .sort((a,b)=>(fr.has(a)-fr.has(b)));
     for(const id of ids.slice(0,showN)){ const u=NET.users[id];
       list.append(h("div",{class:"row", onclick:()=>openUser(id)}, avU(id,u.name,"av lg"),
-        h("div",{class:"nm"}, u.name, h("small",{}, fr.has(id)?"Friends":(u.private?"Private account":"Public account"))),
+        h("div",{class:"nm"}, u.name, adminTag(id), h("small",{}, fr.has(id)?"Friends":(u.private?"Private account":"Public account"))),
         h("span",{onclick:e=>e.stopPropagation()}, followBtn(id, true)))); }
     if(ids.length>showN) list.append(h("button",{class:"more", onclick:()=>{ showN+=20; paint(); }}, "Show more people ("+(ids.length-showN)+")"));
     if(!ids.length) list.append(h("p",{class:"muted"}, q?"No one with that name yet.":"No one else has a profile yet. Share Currents with friends!"));
@@ -4091,8 +4107,8 @@ function adminPage(){
   if(!NET.subs.reports) NET.subs.reports=FBX.onSnapshot(FBX.query(C("reports"), FBX.orderBy("at","desc"), FBX.limit(100)), snap=>{ NET.comments.reports=snap.docs.map(d=>({id:d.id,...d.data()})); repaint(); }, e=>console.warn(e));
   if(!NET.subs.recent) NET.subs.recent=FBX.onSnapshot(FBX.query(C("comments"), FBX.orderBy("at","desc"), FBX.limit(60)), snap=>{ NET.comments.recent=snap.docs.map(d=>({id:d.id, path:d.ref.path, ...d.data()})); fetchUsers(NET.comments.recent.map(c=>c.uid)); repaint(); }, e=>console.warn(e));
   if(!adminCounts){ adminCounts={};
-    for(const [k,col] of [["People with a profile","users"],["Takes","comments"],["Poll votes","votes"],["Groups","groups"],["Ideas","ideas"],["Reports","reports"]])
-      FBX.getCountFromServer(C(col)).then(r=>{ adminCounts[k]=r.data().count; repaint(); }).catch(()=>{ adminCounts[k]="?"; });
+    for(const [k,q] of [["Devices",C("devices")],["Active today",FBX.query(C("devices"), FBX.where("day","==",ds()))],["On home screen",FBX.query(C("devices"), FBX.where("home","==",true))],["People with a profile",C("users")],["Takes",C("comments")],["Poll votes",C("votes")],["Groups",C("groups")],["Ideas",C("ideas")],["Reports",C("reports")]])
+      FBX.getCountFromServer(q).then(r=>{ adminCounts[k]=r.data().count; repaint(); }).catch(()=>{ adminCounts[k]="?"; });
     setTimeout(()=>{ adminCounts=null; }, 60000);
   }
   const page=h("div",{class:"page"},
@@ -4139,6 +4155,7 @@ mePage = function(){
   const page=_mePage();
   if(!state.profile) { page.append(accountBox()); return page; }
   const settings=page.querySelector(".box.settings");
+  if(NET.admin){ const nm=page.querySelector(".prof-head .hello"); if(nm) nm.append(adminTag(NET.uid)); }
   if(NET.ready){ const head=page.querySelector(".prof-head");
     const fo=Object.values(NET.follows.in).filter(f=>f.status==="accepted").length, fg=Object.values(NET.follows.out).length;
     const goF=id=>()=>{ friendsMode="friends"; setView(friendsPage(),"friends"); setTimeout(()=>document.getElementById(id)?.scrollIntoView({block:"start"}),60); };

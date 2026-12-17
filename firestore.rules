@@ -37,7 +37,8 @@ service cloud.firestore {
     // Public profile: name, picture, private/public, friend code.
     match /users/{uid} {
       function validUser(d) {
-        return d.keys().hasOnly(['name', 'avatar', 'private', 'code', 'at', 'banned'])
+        return d.keys().hasOnly(['name', 'avatar', 'private', 'code', 'at', 'banned', 'admin'])
+          && (d.get('admin', false) == false || exists(/databases/$(database)/documents/admins/$(me())))
           && d.name is string && d.name.size() > 0 && d.name.size() <= 30
           && d.private is bool
           && d.code is string && d.code.size() <= 16
@@ -177,6 +178,15 @@ service cloud.firestore {
         && request.resource.data.name == userDoc(me()).data.name
         && friends(request.resource.data.to);
       allow delete: if signedIn() && (resource.data.to == me() || resource.data.from == me() || isAdmin());
+    }
+
+    // Device counts for the admin page. No names, just "this phone has opened Currents".
+    match /devices/{uid} {
+      allow create, update: if signedIn() && me() == uid
+        && request.resource.data.keys().hasOnly(['first', 'last', 'day', 'home', 'sys'])
+        && request.resource.data.day is string && request.resource.data.day.size() <= 10
+        && request.resource.data.home is bool && request.resource.data.sys in ['ios', 'android', 'other'];
+      allow read: if isAdmin();
     }
 
     // Accounts removed by an admin can't make a new profile with the same account.
