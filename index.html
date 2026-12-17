@@ -454,8 +454,8 @@
   .theme-btn.on { border-color:var(--rasp); box-shadow:0 3px 0 var(--rasp); }
   .theme-btn .sw { display:flex; width:100%; height:22px; border-radius:8px; overflow:hidden; }
   .theme-btn .sw i { flex:1; }
-  .game-card.conn { background:var(--gold); color:var(--ink); border-color:var(--gold-dark); box-shadow:0 5px 0 var(--gold-dark); }
-  .game-card.conn .g-ic, .game-card.word .g-ic { background:rgba(255,255,255,.5); color:var(--ink); }
+  .game-card.gconn { background:var(--gold); color:var(--ink); border-color:var(--gold-dark); box-shadow:0 5px 0 var(--gold-dark); }
+  .game-card.gconn .g-ic, .game-card.word .g-ic { background:rgba(255,255,255,.5); color:var(--ink); }
   .game-card.word { background:var(--soft); color:var(--ink); border-color:var(--edge2); box-shadow:0 5px 0 var(--edge2); }
   .game-card.word .g-ic { background:#fff; color:var(--plum); }
   .game-card { justify-content:flex-start; overflow:hidden; }
@@ -2563,7 +2563,7 @@ function playPage(){
       h("div",{}, h("span",{class:"g-tag"},"Headlines"), h("b",{},"Real or fake?"),
         h("small",{}, f ? "Your best: "+f.score+"/"+FAKE_ROUNDS.length+" · play again" : "Spot the made-up headline. +"+POINTS.fake+" pearls each"))),
     h("div",{class:"section",style:"margin-top:26px"},"Daily puzzles", h("small",{},"new every day")),
-    h("button",{class:"game-card conn", onclick:()=>{ game=null; setView(connectPage(),"play"); }},
+    h("button",{class:"game-card gconn", onclick:()=>{ game=null; setView(connectPage(),"play"); }},
       h("span",{class:"g-ic"}, ic("grid")),
       h("div",{}, h("span",{class:"g-tag"},"Puzzle"), h("b",{},"Connections", cw?h("span",{class:"done-tag"},"Done"):null),
         h("small",{}, "Find 4 groups of 4 news words. +"+POINTS.puzzle+" pearls"))),
