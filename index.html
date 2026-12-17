@@ -2984,7 +2984,7 @@ function introSlides(){
   const list=INTRO.slice();
   if(!framed && !isInstalled() && location.protocol.startsWith("http")){
     const g=installSteps();
-    list.splice(1,0,{ic:"download", t:"First, save Currents to your phone", b:"Add it to your home screen so it opens like a real app, full-screen with its own icon. Here's how in "+g.name+":", steps:g.steps, install:true, tip:"You can also do this later from your Profile."});
+    list.splice(0,0,{ic:"download", t:"First, save Currents to your phone", b:"Add it to your home screen so it opens like a real app, full-screen with its own icon. Here's how in "+g.name+":", steps:g.steps, install:true, tip:"You can also do this later from your Profile."});
   }
   return list;
 }
@@ -3006,7 +3006,7 @@ function showIntro(){
       s.tip?h("div",{class:"intro-tip"}, s.tip):"",
       h("div",{class:"intro-dots"}, INTRO.map((_,k)=>h("i",{class:k===i?"on":""}))),
       s.last ? h("div",{class:"intro-btns"}, h("button",{class:"pill big", onclick:()=>close(true)},"Make my profile"), h("button",{class:"intro-ghost", onclick:()=>close(false)},"Just look around"))
-             : h("div",{class:"intro-btns row"}, i>0?h("button",{class:"intro-ghost", onclick:()=>{i--;paint();}},"Back"):h("span",{}), h("button",{class:"pill big", onclick:()=>{i++;paint();}}, i===0?"Show me around":"Next")));
+             : h("div",{class:"intro-btns row"}, i>0?h("button",{class:"intro-ghost", onclick:()=>{i--;paint();}},"Back"):h("span",{}), h("button",{class:"pill big", onclick:()=>{i++;paint();}}, (!INTRO[i].ic && !INTRO[i].install)?"Show me around":(INTRO[i].install?"Done, next":"Next"))));
   }
   let x0=null;
   card.addEventListener("touchstart",e=>{x0=e.touches[0].clientX;},{passive:true});
