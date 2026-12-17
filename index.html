@@ -1554,7 +1554,14 @@ const isInstalled=()=>window.matchMedia("(display-mode: standalone)").matches ||
 const isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent);
 window.addEventListener("beforeinstallprompt", e=>{ e.preventDefault(); installEvt=e; if(document.querySelector(".nav button.on")?.dataset.tab==="today") setView(today(),"today"); });
 window.addEventListener("appinstalled", ()=>{ installEvt=null; toast("Currents is on your home screen!"); });
-if("serviceWorker" in navigator && location.protocol.startsWith("http")){ try{ navigator.serviceWorker.register("sw.js").catch(()=>{}); }catch(e){} }
+if("serviceWorker" in navigator && location.protocol.startsWith("http")){
+  try{
+    const hadController=!!navigator.serviceWorker.controller; let reloaded=false;
+    navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(r=>{ r.update().catch(()=>{}); document.addEventListener("visibilitychange",()=>{ if(!document.hidden) r.update().catch(()=>{}); }); }).catch(()=>{});
+    // when a newer version of the app arrives, switch to it straight away
+    navigator.serviceWorker.addEventListener("controllerchange",()=>{ if(hadController && !reloaded){ reloaded=true; location.reload(); } });
+  }catch(e){}
+}
 function installSteps(){
   const ua=navigator.userAgent, ios=/iphone|ipad|ipod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints>1), android=/android/i.test(ua);
   const inApp=/FBAN|FBAV|Instagram|Line\/|TikTok|Snapchat|musical_ly|Twitter|LinkedInApp|GSA\//i.test(ua) || (android && /; wv\)/.test(ua));
