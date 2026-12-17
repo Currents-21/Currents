@@ -3392,8 +3392,8 @@ HISTORY.push(
     then:["The first FIFA World Cup was held in Uruguay in 1930. Only 13 teams took part, because most European teams didn't want to make the three-week boat trip to South America.",
           "Uruguay beat neighbours Argentina 4–2 in the final in Montevideo. Since then, the tournament has grown to 48 teams in 2026."],
     steps:[{d:"1930",x:"First World Cup in Uruguay"},{d:"1950",x:"Uruguay wins again in Brazil"},{d:"2010",x:"South Africa hosts Africa's first World Cup"},{d:"2026",x:"48 teams in the USA, Canada and Mexico"}],
-    now:"The 2030 World Cup will mark 100 years by holding its opening games in Uruguay, Argentina and Paraguay. Who should host, and how big it should be, is still argued about.",
-    links:[{debate:"wchost",t:"Debate: one permanent home for the World Cup?"},{history:"worldcup2010",t:"History: the 2010 World Cup"}],
+    now:"The 2030 World Cup will mark 100 years by holding its opening games in Uruguay, Argentina and Paraguay. Who should host, and how big it should be, is still hotly argued about.",
+    links:[{history:"worldcup2010",t:"History: the 2010 World Cup"}],
     quiz:{q:"Who won the first World Cup in 1930?", options:["Uruguay","Brazil","England"], a:0},
     sources:[{o:"wiki",t:"1930 FIFA World Cup",url:W("1930_FIFA_World_Cup")}] },
 
@@ -3470,108 +3470,80 @@ HISTORY.push(
 const YEARNUM={nepal:2025.7,serbia:2024.8,floods:2022.3,gaza:2023.8,ukraine:2022.1,capture:2016.9,fees:2015.8,"1994":1994.3,dec16:1838};
 HISTORY.forEach(x=>{ x.y = YEARNUM[x.id] || parseFloat(x.year.match(/\d{4}/)[0]); x.sa = /South Africa/.test(x.place); });
 HISTORY.sort((a,b)=>b.y-a.y);
-/* ---------- Lighter debates (fun ones first) ---------- */
+/* ---------- Debates: political and contentious, but not about war ---------- */
 (function(){
-  const gi=DEBATES.findIndex(d=>d.id==="gaza"); if(gi>=0) DEBATES.splice(gi,1);
-  const FUN=[
-  { id:"pineapple", tag:"Food fight", title:"Pineapple on pizza: yes or no?",
-    intro:"Few food arguments get people this heated. The 'Hawaiian' pizza wasn't invented in Hawaii at all, but in Canada in 1962. Since then it's become one of the most loved and most hated pizzas in the world.",
+  for(const id of ["gaza","pineapple","latestart","var","wchost","esports","homework","aiart","fourday","truecrime"]){ const i=DEBATES.findIndex(d=>d.id===id); if(i>=0) DEBATES.splice(i,1); }
+  const NEW=[
+  { id:"coalitions", tag:"SA local elections", title:"Should the party with the most votes get to run the city?",
+    intro:"In the local elections on 4 November 2026, no party won a majority in most councils. In Johannesburg, Tshwane and Ekurhuleni the DA won the most seats, but coalitions of the ANC, ActionSA, the EFF and MK took the mayor's chairs. Is that fair?",
     sides:[
-      {name:"Pineapple fans say", points:["Sweet and salty is a classic combo. Think ham with a pineapple glaze, or sweet chilli on chips.","Food is always changing. Pizza itself changed hugely when it left Naples and travelled the world.","Taste is personal. If you enjoy it, nobody else's rules should matter."]},
-      {name:"Pizza purists say", points:["Pizza has proper traditions. The art of the Neapolitan pizza maker is even on UNESCO's cultural heritage list.","Juicy fruit makes the base soggy and the sweetness drowns out the tomato and cheese.","If anything goes, it stops being pizza and becomes just 'bread with stuff on it'."]}
+      {name:"Largest-party supporters say", points:["More people voted for the biggest party, so shutting it out ignores what voters chose.","Deals made behind closed doors after an election aren't what anyone voted for.","Johannesburg went through seven mayors after the 2021 election as coalitions kept falling apart. Clear rules would bring stability."]},
+      {name:"Coalition supporters say", points:["In a council, you govern by having more than half the seats. Parties that together won more votes have a right to govern.","Most of the world's democracies are run by coalitions, including South Africa's own national unity government.","Forcing the biggest party into power could mean a mayor that most councillors, and most voters, didn't want."]}
     ],
-    facts:["The Hawaiian pizza was created in 1962 by Sam Panopoulos, a Greek-Canadian cook in Ontario, Canada.","He named it after the brand of tinned pineapple he used.","In 2017, UNESCO added the art of Neapolitan pizza making to its list of cultural heritage."],
-    poll:{q:"Pineapple on pizza?", options:["Yes, it's delicious","No way","Only sometimes"], seed:[0,0,0]},
-    takes:[], sources:[{o:"wiki",t:"Hawaiian pizza",url:W("Hawaiian_pizza")},{o:"wiki",t:"Neapolitan pizza",url:W("Neapolitan_pizza")}] },
+    facts:["About 140 of 213 municipalities had no party with a majority after the 2026 election.","Nationally, the ANC got about 31% of the vote, the DA about 25% and the MK Party about 10%.","Herman Mashaba of ActionSA became Johannesburg's mayor in a deal backed by the ANC, the EFF and MK."],
+    poll:{q:"Who should run a city when nobody wins a majority?", options:["The party with the most votes","Whoever can build a majority coalition","A fresh election"], seed:[0,0,0]},
+    takes:[], sources:[{o:"timeslive",t:"Kingmaker parties now call the shots",url:"https://www.timeslive.co.za/opinion/2026-11-28-lucky-mathebula-the-kingmaker-parties-now-call-the-shots/"},{o:"timeslive",t:"Mashaba returns as Joburg mayor",url:"https://www.timeslive.co.za/politics/2026-11-27-herman-mashaba-returns-as-joburg-mayor-in-anc-backed-deal/"},{o:"ewn",t:"Coalition talks after the election",url:"https://www.ewn.co.za/2026/11/06/coalition-negotiations-loom-as-108-municipalities-remain-hung"}] },
 
-  { id:"latestart", tag:"School", title:"Should school start at 9am or later?",
-    intro:"Lots of South African schools start before 8am. Sleep scientists say teenagers' body clocks are wired to fall asleep and wake up later than adults' and younger kids'. So should school start later?",
+  { id:"abortion", tag:"Rights", title:"Abortion: should the law stay as it is?",
+    intro:"South Africa has one of the most liberal abortion laws in the world. In other places, like many US states, abortion has been banned or restricted. It's one of the most deeply felt arguments there is, and people on both sides hold their views for serious reasons.",
     sides:[
-      {name:"Later-start fans say", points:["During puberty, the body releases the sleep hormone melatonin later at night, so teens struggle to fall asleep early.","Tired learners concentrate less, and sleep loss is linked to worse moods and more accidents.","In the US, doctors' groups recommend high schools start no earlier than 8:30am, and California made it the law."]},
-      {name:"Early-start fans say", points:["A later start means a later finish, leaving less time for sport, part-time jobs, homework and family.","Parents' work hours and school transport are built around early starts, and changing them is hard.","Teens might just go to bed even later, so the extra sleep could disappear."]}
+      {name:"Pro-choice supporters say", points:["A person should decide what happens to their own body. The Constitution protects the right to make decisions about reproduction.","Before the law changed in 1997, many women died or were injured in unsafe 'backstreet' abortions. Deaths fell sharply after it became legal.","Banning abortion doesn't stop it. It only makes it more dangerous, especially for poor women."]},
+      {name:"Pro-life supporters say", points:["A baby in the womb is a human life, and it deserves protection from the start.","The answer to a crisis pregnancy should be more support for mothers, and adoption.","It's wrong that a girl of any age can have an abortion without her parents knowing, and health workers shouldn't be pressured to take part."]}
     ],
-    facts:["The American Academy of Pediatrics recommended in 2014 that middle and high schools start at 8:30am or later.","California passed a law in 2019 saying most high schools can't start before 8:30am.","Teenagers need about 8 to 10 hours of sleep a night, according to sleep experts."],
-    poll:{q:"What time should school start?", options:["Before 8am is fine","8 to 9am","9am or later"], seed:[0,0,0]},
-    takes:[], sources:[{o:"wiki",t:"School start times",url:W("School_start_times")}] },
+    facts:["South Africa's law allows abortion on request up to 12 weeks, and in some situations up to 20 weeks.","Under the law, a pregnant person of any age can consent to an abortion without a parent's permission.","In 2022, the US Supreme Court overturned Roe v Wade, letting each US state make its own abortion laws."],
+    poll:{q:"What should South Africa's abortion law be?", options:["Keep it as it is","Allow it in fewer cases","Ban it","Not sure"], seed:[0,0,0,0]},
+    takes:[], sources:[{o:"wiki",t:"Abortion in South Africa",url:W("Abortion_in_South_Africa")},{o:"wiki",t:"Dobbs v. Jackson",url:W("Dobbs_v._Jackson_Women%27s_Health_Organization")}] },
 
-  { id:"var", tag:"Sport", title:"Has VAR ruined football?",
-    intro:"The Video Assistant Referee, or VAR, lets officials watch replays to check goals, penalties and red cards. It was meant to end unfair calls. Instead, it has become one of the most argued-about things in football.",
+  { id:"basicincome", tag:"Money", title:"Should the R370 grant become a basic income?",
+    intro:"The R370 Social Relief of Distress (SRD) grant started during Covid as a temporary measure. Millions now depend on it, and it keeps being extended. The government says it wants to turn it into a permanent 'basic income support' grant. Should it?",
     sides:[
-      {name:"VAR's fans say", points:["Big mistakes, like goals that should never have counted, are fixed far more often now.","It's fairer for smaller teams, who used to lose out to bad calls in big games.","Semi-automated offside, used at the 2022 World Cup, makes offside calls quicker and more exact."]},
-      {name:"VAR's critics say", points:["Long checks kill the excitement. You can't celebrate a goal properly in case it's ruled out.","Many calls, like handballs, are still a matter of opinion, so the arguments haven't stopped.","Fans in the stadium often have no idea what's being checked or why."]}
+      {name:"Basic income supporters say", points:["With so many people unemployed, R370 is often the difference between eating and going hungry.","People mostly spend grant money on food, transport and job-hunting, which helps local businesses.","A permanent grant would give people the security to look for work or start something of their own."]},
+      {name:"Basic income critics say", points:["The country can't afford it. Treasury warns a bigger grant could cost tens of billions more every year.","Paying for it could mean higher taxes, or cuts to schools, hospitals and police.","Money should go into creating jobs, not grants that people could come to rely on forever."]}
     ],
-    facts:["VAR was used at a men's World Cup for the first time in Russia in 2018.","England's Premier League started using VAR in the 2019/20 season.","Tennis and cricket use similar tech, like Hawk-Eye, to check line calls and LBWs."],
-    poll:{q:"Has VAR made football better?", options:["Better","Worse","No real difference"], seed:[0,0,0]},
-    takes:[], sources:[{o:"wiki",t:"Video assistant referee",url:W("Video_assistant_referee")},{o:"wiki",t:"Hawk-Eye",url:W("Hawk-Eye")}] },
+    facts:["About 8 million people get the R370 SRD grant each month.","The grant was extended again in the October 2026 budget update, while a permanent grant is still being designed.","Treasury warned a court ruling that would add about 3 million people could push the cost to around R74 billion a year."],
+    poll:{q:"Should South Africa have a permanent basic income grant?", options:["Yes","Yes, but only with work or training conditions","No"], seed:[0,0,0]},
+    takes:[], sources:[{o:"ewn",t:"SRD grant extended again",url:"https://www.ewn.co.za/2026/10/22/srd-grant-extended-for-another-year-despite-treasury-saying-expanding-the-scheme-is-risky"}] },
 
-  { id:"wchost", tag:"Sport", title:"Should the World Cup have one permanent home?",
-    intro:"Every four years, a different country (or group of countries) hosts the FIFA World Cup. That can mean billions spent on new stadiums. Some people say it's time to pick one permanent host.",
+  { id:"nhi", tag:"Health", title:"NHI: the right plan for healthcare?",
+    intro:"The National Health Insurance (NHI) Act aims to create one public fund that pays for healthcare for everyone, whether you're rich or poor. In November 2026, the Constitutional Court threw out two big challenges against it. But the fight over whether it can work is far from over.",
     sides:[
-      {name:"Permanent-host fans say", points:["Countries wouldn't have to build huge stadiums that sit empty after the tournament.","One well-prepared host would be cheaper, safer and better organised every time.","It would stop the bidding races, which have been linked to scandals and bribery claims."]},
-      {name:"Rotating-host fans say", points:["Hosting spreads the excitement. 2010 gave Africa its first World Cup and left lasting memories.","It brings tourism, new transport and global attention to different parts of the world.","A single permanent host would give one country an unfair home advantage, forever."]}
+      {name:"NHI supporters say", points:["Right now, a small number of people with medical aid use most of the country's health money, while public hospitals struggle.","Healthcare is a right in the Constitution, and nobody should get worse care because they're poor.","Many countries, like the UK, have one public health system that covers everyone."]},
+      {name:"NHI critics say", points:["Nobody has properly explained how the country will pay for it, and it could mean much higher taxes.","Giving one state fund control of so much money is risky, given South Africa's problems with corruption.","Fixing today's public hospitals should come first, before taking over the whole system."]}
     ],
-    facts:["South Africa hosted the 2010 World Cup, the first in Africa.","The 2026 World Cup is hosted by the USA, Canada and Mexico, with 48 teams for the first time.","The 2030 World Cup will be held mainly in Spain, Portugal and Morocco, with opening games in Uruguay, Argentina and Paraguay."],
-    poll:{q:"One permanent home for the World Cup?", options:["Yes, one host","No, keep rotating","Rotate between a few set hosts"], seed:[0,0,0]},
-    takes:[], sources:[{o:"wiki",t:"FIFA World Cup hosts",url:W("FIFA_World_Cup_hosts")}] },
+    facts:["President Ramaphosa signed the NHI Act into law in 2024.","On 27 November 2026, the Constitutional Court dismissed challenges about how Parliament consulted the public on the law.","The court said it was not deciding whether NHI is affordable or workable, and other court cases are still planned."],
+    poll:{q:"Is NHI a good idea?", options:["Yes","Good idea, bad timing","No","Not sure"], seed:[0,0,0,0]},
+    takes:[], sources:[{o:"ewn",t:"ConCourt dismisses NHI challenges",url:"https://www.ewn.co.za/2026/11/27/explainer-constitutional-court-dismisses-nhi-challenges-but-sharp-judicial-split-highlights-ongoing-legal-battles"},{o:"wiki",t:"National Health Insurance",url:W("National_Health_Insurance_(South_Africa)")}] },
 
-  { id:"esports", tag:"Gaming", title:"Are esports real sports?",
-    intro:"Millions of people watch pro gamers compete in games like League of Legends, FIFA and Fortnite, sometimes for prize money worth millions. But does gaming count as a sport?",
+  { id:"deathpenalty", tag:"Justice", title:"Should South Africa bring back the death penalty?",
+    intro:"South Africa abolished the death penalty in 1995, in one of the Constitutional Court's very first cases. With crime so high, some people and parties want it back. Others say it would break the Constitution.",
     sides:[
-      {name:"Esports fans say", points:["Top players train for hours every day and need lightning reactions, strategy and teamwork.","Esports was a medal event at the Asian Games held in Hangzhou in 2023.","Chess is widely seen as a sport, and it isn't physical either."]},
-      {name:"Traditional sports fans say", points:["Sport should involve real physical effort and fitness, not sitting in a chair.","Games are owned by companies that can change the rules or shut them down.","Calling gaming a sport could make it harder to get young people moving."]}
+      {name:"Supporters of bringing it back say", points:["Some crimes are so terrible that the only fair punishment is death.","It could scare people off committing the worst crimes.","Victims' families deserve to see real justice done."]},
+      {name:"Opponents say", points:["The Constitutional Court ruled it goes against the rights to life and dignity.","Courts make mistakes, and an innocent person who has been executed can never be freed.","There's little clear evidence that it reduces crime more than long prison sentences do."]}
     ],
-    facts:["Esports was a full medal event at the Asian Games in Hangzhou, China, in 2023.","Some universities around the world give scholarships to esports players.","Big esports events fill stadiums and are streamed to millions of viewers online."],
-    poll:{q:"Are esports real sports?", options:["Yes","No","Kind of"], seed:[0,0,0]},
-    takes:[], sources:[{o:"wiki",t:"Esports",url:W("Esports")},{o:"wiki",t:"Esports at the 2022 Asian Games",url:W("Esports_at_the_2022_Asian_Games")}] },
+    facts:["The Constitutional Court abolished the death penalty in the case S v Makwanyane in 1995.","Most countries in the world have now abolished the death penalty in law or stopped using it.","Bringing it back in South Africa would almost certainly need the Constitution to be changed."],
+    poll:{q:"Should South Africa bring back the death penalty?", options:["Yes","Only for the very worst crimes","No"], seed:[0,0,0]},
+    takes:[], sources:[{o:"wiki",t:"S v Makwanyane",url:W("S_v_Makwanyane")},{o:"wiki",t:"Capital punishment in South Africa",url:W("Capital_punishment_in_South_Africa")}] },
 
-  { id:"homework", tag:"School", title:"Should homework be scrapped?",
-    intro:"Homework is a normal part of school life, but people disagree about whether it helps. Some schools have cut it back, especially for younger learners.",
+  { id:"mustvote", tag:"Democracy", title:"Should voting be compulsory?",
+    intro:"In some countries, like Australia, adults have to vote or pay a fine. In South Africa, many registered voters stay home on election day. Should voting be made compulsory?",
     sides:[
-      {name:"Scrap-it fans say", points:["After a full school day, young people need time to rest, play sport, see friends and sleep.","Learners with a quiet home and help from parents get more out of homework, which makes school less fair.","Research finds homework does little to improve marks in primary school."]},
-      {name:"Keep-it fans say", points:["Practice at home helps lessons stick, especially in maths and languages.","Research finds homework is linked to better results in high school.","It builds habits like planning and working alone that you need for university and work."]}
+      {name:"Compulsory voting supporters say", points:["If everyone votes, governments have to listen to everyone, not just the groups most likely to turn up.","Voting is a duty, like paying tax or doing jury service in some countries.","It makes it harder for small, loud groups to decide elections."]},
+      {name:"Opponents say", points:["Freedom includes the freedom not to vote, especially if you don't like any of the parties.","People forced to vote might pick at random or spoil their ballot.","Parties should earn people's votes by doing a better job, not by forcing them to the polls."]}
     ],
-    facts:["A large review of studies by researcher Harris Cooper in 2006 found homework was linked to better results in high school, but much less in primary school.","Many schools now set less homework for younger learners.","How much homework is set varies a lot between countries and schools."],
-    poll:{q:"What should happen to homework?", options:["Scrap it","Less of it","Keep it as it is"], seed:[0,0,0]},
-    takes:[], sources:[{o:"wiki",t:"Homework",url:W("Homework")}] },
-
-  { id:"aiart", tag:"Tech & you", title:"Is AI art real art?",
-    intro:"AI tools can now make pictures, music and videos from a few typed words. Some people love the creativity it unlocks. Others say it isn't real art, and that it copies human artists' work.",
-    sides:[
-      {name:"AI art fans say", points:["Coming up with the idea, the words and the choices still takes creativity.","Photography was also called 'not real art' when it was new.","It lets people who can't draw or paint bring their ideas to life."]},
-      {name:"AI art critics say", points:["AI learns from millions of artists' pictures, often without asking or paying them.","Art is about human skill and feeling, and typing a sentence isn't the same.","It could take paid work away from illustrators and designers."]}
-    ],
-    facts:["In 2022, an AI-made picture won first prize in the digital art category at the Colorado State Fair in the US.","The US Copyright Office has said a work needs a human author to be protected by copyright.","Several artists have taken AI companies to court over the use of their work."],
-    poll:{q:"Is AI art real art?", options:["Yes","No","Depends how it's made"], seed:[0,0,0]},
-    takes:[], sources:[{o:"wiki",t:"AI art",url:W("Artificial_intelligence_art")}] },
-
-  { id:"fourday", tag:"School", title:"A four-day school week?",
-    intro:"Imagine a three-day weekend, every weekend. Some schools already do it by making the other four days a bit longer. Would it work here?",
-    sides:[
-      {name:"Four-day fans say", points:["Learners and teachers get more rest, which could mean better focus and fewer sick days.","Schools save money on transport, electricity and cleaning.","The extra day could be used for sport, family, part-time work or catching up."]},
-      {name:"Five-day fans say", points:["Longer school days are tiring, especially for younger children.","Working parents would need childcare on the fifth day, which costs money.","Some studies found learners in four-day schools learned a bit less over time."]}
-    ],
-    facts:["Hundreds of school districts in the US, mostly in the countryside, already run four-day weeks.","Iceland tested a shorter working week for adults between 2015 and 2019 and found workers were less stressed.","Most four-day schools make the other days longer, so total teaching time stays similar."],
-    poll:{q:"Would you want a four-day school week?", options:["Yes!","No","Only if the days aren't longer"], seed:[0,0,0]},
-    takes:[], sources:[{o:"wiki",t:"Four-day school week",url:W("Four-day_school_week_in_the_United_States")}] },
-
-  { id:"truecrime", tag:"Media", title:"Is watching true crime okay?",
-    intro:"True crime podcasts and shows are some of the most popular things to watch and listen to. Fans say they're gripping and can even help solve cases. Critics say they turn real people's pain into entertainment.",
-    sides:[
-      {name:"True crime fans say", points:["Good true crime can uncover mistakes. The podcast Serial drew new attention to Adnan Syed's case, and he was released in 2022.","It teaches people how the justice system works, and how to spot danger.","Humans have always been curious about crime. Think of detective novels."]},
-      {name:"True crime critics say", points:["Victims' families often aren't asked, and some have said shows forced them to relive the worst day of their lives.","Some shows make killers seem cool or famous.","Online 'detectives' sometimes accuse innocent people."]}
-    ],
-    facts:["The podcast Serial, first released in 2014, was downloaded hundreds of millions of times.","In 2022, relatives of victims criticised Netflix's series about Jeffrey Dahmer for not asking them first.","Adnan Syed, whose case Serial covered, was released from prison in 2022."],
-    poll:{q:"Is true crime okay to watch?", options:["Yes","Only if families agree","No"], seed:[0,0,0]},
-    takes:[], sources:[{o:"wiki",t:"Serial (podcast)",url:W("Serial_(podcast)")},{o:"wiki",t:"True crime",url:W("True_crime")}] }
+    facts:["Australia has had compulsory voting in national elections since 1924, and turnout is usually around 90%.","About 59% of registered voters voted in South Africa's 2024 national election.","More than 20 countries have some form of compulsory voting, though many don't enforce it."],
+    poll:{q:"Should voting be compulsory?", options:["Yes","No","Only for national elections"], seed:[0,0,0]},
+    takes:[], sources:[{o:"wiki",t:"Compulsory voting",url:W("Compulsory_voting")}] }
   ];
-  FUN.forEach(d=>{ d.sideQ="Which side are you on?"; d.sideSeed=[0,0,0]; });
-  // fun first, then the teen ones, then the heavier ones
-  const order=["socials","phones","vote16","senate","usa","land"];
-  const rest=order.map(id=>DEBATES.find(d=>d.id===id)).filter(Boolean);
-  const others=DEBATES.filter(d=>!order.includes(d.id));
-  DEBATES.length=0; DEBATES.push(...FUN, ...rest, ...others);
-  // the Gaza history card no longer links to a debate
+  NEW.forEach(d=>{ d.sideQ="Which side are you on?"; d.sideSeed=[0,0,0]; });
+  const order=["coalitions","senate","usa","abortion","basicincome","nhi","deathpenalty","land","vote16","mustvote","socials","phones"];
+  const all=[...NEW, ...DEBATES];
+  const seen=new Set(), out=[];
+  for(const id of order){ const d=all.find(x=>x.id===id); if(d && !seen.has(id)){ out.push(d); seen.add(id); } }
+  for(const d of all) if(!seen.has(d.id)){ out.push(d); seen.add(d.id); }
+  DEBATES.length=0; DEBATES.push(...out);
   const gh=HISTORY.find(x=>x.id==="gaza"); if(gh && gh.links) gh.links=gh.links.filter(l=>l.debate!=="gaza");
+  const ids=new Set(DEBATES.map(d=>d.id));
+  for(const x of HISTORY) if(x.links) x.links=x.links.filter(l=>!l.debate || ids.has(l.debate));
 })();
 
 
