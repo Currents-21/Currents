@@ -666,6 +666,7 @@
   .admin-a { display:inline-flex; align-items:center; justify-content:center; width:16px; height:16px; margin-left:5px; border-radius:50%; background:#f26a57; color:#fff; font-size:10px; font-weight:900; line-height:1; vertical-align:middle; }
   .hello .admin-a { width:20px; height:20px; font-size:12px; margin-left:8px; vertical-align:4px; }
   .who-wrap { display:inline-flex; align-items:center; }
+  .who-anon { font-weight:800; color:var(--muted); }
   .admin-card { border:2px dashed rgba(15,76,92,.3); }
 
   .topic-bar { margin:14px 0 4px; }
@@ -719,7 +720,7 @@
 <div class="overlay" id="signup">
   <div class="sheet">
     <h2 id="suTitle">Make your profile</h2>
-    <p id="suSub">Your name shows next to your takes and poll votes, for everyone on Currents. A photo only shows to your friends; everyone else sees your first letter. Use your first name. Under 18? Check with a parent or guardian that it's okay.</p>
+    <p id="suSub">Your takes and votes show as anonymous. Only friends you've swapped codes with see your name and photo. Use your first name. Under 18? Check with a parent or guardian that it's okay.</p>
     <div class="pic">
       <span id="suPreview"></span>
       <div class="opts2">
@@ -2134,7 +2135,7 @@ function paintEmojis(){
 })();
 function openSignup(edit=false){
   document.getElementById("suTitle").textContent = edit?"Edit your profile":"Make your profile";
-  document.getElementById("suSub").textContent = edit?"Change your picture, name or where you're at.":"Your name shows next to your takes and poll votes, for everyone on Currents. A photo only shows to your friends; everyone else sees your first letter. Use your first name. Under 18? Check with a parent or guardian that it's okay.";
+  document.getElementById("suSub").textContent = edit?"Change your picture, name or where you're at.":"Your takes and votes show as anonymous. Only friends you've swapped codes with see your name and photo. Use your first name. Under 18? Check with a parent or guardian that it's okay.";
   document.getElementById("suSave").textContent = edit?"Save":"Let's go";
   document.getElementById("suName").value = state.profile?state.profile.name:"";
   document.getElementById("suGrade").value = state.profile?state.profile.grade:"";
@@ -3435,19 +3436,22 @@ const _saveLocal = save;
 save = function(){ _saveLocal(); if(NET.ready) netSyncStats(); };
 
 /* ---- other people ---- */
+// Only the admin can see every account. Everyone else only sees people they're connected to.
+const canKnow = uid => !!uid && (uid===NET.uid || NET.admin || !!NET.follows.out[uid] || !!NET.follows.in[uid]);
 function fetchUsers(uids){
   for(const id of new Set(uids)){
-    if(!id || NET.users[id] || NET.userWait[id] || !NET.ready) continue;
+    if(!id || NET.users[id] || NET.userWait[id] || !NET.ready || !canKnow(id)) continue;
     NET.userWait[id]=FBX.getDoc(D("users",id)).then(d=>{ NET.users[id]=d.exists()?d.data():{name:"Someone", gone:true}; repaint(); }).catch(()=>{ NET.users[id]={name:"Someone"}; });
   }
 }
-function uname(uid, fallback){ if(uid===NET.uid) return myName(); const u=NET.users[uid]; return (u && !u.gone && u.name) || fallback || "Someone"; }
+function uname(uid, fallback){ if(uid===NET.uid) return myName(); const u=NET.users[uid]; if(canKnow(uid) && u && !u.gone && u.name) return u.name; return fallback || "Anonymous"; }
 function avU(uid, name, cls="av"){
   if(uid && uid===NET.uid) return av(ME, cls);
+  if(!canKnow(uid)) return h("span",{class:cls+" av-anon", style:"--c:#9aa9b4"}, name?(name[0]||"?").toUpperCase():"?");
   const u=NET.users[uid], a=u && u.avatar, nm=uname(uid, name);
   if(a && a.type==="photo"){
     // Profile photos are only shown to friends (and the admin). Everyone else sees the first letter.
-    if(isFriend(uid) || NET.admin){
+    if(isFriend(uid)){
       const ph=NET.photos[uid];
       if(ph===undefined && NET.ready){ NET.photos[uid]=null; FBX.getDoc(D("users",uid,"photo","main")).then(d=>{ NET.photos[uid]=d.exists()?d.data().data:""; repaint(); }).catch(()=>{ NET.photos[uid]=""; }); }
       if(ph) return h("span",{class:cls, style:"--c:#ffe9de"}, h("img",{src:ph, alt:""}));
@@ -3459,7 +3463,8 @@ function avU(uid, name, cls="av"){
 }
 const isAdminUid = uid => (uid===NET.uid && NET.admin) || !!(NET.users[uid] && NET.users[uid].admin);
 function adminTag(uid){ return isAdminUid(uid) ? h("span",{class:"admin-a", title:"Currents admin"},"A") : null; }
-function whoBtn(uid, name){ return h("span",{class:"who-wrap"}, h("button",{class:"who-link", onclick:e=>{ e.stopPropagation(); openUser(uid); }}, uname(uid,name)), adminTag(uid)); }
+function whoBtn(uid, name){ if(!canKnow(uid)) return h("span",{class:"who-wrap"}, h("b",{class:"who-anon"}, name||"Anonymous"), adminTag(uid));
+  return h("span",{class:"who-wrap"}, h("button",{class:"who-link", onclick:e=>{ e.stopPropagation(); openUser(uid); }}, uname(uid,name)), adminTag(uid)); }
 const friendIds = () => { const s=new Set(); for(const [u,f] of Object.entries(NET.follows.out)) if(f.status==="accepted") s.add(u); for(const [u,f] of Object.entries(NET.follows.in)) if(f.status==="accepted") s.add(u); return [...s]; };
 const isFriend = uid => friendIds().includes(uid);
 
@@ -3482,10 +3487,12 @@ function paintNavBadge(){
 async function follow(uid){
   if(!state.profile){ openSignup(); toast("Make a profile first, so people know who's following"); return; }
   try{
-    let u=NET.users[uid]; if(!u){ const d=await FBX.getDoc(D("users",uid)); u=d.exists()?d.data():null; NET.users[uid]=u; }
-    if(!u){ toast("Couldn't find that person"); return; }
-    await FBX.setDoc(D("follows", NET.uid+"_"+uid), {from:NET.uid, to:uid, status:u.private?"pending":"accepted", at:FBX.serverTimestamp()});
-    toast(u.private ? "Request sent to "+u.name : "You and "+u.name+" are now friends");
+    const ref=D("follows", NET.uid+"_"+uid);
+    let status="pending";
+    try{ await FBX.setDoc(ref, {from:NET.uid, to:uid, status:"pending", at:FBX.serverTimestamp()}); }
+    catch(e){ status="accepted"; await FBX.setDoc(ref, {from:NET.uid, to:uid, status:"accepted", at:FBX.serverTimestamp()}); }
+    delete NET.users[uid]; delete NET.userWait[uid];
+    toast(status==="pending" ? "Follow request sent" : "You're now friends");
     track("social/follow", "Followed someone");
   }catch(e){ console.warn(e); toast("Couldn't follow right now"); }
 }
@@ -3514,7 +3521,7 @@ async function sendNudge(uid){
 /* ---- someone's profile ---- */
 let userBack=null;
 function openUser(uid){
-  if(!NET.ready) return;
+  if(!NET.ready || !canKnow(uid)) return;
   if(uid===NET.uid){ setView(mePage(),"me"); return; }
   const on=document.querySelector(".nav button.on"); const tab=on?on.dataset.tab:"today";
   const back=currentStory ? (()=>openStory(currentStory,"comments")) : (()=>setView(PAGES[tab](), tab));
@@ -3564,7 +3571,9 @@ function watchComments(k){
 function remoteComments(k){ let all=(NET.comments[k]||[]).slice(); for(const g of NET.groups) all=all.concat(NET.comments[k+"|"+g.id]||[]); return all; }
 async function postRemote(s, x, group){
   const k=s.key||s.id;
-  const ref=await FBX.addDoc(group?C("groups",group,"comments"):C("comments"), {k, uid:NET.uid, name:myName(), x, at:FBX.serverTimestamp(), group:group||null, likedBy:[], story:String(s.short||s.title||"").slice(0,80)});
+  const data={k, uid:NET.uid, x, at:FBX.serverTimestamp(), group:group||null, likedBy:[], story:String(s.short||s.title||"").slice(0,80)};
+  if(group) data.name=myName();
+  const ref=await FBX.addDoc(group?C("groups",group,"comments"):C("comments"), data);
   return ref.id;
 }
 async function netFlushLocal(){
@@ -3578,7 +3587,7 @@ async function netFlushLocal(){
     // Earlier votes are added to the totals without a name.
     for(const [k,v] of Object.entries(state.votes)){
       if(typeof v!=="number") continue;
-      try{ if(k.startsWith("side-")) await bumpTally(k, null, v); else if(!isAnonKey(k)) await FBX.setDoc(D("votes", sk(k)+"__"+NET.uid), {k:sk(k), uid:NET.uid, name:null, opt:v, at:FBX.serverTimestamp()}); else await bumpTally(k, null, v); }catch(e){}
+      try{ if(k.startsWith("side-")) await bumpTally(k, null, v); else if(!isAnonKey(k)) await FBX.setDoc(D("votes", sk(k)+"__"+NET.uid), {k:sk(k), uid:NET.uid, opt:v, at:FBX.serverTimestamp()}); else await bumpTally(k, null, v); }catch(e){}
     }
     state.votesShared=true; _saveLocal();
   }
@@ -3603,9 +3612,9 @@ commentsBox = function(s){
     if(!people.length && !local.length && !bots.length) list.append(h("p",{style:"margin:4px 0 0;color:var(--muted)"},U("noTakes","No takes yet. Be the first and earn the First splash badge.")));
     for(const c of people.slice(0,showN)){
       const liked=(c.likedBy||[]).includes(NET.uid), isTop=c.id===topKey && c.total>0, mine=c.uid===NET.uid;
-      list.append(h("div",{class:"comment"+(isTop?" top-take":"")}, h("button",{class:"av-btn", onclick:()=>openUser(c.uid)}, avU(c.uid,c.name,"av lg")),
+      list.append(h("div",{class:"comment"+(isTop?" top-take":"")}, h("button",{class:"av-btn", onclick:()=>openUser(c.uid)}, avU(c.uid,c.group?c.name:"","av lg")),
         h("div",{style:"flex:1;min-width:0"},
-          h("div",{class:"who"}, whoBtn(c.uid,c.name), " ", h("span",{},"· "+ago(c.at)), c.group?h("span",{class:"gchip"}, ic("users"), gname(c.group)+" only"):null, isTop?h("span",{class:"crown"}, ic("crown"), U("topTake","Top take")):null),
+          h("div",{class:"who"}, whoBtn(c.uid,c.group?c.name:""), " ", h("span",{},"· "+ago(c.at)), c.group?h("span",{class:"gchip"}, ic("users"), gname(c.group)+" only"):null, isTop?h("span",{class:"crown"}, ic("crown"), U("topTake","Top take")):null),
           h("p",{}, c.x),
           h("div",{class:"c-actions"},
             h("button",{class:"like"+(liked?" on":""), onclick:()=>toggleLike(c, liked)}, ic(liked?"heart-fill":"heart"), String(c.total)),
@@ -3638,7 +3647,7 @@ commentsBox = function(s){
   paint(); live(list, paint);
   box.append(list, h("div",{class:"compose"}, input, h("button",{class:"pill", onclick:post},U("post","Post"))),
     NET.groups.length ? h("div",{class:"where-row"}, h("span",{},"Who can see it:"), where) : null,
-    h("div",{class:"hint"}, "Takes are public: everyone on Currents sees your name. "+U("hint","The most-liked take becomes the Top take.")+" ", h("button",{class:"linkish", onclick:()=>openRules()},U("rules","House rules"))));
+    h("div",{class:"hint"}, "Takes are anonymous: only your friends see that it's you. "+U("hint","The most-liked take becomes the Top take.")+" ", h("button",{class:"linkish", onclick:()=>openRules()},U("rules","House rules"))));
   return box;
 };
 async function toggleLike(c, liked){
@@ -3663,7 +3672,7 @@ openReport = function(key, done, c){
 const isAnonKey = k => { if(String(k).startsWith("debate-")) return true; const s=STORIES.find(x=>(x.key||x.id)===k); return !!(s && s.anon); };
 function watchVotes(k){
   const key="v:"+k;
-  if(!NET.subs[key]) NET.subs[key]=FBX.onSnapshot(FBX.query(C("votes"), FBX.where("k","==",sk(k))), snap=>{ NET.votes[k]=snap.docs.map(d=>d.data()); fetchUsers(NET.votes[k].filter(v=>v.name).map(v=>v.uid)); repaint(); }, e=>console.warn(key,e));
+  if(!NET.subs[key]) NET.subs[key]=FBX.onSnapshot(FBX.query(C("votes"), FBX.where("k","==",sk(k))), snap=>{ NET.votes[k]=snap.docs.map(d=>d.data()); fetchUsers(NET.votes[k].map(v=>v.uid)); repaint(); }, e=>console.warn(key,e));
 }
 function watchTally(k){
   const key="t:"+k;
@@ -3683,7 +3692,7 @@ async function castVote(k, i, prev){
   if(!NET.ready) return;
   try{
     if(isAnonKey(k) || String(k).startsWith("side-")) await bumpTally(k, prev, i);
-    else await FBX.setDoc(D("votes", sk(k)+"__"+NET.uid), {k:sk(k), uid:NET.uid, name:(state.profile && NET.me)?myName():null, opt:i, at:FBX.serverTimestamp()});
+    else await FBX.setDoc(D("votes", sk(k)+"__"+NET.uid), {k:sk(k), uid:NET.uid, opt:i, at:FBX.serverTimestamp()});
   }catch(e){ console.warn("vote", e); }
 }
 const _pollBox = pollBox;
@@ -3709,16 +3718,15 @@ pollBox = function(s, cbox){
     if(mine!=null){
       const pk=pollPicks(s);
       if(pk && !s.anon) fv.append(h("span",{class:"bot-votes"}, "Bots voted: ", ...["coral","pip","finn"].filter(b=>pk[b]!=null).map(b=>h("span",{class:"fv"}, BOTS[b].name+": "+s.poll.options[pk[b]]))));
-      fv.append(h("span",{}, total+" "+(total===1?"vote":U("votes","votes"))+(s.anon?" · Anonymous poll":" from everyone on Currents")));
+      fv.append(h("span",{}, total+" "+(total===1?"vote":U("votes","votes"))+" from everyone on Currents · votes are anonymous"));
       if(!s.anon){
         const fr=new Set(friendIds());
-        const named=(NET.votes[K]||[]).filter(v=>v.name && v.uid!==NET.uid).sort((a,b)=>(fr.has(b.uid)-fr.has(a.uid)) || (tsMs(b.at)-tsMs(a.at)));
-        const anonN=(NET.votes[K]||[]).filter(v=>!v.name && v.uid!==NET.uid).length;
+        const named=(NET.votes[K]||[]).filter(v=>v.uid!==NET.uid && canKnow(v.uid) && NET.users[v.uid] && !NET.users[v.uid].gone).sort((a,b)=>(fr.has(b.uid)-fr.has(a.uid)) || (tsMs(b.at)-tsMs(a.at)));
         if(named.length){
           const show=showAllVoters?named:named.slice(0,8);
-          fv.append(h("div",{class:"voters"}, h("span",{class:"vh"},"Who voted:"), ...show.map(v=>h("button",{class:"fv voter"+(fr.has(v.uid)?" fr":""), onclick:()=>openUser(v.uid)}, avU(v.uid,v.name,"av xs"), uname(v.uid,v.name)+": "+(s.poll.options[v.opt]||""))),
+          fv.append(h("div",{class:"voters"}, h("span",{class:"vh"}, NET.admin?"Who voted (only you see this):":"Friends who voted:"), ...show.map(v=>h("button",{class:"fv voter"+(fr.has(v.uid)?" fr":""), onclick:()=>openUser(v.uid)}, avU(v.uid,v.name,"av xs"), uname(v.uid,v.name)+": "+(s.poll.options[v.opt]||""))),
             named.length>8 && !showAllVoters ? h("button",{class:"linkish", onclick:()=>{ showAllVoters=true; paint(); }}, "+"+(named.length-8)+" more") : null,
-            anonN ? h("span",{class:"fv"}, anonN+" without a profile") : null));
+            null));
         }
       }
       const already=(state.comments[s.id]||[]).length>0;
@@ -3794,7 +3802,7 @@ pollsPage = function(){
     const meta=h("div",{class:"pmeta"}, h("span",{}, (p.mine==null && !p.counts.some(Boolean) ? 0 : p.total)+" votes"), h("span",{}, "·"), h("span",{}, p.takes+(p.takes===1?" take":" takes")));
     if(p.mine==null) meta.append(h("span",{class:"vote-hint"},"Vote to see results"));
     card.append(meta);
-    if(p.top) card.append(h("div",{class:"ptake"}, avU(p.top.uid,p.top.name,"av sm"), h("div",{}, h("b",{}, uname(p.top.uid,p.top.name)+(p.top.total?" · top take":"")), h("span",{}, p.top.x))));
+    if(p.top) card.append(h("div",{class:"ptake"}, avU(p.top.uid,"","av sm"), h("div",{}, h("b",{}, uname(p.top.uid)+(p.top.total?" · top take":"")), h("span",{}, p.top.x))));
     card.append(h("button",{class:"pill ghost small", style:"margin-top:12px", onclick:()=>openStory(s.id,"comments")}, p.takes?"Join the discussion":"Start the discussion"));
     page.append(card);
   }
@@ -3824,7 +3832,7 @@ friendsPage = function(){
     counts.append(h("div",{class:"fcounts"},
       h("button",{onclick:go("sec-followers")}, h("b",{},String(fo)), h("span",{},"Followers")),
       h("button",{onclick:go("sec-following")}, h("b",{},String(fg)), h("span",{},"Following")),
-      h("button",{onclick:go("sec-people")}, h("b",{},String(friendIds().length)), h("span",{},"Friends")))); };
+      h("button",{onclick:go(NET.admin?"sec-people":"sec-followers")}, h("b",{},String(friendIds().length)), h("span",{},"Friends")))); };
   paintCounts(); page.append(live(counts, paintCounts));
   const inbox=h("div",{});
   const paintInbox=()=>{
@@ -3844,8 +3852,8 @@ friendsPage = function(){
   page.append(h("div",{class:"code"}, h("div",{}, h("span",{},"Your friend code"), h("b",{},code)),
       h("button",{class:"pill ghost", onclick:()=>{ const t="Follow me on Currents! My code is "+code+"\n"+location.href.split(/[?#]/)[0]; if(navigator.share) navigator.share({text:t}).catch(()=>{}); else navigator.clipboard?.writeText(t).then(()=>toast("Copied"),()=>toast("Code: "+code)); }},"Share")),
     h("div",{class:"compose",style:"margin:0 0 10px"}, input, h("button",{class:"pill", onclick:()=>{ followByCode(input.value); input.value=""; }},"Follow")),
-    h("p",{class:"g-intro"}, "Tip: tap anyone's name on a take or a poll to see their profile and follow them."));
-  page.append(peopleBox());
+    h("p",{class:"g-intro"}, "Takes and votes are anonymous on Currents. To add a friend, swap friend codes."));
+  if(NET.admin) page.append(peopleBox());
   const board=h("div",{class:"box"});
   const paintBoard=()=>{
     board.innerHTML="";
@@ -3906,7 +3914,7 @@ function privacyRow(){
   return h("div",{class:"box settings"}, h("div",{class:"set-row"},
     h("div",{}, h("b",{}, ic("eye"), "Private account"), h("small",{}, on?"People must ask to follow you before they see your streak, pearls and takes on your profile.":"Anyone can follow you and see your streak and pearls.")),
     h("button",{class:"switch"+(on?" on":""), "aria-label":"Private account", onclick:async()=>{ state.private=!on; _saveLocal(); await netSaveProfile(); const t=document.querySelector(".nav button.on").dataset.tab; setView(PAGES[t](), t); }}, h("i",{}))),
-    h("p",{class:"muted",style:"margin:6px 0 0;font-size:13px"},"Your takes and poll votes on stories are always public with your name."));
+    h("p",{class:"muted",style:"margin:6px 0 0;font-size:13px"},"Your takes and poll votes always show as anonymous to people who aren't your friends."));
 }
 
 /* ---- groups and classes ---- */
@@ -4004,7 +4012,7 @@ ideasPage = function(){
         const x=txt.value.trim(); if(!x) return;
         const problem=checkTake(x); if(problem){ splash.now(problem,"thinking","wiggle",4200); return; }
         if(!state.profile){ openSignup(); toast("Make a profile to send ideas"); return; }
-        try{ await FBX.addDoc(C("ideas"), {uid:NET.uid, name:myName(), cat:cat.value, x, at:FBX.serverTimestamp(), votes:[], status:"New"}); txt.value=""; splash.now("Thanks for the idea! The team reads every one.", "excited", "jump", 3200); }
+        try{ await FBX.addDoc(C("ideas"), {uid:NET.uid, cat:cat.value, x, at:FBX.serverTimestamp(), votes:[], status:"New"}); txt.value=""; splash.now("Thanks for the idea! The team reads every one.", "excited", "jump", 3200); }
         catch(e){ toast("Couldn't send. Try again."); } }},"Send"))));
   const list=h("div",{class:"box"}, h("h4",{},"Top ideas"));
   const STAT=["New","Thinking about it","Planned","Done"];
@@ -4014,7 +4022,7 @@ ideasPage = function(){
       h("button",{class:"upvote"+(voted?" on":""), onclick:()=>FBX.updateDoc(D("ideas",i.id), {votes:voted?FBX.arrayRemove(NET.uid):FBX.arrayUnion(NET.uid)}).catch(()=>toast("Couldn't vote"))}, ic("up"), String(i.n)),
       h("div",{style:"flex:1"}, h("p",{}, i.x), h("div",{class:"idea-meta"},
         h("span",{class:"st st-"+String(i.status||"New").split(" ")[0].toLowerCase(), onclick:()=>{ if(!NET.admin) return; const nx=STAT[(STAT.indexOf(i.status)+1)%STAT.length]; FBX.updateDoc(D("ideas",i.id),{status:nx}).catch(()=>{}); }}, i.status||"New"),
-        h("span",{}, i.cat+" · "), whoBtn(i.uid, i.name),
+        h("span",{}, i.cat+" · "), whoBtn(i.uid),
         (i.uid===NET.uid||NET.admin) ? h("button",{class:"linkish", onclick:()=>{ if(confirm("Delete this idea?")) FBX.deleteDoc(D("ideas",i.id)).catch(()=>{}); }}," Delete") : null))));
   }
   if(!all.length) list.append(h("p",{style:"color:var(--muted);font-size:14px;margin:0"},"No ideas yet. Be the first!")); page.append(list);
@@ -4116,8 +4124,16 @@ async function adminDeleteAccount(uid){
   }catch(e){ console.warn(e); toast("Couldn't delete everything. Check the rules are up to date."); }
 }
 let adminCounts=null;
+async function adminStripNames(){
+  if(state.namesStripped) return;
+  try{
+    for(const col of ["comments","votes","ideas"]){ const r=await FBX.getDocs(C(col)); for(const d of r.docs) if("name" in d.data()) await FBX.updateDoc(d.ref, {name:FBX.deleteField()}).catch(e=>console.warn(e)); }
+    state.namesStripped=true; _saveLocal();
+  }catch(e){ console.warn("strip", e); }
+}
 function adminPage(){
   if(!NET.admin) return mePage();
+  adminStripNames();
   if(!NET.subs.reports) NET.subs.reports=FBX.onSnapshot(FBX.query(C("reports"), FBX.orderBy("at","desc"), FBX.limit(100)), snap=>{ NET.comments.reports=snap.docs.map(d=>({id:d.id,...d.data()})); repaint(); }, e=>console.warn(e));
   if(!NET.subs.recent) NET.subs.recent=FBX.onSnapshot(FBX.query(C("comments"), FBX.orderBy("at","desc"), FBX.limit(60)), snap=>{ NET.comments.recent=snap.docs.map(d=>({id:d.id, path:d.ref.path, ...d.data()})); fetchUsers(NET.comments.recent.map(c=>c.uid)); repaint(); }, e=>console.warn(e));
   if(!adminCounts){ adminCounts={};
@@ -4176,13 +4192,13 @@ mePage = function(){
     if(head) head.after(h("div",{class:"fcounts"},
       h("button",{onclick:goF("sec-followers")}, h("b",{},String(fo)), h("span",{},"Followers")),
       h("button",{onclick:goF("sec-following")}, h("b",{},String(fg)), h("span",{},"Following")),
-      h("button",{onclick:goF("sec-people")}, h("b",{},"＋"), h("span",{},"Find people")))); }
+      NET.admin ? h("button",{onclick:goF("sec-people")}, h("b",{},"＋"), h("span",{},"All accounts")) : h("button",{onclick:()=>{ friendsMode="friends"; setView(friendsPage(),"friends"); setTimeout(()=>{ const i=document.querySelector('.compose input[maxlength="16"]'); if(i){ i.scrollIntoView({block:"center"}); i.focus(); } },80); }}, h("b",{},"＋"), h("span",{},"Add a friend")))); }
   const extra=[accountBox()];
   if(NET.ready) extra.unshift(privacyRow());
   if(NET.admin) extra.unshift(h("button",{class:"box ideas-card admin-card", onclick:()=>setView(adminPage(),"me")}, ic("shield"), h("div",{style:"flex:1"}, h("b",{},"Admin"), h("small",{},"Reports, takes, polls and numbers")), h("span",{class:"chev"},"›")));
   if(settings) settings.after(...extra); else page.append(...extra);
   const note=page.querySelector(".proto-note");
-  if(note) note.textContent="Your name, takes and poll votes are public on Currents. Your photo only shows to friends, and your grade stays private. Currents also counts anonymous stats, like visits, to improve the app.";
+  if(note) note.textContent="Your takes and votes are anonymous to everyone except your friends. Your grade stays private. Currents also counts anonymous stats, like visits, to improve the app.";
   return page;
 };
 /* The old "who can see my profile" setting is replaced by Private account. */

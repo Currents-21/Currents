@@ -17,7 +17,7 @@ service cloud.firestore {
     function validTake(d) {
       return d.keys().hasOnly(['k', 'uid', 'name', 'x', 'at', 'group', 'likedBy', 'story'])
         && d.uid == me()
-        && d.name == userDoc(me()).data.name
+        && hasProfile(me())
         && d.x is string && d.x.size() > 0 && d.x.size() <= 280
         && d.k is string && d.k.size() <= 120
         && d.story is string && d.story.size() <= 80
@@ -45,7 +45,11 @@ service cloud.firestore {
           && d.avatar is map
           && !('data' in d.avatar);
       }
-      allow read: if signedIn();
+      // Only you, the admin, and people you're connected to by a follow can see your profile.
+      allow get: if signedIn() && (me() == uid || isAdmin()
+        || exists(/databases/$(database)/documents/follows/$(me() + '_' + uid))
+        || exists(/databases/$(database)/documents/follows/$(uid + '_' + me())));
+      allow list: if isAdmin();
       allow create: if signedIn() && me() == uid && validUser(request.resource.data) && !('banned' in request.resource.data)
         && !exists(/databases/$(database)/documents/removed/$(uid));
       allow update: if (signedIn() && me() == uid && validUser(request.resource.data)
@@ -99,10 +103,11 @@ service cloud.firestore {
     // Public takes. (Group-only takes live inside each group, below.)
     match /comments/{id} {
       allow read: if signedIn();
-      allow create: if signedIn() && notBanned() && validTake(request.resource.data) && request.resource.data.group == null;
-      allow update: if signedIn()
+      allow create: if signedIn() && notBanned() && validTake(request.resource.data) && request.resource.data.group == null
+        && !('name' in request.resource.data);
+      allow update: if (signedIn()
         && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['likedBy'])
-        && onlyMeToggled(request.resource.data.likedBy, resource.data.likedBy);
+        && onlyMeToggled(request.resource.data.likedBy, resource.data.likedBy)) || isAdmin();
       allow delete: if signedIn() && (resource.data.uid == me() || isAdmin());
     }
 
@@ -110,11 +115,11 @@ service cloud.firestore {
     match /votes/{id} {
       allow read: if signedIn();
       allow create, update: if signedIn()
-        && request.resource.data.keys().hasOnly(['k', 'uid', 'name', 'opt', 'at'])
+        && request.resource.data.keys().hasOnly(['k', 'uid', 'opt', 'at'])
         && request.resource.data.uid == me()
         && id == request.resource.data.k + '__' + me()
-        && request.resource.data.opt is int && request.resource.data.opt >= 0 && request.resource.data.opt < 8
-        && (request.resource.data.name == null || (hasProfile(me()) && request.resource.data.name == userDoc(me()).data.name));
+        && request.resource.data.opt is int && request.resource.data.opt >= 0 && request.resource.data.opt < 8;
+      allow update: if isAdmin();
       allow delete: if signedIn() && (resource.data.uid == me() || isAdmin());
     }
 
@@ -161,7 +166,8 @@ service cloud.firestore {
       // Group-only takes: only members can see them.
       match /comments/{id} {
         allow read: if signedIn() && (isMember(gid) || isAdmin());
-        allow create: if signedIn() && notBanned() && isMember(gid) && validTake(request.resource.data) && request.resource.data.group == gid;
+        allow create: if signedIn() && notBanned() && isMember(gid) && validTake(request.resource.data) && request.resource.data.group == gid
+          && request.resource.data.name == userDoc(me()).data.name;
         allow update: if signedIn() && isMember(gid)
           && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['likedBy'])
           && onlyMeToggled(request.resource.data.likedBy, resource.data.likedBy);
@@ -216,15 +222,14 @@ service cloud.firestore {
     match /ideas/{id} {
       allow read: if signedIn();
       allow create: if signedIn() && notBanned()
-        && request.resource.data.keys().hasOnly(['uid', 'name', 'cat', 'x', 'at', 'votes', 'status'])
+        && request.resource.data.keys().hasOnly(['uid', 'cat', 'x', 'at', 'votes', 'status'])
         && request.resource.data.uid == me()
-        && request.resource.data.name == userDoc(me()).data.name
         && request.resource.data.x is string && request.resource.data.x.size() > 0 && request.resource.data.x.size() <= 300
         && request.resource.data.votes is list && request.resource.data.votes.size() == 0
         && request.resource.data.status == 'New';
       allow update: if (signedIn() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['votes'])
                         && onlyMeToggled(request.resource.data.votes, resource.data.votes))
-                    || (isAdmin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status']));
+                    || isAdmin();
       allow delete: if signedIn() && (resource.data.uid == me() || isAdmin());
     }
   }
