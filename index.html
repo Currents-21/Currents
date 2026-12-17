@@ -618,6 +618,12 @@
   @keyframes ldpop { from { transform:scale(.6); opacity:0 } to { transform:none; opacity:1 } }
   @keyframes ldfade { from { opacity:0; transform:translateY(6px) } to { opacity:1; transform:none } }
   @keyframes ldbob { 0%,100% { transform:translateY(0) } 50% { transform:translateY(-10px) } }
+  .topic-chips { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:4px 0 12px; }
+  .tchip { padding:8px 13px; border-radius:999px; border:2px solid var(--c); color:var(--c); background:#fff; font-weight:700; font-size:13.5px; }
+  .tchip.on { background:var(--c); color:#fff; }
+  .foryou { display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; margin:-4px 0 12px; font-size:13px; color:var(--muted); }
+  .foryou button { font-weight:700; color:var(--rasp); font-size:13px; padding:2px 0; }
+  button.foryou.pick { width:100%; justify-content:center; background:var(--gold-soft); color:var(--gold-dark); border-radius:14px; padding:10px 12px; font-weight:700; font-size:14px; gap:8px; margin:0 0 12px; }
 </style>
 </head>
 <body>
@@ -1648,11 +1654,41 @@ function installCard(){
   return h("div",{class:"inst"}, h("img",{src:"icons/icon-192.png", alt:""}), h("div",{class:"inst-t"}, h("b",{},"Get Currents on your home screen"), body), close);
 }
 
+
+/* ---------- Your topics: personalise the top 5 ---------- */
+function myTopics(){ return (state.interests||[]).filter(t=>TOPICS[t]); }
+function topicChips(onChange){
+  const wrap=h("div",{class:"topic-chips"});
+  const paint=()=>{ wrap.innerHTML=""; const mine=myTopics();
+    for(const [k,t] of Object.entries(TOPICS)){
+      const on=mine.includes(k);
+      wrap.append(h("button",{class:"tchip"+(on?" on":""), style:"--c:"+t.c, onclick:()=>{
+        state.interests = on ? mine.filter(x=>x!==k) : [...mine,k]; save(); paint(); onChange&&onChange(); }}, on?"✓ ":"", t.label));
+    } };
+  paint(); return wrap;
+}
+function topicsSheet(){
+  openSheet(h("h2",{},"Pick your topics"),
+    h("p",{style:"color:var(--muted);margin:0 0 14px"},"Your top 5 will lean towards these. The day's biggest story always stays at number 1, so you never miss the must-know news."),
+    topicChips(),
+    h("button",{class:"share", style:"margin-top:16px", onclick:()=>{ closeSheet(); state.everyoneTop=false; save(); track("topics/"+(myTopics().join("+")||"none"),"Topics: "+(myTopics().map(t=>TOPICS[t].label).join(", ")||"none")); setView(today(),"today"); }},"Done"));
+}
+function personalTop(ed){
+  const others=(ed.more===null ? STORIES.filter(x=>!ed.top.includes(x.id)).map(x=>x.id) : ed.more);
+  const all=[...ed.top, ...others], ints=myTopics();
+  if(!ints.length || state.everyoneTop || !ed.top.length) return {top:ed.top, rest:others, personal:false};
+  const pick=[ed.top[0]];
+  for(const id of all){ if(pick.length>=5) break; if(!pick.includes(id) && ints.includes(getStory(id).topic)) pick.push(id); }
+  for(const id of ed.top){ if(pick.length>=5) break; if(!pick.includes(id)) pick.push(id); }
+  return {top:pick, rest:all.filter(id=>!pick.includes(id)), personal:true};
+}
+
 function today(){
   const doneToday=Object.values(state.engaged).filter(d=>d===ds()).length, st=streak();
   const ed=EDITIONS.find(e=>e.d===edition);
-  const top=ed.top.map(getStory);
-  const rest=(ed.more===null ? STORIES.filter(s=>!ed.top.includes(s.id)).map(s=>s.id) : ed.more).map(getStory);
+  const pt=personalTop(ed);
+  const top=pt.top.map(getStory);
+  const rest=pt.rest.map(getStory);
   const isSA=s=>/Africa$/.test(s.where) && s.where!=="West Africa";
   const c=Math.min(myComments(), CHALLENGE.goal);
   const page=h("div",{class:"page"},
@@ -1668,7 +1704,12 @@ function today(){
       h("b",{}, CHALLENGE.text),
       h("div",{class:"bar"}, h("i",{style:"width:"+(c/CHALLENGE.goal*100)+"%"})),
       h("div",{class:"meta"}, h("span",{}, c+" of "+CHALLENGE.goal+" done"), h("span",{}, c>=CHALLENGE.goal ? CHALLENGE.reward+" earned" : "Reward: "+CHALLENGE.reward))),
-    h("div",{class:"section"}, top.length===5?"Today's top 5 currents":"Today's top currents", h("small",{},"~"+top.length+" min")),
+    h("div",{class:"section"}, pt.personal?"Your top 5 currents":(top.length===5?"Today's top 5 currents":"Today's top currents"), h("small",{},"~"+top.length+" min")),
+    myTopics().length
+      ? h("div",{class:"foryou"}, h("span",{}, pt.personal ? "Picked for you: "+myTopics().map(t=>TOPICS[t].label).join(", ") : "Showing everyone's top 5"),
+          h("button",{onclick:()=>{ state.everyoneTop=!state.everyoneTop; save(); setView(today(),"today"); }}, pt.personal?"Everyone's top 5":"My top 5"),
+          h("button",{onclick:topicsSheet},"Edit topics"))
+      : h("button",{class:"foryou pick", onclick:topicsSheet}, ic("star"), "Pick your topics to make your top 5 yours"),
     h("div",{class:"list"}, top.map((s,i)=>storyItem(s,i))));
   if(!rest.length){}
   else if(showAll){
@@ -1963,6 +2004,7 @@ function mePage(){
       h("div",{}, h("span",{},"Each fake headline you spot"), h("b",{},"+"+POINTS.fake))),
     h("button",{class:"box ideas-card", onclick:()=>setView(ideasPage(),"me")}, ic("bulb"), h("div",{style:"flex:1"}, h("b",{},"Suggest an idea"), h("small",{},"Tell us what to add or fix, and vote on other people's ideas")), h("span",{class:"chev"},"›")),
     settingsBox(),
+    h("button",{class:"more", onclick:topicsSheet},"Your topics"+(myTopics().length?" ("+myTopics().length+")":"")),
     h("button",{class:"more", onclick:()=>showIntro()},"Replay the intro"),
     isInstalled()?"":h("button",{class:"more", onclick:installSheet},"Add Currents to your home screen"),
     h("p",{class:"proto-note"},"Currents counts anonymous stats, like visits, votes and quiz answers, to improve the app. It never collects your name, photo, comments or anything that identifies you."),
@@ -2459,8 +2501,8 @@ function renderRecap(){
 function finishRecap(){
   const before=points(), n=RECAP.length;
   track("game/recap/"+game.score, "Recap quiz score "+game.score); if(!state.recap || game.score>state.recap.score) state.recap={score:game.score}; save(); checkBadges();
-  const people=Object.entries(RECAP_FRIENDS).map(([id,sc])=>({...friendById(id), sc})).concat([{...ME, id:"me", name:myName(), sc:game.score}]).sort((a,b)=>b.sc-a.sc);
-  const board=h("div",{class:"box"}, h("h4",{},"Friends this week"));
+  const people=Object.entries(RECAP_FRIENDS).filter(([id])=>friendById(id)).map(([id,sc])=>({...friendById(id), sc})).concat([{...ME, id:"me", name:myName(), sc:game.score}]).sort((a,b)=>b.sc-a.sc);
+  const board=h("div",{class:"box"}, h("h4",{}, people.length>1?"Friends this week":"Your score"));
   people.forEach((p,i)=>board.append(h("div",{class:"row"+(p.me?" me":"")}, h("span",{class:"rank"},String(i+1)), av(p,"av lg"), h("div",{class:"nm"}, p.me?(state.profile?p.name+" (you)":"You"):p.name), h("span",{class:"sc"}, p.sc+"/"+n))));
   setView(h("div",{class:"page"},
     h("button",{class:"back", onclick:()=>setView(playPage(),"play")},"← Play"),
@@ -3025,6 +3067,7 @@ function historyDetail(x){
 /* ---------- First-time intro ---------- */
 const INTRO=[
   {ic:null, t:"Hi, I'm Gabbie!", b:"Welcome to Currents: the news, explained simply, so you always know what's going on in South Africa and the world.", tip:"Takes 1 minute. You can skip any time."},
+  {ic:"star", t:"What are you into?", b:"Pick the topics you care about most, and your top 5 will lean towards them. The day's biggest story always stays at number 1.", topics:true, tip:"Change them any time on the Today page or in your Profile."},
   {ic:"wave", t:"Your top 5, every day", b:"Each morning there are 5 new top stories. Tap one for a short, simple version, written from what trusted news outlets report. Want more? Every story links to the full articles.", tip:"Tap the yellow words with a ? to see what they mean."},
   {ic:"pearl", t:"Keep your wave streak", b:"Answer one quick question about a story to keep your wave streak going. You earn pearls for answers, votes and comments, and unlock badges as you go.", tip:"One story a day is all it takes."},
   {ic:"ballot", t:"Have your say", b:"Every story ends with a poll. In Debates, you get the best case from both sides of the big arguments, then pick a side anonymously. Nobody sees how you voted.", tip:"Read both sides before you vote."},
@@ -3049,7 +3092,7 @@ function showIntro(){
   const ov=h("div",{class:"intro-ov"}), card=h("div",{class:"intro"});
   ov.append(card); document.body.append(ov);
   const mascot=document.querySelector(".mascot"); if(mascot) mascot.style.visibility="hidden";
-  const close=(signup)=>{ track("intro/"+(i>=INTRO.length-1?"finished":"skipped-at-"+(i+1)), i>=INTRO.length-1?"Intro finished":"Intro skipped at card "+(i+1)); state.onboarded=true; greeted=true; save(); ov.remove(); if(mascot) mascot.style.visibility=""; if(signup) openSignup(); else splash.say("Tap any story to start. I'll be down here if you need me!", "excited", "jump", 4200); };
+  const close=(signup)=>{ track("intro/"+(i>=INTRO.length-1?"finished":"skipped-at-"+(i+1)), i>=INTRO.length-1?"Intro finished":"Intro skipped at card "+(i+1)); state.onboarded=true; greeted=true; save(); ov.remove(); if(document.querySelector(".nav button.on")?.dataset.tab==="today") setView(today(),"today"); if(mascot) mascot.style.visibility=""; if(signup) openSignup(); else splash.say("Tap any story to start. I'll be down here if you need me!", "excited", "jump", 4200); };
   function paint(){
     const s=INTRO[i]; card.innerHTML="";
     const art = s.ic ? h("div",{class:"intro-art"}, ic(s.ic,"ico-xl")) : h("div",{class:"intro-art gab"});
@@ -3058,6 +3101,7 @@ function showIntro(){
       h("div",{class:"intro-top"}, h("span",{class:"intro-step"}, (i+1)+" / "+INTRO.length), s.last?h("span",{}):h("button",{class:"intro-skip", onclick:()=>close(false)},"Skip")),
       art, h("h2",{}, s.t), h("p",{}, s.b),
       s.steps ? h("ol",{class:"inst-steps intro-steps"}, s.steps.map(x=>h("li",{},x))) : "",
+      s.topics ? topicChips() : "",
       (s.install && installEvt) ? h("button",{class:"pill", style:"margin:0 0 10px", onclick:async()=>{ installEvt.prompt(); await installEvt.userChoice; installEvt=null; i++; paint(); }},"Install now") : "",
       s.tip?h("div",{class:"intro-tip"}, s.tip):"",
       h("div",{class:"intro-dots"}, INTRO.map((_,k)=>h("i",{class:k===i?"on":""}))),
