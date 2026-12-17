@@ -45,20 +45,23 @@ service cloud.firestore {
           && (!('data' in d.avatar) || (d.avatar.data is string && d.avatar.data.size() < 60000));
       }
       allow read: if signedIn();
-      allow create: if signedIn() && me() == uid && validUser(request.resource.data) && !('banned' in request.resource.data);
+      allow create: if signedIn() && me() == uid && validUser(request.resource.data) && !('banned' in request.resource.data)
+        && !exists(/databases/$(database)/documents/removed/$(uid));
       allow update: if (signedIn() && me() == uid && validUser(request.resource.data)
                         && request.resource.data.get('banned', false) == resource.data.get('banned', false))
                     || (isAdmin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['banned']));
-      allow delete: if signedIn() && me() == uid;
+      allow delete: if signedIn() && (me() == uid || isAdmin());
 
       // Streak and pearls: you, your friends, and everyone if your account is public.
       match /stats/{doc} {
         allow read: if signedIn() && (me() == uid || isAdmin() || userDoc(uid).data.private == false || friends(uid));
         allow write: if signedIn() && me() == uid;
+        allow delete: if isAdmin();
       }
       // Grade, your group list and a backup of your progress: only you.
       match /private/{doc} {
         allow read, write: if signedIn() && me() == uid;
+        allow read, delete: if isAdmin();
       }
     }
 
@@ -66,7 +69,7 @@ service cloud.firestore {
     match /handles/{code} {
       allow get: if signedIn();
       allow create: if signedIn() && request.resource.data.keys().hasOnly(['uid']) && request.resource.data.uid == me() && code.size() <= 16;
-      allow delete: if signedIn() && resource.data.uid == me();
+      allow delete: if signedIn() && (resource.data.uid == me() || isAdmin());
     }
 
     // Follows. Following a private account makes a request they must accept.
@@ -82,7 +85,7 @@ service cloud.firestore {
       allow update: if signedIn() && resource.data.to == me() && resource.data.status == 'pending'
         && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
         && request.resource.data.status == 'accepted';
-      allow delete: if signedIn() && (resource.data.from == me() || resource.data.to == me());
+      allow delete: if signedIn() && (resource.data.from == me() || resource.data.to == me() || isAdmin());
     }
 
     // Public takes. (Group-only takes live inside each group, below.)
@@ -104,7 +107,7 @@ service cloud.firestore {
         && id == request.resource.data.k + '__' + me()
         && request.resource.data.opt is int && request.resource.data.opt >= 0 && request.resource.data.opt < 8
         && (request.resource.data.name == null || (hasProfile(me()) && request.resource.data.name == userDoc(me()).data.name));
-      allow delete: if signedIn() && resource.data.uid == me();
+      allow delete: if signedIn() && (resource.data.uid == me() || isAdmin());
     }
 
     // Anonymous totals (pick-a-side and anonymous polls): no names stored at all.
@@ -145,7 +148,7 @@ service cloud.firestore {
           && request.resource.data.code == getAfter(/databases/$(database)/documents/groups/$(gid)).data.code;
         allow update: if signedIn() && me() == uid && okMember(request.resource.data)
           && request.resource.data.code == resource.data.code;
-        allow delete: if signedIn() && (me() == uid || get(/databases/$(database)/documents/groups/$(gid)).data.owner == me());
+        allow delete: if signedIn() && (me() == uid || isAdmin() || get(/databases/$(database)/documents/groups/$(gid)).data.owner == me());
       }
       // Group-only takes: only members can see them.
       match /comments/{id} {
@@ -167,13 +170,20 @@ service cloud.firestore {
 
     // Nudges between friends.
     match /nudges/{id} {
-      allow read: if signedIn() && (resource.data.to == me() || resource.data.from == me());
+      allow read: if signedIn() && (resource.data.to == me() || resource.data.from == me() || isAdmin());
       allow create: if signedIn() && notBanned()
         && request.resource.data.keys().hasOnly(['from', 'to', 'name', 'at', 'kind'])
         && request.resource.data.from == me()
         && request.resource.data.name == userDoc(me()).data.name
         && friends(request.resource.data.to);
-      allow delete: if signedIn() && (resource.data.to == me() || resource.data.from == me());
+      allow delete: if signedIn() && (resource.data.to == me() || resource.data.from == me() || isAdmin());
+    }
+
+    // Accounts removed by an admin can't make a new profile with the same account.
+    match /removed/{uid} {
+      allow get: if signedIn() && (me() == uid || isAdmin());
+      allow create: if isAdmin();
+      allow delete: if isAdmin();
     }
 
     // Reports: anyone can send, only admins can read.

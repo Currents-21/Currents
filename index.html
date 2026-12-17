@@ -662,6 +662,7 @@
   .acct-more summary { cursor:pointer; color:var(--muted); font-weight:700; font-size:14px; margin-top:8px; }
   .acct-more code { font-size:11px; word-break:break-all; }
   .more.danger { color:#c0392b; }
+  .pill.danger-pill { background:#c0392b; }
   .admin-card { border:2px dashed rgba(15,76,92,.3); }
 
   .topic-bar { margin:14px 0 4px; }
@@ -3348,6 +3349,7 @@ async function netSignedIn(u){
   let me=null, priv=null;
   try{ const d=await FBX.getDoc(D("users",u.uid)); me=d.exists()?d.data():null; }catch(e){}
   try{ const d=await FBX.getDoc(D("users",u.uid,"private","main")); priv=d.exists()?d.data():null; }catch(e){}
+  if(!me && state.profile){ try{ const rm=await FBX.getDoc(D("removed",u.uid)); if(rm.exists()){ state.profile=null; state.code=null; _saveLocal(); NET.removed=true; setTimeout(()=>splash.say("Your Currents account was removed by the Currents team. You can still read the news and play the games.", "thinking", null, 8000), 1500); } }catch(e){} }
   NET.me=me; if(me) NET.users[u.uid]=me;
   if(me && (!state.profile || state.uid!==u.uid)){
     // Signing in on a new phone: bring the profile back.
@@ -3383,6 +3385,7 @@ async function slimAvatar(a){
 function makeCode(){ const n=(state.profile?state.profile.name:"me").replace(/[^a-z]/gi,"").slice(0,5).toUpperCase()||"WAVE"; return n+"-"+String(Math.floor(1000+Math.random()*9000)); }
 async function netSaveProfile(){
   if(!NET.ready || !state.profile) return;
+  if(NET.removed){ state.profile=null; _saveLocal(); toast("This account was removed, so it can't make a profile."); return; }
   try{
     if(!state.code || state.codeUid!==NET.uid){
       for(let i=0;i<5;i++){ const c=makeCode(); const d=await FBX.getDoc(D("handles",c)); if(!d.exists()){ await FBX.setDoc(D("handles",c), {uid:NET.uid}); state.code=c; state.codeUid=NET.uid; break; } }
@@ -4051,7 +4054,36 @@ function adminUserTools(uid){
   return h("div",{class:"box admin"}, h("h4",{},"Admin"),
     h("div",{class:"t-btns"},
       h("button",{class:"pill ghost small", onclick:async()=>{ const on=!u.banned; if(!confirm(on?"Stop "+uname(uid)+" from posting?":"Let "+uname(uid)+" post again?")) return; try{ await FBX.updateDoc(D("users",uid),{banned:on}); u.banned=on; toast(on?"Blocked from posting":"Unblocked"); repaint(); }catch(e){ toast("Couldn't change that"); } }}, u.banned?"Unblock posting":"Block from posting"),
+      h("button",{class:"pill small danger-pill", onclick:()=>adminDeleteAccount(uid)}, "Delete account"),
       h("button",{class:"pill ghost small", onclick:async()=>{ if(!confirm("Delete all of "+uname(uid)+"'s takes?")) return; try{ const q=await FBX.getDocs(FBX.query(C("comments"), FBX.where("uid","==",uid))); for(const d of q.docs) await FBX.deleteDoc(d.ref); toast("Deleted "+q.size+" takes"); }catch(e){ toast("Couldn't delete"); } }}, "Delete all their takes")));
+}
+async function adminDeleteAccount(uid){
+  const name=uname(uid);
+  if(!confirm("Delete "+name+"'s account? Their profile, takes, votes, follows, group memberships and ideas will be removed, and they won't be able to make a new profile on that account. This can't be undone.")) return;
+  toast("Deleting "+name+"'s account…");
+  const del=async ref=>{ try{ await FBX.deleteDoc(ref); }catch(e){ console.warn(e); } };
+  const each=async q=>{ try{ const r=await FBX.getDocs(q); for(const d of r.docs) await del(d.ref); }catch(e){ console.warn(e); } };
+  try{
+    let u=null, priv=null;
+    try{ const d=await FBX.getDoc(D("users",uid)); u=d.exists()?d.data():null; }catch(e){}
+    try{ const d=await FBX.getDoc(D("users",uid,"private","main")); priv=d.exists()?d.data():null; }catch(e){}
+    await FBX.setDoc(D("removed",uid), {at:FBX.serverTimestamp(), name:(u&&u.name)||name});
+    await each(FBX.query(C("comments"), FBX.where("uid","==",uid)));
+    await each(FBX.query(C("votes"), FBX.where("uid","==",uid)));
+    await each(FBX.query(C("follows"), FBX.where("from","==",uid)));
+    await each(FBX.query(C("follows"), FBX.where("to","==",uid)));
+    await each(FBX.query(C("nudges"), FBX.where("from","==",uid)));
+    await each(FBX.query(C("nudges"), FBX.where("to","==",uid)));
+    await each(FBX.query(C("ideas"), FBX.where("uid","==",uid)));
+    for(const g of ((priv&&priv.groups)||[])){ await each(FBX.query(C("groups",g.id,"comments"), FBX.where("uid","==",uid))); await del(D("groups",g.id,"members",uid)); }
+    if(u && u.code) await del(D("handles",u.code));
+    await del(D("users",uid,"stats","main"));
+    await del(D("users",uid,"private","main"));
+    await FBX.deleteDoc(D("users",uid));
+    NET.users[uid]={name:"Someone", gone:true};
+    toast(name+"'s account was deleted");
+    setView(adminPage(),"me");
+  }catch(e){ console.warn(e); toast("Couldn't delete everything. Check the rules are up to date."); }
 }
 let adminCounts=null;
 function adminPage(){
@@ -4086,6 +4118,12 @@ function adminPage(){
     const c=voteCounts(K, s.poll.options.length), t=c.reduce((a,b)=>a+b,0);
     polls.append(h("div",{class:"apoll"}, h("b",{}, s.poll.q), h("small",{}, t+" votes · "+s.poll.options.map((o,i)=>o+" "+(t?Math.round(c[i]/t*100):0)+"%").join(" · ")))); }
   page.append(polls);
+  if(!NET.subs.people) NET.subs.people=FBX.onSnapshot(FBX.query(C("users"), FBX.orderBy("at","desc"), FBX.limit(200)), snap=>{ snap.forEach(d=>{ NET.users[d.id]=d.data(); }); NET.comments.people=snap.docs.map(d=>d.id); repaint(); }, e=>console.warn("people", e));
+  const pb=h("div",{class:"box"}, h("h4",{}, "Accounts ("+(NET.comments.people||[]).length+")"));
+  for(const id of (NET.comments.people||[])){ const u=NET.users[id]; if(!u||u.gone) continue;
+    pb.append(h("div",{class:"row"}, avU(id,u.name,"av lg"), h("div",{class:"nm", onclick:()=>openUser(id)}, u.name+(id===NET.uid?" (you)":""), h("small",{}, (u.banned?"Blocked · ":"")+(u.private?"Private":"Public")+" · joined "+(ago(u.at)==="now"?"just now":ago(u.at)+" ago"))),
+      id===NET.uid ? null : h("button",{class:"pill ghost small", onclick:()=>adminDeleteAccount(id)},"Delete"))); }
+  page.append(pb);
   const rec=NET.comments.recent||[];
   const cb=h("div",{class:"box"}, h("h4",{},"Latest takes"));
   for(const c of rec) cb.append(h("div",{class:"comment"}, avU(c.uid,c.name,"av"), h("div",{style:"flex:1;min-width:0"},
