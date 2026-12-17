@@ -607,9 +607,26 @@
   .teacher .t-story { font-weight:700; color:var(--plum); }
   .inst-steps { margin:0 0 6px; padding-left:22px; font-size:15px; line-height:1.6; } .inst-steps li { margin-bottom:6px; }
   .intro-steps { text-align:left; margin:0 auto 12px; max-width:330px; }
+  #loader { position:fixed; inset:0; z-index:200; background:#0f4c5c; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; color:#fff; transition:opacity .45s ease, visibility .45s; }
+  #loader.gone { opacity:0; visibility:hidden; }
+  #loader .ld-logo { width:110px; height:110px; border-radius:28px; box-shadow:0 0 0 4px rgba(255,255,255,.12); animation:ldpop .7s cubic-bezier(.3,1.5,.5,1) both; }
+  #loader .ld-name { font-family:Comfortaa, system-ui, sans-serif; font-weight:700; font-size:34px; letter-spacing:-.5px; animation:ldfade .6s .15s both; }
+  #loader .ld-msg { font-size:14px; opacity:.75; animation:ldfade .6s .3s both; }
+  #loader .ld-waves { display:flex; gap:8px; margin-top:6px; }
+  #loader .ld-waves span { width:12px; height:12px; border-radius:50%; background:#5fb3a8; animation:ldbob 1s ease-in-out infinite; }
+  #loader .ld-waves span:nth-child(2) { animation-delay:.15s; background:#e1efed; } #loader .ld-waves span:nth-child(3) { animation-delay:.3s; background:#f26a57; }
+  @keyframes ldpop { from { transform:scale(.6); opacity:0 } to { transform:none; opacity:1 } }
+  @keyframes ldfade { from { opacity:0; transform:translateY(6px) } to { opacity:1; transform:none } }
+  @keyframes ldbob { 0%,100% { transform:translateY(0) } 50% { transform:translateY(-10px) } }
 </style>
 </head>
 <body>
+<div id="loader" aria-label="Loading Currents">
+  <svg class="ld-logo" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="ldclip"><circle cx="56" cy="66" r="33"/></clipPath></defs><rect width="120" height="120" rx="28" fill="#0f4c5c"/><circle cx="56" cy="66" r="33" fill="#e1efed"/><g clip-path="url(#ldclip)" fill="none" stroke-linecap="round"><ellipse cx="56" cy="66" rx="13.5" ry="33" stroke="#5fb3a8" stroke-width="5.5"/><path d="M20 66h72" stroke="#5fb3a8" stroke-width="5.5"/><path d="M18 52c6-5 12.5-5 18.5 0s12.5 5 18.5 0 12.5-5 18.5 0 12.5 5 18.5 0" stroke="#0f4c5c" stroke-width="7"/><path d="M18 80c6-5 12.5-5 18.5 0s12.5 5 18.5 0 12.5-5 18.5 0 12.5 5 18.5 0" stroke="#0f4c5c" stroke-width="7"/></g><rect x="68" y="12" width="40" height="28" rx="14" fill="#f26a57" stroke="#0f4c5c" stroke-width="4"/><circle cx="88" cy="26" r="6.5" fill="#fff"/></svg>
+  <b class="ld-name">currents</b>
+  <div class="ld-waves"><span></span><span></span><span></span></div>
+  <span class="ld-msg">Catching today's news…</span>
+</div>
 <div class="app">
   <div class="top">
     <svg class="logo" viewBox="0 0 120 120" aria-hidden="true"><defs><clipPath id="lgclip"><circle cx="56" cy="66" r="33"/></clipPath></defs>
@@ -1565,13 +1582,13 @@ if("serviceWorker" in navigator && location.protocol.startsWith("http")){
 function installSteps(){
   const ua=navigator.userAgent, ios=/iphone|ipad|ipod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints>1), android=/android/i.test(ua);
   const inApp=/FBAN|FBAV|Instagram|Line\/|TikTok|Snapchat|musical_ly|Twitter|LinkedInApp|GSA\//i.test(ua) || (android && /; wv\)/.test(ua));
-  if(/GSA\//.test(ua)) return {name:"the Google app", steps:["The Google app can't add things to your home screen","Tap the Share button, then Open in Safari (or Open in Chrome)","In Safari or Chrome, tap Share → Add to Home Screen"]};
+  if(/GSA\//.test(ua)) return {name:"the Google app", steps:["The Google app can't add things to your home screen, so first tap the Share button and choose Open in Safari","In Safari, tap the ☰ menu (three lines) or the ⋯ button","Tap Share, then Add to Home Screen, then Add"]};
   if(inApp) return {name:"this app's built-in browser", steps:["Tap the ⋯ or ⋮ menu","Choose Open in browser (or Open in Safari / Chrome)","Then add Currents to your home screen from there"]};
   if(ios){
-    if(/CriOS/.test(ua)) return {name:"Chrome", steps:["Tap the Share button (square with an arrow) next to the address bar","Scroll down and tap Add to Home Screen","Tap Add"]};
+    if(/CriOS/.test(ua)) return {name:"Chrome", steps:["Tap the Share button (square with an arrow) next to the address bar, or the ⋯ menu","Scroll down and tap Add to Home Screen","Tap Add"], note:"Opened this in the Google app? Tap Share, choose Open in Safari or Chrome, then follow these steps there."};
     if(/FxiOS/.test(ua)) return {name:"Firefox", steps:["Tap the ☰ menu","Tap Share","Tap Add to Home Screen, then Add"]};
     if(/EdgiOS/.test(ua)) return {name:"Edge", steps:["Tap the ⋯ menu","Tap Share","Tap Add to Home Screen, then Add"]};
-    return {name:"Safari", steps:["Tap the Share button (square with an arrow)","Scroll down and tap Add to Home Screen","Tap Add"]};
+    return {name:"Safari", steps:["Tap the ☰ menu (three lines) or the ⋯ button at the bottom of the screen","Tap Share (the square with an arrow), then scroll down","Tap Add to Home Screen, then Add"], note:"Opened this in the Google app? Tap Share, choose Open in Safari, then follow these steps there."};
   }
   if(android){
     if(/SamsungBrowser/.test(ua)) return {name:"Samsung Internet", steps:["Tap the ☰ menu","Tap Add page to","Choose Home screen"]};
@@ -1591,6 +1608,7 @@ function installSheet(){
     h("p",{style:"color:var(--muted);margin:0 0 12px"},"It opens full-screen from its own icon, like any app. Steps for "+g.name+":"),
     installEvt ? h("button",{class:"share", onclick:async()=>{ closeSheet(); installEvt.prompt(); await installEvt.userChoice; installEvt=null; }},"Install now") : "",
     h("ol",{class:"inst-steps"}, g.steps.map(x=>h("li",{},x))),
+    g.note ? h("p",{class:"intro-tip", style:"display:block;margin:8px 0 0"}, g.note) : "",
     h("button",{class:"pill ghost", style:"margin-top:8px", onclick:closeSheet},"Got it"));
 }
 function installCard(){
@@ -2991,7 +3009,7 @@ function introSlides(){
   const list=INTRO.slice();
   if(!framed && !isInstalled() && location.protocol.startsWith("http")){
     const g=installSteps();
-    list.splice(0,0,{ic:"download", t:"First, save Currents to your phone", b:"Add it to your home screen so it opens like a real app, full-screen with its own icon. Here's how in "+g.name+":", steps:g.steps, install:true, tip:"You can also do this later from your Profile."});
+    list.splice(0,0,{ic:"download", t:"First, save Currents to your phone", b:"Add it to your home screen so it opens like a real app, full-screen with its own icon. Here's how in "+g.name+":", steps:g.steps, install:true, tip:g.note||"You can also do this later from your Profile."});
   }
   return list;
 }
@@ -3113,10 +3131,11 @@ async function loadLive(first){
   return true;
 }
 function startLive(){
-  loadLive(true);
+  const first=loadLive(true);
   clearInterval(LIVE.timer);
   LIVE.timer = setInterval(()=>loadLive(false), LIVE_EVERY_MIN*60*1000);
   document.addEventListener("visibilitychange", ()=>{ if(!document.hidden) loadLive(false); });
+  return first;
 }
 const today_page = ()=>today();
 
@@ -3129,8 +3148,15 @@ for(const x of STORIES){ x.read=[]; x.comments=[]; if(x.poll){ x.poll.friends={}
 for(const d of DEBATES){ d.takes=[]; d.poll.seed=d.poll.options.map(()=>0); d.sideSeed=[0,0,0]; }
 
 setView(today(),"today");
-startLive();
-if(!state.onboarded && !state.profile) setTimeout(showIntro, 300);
+const loaderStart=Date.now(); let loaderDone=false;
+function hideLoader(){
+  if(loaderDone) return; loaderDone=true;
+  setTimeout(()=>{ const el=document.getElementById("loader"); if(el){ el.classList.add("gone"); setTimeout(()=>el.remove(),500); } afterLoad(); }, Math.max(0, 1100-(Date.now()-loaderStart)));
+}
+startLive().then(hideLoader, hideLoader);
+setTimeout(hideLoader, 4000);
+function afterLoad(){
+if(!state.onboarded && !state.profile) setTimeout(showIntro, 250);
 else setTimeout(()=>{
   greeted=true;
   const doneToday=Object.values(state.engaged).some(d=>d===ds());
@@ -3138,6 +3164,7 @@ else setTimeout(()=>{
   else if(!doneToday) splash.say("Hey "+state.profile.name+"! Your wave streak is waiting. One story keeps it rolling.", null, "wiggle");
   else splash.say("Your wave is still rolling today! Want to try a topic you haven't read yet?", "excited");
 }, 700);
+}
 </script>
 </body>
 </html>
