@@ -701,6 +701,12 @@
   .notif-row .n-tx { flex:1; font-size:14px; font-weight:600; }
   .notif-row .n-tx small { display:block; color:var(--muted); font-weight:600; font-size:12px; margin-top:2px; }
   .notif-row .n-new { width:9px; height:9px; border-radius:50%; background:#f26a57; flex:none; }
+
+  .hc-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:10px 0 4px; }
+  .hc-cell { font-size:34px; aspect-ratio:1; border-radius:16px; background:#fff; border:2px solid var(--line); cursor:pointer; }
+  .hc-cell.on { border-color:#f26a57; background:#fff1ec; box-shadow:0 0 0 3px rgba(242,106,87,.25); }
+  .hc-target { font-size:22px; }
+  .hc-msg { color:#c0392b; font-weight:700; min-height:20px; margin:6px 0 0; }
 </style>
 </head>
 <body>
@@ -3854,7 +3860,7 @@ friendsPage = function(){
     const fo=Object.values(NET.follows.in).filter(f=>f.status==="accepted").length, fg=Object.values(NET.follows.out).length;
     const go=id=>()=>document.getElementById(id)?.scrollIntoView({behavior:"smooth", block:"start"});
     counts.append(h("div",{class:"fcounts"},
-      h("button",{onclick:go("sec-followers")}, h("b",{},String(fo)), h("span",{},"Followers")),
+      h("button",{onclick:go("sec-followers")}, h("b",{},String(fo)), h("span",{}, (()=>{ const rq=Object.values(NET.follows.in).filter(f=>f.status==="pending").length; return rq?"Followers · "+rq+" waiting":"Followers"; })())),
       h("button",{onclick:go("sec-following")}, h("b",{},String(fg)), h("span",{},"Following")),
       h("button",{onclick:go(NET.admin?"sec-people":"sec-followers")}, h("b",{},String(friendIds().length)), h("span",{},"Friends")))); };
   paintCounts(); page.append(live(counts, paintCounts));
@@ -4262,10 +4268,13 @@ mePage = function(){
   if(NET.ready){ const head=page.querySelector(".prof-head");
     const fo=Object.values(NET.follows.in).filter(f=>f.status==="accepted").length, fg=Object.values(NET.follows.out).length;
     const goF=id=>()=>{ friendsMode="friends"; setView(friendsPage(),"friends"); setTimeout(()=>document.getElementById(id)?.scrollIntoView({block:"start"}),60); };
-    if(head) head.after(h("div",{class:"fcounts"},
-      h("button",{onclick:goF("sec-followers")}, h("b",{},String(fo)), h("span",{},"Followers")),
-      h("button",{onclick:goF("sec-following")}, h("b",{},String(fg)), h("span",{},"Following")),
-      NET.admin ? h("button",{onclick:goF("sec-people")}, h("b",{},"＋"), h("span",{},"All accounts")) : h("button",{onclick:()=>{ friendsMode="friends"; setView(friendsPage(),"friends"); setTimeout(()=>{ const i=document.querySelector('.compose input[maxlength="16"]'); if(i){ i.scrollIntoView({block:"center"}); i.focus(); } },80); }}, h("b",{},"＋"), h("span",{},"Add a friend")))); }
+    const fbtn=h("button",{onclick:goF("sec-followers")}, h("b",{},String(fo)), h("span",{},"Followers"));
+    const gbtn=h("button",{onclick:goF("sec-following")}, h("b",{},String(fg)), h("span",{},"Following"));
+    const box=h("div",{class:"fcounts"}, fbtn, gbtn,
+      NET.admin ? h("button",{onclick:goF("sec-people")}, h("b",{},"＋"), h("span",{},"All accounts")) : h("button",{onclick:()=>{ friendsMode="friends"; setView(friendsPage(),"friends"); setTimeout(()=>{ const i=document.querySelector('.compose input[maxlength="16"]'); if(i){ i.scrollIntoView({block:"center"}); i.focus(); } },80); }}, h("b",{},"＋"), h("span",{},"Add a friend")));
+    live(box, ()=>{ const a=Object.values(NET.follows.in).filter(f=>f.status==="accepted").length, b=Object.values(NET.follows.out).length, rq=Object.values(NET.follows.in).filter(f=>f.status==="pending").length;
+      fbtn.querySelector("b").textContent=String(a); gbtn.querySelector("b").textContent=String(b); fbtn.querySelector("span").textContent=rq?"Followers · "+rq+" waiting":"Followers"; });
+    if(head) head.after(box); setTimeout(repaint,0); }
   const extra=[accountBox()];
   if(NET.ready) extra.unshift(privacyRow());
   if(NET.admin) extra.unshift(h("button",{class:"box ideas-card admin-card", onclick:()=>setView(adminPage(),"me")}, ic("shield"), h("div",{style:"flex:1"}, h("b",{},"Admin"), h("small",{},"Reports, takes, polls and numbers")), h("span",{class:"chev"},"›")));
@@ -4395,6 +4404,53 @@ netWatchInbox = function(){
   on("myIdeas", FBX.query(C("ideas"), FBX.where("uid","==",NET.uid)), snap=>{ NET.comments.myIdeas=snap.docs.map(d=>({id:d.id, ...d.data()})); notifSocial("ideas"); });
 };
 paintBell();
+
+
+/* ---------- Bots are switched off ---------- */
+botTakes = function(){ return []; };
+pollPicks = function(){ return null; };
+botReply = function(){ return null; };
+if(state.botReplies){ delete state.botReplies; try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){} }
+
+/* ---------- Robot check: a quick "tap the sea creature" test before making a profile or posting ---------- */
+const HC_SET=["🐟","🐬","🦀","🐙","🐢","🐳","🦑","🐚","🦭"];
+function humanCheck(next){
+  if(state.human && Date.now()-state.human < 1000*60*60*24*30) return next();
+  const target=HC_SET[Math.floor(Math.random()*HC_SET.length)];
+  const others=HC_SET.filter(x=>x!==target);
+  const n=2+Math.floor(Math.random()*3);
+  const cells=Array.from({length:9},(_,i)=>i<n?target:others[Math.floor(Math.random()*others.length)]).sort(()=>Math.random()-.5);
+  const picked=new Set(); const t0=Date.now();
+  const grid=h("div",{class:"hc-grid"});
+  cells.forEach((e,i)=>{ const b=h("button",{class:"hc-cell", "aria-label":"Picture "+(i+1)}, e); b.onclick=()=>{ picked.has(i)?picked.delete(i):picked.add(i); b.classList.toggle("on", picked.has(i)); }; grid.append(b); });
+  const msg=h("p",{class:"hc-msg"});
+  const check=()=>{
+    const ok=cells.every((e,i)=>(e===target)===picked.has(i)) && Date.now()-t0>1200;
+    if(!ok){ msg.textContent="Not quite. Try again!"; track("human/fail","Robot check failed"); setTimeout(()=>{ closeSheet(); humanCheck(next); }, 900); return; }
+    state.human=Date.now(); _saveLocal(); closeSheet(); track("human/pass","Robot check passed"); next();
+  };
+  openSheet(h("h2",{},"Quick check: are you a human?"), h("p",{},"Tap every ", h("span",{class:"hc-target"}, target), " below, then tap Done."), grid, msg,
+    h("div",{class:"btns",style:"margin-top:12px"}, h("button",{class:"pill ghost", onclick:closeSheet},"Cancel"), h("button",{class:"pill", onclick:check},"Done")));
+  document.getElementById("sheet2").style.zIndex="80";
+}
+(function(){
+  const btn=document.getElementById("suSave"), orig=btn.onclick;
+  btn.onclick=function(e){
+    if(state.profile) return orig.call(btn,e);
+    let sync=true;
+    humanCheck(()=>{ orig.call(btn,e);
+      // when the check finished later, share the new profile ourselves (the click handler already ran)
+      if(!sync) setTimeout(()=>{ if(NET.ready && state.profile) netSaveProfile().then(()=>netFlushLocal()); }, 0); });
+    sync=false;
+  };
+})();
+/* Slow down copy-paste spam: one take every 15 seconds */
+const _postRemote=postRemote;
+postRemote=async function(s,x,group){
+  const now=Date.now(); if(state.lastPost && now-state.lastPost<15000){ toast("Slow down a little: one take every 15 seconds"); throw new Error("rate"); }
+  if(!state.human){ await new Promise((res,rej)=>humanCheck(res)); }
+  state.lastPost=now; _saveLocal(); return _postRemote(s,x,group);
+};
 
 /* ---------- Final version: no made-up people or numbers ---------- */
 FRIENDS.length=0; FEED.length=0; DEMO_IDEAS.length=0;
