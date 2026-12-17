@@ -1,0 +1,13 @@
+{
+  "name": "currents",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "news": "node scripts/update-news.mjs",
+    "news:new": "node scripts/update-news.mjs --new",
+    "news:publish": "node scripts/update-news.mjs --publish",
+    "test": "node scripts/test-robot.mjs"
+  },
+  "dependencies": { "fast-xml-parser": "^4.5.0" },
+  "engines": { "node": ">=20" }
+}

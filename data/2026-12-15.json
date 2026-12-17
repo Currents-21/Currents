@@ -1,0 +1,992 @@
+{
+ "date": "2026-12-15",
+ "updated": "2026-12-15T05:30:00.000Z",
+ "top": [
+  "nsfas",
+  "madlanga",
+  "americas",
+  "chameleons",
+  "india"
+ ],
+ "more": [
+  "covid",
+  "meyer",
+  "iran",
+  "g20",
+  "israel",
+  "ukraine",
+  "beef",
+  "beitbridge",
+  "seoul",
+  "water",
+  "orchestra",
+  "china",
+  "ortambo",
+  "solar",
+  "sundowns"
+ ],
+ "stories": [
+  {
+   "id": "nsfas",
+   "where": "South Africa",
+   "topic": "education",
+   "short": "NSFAS office deal ruled unlawful",
+   "summary": [
+    "NSFAS is the government scheme that pays for many students' university and college studies. A special court ruled that the R166.9-million lease for its head office was unlawful because the deal was rigged.",
+    "Two directors of the company behind the lease were held personally responsible."
+   ],
+   "why": "NSFAS money is meant for students, and the scheme is reportedly already R20.1 billion short.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-15-tribunal-declares-nsfass-r1669m-head-office-lease-unlawful/"
+    }
+   ],
+   "quiz": {
+    "q": "What did the court decide about the lease?",
+    "options": [
+     "It was unlawful",
+     "It was a good deal",
+     "It should be extended"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should company bosses pay personally when public deals are rigged?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ],
+    "seed": [
+     31,
+     4,
+     7
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "madlanga",
+   "where": "South Africa",
+   "topic": "justice",
+   "short": "Warning over crime inside SA's police",
+   "summary": [
+    "The Madlanga Commission is investigating claims that a criminal cartel has got inside the police, politics and the justice system.",
+    "Acting Police Minister Firoz Cachalia told it the problem could soon become impossible to fix."
+   ],
+   "why": "It affects whether crimes get solved and whether people can trust the police. The report is due by 25 January 2027.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-15-cachalia-warns-criminal-infiltration-of-sa-policing-may-soon-be-beyond-remedy/"
+    }
+   ],
+   "quiz": {
+    "q": "What is the commission investigating?",
+    "options": [
+     "Crime inside the police and justice system",
+     "Matric results",
+     "Load-shedding"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should the commission's full report be made public?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ],
+    "seed": [
+     38,
+     3,
+     6
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "americas",
+   "topic": "world",
+   "where": "Americas",
+   "short": "Canada, Brazil and Mexico team up",
+   "summary": [
+    "The leaders of Canada, Brazil and Mexico launched a partnership at the G20, covering trade, minerals, food security, climate and fighting organised crime.",
+    "Canada and Brazil also started talks on a free trade deal."
+   ],
+   "why": "All three have been hit by US tariffs and are looking for other partners. Mexico's president said the plan isn't meant to oppose the US.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil"
+    }
+   ],
+   "quiz": {
+    "q": "Which three countries formed the partnership?",
+    "options": [
+     "The US, Canada and Mexico",
+     "Canada, Brazil and Mexico",
+     "Brazil, Argentina and Chile"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should South Africa build closer ties with countries like Brazil?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ],
+    "seed": [
+     25,
+     4,
+     10
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "chameleons",
+   "where": "South Africa",
+   "topic": "environment",
+   "short": "Racing to save Hermanus's chameleons",
+   "summary": [
+    "A road near Hermanus is being rebuilt in January, and the bushes along it will be cleared. Volunteers nicknamed the 'Dragon Rescue Brigade' are moving Cape dwarf chameleons to safety first.",
+    "They moved 321 chameleons in the first four days."
+   ],
+   "why": "Building projects often destroy animals' homes. This is one way communities can help.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-15-hermanus-volunteers-race-to-save-hundreds-of-chameleons-before-road-construction/"
+    }
+   ],
+   "quiz": {
+    "q": "Why are the chameleons being moved?",
+    "options": [
+     "A road project will clear their bushes",
+     "There's a drought",
+     "They're being sold as pets"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should road projects have to pay for wildlife rescues?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ],
+    "seed": [
+     27,
+     6,
+     9
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "india",
+   "topic": "economy",
+   "where": "Asia",
+   "short": "India and the US sign a huge trade deal",
+   "summary": [
+    "After months of arguing over tariffs (taxes on goods brought in from other countries), India and the US agreed a trade deal at the G20.",
+    "India plans to buy $500 billion of US goods over five years, like energy, planes and computer chips. Both countries want trade between them to double by 2030. The final tariff rates haven't been announced yet."
+   ],
+   "why": "India has the world's biggest population. Deals like this show how big economies are reshaping trade while the US uses tariffs to put pressure on other countries.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report (Reuters)",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-15-india-us-agree-to-trade-deal-targeting-500-bln-trade-by-2030/"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "Explainer",
+     "url": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here"
+    }
+   ],
+   "quiz": {
+    "q": "What is a tariff?",
+    "options": [
+     "A tax on goods brought in from other countries",
+     "A type of plane",
+     "A trade fair"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Are tariffs a fair way for countries to get better trade deals?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ],
+    "seed": [
+     10,
+     16,
+     18
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "covid",
+   "topic": "health",
+   "where": "South Africa",
+   "short": "New Covid variant: no need to panic",
+   "summary": [
+    "The Department of Health says there's no cause for alarm over a new Covid-19 variant called PJ.2.1, nicknamed 'Perijove'. South Africa has confirmed 21 cases. It was first found in Canada in May and has spread to about 24 countries.",
+    "The World Health Organization calls it a 'variant under monitoring', which means scientists are watching it, not that it's dangerous. So far there's no evidence it makes people sicker than other variants."
+   ],
+   "why": "Scary health rumours spread fast online, especially before the holidays. The department asked people to share information only from official sources.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews (SA government)",
+     "t": "Official statement",
+     "url": "https://www.sanews.gov.za/node/86372"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-14-no-cause-for-alarm-over-new-covid-19-variant-pj21-says-health-department/"
+    },
+    {
+     "o": "enca",
+     "name": "eNCA",
+     "t": "News report",
+     "url": "https://www.enca.com/news-top-stories/no-cause-alarm-health-department-urges-calm-over-new-covid-19-variant"
+    }
+   ],
+   "quiz": {
+    "q": "What does 'variant under monitoring' mean?",
+    "options": [
+     "It's being watched, but isn't known to be dangerous",
+     "Everyone must stay home",
+     "It has been wiped out"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Do you check if health news is real before sharing it?",
+    "options": [
+     "Always",
+     "Sometimes",
+     "Never thought about it"
+    ],
+    "seed": [
+     12,
+     24,
+     9
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "meyer",
+   "topic": "politics",
+   "where": "South Africa & USA",
+   "short": "Storm over SA's secret offer to the US",
+   "summary": [
+    "South Africa's ambassador to the US, Roelf Meyer, sent Washington a paper suggesting big deals to fix relations: first offer on minerals like chrome, manganese and platinum, more US meat imports, and up to $31 billion of US gas.",
+    "Meyer says it was only an 'exploratory paper', not an offer. But MPs say he went beyond his job, and Parliament wants the full details. Minister Ronald Lamola says South Africa won't accept a deal that undermines its sovereignty."
+   ],
+   "why": "The US plans to end South Africa's special trade access (AGOA) on 1 January 2027, which could cost jobs. How SA deals with the US now affects factories, farms and mines.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "Parliament wants details",
+     "url": "https://ewn.co.za/2026/12/14/international-relations-committee-full-details-needed-of-meyer-s-trade-proposal-to-us"
+    },
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "Analysis",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-13-ambassador-roelf-meyers-non-paper-sparks-controversy-confusion/"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "Meyer's side",
+     "url": "https://www.timeslive.co.za/politics/2026-12-12-meyer-i-never-offered-us-a-31bn-deal/"
+    },
+    {
+     "o": "dailyinvestor",
+     "name": "Daily Investor",
+     "t": "What was offered",
+     "url": "https://dailyinvestor.com/world/169791/south-africa-makes-major-offer-to-the-united-states/"
+    }
+   ],
+   "quiz": {
+    "q": "What does Meyer say his paper was?",
+    "options": [
+     "An 'exploratory paper', not a real offer",
+     "A signed trade deal",
+     "A letter to President Ramaphosa"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should SA offer the US special deals to protect trade?",
+    "options": [
+     "Yes",
+     "No",
+     "Only some things",
+     "Not sure"
+    ],
+    "seed": [
+     14,
+     17,
+     19,
+     8
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "iran",
+   "topic": "world",
+   "where": "Middle East",
+   "short": "Tankers catch fire in the Strait of Hormuz",
+   "updates": [
+    {
+     "d": "2026-12-14",
+     "x": "Iran's navy says five tankers caught fire after hitting mines in the Strait of Hormuz."
+    }
+   ],
+   "summary": [
+    "The war between Iran and the US and Israel began in February 2026. Since July, the US has blocked ships from reaching Iran's ports.",
+    "Iran's navy says five oil tankers caught fire on Monday after hitting sea mines in the Strait of Hormuz."
+   ],
+   "why": "A huge share of the world's oil passes through the Strait of Hormuz, so trouble there can push up fuel prices everywhere, including in South Africa.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "Live updates",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+    }
+   ],
+   "quiz": {
+    "q": "In which important sea route did oil tankers catch fire?",
+    "options": [
+     "The Panama Canal",
+     "The Strait of Hormuz",
+     "The Cape of Good Hope"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should countries outside the region push harder to end the war?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ],
+    "seed": [
+     27,
+     6,
+     12
+    ]
+   }
+  },
+  {
+   "id": "g20",
+   "where": "South Africa",
+   "topic": "politics",
+   "short": "SA shut out of the G20",
+   "updates": [
+    {
+     "d": "2026-12-11",
+     "x": "SA's foreign minister Ronald Lamola asks G20 members to challenge the exclusion."
+    },
+    {
+     "d": "2026-12-14",
+     "x": "At the summit, Lula, Macron and the African Union criticise SA being left out."
+    },
+    {
+     "d": "2026-12-15",
+     "x": "On the sidelines, Brazil, Canada and Mexico launch their own partnership."
+    }
+   ],
+   "summary": [
+    "The G20 is a group of the world's biggest economies that meets every year. This year the US hosted it in Miami, and President Trump chose not to invite South Africa, even though it's a founding member.",
+    "Brazil's President Lula, France's President Macron and the African Union all criticised the decision. Trump said he had no regrets."
+   ],
+   "why": "South Africa is the only African country with its own G20 seat, so Africa had one less voice at the table.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-15-world-leaders-push-back-against-trump-over-sas-g20-summit-exclusion/"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/15/south-africa-belongs-here-world-leaders-challenge-trump-over-g20-snub"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/politics/2026-12-15-g20-summit-opens-with-clash-over-south-africas-exclusion/"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "Explainer",
+     "url": "https://www.aljazeera.com/news/2026/12/8/south-africa-ukraine-un-whos-not-on-trumps-g20-invite-list"
+    }
+   ],
+   "quiz": {
+    "q": "Who decided not to invite South Africa?",
+    "options": [
+     "President Trump",
+     "Brazil's President Lula",
+     "The African Union"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Can the G20 do its job without South Africa there?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ],
+    "seed": [
+     9,
+     21,
+     12
+    ]
+   }
+  },
+  {
+   "id": "israel",
+   "topic": "world",
+   "where": "Middle East",
+   "short": "Israel's new leader vows to dismantle Hamas",
+   "updates": [
+    {
+     "d": "2026-12-10",
+     "x": "Gadi Eisenkot is sworn in as Israel's prime minister, replacing Benjamin Netanyahu."
+    },
+    {
+     "d": "2026-12-14",
+     "x": "At his first weekly cabinet meeting, Eisenkot repeats his pledge to dismantle Hamas within 18 months."
+    }
+   ],
+   "summary": [
+    "Gadi Eisenkot, a former army chief, has replaced Benjamin Netanyahu as Israel's prime minister. He says he will work with the US-backed 'Board of Peace' on President Trump's 20-point plan for Gaza, but only if Hamas gives up all its weapons first.",
+    "A ceasefire has been in place since October 2025, but Gaza's health ministry says more than 1,700 Palestinians have been killed since then, and winter rain is flooding the tents many families live in."
+   ],
+   "why": "What Israel's new government does next will shape whether Gaza gets rebuilt and whether the ceasefire turns into lasting peace. South Africa is also part of the story: it has a genocide case against Israel at the International Court of Justice.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza"
+    },
+    {
+     "o": "toi",
+     "name": "Times of Israel",
+     "t": "News report",
+     "url": "https://timesofisrael.com/eisenkot-reiterates-pledge-to-dismantle-hamas-within-18-months-of-taking-office"
+    }
+   ],
+   "quiz": {
+    "q": "What does Israel's new prime minister say must happen before Gaza is rebuilt?",
+    "options": [
+     "Hamas must give up all its weapons",
+     "Israel must hold an election",
+     "The UN must take over Gaza"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "What should come first in Gaza?",
+    "options": [
+     "Hamas disarming",
+     "Rebuilding Gaza",
+     "Both at the same time",
+     "Not sure"
+    ],
+    "seed": [
+     14,
+     17,
+     22,
+     9
+    ]
+   }
+  },
+  {
+   "id": "ukraine",
+   "where": "Europe",
+   "topic": "world",
+   "short": "Holiday ceasefires in the Ukraine war",
+   "updates": [
+    {
+     "d": "2026-12-11",
+     "x": "Trump says Russia agreed to pauses over New Year and Orthodox Christmas."
+    },
+    {
+     "d": "2026-12-14",
+     "x": "Russia adds a pause for Western Christmas, 24\u201326 December."
+    }
+   ],
+   "summary": [
+    "Russia says it will stop fighting in Ukraine from 24 to 26 December, over New Year, and from 6 to 8 January. US President Trump asked for the pauses.",
+    "Ukraine's President Zelenskyy said Ukraine supports them and hopes they lead to wider peace talks."
+   ],
+   "why": "The war is almost five years old. These are short pauses, not peace, but both sides agreed to them.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report (Reuters)",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-15-russia-says-it-will-observe-ukraine-ceasefire-for-western-christmas-on-december-24-25/"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+    }
+   ],
+   "quiz": {
+    "q": "What did Russia announce?",
+    "options": [
+     "The war is over",
+     "Short ceasefires over the holidays",
+     "New sanctions"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Can short holiday ceasefires lead to lasting peace?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ],
+    "seed": [
+     12,
+     15,
+     19
+    ]
+   }
+  },
+  {
+   "id": "beef",
+   "where": "South Africa",
+   "topic": "economy",
+   "short": "Cattle disease hits SA beef exports",
+   "summary": [
+    "Foot-and-mouth disease has led countries like China to restrict buying South African beef, and exports have dropped by about a quarter in a year.",
+    "Over 250,000 cattle have been vaccinated, but SA has to import the vaccines because it can't make them yet."
+   ],
+   "why": "Beef exports bring in money and jobs, especially for farming communities.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-15-sas-beef-export-ambitions-hinge-on-closing-biosecurity-gap/"
+    }
+   ],
+   "quiz": {
+    "q": "Which disease is hurting beef exports?",
+    "options": [
+     "Bird flu",
+     "Foot-and-mouth disease",
+     "Rabies"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should SA make its own animal vaccines, even if it costs more?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ],
+    "seed": [
+     22,
+     5,
+     14
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "beitbridge",
+   "where": "Southern Africa",
+   "topic": "economy",
+   "short": "Trucks stuck for days at Beitbridge",
+   "summary": [
+    "Beitbridge is the main border post between SA and Zimbabwe. Firms are rushing goods across before the holidays, and truck queues have reached 18km.",
+    "Drivers are stuck for days, while local traders sell them food and supplies."
+   ],
+   "why": "A lot of the region's trade passes through here, so delays affect prices and supplies.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-15-beitbridge-gridlock-truckers-stranded-hawkers-cash-in-on-festive-rush/"
+    }
+   ],
+   "quiz": {
+    "q": "Why are trucks queuing?",
+    "options": [
+     "The border closed for good",
+     "A rush to move goods before the holidays",
+     "A fuel shortage"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Have you ever been stuck in a long queue at a border?",
+    "options": [
+     "Yes",
+     "No",
+     "Never crossed one"
+    ],
+    "seed": [
+     14,
+     9,
+     20
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "seoul",
+   "where": "East Asia",
+   "topic": "tech",
+   "short": "Seoul's first driverless taxi",
+   "summary": [
+    "Seoul has started testing a self-driving taxi in one part of the city. It's free for now, and a safety operator sits in the front.",
+    "The city wants South Korean companies to catch up with the US and China in self-driving tech."
+   ],
+   "why": "Self-driving cars could change transport and jobs everywhere.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report (Reuters)",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-15-driverless-taxi-begins-service-in-seoul-as-south-korea-chases-us-china/"
+    }
+   ],
+   "quiz": {
+    "q": "What's special about the taxi?",
+    "options": [
+     "It flies",
+     "It drives itself",
+     "It only takes cash"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you ride in a driverless taxi?",
+    "options": [
+     "Yes!",
+     "Maybe",
+     "No way"
+    ],
+    "seed": [
+     18,
+     16,
+     11
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "water",
+   "where": "Global",
+   "topic": "health",
+   "short": "Do you need 2 litres of water a day?",
+   "summary": [
+    "Not exactly. How much water you need depends on the weather, how active you are, your size and your health.",
+    "For most healthy people, thirst is a decent guide. People with some medical conditions should follow their doctor's advice."
+   ],
+   "why": "A lot of health 'rules' online are oversimplified, so it's worth checking where they come from.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "Explainer (The Conversation)",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-15-do-we-really-need-to-drink-two-litres-of-water-a-day/"
+    }
+   ],
+   "quiz": {
+    "q": "Is 2 litres a strict rule for everyone?",
+    "options": [
+     "Yes, exactly 2 litres",
+     "No, it depends on things like weather and activity",
+     "Only athletes need water"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "How much water do you actually drink a day?",
+    "options": [
+     "Under 1 litre",
+     "1\u20132 litres",
+     "Over 2 litres"
+    ],
+    "seed": [
+     19,
+     21,
+     7
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "orchestra",
+   "where": "South Africa",
+   "topic": "culture",
+   "short": "Orchestra brings back SA composers",
+   "summary": [
+    "The Mzansi National Philharmonic toured Johannesburg, Cape Town and Gqeberha with star violinist Maxim Vengerov.",
+    "Each concert opened with a rarely played piece by South African composer Michael Moerane."
+   ],
+   "why": "Music by South African composers was left out of concert halls for a long time.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "Review",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-15-mzansi-philharmonic-reclaims-sas-classical-voice-as-violin-superstar-maxim-vengerov-dazzles-audiences/"
+    }
+   ],
+   "quiz": {
+    "q": "What did the concerts open with?",
+    "options": [
+     "A piece by SA composer Michael Moerane",
+     "The national anthem",
+     "A pop medley"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Have you ever been to a live orchestra concert?",
+    "options": [
+     "Yes",
+     "No",
+     "I'd like to"
+    ],
+    "seed": [
+     9,
+     17,
+     15
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "china",
+   "topic": "environment",
+   "where": "East Asia",
+   "short": "Blizzards freeze travel across China",
+   "summary": [
+    "Heavy snow and freezing rain hit central and eastern China. Hundreds of flights were cancelled, and schools, railways and highways were closed.",
+    "Snow was more than 15cm deep in places, and a second wave is expected."
+   ],
+   "why": "Extreme weather can shut down travel, school and work for millions of people at once.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report (Reuters)",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-15-blizzards-freezing-rain-paralyse-travel-across-central-and-eastern-china/"
+    }
+   ],
+   "quiz": {
+    "q": "What did the storms shut down?",
+    "options": [
+     "Only beaches",
+     "Flights, schools and railways",
+     "Nothing much"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you want a snow day off school?",
+    "options": [
+     "Obviously",
+     "No thanks",
+     "We never get snow"
+    ],
+    "seed": [
+     20,
+     3,
+     24
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "ortambo",
+   "topic": "economy",
+   "where": "South Africa",
+   "short": "Holiday queues at OR Tambo cleared",
+   "summary": [
+    "The Border Management Authority (BMA), which runs passport and border checks, says things are back to normal at South Africa's ports of entry after delays at OR Tambo International Airport on Saturday.",
+    "December is the busiest travel time of the year, with millions crossing borders and flying home for the holidays."
+   ],
+   "why": "Long queues at airports and borders cost travellers time and hurt tourism, which brings in money and jobs for South Africa.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "Morning briefing",
+     "url": "https://www.ewn.co.za/2026/12/14/your-monday-top-stories-andy-mothibi-at-madlanga-commission-us-trade-pitch-scrutiny-or-tambo-delays-cleared"
+    }
+   ],
+   "quiz": {
+    "q": "Which body runs South Africa's border and passport checks?",
+    "options": [
+     "The Border Management Authority",
+     "SARS",
+     "The SABC"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Are you travelling these holidays?",
+    "options": [
+     "Yes, far",
+     "Just nearby",
+     "Staying home"
+    ],
+    "seed": [
+     9,
+     14,
+     19
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "solar",
+   "topic": "economy",
+   "where": "South Africa",
+   "short": "Rooftop solar may save you less",
+   "summary": [
+    "The energy regulator NERSA says higher fixed electricity charges are cutting the savings people get from rooftop solar panels. Fixed charges are monthly fees you pay just to stay connected, no matter how much power you use.",
+    "Utilities like Eskom use these fees to cover their costs as more people make their own power. But they hit households that use less electricity or invested in solar to save money."
+   ],
+   "why": "After years of load shedding, many families paid a lot for solar. Changing the rules now affects whether going green still pays off.",
+   "sources": [
+    {
+     "o": "businesstech",
+     "name": "BusinessTech",
+     "t": "Daily briefing",
+     "url": "https://businesstech.co.za/news/5-things/888738/ramaphosa-still-considering-the-closure-of-the-israeli-embassy-in-south-africa-and-bad-news-for-people-with-rooftop-solar/"
+    }
+   ],
+   "quiz": {
+    "q": "What is a 'fixed charge' on an electricity bill?",
+    "options": [
+     "A monthly fee for staying connected, however much power you use",
+     "A fine for using too much power",
+     "A discount for solar panels"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should homes with solar pay to stay connected to the grid?",
+    "options": [
+     "Yes, it's fair",
+     "No, it punishes going green",
+     "A smaller fee",
+     "Not sure"
+    ],
+    "seed": [
+     10,
+     21,
+     16,
+     6
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "sundowns",
+   "where": "South Africa",
+   "topic": "sport",
+   "short": "Sundowns beat Palmeiras to reach the final",
+   "summary": [
+    "Mamelodi Sundowns beat Brazil's Palmeiras 5-4 on penalties after a 0-0 draw in Doha, with goalkeeper Ronwen Williams saving two penalties.",
+    "They're the first African club in a FIFA club final since 2013, and will play European champions Paris Saint-Germain on Wednesday."
+   ],
+   "why": "It's one of the biggest results in Sundowns' history, and a chance for an African club to beat Europe's best.",
+   "sources": [
+    {
+     "o": "kickoff",
+     "name": "Kickoff",
+     "t": "Match report",
+     "url": "https://www.kickoff.com/psl/mamelodi-sundowns/fifa-intercontinental-cup-match-report-paris-saint-germain-v-mamelodi-sundowns-16-december-2026"
+    },
+    {
+     "o": "espn",
+     "name": "ESPN",
+     "t": "Match report",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401931554"
+    }
+   ],
+   "quiz": {
+    "q": "How did Sundowns beat Palmeiras?",
+    "options": [
+     "On penalties",
+     "3-0 in normal time",
+     "After a replay"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Can Sundowns beat PSG in the final?",
+    "options": [
+     "Yes!",
+     "No",
+     "Not sure"
+    ],
+    "seed": [
+     30,
+     12,
+     9
+    ]
+   },
+   "updates": null
+  }
+ ],
+ "glossary": {},
+ "games": null
+}

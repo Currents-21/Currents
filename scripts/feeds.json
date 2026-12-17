@@ -1,0 +1,20 @@
+{
+  "_note": "News feeds the robot reads. If one stops working, the robot skips it and carries on. Add or remove feeds here any time.",
+  "feeds": [
+    { "outlet": "news24",     "name": "News24",          "region": "sa",    "url": "https://feeds.news24.com/articles/news24/TopStories/rss" },
+    { "outlet": "dm",         "name": "Daily Maverick",  "region": "sa",    "url": "https://www.dailymaverick.co.za/dmrss/" },
+    { "outlet": "timeslive",  "name": "TimesLIVE",       "region": "sa",    "url": "https://www.timeslive.co.za/rss/" },
+    { "outlet": "mg",         "name": "Mail & Guardian", "region": "sa",    "url": "https://mg.co.za/feed/" },
+    { "outlet": "citizen",    "name": "The Citizen",     "region": "sa",    "url": "https://www.citizen.co.za/feed/" },
+    { "outlet": "businesstech","name": "BusinessTech",   "region": "sa",    "url": "https://businesstech.co.za/news/feed/" },
+    { "outlet": "groundup",   "name": "GroundUp",        "region": "sa",    "url": "https://groundup.org.za/sitenews/rss/" },
+    { "outlet": "bbcafrica",  "name": "BBC News Africa", "region": "africa","url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml" },
+    { "outlet": "aljazeera",  "name": "Al Jazeera",      "region": "world", "url": "https://www.aljazeera.com/xml/rss/all.xml" },
+    { "outlet": "bbc",        "name": "BBC News",        "region": "world", "url": "https://feeds.bbci.co.uk/news/world/rss.xml" },
+    { "outlet": "guardian",   "name": "The Guardian",    "region": "world", "url": "https://www.theguardian.com/world/rss" },
+    { "outlet": "npr",        "name": "NPR",             "region": "world", "url": "https://feeds.npr.org/1001/rss.xml" },
+    { "outlet": "bbcsci",     "name": "BBC Science",     "region": "world", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml" },
+    { "outlet": "bbctech",    "name": "BBC Tech",        "region": "world", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml" },
+    { "outlet": "bbcsport",   "name": "BBC Sport",       "region": "world", "url": "https://feeds.bbci.co.uk/sport/rss.xml" }
+  ]
+}

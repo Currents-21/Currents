@@ -1,0 +1,619 @@
+{
+ "date": "2026-12-14",
+ "updated": "2026-12-14T05:30:00.000Z",
+ "top": [
+  "iran",
+  "covid",
+  "ortambo",
+  "meyer",
+  "solar"
+ ],
+ "more": [
+  "g20",
+  "israel",
+  "ukraine",
+  "pillay",
+  "sundowns",
+  "airport"
+ ],
+ "stories": [
+  {
+   "id": "iran",
+   "topic": "world",
+   "where": "Middle East",
+   "short": "Tankers catch fire in the Strait of Hormuz",
+   "updates": [
+    {
+     "d": "2026-12-14",
+     "x": "Iran's navy says five tankers caught fire after hitting mines in the Strait of Hormuz."
+    }
+   ],
+   "summary": [
+    "The war between Iran and the US and Israel began in February 2026. Since July, the US has blocked ships from reaching Iran's ports.",
+    "Iran's navy says five oil tankers caught fire on Monday after hitting sea mines in the Strait of Hormuz."
+   ],
+   "why": "A huge share of the world's oil passes through the Strait of Hormuz, so trouble there can push up fuel prices everywhere, including in South Africa.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "Live updates",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+    }
+   ],
+   "quiz": {
+    "q": "In which important sea route did oil tankers catch fire?",
+    "options": [
+     "The Panama Canal",
+     "The Strait of Hormuz",
+     "The Cape of Good Hope"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should countries outside the region push harder to end the war?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ],
+    "seed": [
+     27,
+     6,
+     12
+    ]
+   }
+  },
+  {
+   "id": "covid",
+   "topic": "health",
+   "where": "South Africa",
+   "short": "New Covid variant: no need to panic",
+   "summary": [
+    "The Department of Health says there's no cause for alarm over a new Covid-19 variant called PJ.2.1, nicknamed 'Perijove'. South Africa has confirmed 21 cases. It was first found in Canada in May and has spread to about 24 countries.",
+    "The World Health Organization calls it a 'variant under monitoring', which means scientists are watching it, not that it's dangerous. So far there's no evidence it makes people sicker than other variants."
+   ],
+   "why": "Scary health rumours spread fast online, especially before the holidays. The department asked people to share information only from official sources.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews (SA government)",
+     "t": "Official statement",
+     "url": "https://www.sanews.gov.za/node/86372"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-14-no-cause-for-alarm-over-new-covid-19-variant-pj21-says-health-department/"
+    },
+    {
+     "o": "enca",
+     "name": "eNCA",
+     "t": "News report",
+     "url": "https://www.enca.com/news-top-stories/no-cause-alarm-health-department-urges-calm-over-new-covid-19-variant"
+    }
+   ],
+   "quiz": {
+    "q": "What does 'variant under monitoring' mean?",
+    "options": [
+     "It's being watched, but isn't known to be dangerous",
+     "Everyone must stay home",
+     "It has been wiped out"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Do you check if health news is real before sharing it?",
+    "options": [
+     "Always",
+     "Sometimes",
+     "Never thought about it"
+    ],
+    "seed": [
+     12,
+     24,
+     9
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "ortambo",
+   "topic": "economy",
+   "where": "South Africa",
+   "short": "Holiday queues at OR Tambo cleared",
+   "summary": [
+    "The Border Management Authority (BMA), which runs passport and border checks, says things are back to normal at South Africa's ports of entry after delays at OR Tambo International Airport on Saturday.",
+    "December is the busiest travel time of the year, with millions crossing borders and flying home for the holidays."
+   ],
+   "why": "Long queues at airports and borders cost travellers time and hurt tourism, which brings in money and jobs for South Africa.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "Morning briefing",
+     "url": "https://www.ewn.co.za/2026/12/14/your-monday-top-stories-andy-mothibi-at-madlanga-commission-us-trade-pitch-scrutiny-or-tambo-delays-cleared"
+    }
+   ],
+   "quiz": {
+    "q": "Which body runs South Africa's border and passport checks?",
+    "options": [
+     "The Border Management Authority",
+     "SARS",
+     "The SABC"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Are you travelling these holidays?",
+    "options": [
+     "Yes, far",
+     "Just nearby",
+     "Staying home"
+    ],
+    "seed": [
+     9,
+     14,
+     19
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "meyer",
+   "topic": "politics",
+   "where": "South Africa & USA",
+   "short": "Storm over SA's secret offer to the US",
+   "summary": [
+    "South Africa's ambassador to the US, Roelf Meyer, sent Washington a paper suggesting big deals to fix relations: first offer on minerals like chrome, manganese and platinum, more US meat imports, and up to $31 billion of US gas.",
+    "Meyer says it was only an 'exploratory paper', not an offer. But MPs say he went beyond his job, and Parliament wants the full details. Minister Ronald Lamola says South Africa won't accept a deal that undermines its sovereignty."
+   ],
+   "why": "The US plans to end South Africa's special trade access (AGOA) on 1 January 2027, which could cost jobs. How SA deals with the US now affects factories, farms and mines.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "Parliament wants details",
+     "url": "https://ewn.co.za/2026/12/14/international-relations-committee-full-details-needed-of-meyer-s-trade-proposal-to-us"
+    },
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "Analysis",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-13-ambassador-roelf-meyers-non-paper-sparks-controversy-confusion/"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "Meyer's side",
+     "url": "https://www.timeslive.co.za/politics/2026-12-12-meyer-i-never-offered-us-a-31bn-deal/"
+    },
+    {
+     "o": "dailyinvestor",
+     "name": "Daily Investor",
+     "t": "What was offered",
+     "url": "https://dailyinvestor.com/world/169791/south-africa-makes-major-offer-to-the-united-states/"
+    }
+   ],
+   "quiz": {
+    "q": "What does Meyer say his paper was?",
+    "options": [
+     "An 'exploratory paper', not a real offer",
+     "A signed trade deal",
+     "A letter to President Ramaphosa"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should SA offer the US special deals to protect trade?",
+    "options": [
+     "Yes",
+     "No",
+     "Only some things",
+     "Not sure"
+    ],
+    "seed": [
+     14,
+     17,
+     19,
+     8
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "solar",
+   "topic": "economy",
+   "where": "South Africa",
+   "short": "Rooftop solar may save you less",
+   "summary": [
+    "The energy regulator NERSA says higher fixed electricity charges are cutting the savings people get from rooftop solar panels. Fixed charges are monthly fees you pay just to stay connected, no matter how much power you use.",
+    "Utilities like Eskom use these fees to cover their costs as more people make their own power. But they hit households that use less electricity or invested in solar to save money."
+   ],
+   "why": "After years of load shedding, many families paid a lot for solar. Changing the rules now affects whether going green still pays off.",
+   "sources": [
+    {
+     "o": "businesstech",
+     "name": "BusinessTech",
+     "t": "Daily briefing",
+     "url": "https://businesstech.co.za/news/5-things/888738/ramaphosa-still-considering-the-closure-of-the-israeli-embassy-in-south-africa-and-bad-news-for-people-with-rooftop-solar/"
+    }
+   ],
+   "quiz": {
+    "q": "What is a 'fixed charge' on an electricity bill?",
+    "options": [
+     "A monthly fee for staying connected, however much power you use",
+     "A fine for using too much power",
+     "A discount for solar panels"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should homes with solar pay to stay connected to the grid?",
+    "options": [
+     "Yes, it's fair",
+     "No, it punishes going green",
+     "A smaller fee",
+     "Not sure"
+    ],
+    "seed": [
+     10,
+     21,
+     16,
+     6
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "g20",
+   "where": "South Africa",
+   "topic": "politics",
+   "short": "G20 opens with leaders defending SA",
+   "updates": [
+    {
+     "d": "2026-12-11",
+     "x": "SA's foreign minister Ronald Lamola asks G20 members to challenge the exclusion."
+    },
+    {
+     "d": "2026-12-14",
+     "x": "At the summit, Lula, Macron and the African Union criticise SA being left out."
+    }
+   ],
+   "summary": [
+    "The G20 summit opened in Miami without South Africa. Brazil's President Lula said a balanced G20 can't accept the absence of a founding country, and France's President Macron said South Africa belongs there.",
+    "The African Union also expressed regret. President Trump said he had no regrets about leaving South Africa out."
+   ],
+   "why": "It shows that several big countries disagree with the US decision, even at the US's own summit.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-15-world-leaders-push-back-against-trump-over-sas-g20-summit-exclusion/"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/15/south-africa-belongs-here-world-leaders-challenge-trump-over-g20-snub"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/politics/2026-12-15-g20-summit-opens-with-clash-over-south-africas-exclusion/"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "Explainer",
+     "url": "https://www.aljazeera.com/news/2026/12/8/south-africa-ukraine-un-whos-not-on-trumps-g20-invite-list"
+    }
+   ],
+   "quiz": {
+    "q": "Who decided not to invite South Africa?",
+    "options": [
+     "President Trump",
+     "Brazil's President Lula",
+     "The African Union"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Can the G20 do its job without South Africa there?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ],
+    "seed": [
+     9,
+     21,
+     12
+    ]
+   }
+  },
+  {
+   "id": "israel",
+   "topic": "world",
+   "where": "Middle East",
+   "short": "Israel's new leader vows to dismantle Hamas",
+   "updates": [
+    {
+     "d": "2026-12-10",
+     "x": "Gadi Eisenkot is sworn in as Israel's prime minister, replacing Benjamin Netanyahu."
+    },
+    {
+     "d": "2026-12-14",
+     "x": "At his first weekly cabinet meeting, Eisenkot repeats his pledge to dismantle Hamas within 18 months."
+    }
+   ],
+   "summary": [
+    "Gadi Eisenkot, a former army chief, has replaced Benjamin Netanyahu as Israel's prime minister. He says he will work with the US-backed 'Board of Peace' on President Trump's 20-point plan for Gaza, but only if Hamas gives up all its weapons first.",
+    "A ceasefire has been in place since October 2025, but Gaza's health ministry says more than 1,700 Palestinians have been killed since then, and winter rain is flooding the tents many families live in."
+   ],
+   "why": "What Israel's new government does next will shape whether Gaza gets rebuilt and whether the ceasefire turns into lasting peace. South Africa is also part of the story: it has a genocide case against Israel at the International Court of Justice.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza"
+    },
+    {
+     "o": "toi",
+     "name": "Times of Israel",
+     "t": "News report",
+     "url": "https://timesofisrael.com/eisenkot-reiterates-pledge-to-dismantle-hamas-within-18-months-of-taking-office"
+    }
+   ],
+   "quiz": {
+    "q": "What does Israel's new prime minister say must happen before Gaza is rebuilt?",
+    "options": [
+     "Hamas must give up all its weapons",
+     "Israel must hold an election",
+     "The UN must take over Gaza"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "What should come first in Gaza?",
+    "options": [
+     "Hamas disarming",
+     "Rebuilding Gaza",
+     "Both at the same time",
+     "Not sure"
+    ],
+    "seed": [
+     14,
+     17,
+     22,
+     9
+    ]
+   }
+  },
+  {
+   "id": "ukraine",
+   "where": "Europe",
+   "topic": "world",
+   "short": "Holiday ceasefires in the Ukraine war",
+   "updates": [
+    {
+     "d": "2026-12-11",
+     "x": "Trump says Russia agreed to pauses over New Year and Orthodox Christmas."
+    },
+    {
+     "d": "2026-12-14",
+     "x": "Russia adds a pause for Western Christmas, 24\u201326 December."
+    }
+   ],
+   "summary": [
+    "Russia says it will stop fighting in Ukraine from 24 to 26 December, over New Year, and from 6 to 8 January. US President Trump asked for the pauses.",
+    "Ukraine's President Zelenskyy said Ukraine supports them and hopes they lead to wider peace talks."
+   ],
+   "why": "The war is almost five years old. These are short pauses, not peace, but both sides agreed to them.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report (Reuters)",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-15-russia-says-it-will-observe-ukraine-ceasefire-for-western-christmas-on-december-24-25/"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+    }
+   ],
+   "quiz": {
+    "q": "What did Russia announce?",
+    "options": [
+     "The war is over",
+     "Short ceasefires over the holidays",
+     "New sanctions"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Can short holiday ceasefires lead to lasting peace?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ],
+    "seed": [
+     12,
+     15,
+     19
+    ]
+   }
+  },
+  {
+   "id": "pillay",
+   "topic": "justice",
+   "where": "South Africa",
+   "short": "Navi Pillay gets the Nobel Peace Prize",
+   "summary": [
+    "South African judge Navi Pillay received the 2026 Nobel Peace Prize in Oslo, Norway, on 10 December. The prize honours her work for peace and international law. She grew up under apartheid, became a UN human rights chief and a judge at international courts.",
+    "In her speech she criticised attacks by the US and Russia on the International Criminal Court (ICC), and defended a UN report she led on Gaza. President Trump had dismissed her as someone 'nobody has ever heard of'."
+   ],
+   "why": "She's only the fifth South African to win the Peace Prize, after Albert Luthuli, Desmond Tutu, Nelson Mandela and FW de Klerk. Her win puts international law, and who gets to break it, in the spotlight.",
+   "sources": [
+    {
+     "o": "euronews",
+     "name": "Euronews",
+     "t": "Video report",
+     "url": "https://www.euronews.com/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize"
+    },
+    {
+     "o": "africanews",
+     "name": "Africanews",
+     "t": "News report",
+     "url": "https://www.africanews.com/amp/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo/"
+    },
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "Photo essay",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-10-honouring-the-courage-to-make-peace/"
+    }
+   ],
+   "quiz": {
+    "q": "What was Navi Pillay's Nobel Prize for?",
+    "options": [
+     "Her work for peace and international law",
+     "Her novels",
+     "Ending the war in Ukraine"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Does international law still matter if powerful countries ignore it?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ],
+    "seed": [
+     34,
+     11,
+     15
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "sundowns",
+   "where": "South Africa",
+   "topic": "sport",
+   "short": "Sundowns beat Palmeiras to reach the final",
+   "summary": [
+    "Mamelodi Sundowns beat Brazil's Palmeiras 5-4 on penalties after a 0-0 draw in Doha, with goalkeeper Ronwen Williams saving two penalties.",
+    "They're the first African club in a FIFA club final since 2013, and will play European champions Paris Saint-Germain on Wednesday."
+   ],
+   "why": "It's one of the biggest results in Sundowns' history, and a chance for an African club to beat Europe's best.",
+   "sources": [
+    {
+     "o": "kickoff",
+     "name": "Kickoff",
+     "t": "Match report",
+     "url": "https://www.kickoff.com/psl/mamelodi-sundowns/fifa-intercontinental-cup-match-report-paris-saint-germain-v-mamelodi-sundowns-16-december-2026"
+    },
+    {
+     "o": "espn",
+     "name": "ESPN",
+     "t": "Match report",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401931554"
+    }
+   ],
+   "quiz": {
+    "q": "How did Sundowns beat Palmeiras?",
+    "options": [
+     "On penalties",
+     "3-0 in normal time",
+     "After a replay"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Can Sundowns beat PSG in the final?",
+    "options": [
+     "Yes!",
+     "No",
+     "Not sure"
+    ],
+    "seed": [
+     30,
+     12,
+     9
+    ]
+   },
+   "updates": null
+  },
+  {
+   "id": "airport",
+   "topic": "economy",
+   "where": "South Africa",
+   "short": "Cape Town's second airport: now R40bn",
+   "summary": [
+    "The planned Cape Winelands Airport, about 13km from Durbanville, could now cost up to R40 billion, 42% more than earlier estimates, as developers expand the plans to meet business and tourism demand.",
+    "Property company Growthpoint is helping develop the project, which hopes to be a full international airport by about 2029. Construction is still waiting for appeals against its environmental approval to be finalised."
+   ],
+   "why": "Cape Town's tourism is booming and the main airport is getting crowded. A new airport could bring jobs, but critics worry about cost and the environment.",
+   "sources": [
+    {
+     "o": "dailyinvestor",
+     "name": "Daily Investor",
+     "t": "News report",
+     "url": "https://dailyinvestor.com/business/169879/cape-town-is-getting-a-new-r40-billion-international-airport/"
+    },
+    {
+     "o": "businesstech",
+     "name": "BusinessTech",
+     "t": "News report",
+     "url": "https://businesstech.co.za/news/business/888196/new-r40-billion-international-airport-town-for-south-africas-best-run-province/"
+    }
+   ],
+   "quiz": {
+    "q": "Roughly how much could the new airport cost now?",
+    "options": [
+     "R40 billion",
+     "R40 million",
+     "R4 billion"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Does Cape Town need a second airport?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ],
+    "seed": [
+     16,
+     9,
+     12
+    ]
+   },
+   "updates": null
+  }
+ ],
+ "glossary": {},
+ "games": null
+}
