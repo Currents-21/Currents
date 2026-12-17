@@ -458,6 +458,9 @@
   .game-card.conn .g-ic, .game-card.word .g-ic { background:rgba(255,255,255,.5); color:var(--ink); }
   .game-card.word { background:var(--soft); color:var(--ink); border-color:var(--edge2); box-shadow:0 5px 0 var(--edge2); }
   .game-card.word .g-ic { background:#fff; color:var(--plum); }
+  .game-card { justify-content:flex-start; overflow:hidden; }
+  .game-card > div { flex:1 1 auto; min-width:0; }
+  .game-card small { display:block; overflow-wrap:anywhere; }
   .game-card .done-tag { display:inline-block; font-size:11px; font-weight:700; background:var(--ok); color:#fff; padding:1px 8px; border-radius:999px; margin-left:6px; }
   .c-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; margin:16px 0 12px; }
   .c-tile { aspect-ratio:1/0.8; border-radius:12px; background:#fff; border:2px solid var(--edge); box-shadow:0 3px 0 var(--edge); font-weight:700; font-size:12px; color:var(--ink); padding:2px; word-break:break-word; }
