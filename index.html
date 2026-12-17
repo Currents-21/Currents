@@ -4042,7 +4042,7 @@ function userPage(uid){
     const takes=h("div",{class:"box"}, h("h4",{},"Recent takes"));
     const key="ut:"+uid;
     if(!NET.subs[key]) NET.subs[key]=FBX.onSnapshot(FBX.query(C("comments"), FBX.where("uid","==",uid), FBX.where("group","==",null), FBX.limit(40)), snap=>{ NET.comments[key]=snap.docs.map(d=>({id:d.id,...d.data()})); repaint(); }, e=>console.warn(e));
-    const list=(NET.comments[key]||[]).slice().sort((a,b)=>tsMs(b.at)-tsMs(a.at)).slice(0,10);
+    const list=(NET.comments[key]||[]).filter(c=>NET.admin || !String(c.k||"").startsWith("debate-")).slice().sort((a,b)=>tsMs(b.at)-tsMs(a.at)).slice(0,10);
     if(!list.length) takes.append(h("p",{class:"muted"},"No takes yet."));
     for(const c of list){ const s=STORIES.find(x=>x.id===c.k); takes.append(h("div",{class:"utake", onclick:()=>s&&openStory(s.id,"comments")}, h("small",{}, (c.story||(s&&s.short)||"A story")+" · "+ago(c.at)), h("p",{}, c.x))); }
     page.append(takes);
@@ -4103,14 +4103,16 @@ commentsBox = function(s){
     if(!people.length && !local.length && !bots.length) list.append(h("p",{style:"margin:4px 0 0;color:var(--muted)"},U("noTakes","No takes yet. Be the first and earn the First splash badge.")));
     for(const c of people.slice(0,showN)){
       const liked=(c.likedBy||[]).includes(NET.uid), isTop=c.id===topKey && c.total>0, mine=c.uid===NET.uid;
-      list.append(h("div",{class:"comment"+(isTop?" top-take":"")}, h("button",{class:"av-btn", onclick:()=>openUser(c.uid)}, avU(c.uid,c.group?c.name:"","av lg")),
+      // In the Debates section every take is anonymous, even to friends (only the admin can see who wrote it).
+      const hide = !!s.debate && !mine && !NET.admin;
+      list.append(h("div",{class:"comment"+(isTop?" top-take":"")}, hide ? h("span",{class:"av lg av-anon", style:"--c:#9aa9b4"},"?") : h("button",{class:"av-btn", onclick:()=>openUser(c.uid)}, avU(c.uid,c.group?c.name:"","av lg")),
         h("div",{style:"flex:1;min-width:0"},
-          h("div",{class:"who"}, whoBtn(c.uid,c.group?c.name:""), " ", h("span",{},"· "+ago(c.at)), c.group?h("span",{class:"gchip"}, ic("users"), gname(c.group)+" only"):null, isTop?h("span",{class:"crown"}, ic("crown"), U("topTake","Top take")):null),
+          h("div",{class:"who"}, hide ? h("b",{class:"who-anon"},"Anonymous") : (mine && s.debate ? h("b",{},"You (anonymous to others)") : whoBtn(c.uid,c.group?c.name:"")), " ", h("span",{},"· "+ago(c.at)), c.group?h("span",{class:"gchip"}, ic("users"), gname(c.group)+" only"):null, isTop?h("span",{class:"crown"}, ic("crown"), U("topTake","Top take")):null),
           h("p",{}, c.x),
           h("div",{class:"c-actions"},
             h("button",{class:"like"+(liked?" on":""), onclick:()=>toggleLike(c, liked)}, ic(liked?"heart-fill":"heart"), String(c.total)),
             mine||NET.admin ? h("button",{class:"report", onclick:()=>{ if(confirm(mine?"Delete your take?":"Delete this take for everyone?")) FBX.deleteDoc(FBX.doc(fdb,c.path)).catch(()=>toast("Couldn't delete")); }}, "Delete") : null,
-            (!mine && !canKnow(c.uid) && !c.group && state.profile) ? (NET.follows.out[c.uid] ? h("span",{class:"report"}, "Requested") : h("button",{class:"report", onclick:()=>{ if(confirm("Send a follow request to whoever wrote this take?\n\nThey'll see your name. You'll only see theirs if they accept.")) follow(c.uid, s.short||s.title||"a story").then(paint); }}, ic("users"), "Follow")) : null,
+            (!s.debate && !mine && !canKnow(c.uid) && !c.group && state.profile) ? (NET.follows.out[c.uid] ? h("span",{class:"report"}, "Requested") : h("button",{class:"report", onclick:()=>{ if(confirm("Send a follow request to whoever wrote this take?\n\nThey'll see your name. You'll only see theirs if they accept.")) follow(c.uid, s.short||s.title||"a story").then(paint); }}, ic("users"), "Follow")) : null,
             mine ? null : h("button",{class:"report", onclick:()=>openReport("c:"+c.id, paint, c)}, ic("flag"), U("report","Report"))))));
       const r=mine && ((state.botReplies||{})[s.id]||{})["r"+c.id];
       if(r) list.append(h("div",{class:"comment reply"}, av(BOTS[r.b],"av"), h("div",{style:"flex:1"}, h("div",{class:"who"}, BOTS[r.b].name+" ", botChip()), h("p",{}, r.x))));
@@ -4138,8 +4140,8 @@ commentsBox = function(s){
   input.addEventListener("keydown",e=>{ if(e.key==="Enter") post(); });
   paint(); live(list, paint);
   box.append(list, h("div",{class:"compose"}, input, h("button",{class:"pill", onclick:post},U("post","Post"))),
-    NET.groups.length ? h("div",{class:"where-row"}, h("span",{},"Who can see it:"), where) : null,
-    h("div",{class:"hint"}, "Takes are anonymous: only your friends see that it's you. "+U("hint","The most-liked take becomes the Top take.")+" ", h("button",{class:"linkish", onclick:()=>openRules()},U("rules","House rules"))));
+    (NET.groups.length && !s.debate) ? h("div",{class:"where-row"}, h("span",{},"Who can see it:"), where) : null,
+    h("div",{class:"hint"}, (s.debate?"Debate takes are always anonymous, even to your friends. ":"Takes are anonymous: only your friends see that it's you. ")+U("hint","The most-liked take becomes the Top take.")+" ", h("button",{class:"linkish", onclick:()=>openRules()},U("rules","House rules"))));
   return box;
 };
 async function toggleLike(c, liked){
