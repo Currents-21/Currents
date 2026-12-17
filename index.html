@@ -707,6 +707,10 @@
   .hc-cell.on { border-color:#f26a57; background:#fff1ec; box-shadow:0 0 0 3px rgba(242,106,87,.25); }
   .hc-target { font-size:22px; }
   .hc-msg { color:#c0392b; font-weight:700; min-height:20px; margin:6px 0 0; }
+
+  .auth-in { width:100%; box-sizing:border-box; margin:6px 0; border:1.5px solid var(--line); border-radius:14px; padding:12px 14px; font:inherit; font-size:16px; background:#fff; }
+  .acct-warn { border:2px solid rgba(242,106,87,.5) !important; }
+  .su-login { display:block; margin:-4px 0 12px; }
 </style>
 </head>
 <body>
@@ -2215,6 +2219,7 @@ function startCrop(){
 
 function closeSignup(){ document.getElementById("signup").classList.remove("show"); }
 document.getElementById("suCancel").onclick=closeSignup;
+(function(){ const sub=document.getElementById("suSub"); if(sub){ const b=document.createElement("button"); b.className="linkish su-login"; b.textContent="Already have an account? Log in"; b.onclick=()=>{ closeSignup(); if(window.emailSheet && NET.ready) emailSheet("login"); else toast("Connecting… try again in a moment"); }; sub.after(b); } })();
 document.getElementById("signup").onclick=e=>{ if(e.target.id==="signup") closeSignup(); };
 document.getElementById("suSave").onclick=()=>{
   const n=document.getElementById("suName").value.trim(); if(!n){ document.getElementById("suName").focus(); return; }
@@ -2249,7 +2254,7 @@ Object.assign(ICONS,{
 });
 
 /* ---------- Generic sheet + phone-style notification ---------- */
-function openSheet(...nodes){ const b=document.getElementById("sheet2body"); b.innerHTML=""; b.append(...nodes); document.getElementById("sheet2").classList.add("show"); }
+function openSheet(...nodes){ const b=document.getElementById("sheet2body"); b.innerHTML=""; document.getElementById("sheet2").style.zIndex=""; b.append(...nodes.filter(n=>n!=null && n!==false)); document.getElementById("sheet2").classList.add("show"); }
 function closeSheet(){ document.getElementById("sheet2").classList.remove("show"); }
 document.getElementById("sheet2").onclick=e=>{ if(e.target.id==="sheet2") closeSheet(); };
 function showNotif(title, body){
@@ -3357,7 +3362,7 @@ function repaint(){
 }
 
 /* ---- start up ---- */
-function loadFirebaseLib(){ return new Promise((res,rej)=>{ const s=document.createElement("script"); s.src="firebase.js?v=10141"; s.onload=res; s.onerror=rej; document.head.append(s); }); }
+function loadFirebaseLib(){ return new Promise((res,rej)=>{ const s=document.createElement("script"); s.src="firebase.js?v=10142"; s.onload=res; s.onerror=rej; document.head.append(s); }); }
 async function netStart(){
   try{
     await loadFirebaseLib(); FBX=window.FB;
@@ -3376,7 +3381,7 @@ async function netSignedIn(u){
   const switched = NET.uid && NET.uid!==u.uid;
   for(const k in NET.subs){ try{ NET.subs[k](); }catch(e){} } NET.subs={};
   if(switched){ NET.comments={}; NET.votes={}; NET.groups=[]; NET.follows={out:{},in:{}}; NET.nudges=[]; NET.stats={}; }
-  NET.uid=u.uid; NET.google=(u.providerData||[]).find(p=>p.providerId==="google.com")||null;
+  NET.uid=u.uid; NET.google=(u.providerData||[]).find(p=>p.providerId==="google.com")||null; NET.email=((u.providerData||[]).find(p=>p.providerId==="password")||{}).email||null;
   let me=null, priv=null;
   try{ const d=await FBX.getDoc(D("users",u.uid)); me=d.exists()?d.data():null; }catch(e){}
   try{ const d=await FBX.getDoc(D("users",u.uid,"private","main")); priv=d.exists()?d.data():null; }catch(e){}
@@ -3385,6 +3390,7 @@ async function netSignedIn(u){
   if(me && (!state.profile || state.uid!==u.uid)){
     // Signing in on a new phone: bring the profile back.
     state.profile={name:me.name, grade:(priv&&priv.grade)||"", avatar:me.avatar && me.avatar.type && me.avatar.type!=="photo" ? me.avatar : null};
+    if(me.code){ state.code=me.code; state.codeUid=u.uid; }
     if(me.avatar && me.avatar.type==="photo"){ try{ const ph=await FBX.getDoc(D("users",u.uid,"photo","main")); if(ph.exists()) state.profile.avatar={type:"photo", data:ph.data().data, src:ph.data().data, crop:{z:1,x:0,y:0}}; }catch(e){} }
     if(priv && priv.save){ try{ const sv=JSON.parse(priv.save); for(const k of ["days","engaged","badges","votes","recap","fake","bank","interests"]) if(sv[k]!=null) state[k]=sv[k]; }catch(e){} }
   }
@@ -3399,6 +3405,7 @@ async function netSignedIn(u){
   netDevice();
   netWatchInbox();
   netFlushLocal();
+  if(me && state.profile) maybeAskToSave();
   repaint();
   const on=document.querySelector(".nav button.on"); const tab=on?on.dataset.tab:"today";
   if(currentStory) { const y=window.scrollY; openStory(currentStory); window.scrollTo(0,y); }
@@ -3441,6 +3448,7 @@ async function netSaveProfile(){
     if(NET.me && NET.me.banned) data.banned=true;
     await FBX.setDoc(D("users",NET.uid), data);
     NET.me={...data}; NET.users[NET.uid]=NET.me;
+    maybeAskToSave();
     for(const g of NET.groups){ FBX.setDoc(D("groups",g.id,"members",NET.uid), {name:data.name}, {merge:true}).catch(()=>{}); }
     _saveLocal(); netSyncStats(true);
   }catch(e){ console.warn("profile", e); toast("Couldn't save your profile online. Try again soon."); }
@@ -4109,16 +4117,71 @@ ideasPage = function(){
 /* ---- your account (Google backup, delete) ---- */
 function accountBox(){
   if(!NET.ready){ return h("div",{class:"box"}, h("h4",{},"Your account"), h("p",{class:"muted",style:"margin:0"}, NET.failed?"Can't reach Currents right now, so takes, votes and friends are only on this phone. Check your internet and reopen the app.":"Connecting…")); }
-  const g=NET.google;
-  const box=h("div",{class:"box"}, h("h4",{}, h("span",{}, ic("shield"), "Your account")));
-  if(g) box.append(h("p",{style:"margin:0 0 10px"}, "Backed up with Google. Sign in with the same Google account on a new phone to get everything back."));
-  else box.append(h("p",{style:"margin:0 0 10px"}, "Your account lives on this phone. Back it up with Google so you don't lose your streak, friends and groups if you change phones or clear your browser."),
-    h("div",{class:"t-btns"}, h("button",{class:"pill", onclick:()=>googleLink()}, "Back up with Google"), h("button",{class:"pill ghost", onclick:()=>googleSignIn()}, "I already backed up")));
+  const saved=NET.email||NET.google;
+  const box=h("div",{class:"box"+(saved?"":" acct-warn")}, h("h4",{}, h("span",{}, ic("shield"), "Your account")));
+  if(NET.email) box.append(h("p",{style:"margin:0 0 10px"}, "Saved with ", h("b",{}, NET.email), ". Log in with it on any phone to get everything back."));
+  else if(NET.google) box.append(h("p",{style:"margin:0 0 10px"}, "Saved with Google. Sign in with the same Google account on a new phone to get everything back."));
+  else {
+    box.append(h("p",{style:"margin:0 0 10px"}, state.profile ? "⚠️ Your account only lives in this browser. Save it with your email so you can log back in if you change phones, clear your browser or open Currents somewhere else." : "Already have a Currents account? Log in to get it back."));
+    box.append(h("div",{class:"t-btns"},
+      state.profile ? h("button",{class:"pill", onclick:()=>emailSheet("save")}, "Save with email") : null,
+      h("button",{class:"pill"+(state.profile?" ghost":""), onclick:()=>emailSheet("login")}, "Log in"),
+      h("button",{class:"pill ghost small", onclick:()=>state.profile?googleLink():googleSignIn()}, "Use Google instead")));
+  }
   box.append(h("details",{class:"acct-more"}, h("summary",{},"More"),
     h("p",{class:"muted",style:"font-size:13px;margin:8px 0"}, "Account ID: ", h("code",{}, NET.uid), " ", h("button",{class:"linkish", onclick:()=>navigator.clipboard?.writeText(NET.uid).then(()=>toast("Copied"),()=>{})},"Copy")),
-    g ? h("button",{class:"more", onclick:async()=>{ if(confirm("Sign out? This phone will start fresh. Sign in with Google again to get your account back.")){ await FBX.signOut(fauth); state=fresh(); _saveLocal(); location.reload(); } }},"Sign out") : null,
+    saved ? h("button",{class:"more", onclick:async()=>{ if(confirm("Log out? This phone will start fresh. Log in again to get your account back.")){ await FBX.signOut(fauth); state=fresh(); state.onboarded=true; _saveLocal(); location.reload(); } }},"Log out") : null,
     h("button",{class:"more danger", onclick:deleteAccount},"Delete my account and takes")));
   return box;
+}
+function authMsg(e){
+  const c=(e&&e.code)||"";
+  if(/email-already-in-use|credential-already-in-use/.test(c)) return "That email already has a Currents account. Tap “Log in” instead.";
+  if(/invalid-email/.test(c)) return "That email doesn't look right.";
+  if(/weak-password/.test(c)) return "Pick a longer password (at least 6 characters).";
+  if(/wrong-password|invalid-credential|user-not-found|invalid-login/.test(c)) return "Email or password is wrong. Try again, or reset your password.";
+  if(/too-many-requests/.test(c)) return "Too many tries. Wait a few minutes and try again.";
+  if(/operation-not-allowed/.test(c)) return "Email accounts aren't switched on yet. Tell the Currents team.";
+  if(/network/.test(c)) return "No internet. Check your connection.";
+  return "That didn't work. Try again.";
+}
+function emailSheet(mode){
+  const em=h("input",{type:"email", placeholder:"Your email", autocomplete:"email", class:"auth-in", value:NET.email||""});
+  const pw=h("input",{type:"password", placeholder:mode==="save"?"Make a password (6+ characters)":"Password", autocomplete:mode==="save"?"new-password":"current-password", class:"auth-in"});
+  const msg=h("p",{class:"hc-msg"});
+  const go=h("button",{class:"pill"}, mode==="save"?"Save my account":"Log in");
+  go.onclick=async()=>{
+    const e=em.value.trim(), p=pw.value; msg.textContent="";
+    if(!e || !p){ msg.textContent="Fill in your email and password."; return; }
+    go.disabled=true;
+    try{
+      if(mode==="save"){
+        await FBX.linkWithCredential(fauth.currentUser, FBX.EmailAuthProvider.credential(e, p));
+        NET.email=e; closeSheet(); toast("Account saved. Log in with "+e+" on any phone."); track("account/email-saved","Account saved with email");
+        setView(mePage(),"me");
+      } else {
+        if(state.profile && !NET.email && !NET.google && !confirm("Log in to another account? What you did on this phone without saving stays behind.")){ go.disabled=false; return; }
+        state.profile=null; state.code=null; _saveLocal();
+        await FBX.signInWithEmailAndPassword(fauth, e, p);
+        closeSheet(); toast("Welcome back!"); track("account/login","Logged back in");
+      }
+    }catch(err){ console.warn(err); msg.textContent=authMsg(err); go.disabled=false; }
+  };
+  openSheet(h("h2",{}, mode==="save"?"Save your account":"Log in to Currents"),
+    h("p",{}, mode==="save"?"Use an email you can get into. We only use it so you can log back in and reset your password. It's never shown to anyone.":"Log in with the email and password you saved your account with."),
+    em, pw, msg,
+    mode==="login" ? h("button",{class:"linkish", style:"margin:2px 0 8px", onclick:async()=>{ const e=em.value.trim(); if(!e){ msg.textContent="Type your email first, then tap this again."; return; }
+      try{ await FBX.sendPasswordResetEmail(fauth, e); msg.style.color="var(--ok)"; msg.textContent="Check your email for a link to reset your password."; }catch(err){ msg.style.color=""; msg.textContent=authMsg(err); } }}, "Forgot your password?") : null,
+    h("div",{class:"btns",style:"margin-top:10px"}, h("button",{class:"pill ghost", onclick:closeSheet},"Cancel"), go),
+    mode==="save" ? h("button",{class:"linkish", style:"margin-top:10px", onclick:()=>{ closeSheet(); emailSheet("login"); }}, "I already have an account") : h("button",{class:"linkish", style:"margin-top:10px", onclick:()=>{ closeSheet(); }}, "I'm new here"));
+  document.getElementById("sheet2").style.zIndex="80";
+  setTimeout(()=>em.focus(), 200);
+}
+/* After someone makes a profile, nudge them once to save it with their email. */
+function maybeAskToSave(){
+  if(!NET.ready || NET.email || NET.google || !state.profile || state.askedSave) return;
+  state.askedSave=Date.now(); _saveLocal();
+  setTimeout(()=>emailSheet("save"), 1200);
 }
 async function googleLink(){
   const prov=new FBX.GoogleAuthProvider();
