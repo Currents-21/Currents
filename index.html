@@ -3430,7 +3430,7 @@ async function netSaveProfile(){
     const avatar=full.type==="photo" ? {type:"photo"} : full;
     if(full.type==="photo") await FBX.setDoc(D("users",NET.uid,"photo","main"), {data:full.data});
     else FBX.deleteDoc(D("users",NET.uid,"photo","main")).catch(()=>{});
-    const data={name:state.profile.name.slice(0,30), avatar, private:state.private!==false, code:state.code||"", at:FBX.serverTimestamp()};
+    const data={name:state.profile.name.slice(0,30), avatar, private:state.private!==false, fof:state.fof!==false, code:state.code||"", at:FBX.serverTimestamp()};
     if(NET.admin) data.admin=true;
     if(NET.me && NET.me.banned) data.banned=true;
     await FBX.setDoc(D("users",NET.uid), data);
@@ -3458,11 +3458,11 @@ save = function(){ _saveLocal(); if(NET.ready) netSyncStats(); };
 
 /* ---- other people ---- */
 // Only the admin can see every account. Everyone else only sees people they're connected to.
-const canKnow = uid => !!uid && (uid===NET.uid || NET.admin || !!NET.follows.out[uid] || !!NET.follows.in[uid]);
+const canKnow = uid => !!uid && (uid===NET.uid || NET.admin || (NET.follows.out[uid] && NET.follows.out[uid].status==="accepted") || !!NET.follows.in[uid]);
 function fetchUsers(uids){
   for(const id of new Set(uids)){
     if(!id || NET.users[id] || NET.userWait[id] || !NET.ready || !canKnow(id)) continue;
-    NET.userWait[id]=FBX.getDoc(D("users",id)).then(d=>{ NET.users[id]=d.exists()?d.data():{name:"Someone", gone:true}; repaint(); }).catch(()=>{ NET.users[id]={name:"Someone"}; });
+    NET.userWait[id]=FBX.getDoc(D("users",id)).then(d=>{ NET.users[id]=d.exists()?d.data():{name:"Someone", gone:true}; syncCircleSoon(); repaint(); }).catch(()=>{ NET.users[id]={name:"Someone"}; });
   }
 }
 function uname(uid, fallback){ if(uid===NET.uid) return myName(); const u=NET.users[uid]; if(canKnow(uid) && u && !u.gone && u.name) return u.name; return fallback || "Anonymous"; }
@@ -3505,13 +3505,15 @@ function paintNavBadge(){
 }
 
 /* ---- follow ---- */
-async function follow(uid){
+async function follow(uid, via){
   if(!state.profile){ openSignup(); toast("Make a profile first, so people know who's following"); return; }
   try{
     const ref=D("follows", NET.uid+"_"+uid);
-    let status="pending";
-    try{ await FBX.setDoc(ref, {from:NET.uid, to:uid, status:"pending", at:FBX.serverTimestamp()}); }
-    catch(e){ status="accepted"; await FBX.setDoc(ref, {from:NET.uid, to:uid, status:"accepted", at:FBX.serverTimestamp()}); }
+    const base={from:NET.uid, to:uid, at:FBX.serverTimestamp()}; if(via) base.via=String(via).slice(0,80);
+    let status="accepted";
+    // A request from an anonymous take always needs their OK, even for public accounts.
+    if(via){ status="pending"; await FBX.setDoc(ref, {...base, status}); }
+    else { try{ await FBX.setDoc(ref, {...base, status:"accepted"}); } catch(e){ status="pending"; await FBX.setDoc(ref, {...base, status:"pending"}); } }
     delete NET.users[uid]; delete NET.userWait[uid];
     toast(status==="pending" ? "Follow request sent" : "You're now friends");
     track("social/follow", "Followed someone");
@@ -3640,6 +3642,7 @@ commentsBox = function(s){
           h("div",{class:"c-actions"},
             h("button",{class:"like"+(liked?" on":""), onclick:()=>toggleLike(c, liked)}, ic(liked?"heart-fill":"heart"), String(c.total)),
             mine||NET.admin ? h("button",{class:"report", onclick:()=>{ if(confirm(mine?"Delete your take?":"Delete this take for everyone?")) FBX.deleteDoc(FBX.doc(fdb,c.path)).catch(()=>toast("Couldn't delete")); }}, "Delete") : null,
+            (!mine && !canKnow(c.uid) && !c.group && state.profile) ? (NET.follows.out[c.uid] ? h("span",{class:"report"}, "Requested") : h("button",{class:"report", onclick:()=>{ if(confirm("Send a follow request to whoever wrote this take?\n\nThey'll see your name. You'll only see theirs if they accept.")) follow(c.uid, s.short||s.title||"a story").then(paint); }}, ic("users"), "Follow")) : null,
             mine ? null : h("button",{class:"report", onclick:()=>openReport("c:"+c.id, paint, c)}, ic("flag"), U("report","Report"))))));
       const r=mine && ((state.botReplies||{})[s.id]||{})["r"+c.id];
       if(r) list.append(h("div",{class:"comment reply"}, av(BOTS[r.b],"av"), h("div",{style:"flex:1"}, h("div",{class:"who"}, BOTS[r.b].name+" ", botChip()), h("p",{}, r.x))));
@@ -3861,7 +3864,7 @@ friendsPage = function(){
     const reqs=Object.values(NET.follows.in).filter(f=>f.status==="pending");
     if(!reqs.length && !NET.nudges.length) return;
     const b=h("div",{class:"box inbox"}, h("h4",{}, h("span",{}, ic("bell"), "For you")));
-    for(const r of reqs) b.append(h("div",{class:"row"}, h("button",{class:"av-btn", onclick:()=>openUser(r.from)}, avU(r.from,"","av lg")), h("div",{class:"nm"}, whoBtn(r.from), h("small",{},"wants to follow you")),
+    for(const r of reqs) b.append(h("div",{class:"row"}, h("button",{class:"av-btn", onclick:()=>openUser(r.from)}, avU(r.from,"","av lg")), h("div",{class:"nm"}, whoBtn(r.from), h("small",{}, r.via?"wants to follow you, after reading your take on “"+r.via+"”":"wants to follow you")),
       h("div",{class:"row-btns"}, h("button",{class:"pill small", onclick:()=>acceptReq(r.from)},"Accept"), h("button",{class:"pill ghost small", onclick:()=>removeFollower(r.from)},"Delete"))));
     for(const n of NET.nudges) b.append(h("div",{class:"row"}, avU(n.from,n.name,"av lg"), h("div",{class:"nm"}, h("b",{}, n.name), h("small",{}, "nudged you to keep your wave going · "+ago(n.at))),
       h("button",{class:"pill ghost small", onclick:()=>FBX.deleteDoc(D("nudges",n.id)).catch(()=>{})},"Got it")));
@@ -3873,7 +3876,8 @@ friendsPage = function(){
   page.append(h("div",{class:"code"}, h("div",{}, h("span",{},"Your friend code"), h("b",{},code)),
       h("button",{class:"pill ghost", onclick:()=>{ const t="Follow me on Currents! My code is "+code+"\n"+location.href.split(/[?#]/)[0]; if(navigator.share) navigator.share({text:t}).catch(()=>{}); else navigator.clipboard?.writeText(t).then(()=>toast("Copied"),()=>toast("Code: "+code)); }},"Share")),
     h("div",{class:"compose",style:"margin:0 0 10px"}, input, h("button",{class:"pill", onclick:()=>{ followByCode(input.value); input.value=""; }},"Follow")),
-    h("p",{class:"g-intro"}, "Takes and votes are anonymous on Currents. To add a friend, swap friend codes."));
+    h("p",{class:"g-intro"}, "Add friends with their code, from “People you may know”, or by tapping Follow on a take you like."));
+  page.append(suggestBox());
   if(NET.admin) page.append(peopleBox());
   const board=h("div",{class:"box"});
   const paintBoard=()=>{
@@ -3935,7 +3939,53 @@ function privacyRow(){
   return h("div",{class:"box settings"}, h("div",{class:"set-row"},
     h("div",{}, h("b",{}, ic("eye"), "Private account"), h("small",{}, on?"People must ask to follow you before they see your streak, pearls and takes on your profile.":"Anyone can follow you and see your streak and pearls.")),
     h("button",{class:"switch"+(on?" on":""), "aria-label":"Private account", onclick:async()=>{ state.private=!on; _saveLocal(); await netSaveProfile(); const t=document.querySelector(".nav button.on").dataset.tab; setView(PAGES[t](), t); }}, h("i",{}))),
+    h("div",{class:"set-row"},
+      h("div",{}, h("b",{}, ic("users"), "Suggest me to friends of friends"), h("small",{}, "People who share a friend with you can see your name in “People you may know”.")),
+      h("button",{class:"switch"+(state.fof!==false?" on":""), "aria-label":"Suggest me to friends of friends", onclick:async()=>{ state.fof=!(state.fof!==false); _saveLocal(); await netSaveProfile(); syncCircle(true); const t=document.querySelector(".nav button.on").dataset.tab; setView(PAGES[t](), t); }}, h("i",{}))),
     h("p",{class:"muted",style:"margin:6px 0 0;font-size:13px"},"Your takes and poll votes always show as anonymous to people who aren't your friends."));
+}
+
+/* ---- people you may know: friends of your friends ---- */
+let circleKey="";
+async function syncCircle(force){
+  if(!NET.ready || !NET.me) return;
+  const ids=friendIds().sort();
+  const people=[];
+  for(const id of ids){ const u=NET.users[id]; if(!u || u.gone || u.fof===false) continue;
+    const a=u.avatar&&u.avatar.type==="emoji"?{e:u.avatar.e, hue:u.avatar.hue, light:u.avatar.light}:null;
+    people.push(a?{uid:id, name:u.name, a}:{uid:id, name:u.name}); }
+  const key=JSON.stringify(people)+(state.fof!==false);
+  if(!force && key===circleKey) return; circleKey=key;
+  try{ await FBX.setDoc(D("users",NET.uid,"circle","main"), {people:state.fof===false?[]:people.slice(0,300)}); }catch(e){ console.warn("circle", e); }
+}
+let circleTimer=null;
+function syncCircleSoon(){ clearTimeout(circleTimer); circleTimer=setTimeout(()=>syncCircle(), 2500); }
+const SUGG={at:0, list:[]};
+async function loadSuggestions(){
+  if(!NET.ready || Date.now()-SUGG.at<60000) return; SUGG.at=Date.now();
+  const mine=new Set(friendIds()), counts={};
+  for(const id of mine){
+    try{ const d=await FBX.getDoc(D("users",id,"circle","main")); if(!d.exists()) continue;
+      for(const p of (d.data().people||[])){ if(p.uid===NET.uid || mine.has(p.uid) || NET.follows.out[p.uid] || NET.follows.in[p.uid]) continue;
+        (counts[p.uid] ||= {p, via:new Set()}).via.add(id); } }catch(e){}
+  }
+  SUGG.list=Object.values(counts).map(x=>({...x.p, mutual:x.via.size, via:[...x.via]})).sort((a,b)=>b.mutual-a.mutual).slice(0,20);
+  repaint();
+}
+function suggestBox(){
+  loadSuggestions();
+  const box=h("div",{class:"box"}, h("h4",{}, h("span",{}, ic("users"), "People you may know")));
+  const list=h("div",{});
+  const paint=()=>{ list.innerHTML="";
+    const items=SUGG.list.filter(p=>!NET.follows.out[p.uid]);
+    if(!items.length){ list.append(h("p",{class:"muted"}, friendIds().length?"No suggestions yet. As your friends add friends, people you might know show up here.":"Add a friend first, and their friends will show up here.")); return; }
+    for(const p of items.slice(0,8)){
+      const avEl=p.a ? h("span",{class:"av lg", style:"--c:"+avBg(p.a)}, p.a.e) : h("span",{class:"av lg", style:"--c:hsl("+hashHue(p.uid)+" 42% 52%)"}, (p.name[0]||"?").toUpperCase());
+      list.append(h("div",{class:"row"}, avEl, h("div",{class:"nm"}, p.name, h("small",{}, p.mutual+" mutual friend"+(p.mutual===1?"":"s")+" · "+p.via.slice(0,2).map(id=>uname(id)).join(", "))),
+        h("button",{class:"pill small", onclick:async e=>{ e.target.disabled=true; await follow(p.uid); paint(); }}, "Follow"))); }
+  };
+  paint(); box.append(live(list, paint));
+  return box;
 }
 
 /* ---- groups and classes ---- */
@@ -4100,6 +4150,7 @@ async function deleteAccount(){
     await FBX.deleteDoc(D("users",NET.uid,"stats","main")).catch(()=>{});
     await FBX.deleteDoc(D("users",NET.uid,"private","main")).catch(()=>{});
     await FBX.deleteDoc(D("users",NET.uid,"photo","main")).catch(()=>{});
+    await FBX.deleteDoc(D("users",NET.uid,"circle","main")).catch(()=>{});
     await FBX.deleteDoc(D("users",NET.uid));
     try{ await fauth.currentUser.delete(); }catch(e){ await FBX.signOut(fauth); }
     state=fresh(); _saveLocal(); toast("Account deleted"); setTimeout(()=>location.reload(), 900);
@@ -4138,6 +4189,7 @@ async function adminDeleteAccount(uid){
     await del(D("users",uid,"stats","main"));
     await del(D("users",uid,"private","main"));
     await del(D("users",uid,"photo","main"));
+    await del(D("users",uid,"circle","main"));
     await FBX.deleteDoc(D("users",uid));
     NET.users[uid]={name:"Someone", gone:true};
     toast(name+"'s account was deleted");
@@ -4259,7 +4311,7 @@ function notifText(n){
   const who=n.uid?uname(n.uid,n.name):(n.name||"Someone");
   switch(n.kind){
     case "news": return n.text||"Today's news is in";
-    case "req": return who+" wants to follow you";
+    case "req": return who+" wants to follow you"+(n.via?" (from your take on “"+n.via+"”)":"");
     case "acc": return who+" accepted your request. You're friends now!";
     case "fol": return who+" followed you. You're friends now!";
     case "nudge": return who+" nudged you to keep your wave going";
@@ -4314,7 +4366,7 @@ function notifSocial(src){
   const n=(key, obj)=>{ if(seed){ state.nseen[key]=1; } else notify(key, obj); };
   if(src==="fin"){
     for(const f of Object.values(NET.follows.in)){
-      if(f.status==="pending") notify("req:"+f.from+":"+tsMs(f.at), {kind:"req", uid:f.from, go:"friends"}, seed);
+      if(f.status==="pending") notify("req:"+f.from+":"+tsMs(f.at), {kind:"req", uid:f.from, via:f.via||"", go:"friends"}, seed);
       else if(!Object.keys(state.nseen).some(k=>k.startsWith("req:"+f.from+":"))) n("fol:"+f.from, {kind:"fol", uid:f.from, go:"friends"});
     }
   }
@@ -4336,8 +4388,8 @@ netWatchInbox = function(){
   // re-subscribe the three inbox feeds so they also feed notifications
   for(const k of ["fin","fout","nudge"]){ try{ NET.subs[k](); }catch(e){} }
   const on=(key, q, fn)=>{ NET.subs[key]=FBX.onSnapshot(q, fn, e=>console.warn(key, e)); };
-  on("fin", FBX.query(C("follows"), FBX.where("to","==",NET.uid)), snap=>{ NET.follows.in={}; snap.forEach(d=>{ const x=d.data(); NET.follows.in[x.from]=x; }); fetchUsers(Object.keys(NET.follows.in)); notifSocial("fin"); repaint(); });
-  on("fout", FBX.query(C("follows"), FBX.where("from","==",NET.uid)), snap=>{ NET.follows.out={}; snap.forEach(d=>{ const x=d.data(); NET.follows.out[x.to]=x; }); fetchUsers(Object.keys(NET.follows.out)); notifSocial("fout"); repaint(); });
+  on("fin", FBX.query(C("follows"), FBX.where("to","==",NET.uid)), snap=>{ NET.follows.in={}; snap.forEach(d=>{ const x=d.data(); NET.follows.in[x.from]=x; }); fetchUsers(Object.keys(NET.follows.in)); notifSocial("fin"); syncCircleSoon(); repaint(); });
+  on("fout", FBX.query(C("follows"), FBX.where("from","==",NET.uid)), snap=>{ NET.follows.out={}; snap.forEach(d=>{ const x=d.data(); NET.follows.out[x.to]=x; }); fetchUsers(Object.keys(NET.follows.out)); notifSocial("fout"); syncCircleSoon(); repaint(); });
   on("nudge", FBX.query(C("nudges"), FBX.where("to","==",NET.uid)), snap=>{ NET.nudges=snap.docs.map(d=>({id:d.id, ...d.data()})); notifSocial("nudge"); repaint(); });
   on("mine", FBX.query(C("comments"), FBX.where("uid","==",NET.uid)), snap=>{ NET.comments.mine=snap.docs.map(d=>({id:d.id, ...d.data()})); notifSocial("mine"); });
   on("myIdeas", FBX.query(C("ideas"), FBX.where("uid","==",NET.uid)), snap=>{ NET.comments.myIdeas=snap.docs.map(d=>({id:d.id, ...d.data()})); notifSocial("ideas"); });

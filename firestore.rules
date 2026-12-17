@@ -37,7 +37,7 @@ service cloud.firestore {
     // Public profile: name, picture, private/public, friend code.
     match /users/{uid} {
       function validUser(d) {
-        return d.keys().hasOnly(['name', 'avatar', 'private', 'code', 'at', 'banned', 'admin'])
+        return d.keys().hasOnly(['name', 'avatar', 'private', 'fof', 'code', 'at', 'banned', 'admin'])
           && (d.get('admin', false) == false || exists(/databases/$(database)/documents/admins/$(me())))
           && d.name is string && d.name.size() > 0 && d.name.size() <= 30
           && d.private is bool
@@ -47,7 +47,7 @@ service cloud.firestore {
       }
       // Only you, the admin, and people you're connected to by a follow can see your profile.
       allow get: if signedIn() && (me() == uid || isAdmin()
-        || exists(/databases/$(database)/documents/follows/$(me() + '_' + uid))
+        || accepted(me(), uid)
         || exists(/databases/$(database)/documents/follows/$(uid + '_' + me())));
       allow list: if isAdmin();
       allow create: if signedIn() && me() == uid && validUser(request.resource.data) && !('banned' in request.resource.data)
@@ -70,6 +70,13 @@ service cloud.firestore {
           && request.resource.data.keys().hasOnly(['data']) && request.resource.data.data is string && request.resource.data.data.size() < 60000;
         allow delete: if signedIn() && (me() == uid || isAdmin());
       }
+      // Your friends list for "People you may know": only you, your friends and the admin.
+      match /circle/{doc} {
+        allow read: if signedIn() && (me() == uid || isAdmin() || friends(uid));
+        allow write: if signedIn() && me() == uid && request.resource.data.keys().hasOnly(['people'])
+          && request.resource.data.people is list && request.resource.data.people.size() <= 300;
+        allow delete: if signedIn() && (me() == uid || isAdmin());
+      }
       // Grade, your group list and a backup of your progress: only you.
       match /private/{doc} {
         allow read, write: if signedIn() && me() == uid;
@@ -88,12 +95,14 @@ service cloud.firestore {
     match /follows/{id} {
       allow read: if signedIn() && (resource.data.from == me() || resource.data.to == me() || isAdmin());
       allow create: if signedIn() && notBanned()
-        && request.resource.data.keys().hasOnly(['from', 'to', 'status', 'at'])
+        && request.resource.data.keys().hasOnly(['from', 'to', 'status', 'at', 'via'])
+        && (!('via' in request.resource.data) || (request.resource.data.via is string && request.resource.data.via.size() <= 80))
         && request.resource.data.from == me()
         && id == me() + '_' + request.resource.data.to
         && request.resource.data.to != me()
         && hasProfile(request.resource.data.to)
-        && request.resource.data.status == (userDoc(request.resource.data.to).data.private ? 'pending' : 'accepted');
+        && (request.resource.data.status == 'pending'
+            || (request.resource.data.status == 'accepted' && userDoc(request.resource.data.to).data.private == false));
       allow update: if signedIn() && resource.data.to == me() && resource.data.status == 'pending'
         && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
         && request.resource.data.status == 'accepted';
