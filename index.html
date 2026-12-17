@@ -606,6 +606,7 @@
   .teacher .t-disc p { margin:6px 0 10px; font-size:14px; line-height:1.5; }
   .teacher .t-story { font-weight:700; color:var(--plum); }
   .inst-steps { margin:0 0 6px; padding-left:22px; font-size:15px; line-height:1.6; } .inst-steps li { margin-bottom:6px; }
+  .intro-steps { text-align:left; margin:0 auto 12px; max-width:330px; }
 </style>
 </head>
 <body>
@@ -2034,6 +2035,7 @@ document.getElementById("meBtn").onclick=()=>setView(mePage(),"me");
    v7 FEATURES
    ========================================================= */
 Object.assign(ICONS,{
+  download:'<g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M12 7v7M9 11.5l3 3 3-3"/><path d="M10.5 18.5h3"/></g>',
   grid:'<g fill="currentColor"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2" opacity=".45"/></g>',
   letters:'<g fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="8" width="6" height="8" rx="1.5"/><rect x="9" y="8" width="6" height="8" rx="1.5" fill="currentColor"/><rect x="16" y="8" width="6" height="8" rx="1.5"/></g>',
   camera:'<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></g>',
@@ -2977,8 +2979,17 @@ const INTRO=[
   {ic:"lang", t:"Your way", b:"Read stories in 14 languages, pick a colour theme, and set a daily reminder in your Profile. There's also an Ideas board where you can suggest what we add next.", tip:"You can replay this intro from your Profile."},
   {ic:"check", t:"Ready to dive in?", b:"Make a profile to save your streak and pearls, or just look around first.", last:true}
 ];
+function introSlides(){
+  let framed=false; try{ framed = window.top!==window; }catch(e){ framed=true; }
+  const list=INTRO.slice();
+  if(!framed && !isInstalled() && location.protocol.startsWith("http")){
+    const g=installSteps();
+    list.splice(1,0,{ic:"download", t:"First, save Currents to your phone", b:"Add it to your home screen so it opens like a real app, full-screen with its own icon. Here's how in "+g.name+":", steps:g.steps, install:true, tip:"You can also do this later from your Profile."});
+  }
+  return list;
+}
 function showIntro(){
-  let i=0;
+  let i=0; const INTRO=introSlides();
   const ov=h("div",{class:"intro-ov"}), card=h("div",{class:"intro"});
   ov.append(card); document.body.append(ov);
   const mascot=document.querySelector(".mascot"); if(mascot) mascot.style.visibility="hidden";
@@ -2989,7 +3000,10 @@ function showIntro(){
     if(!s.ic){ const d=document.getElementById("dolphin"); if(d){ const c=d.cloneNode(true); c.removeAttribute("id"); c.setAttribute("class","intro-dolphin"); art.append(c); } }
     card.append(
       h("div",{class:"intro-top"}, h("span",{class:"intro-step"}, (i+1)+" / "+INTRO.length), s.last?h("span",{}):h("button",{class:"intro-skip", onclick:()=>close(false)},"Skip")),
-      art, h("h2",{}, s.t), h("p",{}, s.b), s.tip?h("div",{class:"intro-tip"}, s.tip):"",
+      art, h("h2",{}, s.t), h("p",{}, s.b),
+      s.steps ? h("ol",{class:"inst-steps intro-steps"}, s.steps.map(x=>h("li",{},x))) : "",
+      (s.install && installEvt) ? h("button",{class:"pill", style:"margin:0 0 10px", onclick:async()=>{ installEvt.prompt(); await installEvt.userChoice; installEvt=null; i++; paint(); }},"Install now") : "",
+      s.tip?h("div",{class:"intro-tip"}, s.tip):"",
       h("div",{class:"intro-dots"}, INTRO.map((_,k)=>h("i",{class:k===i?"on":""}))),
       s.last ? h("div",{class:"intro-btns"}, h("button",{class:"pill big", onclick:()=>close(true)},"Make my profile"), h("button",{class:"intro-ghost", onclick:()=>close(false)},"Just look around"))
              : h("div",{class:"intro-btns row"}, i>0?h("button",{class:"intro-ghost", onclick:()=>{i--;paint();}},"Back"):h("span",{}), h("button",{class:"pill big", onclick:()=>{i++;paint();}}, i===0?"Show me around":"Next")));
