@@ -1,0 +1,204 @@
+rules_version = '2';
+// Currents security rules. Paste this whole file into Firebase > Firestore Database > Rules, then Publish.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function me() { return request.auth.uid; }
+    function isAdmin() { return signedIn() && exists(/databases/$(database)/documents/admins/$(me())); }
+    function userDoc(u) { return get(/databases/$(database)/documents/users/$(u)); }
+    function hasProfile(u) { return exists(/databases/$(database)/documents/users/$(u)); }
+    function notBanned() { return hasProfile(me()) && userDoc(me()).data.get('banned', false) != true; }
+    function accepted(a, b) {
+      return exists(/databases/$(database)/documents/follows/$(a + '_' + b))
+        && get(/databases/$(database)/documents/follows/$(a + '_' + b)).data.status == 'accepted';
+    }
+    function friends(u) { return accepted(me(), u) || accepted(u, me()); }
+    function isMember(g) { return exists(/databases/$(database)/documents/groups/$(g)/members/$(me())); }
+    function validTake(d) {
+      return d.keys().hasOnly(['k', 'uid', 'name', 'x', 'at', 'group', 'likedBy', 'story'])
+        && d.uid == me()
+        && d.name == userDoc(me()).data.name
+        && d.x is string && d.x.size() > 0 && d.x.size() <= 280
+        && d.k is string && d.k.size() <= 120
+        && d.story is string && d.story.size() <= 80
+        && d.likedBy is list && d.likedBy.size() == 0
+        && d.at == request.time;
+    }
+    function onlyMeToggled(newList, oldList) {
+      return (newList.toSet().difference(oldList.toSet()) == [me()].toSet() && oldList.toSet().difference(newList.toSet()).size() == 0)
+          || (oldList.toSet().difference(newList.toSet()) == [me()].toSet() && newList.toSet().difference(oldList.toSet()).size() == 0);
+    }
+
+    // Admins are added by hand in the Firebase console.
+    match /admins/{uid} {
+      allow get: if signedIn() && me() == uid;
+    }
+
+    // Public profile: name, picture, private/public, friend code.
+    match /users/{uid} {
+      function validUser(d) {
+        return d.keys().hasOnly(['name', 'avatar', 'private', 'code', 'at', 'banned'])
+          && d.name is string && d.name.size() > 0 && d.name.size() <= 30
+          && d.private is bool
+          && d.code is string && d.code.size() <= 16
+          && d.avatar is map
+          && (!('data' in d.avatar) || (d.avatar.data is string && d.avatar.data.size() < 60000));
+      }
+      allow read: if signedIn();
+      allow create: if signedIn() && me() == uid && validUser(request.resource.data) && !('banned' in request.resource.data);
+      allow update: if (signedIn() && me() == uid && validUser(request.resource.data)
+                        && request.resource.data.get('banned', false) == resource.data.get('banned', false))
+                    || (isAdmin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['banned']));
+      allow delete: if signedIn() && me() == uid;
+
+      // Streak and pearls: you, your friends, and everyone if your account is public.
+      match /stats/{doc} {
+        allow read: if signedIn() && (me() == uid || isAdmin() || userDoc(uid).data.private == false || friends(uid));
+        allow write: if signedIn() && me() == uid;
+      }
+      // Grade, your group list and a backup of your progress: only you.
+      match /private/{doc} {
+        allow read, write: if signedIn() && me() == uid;
+      }
+    }
+
+    // Friend codes.
+    match /handles/{code} {
+      allow get: if signedIn();
+      allow create: if signedIn() && request.resource.data.keys().hasOnly(['uid']) && request.resource.data.uid == me() && code.size() <= 16;
+      allow delete: if signedIn() && resource.data.uid == me();
+    }
+
+    // Follows. Following a private account makes a request they must accept.
+    match /follows/{id} {
+      allow read: if signedIn() && (resource.data.from == me() || resource.data.to == me() || isAdmin());
+      allow create: if signedIn() && notBanned()
+        && request.resource.data.keys().hasOnly(['from', 'to', 'status', 'at'])
+        && request.resource.data.from == me()
+        && id == me() + '_' + request.resource.data.to
+        && request.resource.data.to != me()
+        && hasProfile(request.resource.data.to)
+        && request.resource.data.status == (userDoc(request.resource.data.to).data.private ? 'pending' : 'accepted');
+      allow update: if signedIn() && resource.data.to == me() && resource.data.status == 'pending'
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
+        && request.resource.data.status == 'accepted';
+      allow delete: if signedIn() && (resource.data.from == me() || resource.data.to == me());
+    }
+
+    // Public takes. (Group-only takes live inside each group, below.)
+    match /comments/{id} {
+      allow read: if signedIn();
+      allow create: if signedIn() && notBanned() && validTake(request.resource.data) && request.resource.data.group == null;
+      allow update: if signedIn()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['likedBy'])
+        && onlyMeToggled(request.resource.data.likedBy, resource.data.likedBy);
+      allow delete: if signedIn() && (resource.data.uid == me() || isAdmin());
+    }
+
+    // Poll votes, shown with the voter's name (or no name if they have no profile).
+    match /votes/{id} {
+      allow read: if signedIn();
+      allow create, update: if signedIn()
+        && request.resource.data.keys().hasOnly(['k', 'uid', 'name', 'opt', 'at'])
+        && request.resource.data.uid == me()
+        && id == request.resource.data.k + '__' + me()
+        && request.resource.data.opt is int && request.resource.data.opt >= 0 && request.resource.data.opt < 8
+        && (request.resource.data.name == null || (hasProfile(me()) && request.resource.data.name == userDoc(me()).data.name));
+      allow delete: if signedIn() && resource.data.uid == me();
+    }
+
+    // Anonymous totals (pick-a-side and anonymous polls): no names stored at all.
+    match /tallies/{id} {
+      function dd(n, o, f) { return n.get(f, 0) - o.get(f, 0); }
+      function okField(n, o, f) { return n.get(f, 0) is int && dd(n, o, f) >= -1 && dd(n, o, f) <= 1; }
+      function okTally(n, o) {
+        return n.keys().hasOnly(['a0', 'a1', 'a2', 'a3', 'a4', 'a5'])
+          && okField(n, o, 'a0') && okField(n, o, 'a1') && okField(n, o, 'a2')
+          && okField(n, o, 'a3') && okField(n, o, 'a4') && okField(n, o, 'a5')
+          && (dd(n, o, 'a0') + dd(n, o, 'a1') + dd(n, o, 'a2') + dd(n, o, 'a3') + dd(n, o, 'a4') + dd(n, o, 'a5')) >= -1
+          && (dd(n, o, 'a0') + dd(n, o, 'a1') + dd(n, o, 'a2') + dd(n, o, 'a3') + dd(n, o, 'a4') + dd(n, o, 'a5')) <= 1;
+      }
+      allow read: if signedIn();
+      allow create: if signedIn() && okTally(request.resource.data, {});
+      allow update: if signedIn() && okTally(request.resource.data, resource.data);
+    }
+
+    // Private groups and classes. Only people with the code can join.
+    match /groups/{gid} {
+      allow read: if signedIn() && (isMember(gid) || resource.data.owner == me() || isAdmin());
+      allow create: if signedIn() && notBanned()
+        && request.resource.data.keys().hasOnly(['name', 'code', 'owner', 'at', 'cls'])
+        && request.resource.data.owner == me()
+        && request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 40
+        && request.resource.data.code is string && request.resource.data.code.size() <= 12;
+      allow update: if signedIn() && resource.data.owner == me()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name']);
+      allow delete: if signedIn() && resource.data.owner == me();
+
+      match /members/{uid} {
+        function okMember(d) {
+          return d.keys().hasOnly(['uid', 'name', 'code', 'pts', 'streak', 'at'])
+            && d.uid == me() && d.name == userDoc(me()).data.name;
+        }
+        allow read: if signedIn() && (isMember(gid) || isAdmin());
+        allow create: if signedIn() && me() == uid && notBanned() && okMember(request.resource.data)
+          && request.resource.data.code == getAfter(/databases/$(database)/documents/groups/$(gid)).data.code;
+        allow update: if signedIn() && me() == uid && okMember(request.resource.data)
+          && request.resource.data.code == resource.data.code;
+        allow delete: if signedIn() && (me() == uid || get(/databases/$(database)/documents/groups/$(gid)).data.owner == me());
+      }
+      // Group-only takes: only members can see them.
+      match /comments/{id} {
+        allow read: if signedIn() && (isMember(gid) || isAdmin());
+        allow create: if signedIn() && notBanned() && isMember(gid) && validTake(request.resource.data) && request.resource.data.group == gid;
+        allow update: if signedIn() && isMember(gid)
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['likedBy'])
+          && onlyMeToggled(request.resource.data.likedBy, resource.data.likedBy);
+        allow delete: if signedIn() && (resource.data.uid == me() || isAdmin()
+          || get(/databases/$(database)/documents/groups/$(gid)).data.owner == me());
+      }
+    }
+    match /groupCodes/{code} {
+      allow get: if signedIn();
+      allow create: if signedIn() && request.resource.data.keys().hasOnly(['gid'])
+        && getAfter(/databases/$(database)/documents/groups/$(request.resource.data.gid)).data.owner == me()
+        && getAfter(/databases/$(database)/documents/groups/$(request.resource.data.gid)).data.code == code;
+    }
+
+    // Nudges between friends.
+    match /nudges/{id} {
+      allow read: if signedIn() && (resource.data.to == me() || resource.data.from == me());
+      allow create: if signedIn() && notBanned()
+        && request.resource.data.keys().hasOnly(['from', 'to', 'name', 'at', 'kind'])
+        && request.resource.data.from == me()
+        && request.resource.data.name == userDoc(me()).data.name
+        && friends(request.resource.data.to);
+      allow delete: if signedIn() && (resource.data.to == me() || resource.data.from == me());
+    }
+
+    // Reports: anyone can send, only admins can read.
+    match /reports/{id} {
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['cid', 'path', 'k', 'x', 'reason', 'by', 'who', 'name', 'at', 'kind'])
+        && request.resource.data.by == me()
+        && request.resource.data.x is string && request.resource.data.x.size() <= 400;
+      allow read, update, delete: if isAdmin();
+    }
+
+    // Ideas board.
+    match /ideas/{id} {
+      allow read: if signedIn();
+      allow create: if signedIn() && notBanned()
+        && request.resource.data.keys().hasOnly(['uid', 'name', 'cat', 'x', 'at', 'votes', 'status'])
+        && request.resource.data.uid == me()
+        && request.resource.data.name == userDoc(me()).data.name
+        && request.resource.data.x is string && request.resource.data.x.size() > 0 && request.resource.data.x.size() <= 300
+        && request.resource.data.votes is list && request.resource.data.votes.size() == 0
+        && request.resource.data.status == 'New';
+      allow update: if (signedIn() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['votes'])
+                        && onlyMeToggled(request.resource.data.votes, resource.data.votes))
+                    || (isAdmin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status']));
+      allow delete: if signedIn() && (resource.data.uid == me() || isAdmin());
+    }
+  }
+}
