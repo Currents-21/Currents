@@ -1565,12 +1565,39 @@ function timeTravel(){
       splash.now(LIVE.on ? (e.d==="today" ? "Back to today's stories!" : "Here's what was in the news that day.") : msgs[e.d], "excited", null, 4200); }}, e.label))));
 }
 
+
+/* =========================================================
+   ANONYMOUS STATS (GoatCounter)
+   Counts visits, votes, answers and games. No names, no
+   personal details, no cookies. Put your GoatCounter code
+   below (the "xxx" in xxx.goatcounter.com) to switch it on.
+   ========================================================= */
+const STATS_CODE = "";
+const statsQueue=[];
+function statsOn(){ return !!STATS_CODE && location.protocol.startsWith("http") && !/localhost|127\.0\.0\.1/.test(location.hostname); }
+(function loadStats(){
+  if(!statsOn()) return;
+  window.goatcounter={no_onload:false};
+  const sc=document.createElement("script"); sc.async=true; sc.src="https://gc.zgo.at/count.js";
+  sc.dataset.goatcounter="https://"+STATS_CODE+".goatcounter.com/count";
+  sc.onload=()=>{ while(statsQueue.length) send(statsQueue.shift()); };
+  document.head.append(sc);
+  function send(o){ try{ window.goatcounter.count(o); }catch(e){} }
+  window.__statsSend=send;
+})();
+function track(path, title, event=true){
+  if(!statsOn()) return;
+  const o={path:String(path).slice(0,180), title:String(title||path).slice(0,180), event};
+  if(window.goatcounter && window.goatcounter.count && window.__statsSend) window.__statsSend(o); else statsQueue.push(o);
+}
+const cleanQ=t=>String(t||"").replace(/\s+/g," ").trim();
+
 /* ---------- Install as an app ---------- */
 let installEvt=null;
 const isInstalled=()=>window.matchMedia("(display-mode: standalone)").matches || navigator.standalone===true;
 const isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent);
 window.addEventListener("beforeinstallprompt", e=>{ e.preventDefault(); installEvt=e; if(document.querySelector(".nav button.on")?.dataset.tab==="today") setView(today(),"today"); });
-window.addEventListener("appinstalled", ()=>{ installEvt=null; toast("Currents is on your home screen!"); });
+window.addEventListener("appinstalled", ()=>{ installEvt=null; track("install/app","Installed to home screen"); toast("Currents is on your home screen!"); });
 if("serviceWorker" in navigator && location.protocol.startsWith("http")){
   try{
     const hadController=!!navigator.serviceWorker.controller; let reloaded=false;
@@ -1655,6 +1682,7 @@ function today(){
    STORY
    ========================================================= */
 function openStory(id, focus){
+  try{ const st0=STORIES.find(x=>x.id===id); track("/story/"+id, st0?st0.short:id, false); }catch(e){}
   const s=trI(getStory(id)), t=TOPICS[s.topic];
   const page=h("div",{class:"page","data-story":id},
     h("button",{class:"back", onclick:()=>setView(today(),"today")}, U("back","← Back")),
@@ -1691,6 +1719,7 @@ function quizBox(s){
     const b=h("button",{class:"opt"},o);
     if(done){ b.disabled=true; if(i===s.quiz.a) b.classList.add("right"); }
     b.onclick=()=>{
+      if(!b.dataset.tracked && !opts.dataset.tracked){ opts.dataset.tracked=1; track("quiz/"+K+"/"+(i===s.quiz.a?"right":"wrong"), "Question: "+cleanQ(s.quiz.q)+" → "+(i===s.quiz.a?"right first try":"wrong first try")); }
       if(i===s.quiz.a){
         b.classList.add("right"); opts.querySelectorAll(".opt").forEach(x=>x.disabled=true);
         const before=streak(); state.engaged[K]=ds(); if(!state.days.includes(ds())) state.days.push(ds()); save();
@@ -1721,7 +1750,7 @@ function pollBox(s, cbox){
       const b=h("button",{class:"opt"+(mine===i?" mine":"")},
         mine!=null?h("span",{class:"fill",style:"width:"+pct+"%"}):null,
         h("span",{class:"lab"}, h("span",{},o), mine!=null?h("span",{},pct+"%"):null));
-      b.onclick=()=>{ const first=state.votes[K]==null; state.votes[K]=i; save(); paint(); if(first){ splash.now("Ooh, good pick! +"+POINTS.vote+" pearls. Tell everyone why?", "excited", null, 3600); checkBadges(); } };
+      b.onclick=()=>{ const first=state.votes[K]==null; state.votes[K]=i; save(); paint(); if(first) track("poll/"+K+"/"+i, "Poll: "+cleanQ(s.poll.q)+" → "+s.poll.options[i]); if(first){ splash.now("Ooh, good pick! +"+POINTS.vote+" pearls. Tell everyone why?", "excited", null, 3600); checkBadges(); } };
       opts.append(b);
     });
     if(mine!=null){
@@ -1815,7 +1844,7 @@ function commentsBox(s){
     if(problem){ splash.now(problem, "thinking", "wiggle", 5200); return; }
     if(!state.rulesOk){ openRules(post); return; }
     if(!state.profile){ pending={id:s.id,x}; input.value=""; openSignup(); toast("Make a profile to post your take"); return; }
-    (state.comments[s.id] ||= []).push({t:"now", x}); save(); input.value=""; paint();
+    (state.comments[s.id] ||= []).push({t:"now", x}); save(); input.value=""; paint(); track("comment/"+s.id, "Comment posted on: "+(s.short||s.id));
     const idx=state.comments[s.id].length-1;
     setTimeout(()=>{ ((state.botReplies ||= {})[s.id] ||= {})[idx]=botReply(s); save(); paint(); }, 2200);
     splash.now("Love that take! +"+POINTS.comment+" pearls", "excited", "jump", 3200); checkBadges();
@@ -1936,6 +1965,7 @@ function mePage(){
     settingsBox(),
     h("button",{class:"more", onclick:()=>showIntro()},"Replay the intro"),
     isInstalled()?"":h("button",{class:"more", onclick:installSheet},"Add Currents to your home screen"),
+    h("p",{class:"proto-note"},"Currents counts anonymous stats, like visits, votes and quiz answers, to improve the app. It never collects your name, photo, comments or anything that identifies you."),
     h("button",{class:"more", onclick:()=>{ if(confirm("Reset everything on this device?")){ state=fresh(); save(); setView(today(),"today"); } }},"Reset everything on this device"));
 }
 
@@ -2048,6 +2078,7 @@ document.getElementById("signup").onclick=e=>{ if(e.target.id==="signup") closeS
 document.getElementById("suSave").onclick=()=>{
   const n=document.getElementById("suName").value.trim(); if(!n){ document.getElementById("suName").focus(); return; }
   const isNew=!state.profile;
+  if(isNew){ const gr=document.getElementById("suGrade").value||"Not given"; track("signup/"+gr.toLowerCase().replace(/[^a-z0-9]+/g,"-"), "New profile: "+gr); }
   state.profile={name:n, grade:document.getElementById("suGrade").value, avatar:draftAvatar};
   if(pending){ (state.comments[pending.id] ||= []).push({t:"now", x:pending.x}); pending=null; }
   save(); closeSignup(); toast(isNew?"Welcome, "+n+"!":"Profile saved"); checkBadges();
@@ -2258,7 +2289,7 @@ function langNote(s){
 }
 function storyTools(s){
   const sel=h("select",{class:"tool-select", "aria-label":"Language"}, Object.entries(LANGS).map(([k,v])=>{ const o=h("option",{value:k}, v); if(k===curLang()) o.selected=true; return o; }));
-  sel.onchange=()=>{ state.settings.lang=sel.value; save(); const y=window.scrollY; openStory(s.id); window.scrollTo(0,y); };
+  sel.onchange=()=>{ state.settings.lang=sel.value; save(); track("lang/"+sel.value, "Language: "+(LANGS[sel.value]||sel.value)); const y=window.scrollY; openStory(s.id); window.scrollTo(0,y); };
   return h("div",{class:"tools"}, h("label",{class:"tool"}, ic("lang"), sel));
 }
 
@@ -2427,7 +2458,7 @@ function renderRecap(){
 }
 function finishRecap(){
   const before=points(), n=RECAP.length;
-  if(!state.recap || game.score>state.recap.score) state.recap={score:game.score}; save(); checkBadges();
+  track("game/recap/"+game.score, "Recap quiz score "+game.score); if(!state.recap || game.score>state.recap.score) state.recap={score:game.score}; save(); checkBadges();
   const people=Object.entries(RECAP_FRIENDS).map(([id,sc])=>({...friendById(id), sc})).concat([{...ME, id:"me", name:myName(), sc:game.score}]).sort((a,b)=>b.sc-a.sc);
   const board=h("div",{class:"box"}, h("h4",{},"Friends this week"));
   people.forEach((p,i)=>board.append(h("div",{class:"row"+(p.me?" me":"")}, h("span",{class:"rank"},String(i+1)), av(p,"av lg"), h("div",{class:"nm"}, p.me?(state.profile?p.name+" (you)":"You"):p.name), h("span",{class:"sc"}, p.sc+"/"+n))));
@@ -2460,7 +2491,7 @@ function renderFake(){
 }
 function finishFake(){
   const n=FAKE_ROUNDS.length;
-  if(!state.fake || game.score>state.fake.score) state.fake={score:game.score}; save(); checkBadges();
+  track("game/fake/"+game.score, "Real or fake score "+game.score); if(!state.fake || game.score>state.fake.score) state.fake={score:game.score}; save(); checkBadges();
   setView(h("div",{class:"page"},
     h("button",{class:"back", onclick:()=>setView(playPage(),"play")},"← Play"),
     h("div",{class:"score-big"}, h("b",{}, game.score+"/"+n), h("span",{}, game.score===n?"Fake-news detective!":"Keep practising!")),
@@ -2501,11 +2532,11 @@ function connectPage(){
     if(game.sel.length!==4) return;
     const g=left.find(g=>g.words.every(w=>game.sel.includes(w)));
     let msg;
-    if(g){ st.found.push(g.lvl); game.sel=[]; if(st.found.length===4){ st.done=true; st.won=true; msg=["You solved it! +"+POINTS.puzzle+" pearls", "excited", "jump", 3000]; }
+    if(g){ st.found.push(g.lvl); game.sel=[]; if(st.found.length===4){ st.done=true; st.won=true; track("game/connections/won","Connections solved"); msg=["You solved it! +"+POINTS.puzzle+" pearls", "excited", "jump", 3000]; }
       else msg=["Nice! That's one group.", "excited", null, 1800]; }
     else { st.mistakes++; const oneAway=left.some(g=>g.words.filter(w=>game.sel.includes(w)).length===3);
       msg=[oneAway?"So close! One away...":"Not a group. Try again!", "thinking", "wiggle", 2200];
-      if(st.mistakes>=4){ st.done=true; st.won=false; st.found=[...st.found, ...left.map(g=>g.lvl).filter(l=>!st.found.includes(l))]; game.sel=[]; msg=["Out of tries! Here are the groups.", "thinking", null, 2600]; } }
+      if(st.mistakes>=4){ st.done=true; st.won=false; track("game/connections/lost","Connections not solved"); st.found=[...st.found, ...left.map(g=>g.lvl).filter(l=>!st.found.includes(l))]; game.sel=[]; msg=["Out of tries! Here are the groups.", "thinking", null, 2600]; } }
     save(); checkBadges(); setView(connectPage(),"play"); splash.now(...msg);
   };
   page.append(solved);
@@ -2549,8 +2580,8 @@ function wordPage(){
     let msg=null;
     if(k==="ENTER"){ if(game.cur.length<5){ splash.now("Needs 5 letters!", "thinking", "wiggle", 1500); return; }
       st.guesses.push(game.cur); const won=game.cur===ans; game.cur="";
-      if(won){ st.done=true; st.won=true; msg=[["Genius!","Brilliant!","Nice one!","Got it!","Phew!","Just made it!"][st.guesses.length-1]+" +"+POINTS.puzzle+" pearls", "excited", "jump", 3000]; }
-      else if(st.guesses.length>=6){ st.done=true; st.won=false; msg=["So close! The word was "+ans+".", "thinking", null, 3000]; }
+      if(won){ st.done=true; st.won=true; track("game/word/won/"+st.guesses.length,"Word game solved in "+st.guesses.length); msg=[["Genius!","Brilliant!","Nice one!","Got it!","Phew!","Just made it!"][st.guesses.length-1]+" +"+POINTS.puzzle+" pearls", "excited", "jump", 3000]; }
+      else if(st.guesses.length>=6){ st.done=true; st.won=false; track("game/word/lost","Word game not solved"); msg=["So close! The word was "+ans+".", "thinking", null, 3000]; }
       save(); checkBadges(); }
     else if(k==="DEL") game.cur=game.cur.slice(0,-1);
     else if(game.cur.length<5) game.cur+=k;
@@ -2929,7 +2960,7 @@ function sideBox(d){
     const mine=state.votes[K], counts=d.sideSeed.slice(); if(mine!=null) counts[mine]++;
     const total=Math.max(1,counts.reduce((a,b)=>a+b,0));
     if(mine==null){
-      wrap.append(h("div",{class:"side-btns"}, labels.map((l,i)=>h("button",{class:"side-pick "+["a","b","m"][i], onclick:()=>{ state.votes[K]=i; save(); paint(); splash.now("Locked in, and it stays secret. Now read the other side's best points!", "excited", null, 3400); checkBadges(); }}, l))));
+      wrap.append(h("div",{class:"side-btns"}, labels.map((l,i)=>h("button",{class:"side-pick "+["a","b","m"][i], onclick:()=>{ state.votes[K]=i; save(); paint(); track("side/"+d.id+"/"+i, "Side: "+d.title+" → "+l); splash.now("Locked in, and it stays secret. Now read the other side's best points!", "excited", null, 3400); checkBadges(); }}, l))));
     } else {
       const bar=h("div",{class:"split"}, counts.map((c,i)=>h("i",{class:["a","b","m"][i], style:"width:"+(c/total*100)+"%"})));
       wrap.append(bar, h("div",{class:"split-leg"}, labels.map((l,i)=>h("span",{class:i===mine?"me":""}, h("b",{class:"dot "+["a","b","m"][i]}), l+" "+Math.round(counts[i]/total*100)+"%"+(i===mine?" (you)":"")))),
@@ -3018,7 +3049,7 @@ function showIntro(){
   const ov=h("div",{class:"intro-ov"}), card=h("div",{class:"intro"});
   ov.append(card); document.body.append(ov);
   const mascot=document.querySelector(".mascot"); if(mascot) mascot.style.visibility="hidden";
-  const close=(signup)=>{ state.onboarded=true; greeted=true; save(); ov.remove(); if(mascot) mascot.style.visibility=""; if(signup) openSignup(); else splash.say("Tap any story to start. I'll be down here if you need me!", "excited", "jump", 4200); };
+  const close=(signup)=>{ track("intro/"+(i>=INTRO.length-1?"finished":"skipped-at-"+(i+1)), i>=INTRO.length-1?"Intro finished":"Intro skipped at card "+(i+1)); state.onboarded=true; greeted=true; save(); ov.remove(); if(mascot) mascot.style.visibility=""; if(signup) openSignup(); else splash.say("Tap any story to start. I'll be down here if you need me!", "excited", "jump", 4200); };
   function paint(){
     const s=INTRO[i]; card.innerHTML="";
     const art = s.ic ? h("div",{class:"intro-art"}, ic(s.ic,"ico-xl")) : h("div",{class:"intro-art gab"});
@@ -3140,7 +3171,7 @@ function startLive(){
 const today_page = ()=>today();
 
 const PAGES={today:()=>today(), history:()=>historyPage(), polls:()=>talkMode==="debates"?debatesPage():pollsPage(), play:()=>playPage(), friends:()=>friendsPage(), me:()=>mePage()};
-document.querySelectorAll(".nav button").forEach(b=>b.onclick=()=>{ const t=b.dataset.tab; lastViewKey=""; setView(PAGES[t](), t); });
+document.querySelectorAll(".nav button").forEach(b=>b.onclick=()=>{ const t=b.dataset.tab; lastViewKey=""; track("/tab/"+t, "Tab: "+b.textContent.trim(), false); setView(PAGES[t](), t); });
 
 /* ---------- Final version: no made-up people or numbers ---------- */
 FRIENDS.length=0; FEED.length=0; DEMO_IDEAS.length=0;
@@ -3154,6 +3185,7 @@ function hideLoader(){
   setTimeout(()=>{ const el=document.getElementById("loader"); if(el){ el.classList.add("gone"); setTimeout(()=>el.remove(),500); } afterLoad(); }, Math.max(0, 1100-(Date.now()-loaderStart)));
 }
 startLive().then(hideLoader, hideLoader);
+track("open/"+(isInstalled()?"home-screen":"browser"), isInstalled()?"Opened from home screen":"Opened in a browser");
 setTimeout(hideLoader, 4000);
 function afterLoad(){
 if(!state.onboarded && !state.profile) setTimeout(showIntro, 250);
