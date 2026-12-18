@@ -722,6 +722,10 @@
   .pg-in-left { animation:pgLeft .28s cubic-bezier(.2,.8,.2,1) both; }
   .pg-in-up { animation:pgUp .22s ease-out both; }
   html, body { overflow-x:hidden; }
+
+  .news-status.good { border:2px solid rgba(46,157,91,.45); }
+  .news-status.bad { border:2px solid rgba(192,57,43,.55); background:#fff5f3; }
+  .news-status .ns-main { font-weight:800; margin:0; font-size:16px; }
 </style>
 </head>
 <body>
@@ -4767,6 +4771,25 @@ async function adminDeleteAccount(uid){
     setView(adminPage(),"me");
   }catch(e){ console.warn(e); toast("Couldn't delete everything. Check the rules are up to date."); }
 }
+/* News status: is today's edition live on the website? */
+let NEWS_STATUS=null, newsStatusAt=0;
+function newsStatusBox(){
+  if(Date.now()-newsStatusAt>60000){ newsStatusAt=Date.now();
+    getJSON("data/today.json").then(t=>{ NEWS_STATUS={date:t.date, updated:t.updated, n:(t.stories||[]).length, top:(t.top||[]).length, mid:!!(t.stories||[]).some(x=>(x.updates||[]).length||x.breaking)}; repaint(); }).catch(()=>{ NEWS_STATUS={error:true}; repaint(); });
+  }
+  const st=NEWS_STATUS;
+  const box=h("div",{class:"box news-status"}, h("h4",{}, h("span",{}, ic("bolt"), "News status")));
+  if(!st){ box.append(h("p",{class:"muted"},"Checking…")); return box; }
+  if(st.error){ box.classList.add("bad"); box.append(h("p",{},"⚠️ Couldn't load today's news file. The website may be down or the file may be broken.")); return box; }
+  const today=ds(), fresh=st.date===today;
+  const hm=st.updated ? new Date(st.updated).toLocaleTimeString("en-ZA",{hour:"2-digit", minute:"2-digit", timeZone:"Africa/Johannesburg"}) : "?";
+  const day=new Date(st.date+"T12:00:00").toLocaleDateString("en-ZA",{weekday:"long", day:"numeric", month:"long"});
+  box.classList.add(fresh?"good":"bad");
+  box.append(...[h("p",{class:"ns-main"}, fresh?"✅ Today's news is live":"⚠️ The news hasn't updated today"),
+    h("p",{class:"muted",style:"margin:4px 0 0"}, "Edition: "+day+" · last updated "+hm+" · "+st.n+" stories"+(st.mid?" · midday update done":"")),
+    fresh ? null : h("p",{style:"margin:8px 0 0;font-size:14px"}, "The 06:07 news check should fix this automatically. If it's still red later, tell Claude.")].filter(Boolean));
+  return box;
+}
 let adminCounts=null;
 async function adminStripNames(){
   if(state.namesStripped) return;
@@ -4791,6 +4814,7 @@ function adminPage(){
     h("div",{class:"date"},"Only you can see this page."));
   page.append(h("div",{class:"admin-counts"}, Object.entries(adminCounts||{}).map(([k,v])=>h("div",{class:"stat"}, h("b",{},String(v)), h("span",{},k)))),
     h("a",{class:"pill ghost small", href:"https://currents-news.goatcounter.com", target:"_blank", rel:"noopener", style:"display:inline-block;margin:0 0 14px"},"Open visit stats ↗"));
+  page.append(newsStatusBox());
   const reps=NET.comments.reports||[];
   const rb=h("div",{class:"box"}, h("h4",{}, "Reports ("+reps.length+")"));
   for(const r of reps) rb.append(h("div",{class:"report-row"},
