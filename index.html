@@ -714,6 +714,14 @@
 
   .float-nav { position:fixed; left:max(14px, calc(50% - 246px)); bottom:calc(78px + env(safe-area-inset-bottom)); z-index:29; background:var(--sea,#0f4c5c); color:#fff; border:0; border-radius:999px; padding:10px 16px; font:inherit; font-weight:800; font-size:14px; box-shadow:0 6px 18px rgba(15,40,60,.25); cursor:pointer; opacity:0; transform:translateY(12px); pointer-events:none; transition:opacity .2s, transform .2s; max-width:55vw; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .float-nav.on { opacity:1; transform:none; pointer-events:auto; }
+
+  @keyframes pgRight { from { transform:translateX(42px); opacity:0; } to { transform:none; opacity:1; } }
+  @keyframes pgLeft { from { transform:translateX(-42px); opacity:0; } to { transform:none; opacity:1; } }
+  @keyframes pgUp { from { transform:translateY(14px); opacity:0; } to { transform:none; opacity:1; } }
+  .pg-in-right { animation:pgRight .28s cubic-bezier(.2,.8,.2,1) both; }
+  .pg-in-left { animation:pgLeft .28s cubic-bezier(.2,.8,.2,1) both; }
+  .pg-in-up { animation:pgUp .22s ease-out both; }
+  html, body { overflow-x:hidden; }
 </style>
 </head>
 <body>
@@ -1571,7 +1579,17 @@ function setView(node, tab){
   const key=tab+"|"+(node.dataset.story||"")+"|"+(head?head.textContent:"");
   const v=document.getElementById("view"), y=window.scrollY, same=(key===lastViewKey);
   if(same) v.style.minHeight=v.offsetHeight+"px";
+  // Slide animation: deeper pages slide in from the right, going back slides in from the left, switching tabs fades up.
+  let anim="";
+  if(!same && lastViewKey){
+    const wasDeep=!!v.querySelector(".back"), isDeep=!!node.querySelector(".back"), prevTab=lastViewKey.split("|")[0];
+    if(isDeep && (!wasDeep || prevTab===tab && node.dataset.story)) anim="pg-in-right";
+    else if(wasDeep && !isDeep && prevTab===tab) anim="pg-in-left";
+    else if(prevTab!==tab) anim="pg-in-up";
+    else anim=isDeep?"pg-in-right":"pg-in-left";
+  }
   v.innerHTML=""; v.append(node);
+  if(anim && !matchMedia("(prefers-reduced-motion: reduce)").matches){ node.classList.remove("pg-in-right","pg-in-left","pg-in-up"); void node.offsetWidth; node.classList.add(anim); node.addEventListener("animationend", ()=>node.classList.remove(anim), {once:true}); }
   if(same){ window.scrollTo(0,y); requestAnimationFrame(()=>{ v.style.minHeight=""; window.scrollTo(0,y); }); }
   else window.scrollTo(0,0);
   lastViewKey=key;
