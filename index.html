@@ -1484,8 +1484,8 @@ const BADGES = [
   {id:"debater", e:"mic", name:"Making waves",        how:"Post 5 takes",                 test:()=>myComments()>=5},
   {id:"fire",    e:"wave", name:"Riding the wave",        how:"Keep a 3-day wave streak",             test:()=>streak()>=3},
   {id:"voter",   e:"shell", name:"Voice of the sea", how:"Vote in 10 polls",          test:()=>Object.keys(state.votes).length>=10},
-  {id:"globe",   e:"anchor", name:"Open-ocean explorer",   how:"Finish stories from 4 world regions", test:()=>new Set(STORIES.filter(s=>state.engaged[s.id] && !/Africa$/.test(s.where) && s.where!=="Global").map(s=>s.where)).size>=4},
-  {id:"spectrum",e:"coral", name:"Coral reef",  how:"Finish a story in every topic",   test:()=>new Set(STORIES.filter(s=>state.engaged[s.id]).map(s=>s.topic)).size===Object.keys(TOPICS).length}
+  {id:"globe",   e:"anchor", name:"Open-ocean explorer",   how:"Finish stories from 4 world regions", test:()=>new Set(STORIES.filter(s=>state.engaged[s.key||s.id] && !/Africa$/.test(s.where) && s.where!=="Global").map(s=>s.where)).size>=4},
+  {id:"spectrum",e:"coral", name:"Coral reef",  how:"Finish a story in every topic",   test:()=>new Set(STORIES.filter(s=>state.engaged[s.key||s.id]).map(s=>s.topic)).size===Object.keys(TOPICS).length}
 ];
 function checkBadges(){
   for(const b of BADGES){ if(!state.badges.includes(b.id) && b.test()){ state.badges.push(b.id); save(); splash.say("You unlocked a badge: "+b.name+"!", "excited", "jump", 3600); } }
@@ -2082,7 +2082,7 @@ function mePage(){
     h("button",{class:"share", onclick:()=>openSignup()},"Make my profile"),
     h("button",{class:"more", onclick:()=>showIntro()},"Replay the intro"),
     isInstalled()?"":h("button",{class:"more", onclick:installSheet},"Add Currents to your home screen"));
-  const done=STORIES.filter(s=>state.engaged[s.id]), covered=new Set(done.map(s=>s.topic));
+  const done=STORIES.filter(s=>state.engaged[s.key||s.id]), covered=new Set(done.map(s=>s.topic));
   const missing=Object.keys(TOPICS).filter(k=>!covered.has(k));
   return h("div",{class:"page"},
     h("div",{class:"prof-head"}, av(ME,"av xl"),
