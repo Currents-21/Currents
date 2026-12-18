@@ -1,0 +1,1073 @@
+{
+ "date": "2026-12-18",
+ "updated": "2026-12-18T03:30:50.600Z",
+ "top": [
+  "nsfas-2027",
+  "eskom-hike",
+  "proteas-nortje",
+  "duterte-ousted",
+  "tiktok-fine"
+ ],
+ "more": [
+  "un-peacekeepers",
+  "ai-lawsuit",
+  "orlen-cyber",
+  "eu-sanctions",
+  "teen-births",
+  "mbeki-migrants",
+  "tiny-shrew",
+  "heatwave",
+  "climate-fund"
+ ],
+ "stories": [
+  {
+   "id": "nsfas-2027",
+   "topic": "education",
+   "where": "Pretoria, South Africa",
+   "short": "NSFAS can't fund every student in 2027",
+   "summary": [
+    "NSFAS, the government scheme that pays for poorer students to study, says its money won't stretch to everyone next year. About 1.4 million people applied, around 800 000 qualify, but it expects to fund only just over 710 000 students in total.",
+    "The board says students already studying get paid for first. New applicants will be ranked by a means test, poorest first. It has a R52.5-billion budget for 2027 and a R12.2-billion gap this year, and warns that students left out may protest."
+   ],
+   "why": "If you're in matric or Grade 11, this could decide whether you get a bursary, so applying early and keeping documents ready matters.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-17-nsfas-cannot-fund-every-eligible-student-in-2027-as-funding-crisis-deepens/"
+    },
+    {
+     "o": "sabc",
+     "name": "SABC News",
+     "t": "News report",
+     "url": "https://www.sabcnews.com/sabcnews/nsfas-to-fund-fewer-students-in-2027-as-funding-gap-hits-r12-2bn/"
+    }
+   ],
+   "quiz": {
+    "q": "Who will NSFAS fund first in 2027?",
+    "options": [
+     "Brand-new students",
+     "Students already studying",
+     "Only TVET students"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "If there isn't enough money, who should NSFAS fund first?",
+    "options": [
+     "Students already studying",
+     "New students from the poorest homes",
+     "Split it equally"
+    ],
+    "seed": [
+     14,
+     11,
+     9
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Funding students already studying first makes sense to me. NSFAS says they've started their degrees, and dropping them halfway would waste the money already spent on them."
+    },
+    {
+     "b": "pip",
+     "x": "I'd put the poorest new students first. About 800 000 qualify but only around 155 000 new places exist, so the kids with the least are most likely to miss out completely."
+    },
+    {
+     "b": "finn",
+     "x": "Besides NSFAS, what other ways could SA help young people study after school: cheaper TVET courses, company bursaries, online degrees? Which ones actually work where you live?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "eskom-hike",
+   "topic": "economy",
+   "where": "South Africa",
+   "short": "Electricity prices to rise almost 9%",
+   "summary": [
+    "Nersa, the energy regulator, has approved an average 8.83% electricity price increase for people who buy power directly from Eskom, starting on 1 April 2027. People who buy power through their municipality face an 8.84% rise from 1 July 2027.",
+    "Nersa says it considered worries about how much households can afford. Critics, including energy expert Prof Vally Padayachee, say the hike is bad for consumers and the economy. It is higher than inflation, which is currently 5.4%."
+   ],
+   "why": "Higher electricity bills squeeze family budgets, which can mean less money for data, transport and treats at home.",
+   "sources": [
+    {
+     "o": "witness",
+     "name": "The Witness",
+     "t": "News report",
+     "url": "https://witness.co.za/news/2026/12/17/breaking-news-nersa-approves-eskom-electricity-tariff-hikes-of-nearly-9/"
+    },
+    {
+     "o": "sabc",
+     "name": "SABC News",
+     "t": "News report",
+     "url": "https://www.sabcnews.com/sabcnews/new-electricity-tariff-increase-catastrophic-for-consumers-padayachee/"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/15/sa-s-annual-inflation-rate-edges-higher-to-54-in-november"
+    }
+   ],
+   "quiz": {
+    "q": "When does the new Eskom tariff start for direct customers?",
+    "options": [
+     "1 January 2027",
+     "1 July 2027",
+     "1 April 2027"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "What's the best way for families to handle rising power prices?",
+    "options": [
+     "Use less electricity",
+     "Go solar if possible",
+     "Government should cap prices",
+     "Not sure"
+    ],
+    "seed": [
+     8,
+     15,
+     12,
+     5
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Using less is the quickest fix. With prices going up 8.83%, switching off geysers and lights you don't need is something every family can start this week."
+    },
+    {
+     "b": "pip",
+     "x": "Cutting back only goes so far. The hike is bigger than 5.4% inflation, so I think the price itself is the problem, not how careful families are."
+    },
+    {
+     "b": "finn",
+     "x": "Does your home do anything to save electricity, like timers, solar lights or gas stoves? What would actually work in your house?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "proteas-nortje",
+   "topic": "sport",
+   "where": "Johannesburg, South Africa",
+   "short": "Nortje's six wickets drag Proteas back",
+   "summary": [
+    "The first Test against England started at the Wanderers on Thursday. England chose to bat and raced along, with openers Ben Duckett (94) and Emilio Gay (84) putting on 173 runs together.",
+    "Then fast bowler Anrich Nortje took 6 for 75, including Joe Root and Harry Brook in back-to-back balls. England ended the day on 342 for 9. Captain Temba Bavuma is back from injury for the three-Test series."
+   ],
+   "why": "The Proteas are trying to win a home series against England for the first time since 2000, and stadiums are filling up again.",
+   "sources": [
+    {
+     "o": "citizen",
+     "name": "The Citizen",
+     "t": "News report",
+     "url": "https://www.citizen.co.za/sport/cricket/anrich-nortje-proteas-england-day-one-first-test/"
+    },
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-17-nortje-rips-through-england-to-spark-proteas-fightback/"
+    }
+   ],
+   "quiz": {
+    "q": "How many wickets did Anrich Nortje take on day one?",
+    "options": [
+     "Four",
+     "Six",
+     "Nine"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Who wins this Test?",
+    "options": [
+     "Proteas",
+     "England",
+     "It's a draw"
+    ],
+    "seed": [
+     22,
+     9,
+     6
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Proteas all the way. England were cruising at 244 for 2, then Nortje ripped through them. That kind of comeback gives a team serious belief."
+    },
+    {
+     "b": "pip",
+     "x": "I'd still back England. Duckett and Gay scored 173 together, so the Proteas batters now have to chase a big total on a tough day two."
+    },
+    {
+     "b": "finn",
+     "x": "Fans are queuing for hours again. What makes you want to watch a sport live instead of on your phone?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "duterte-ousted",
+   "topic": "politics",
+   "where": "Manila, Philippines",
+   "short": "Philippines vice-president removed from office",
+   "summary": [
+    "The Philippine Senate, sitting as a court, found Vice-President Sara Duterte guilty in her impeachment trial on Thursday. Fifteen senators voted guilty, four not guilty and one abstained. The charge said she had about P817 million in wealth she couldn't explain.",
+    "She is removed from office and banned from ever holding public office, which ends her planned 2028 run for president. She is the first Philippine vice-president removed this way. Duterte denied the claims and called the trial political persecution."
+   ],
+   "why": "It shows how a parliament can remove a top leader, a power South Africa's Parliament also has through its own impeachment rules.",
+   "sources": [
+    {
+     "o": "inquirer",
+     "name": "Philippine Daily Inquirer",
+     "t": "News report",
+     "url": "https://newsinfo.inquirer.net/2358384/sara-duterte-ousted-disqualified-from-running-in-2028"
+    },
+    {
+     "o": "rappler",
+     "name": "Rappler",
+     "t": "News report",
+     "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
+    }
+   ],
+   "quiz": {
+    "q": "What punishment did Sara Duterte get?",
+    "options": [
+     "A fine only",
+     "Removal and a lifetime ban from office",
+     "A short suspension"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should politicians found guilty in impeachment be banned from office for life?",
+    "options": [
+     "Yes, for life",
+     "Only for some years",
+     "No, voters should decide"
+    ],
+    "seed": [
+     17,
+     10,
+     8
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "A lifetime ban sounds right to me. Fifteen senators found she couldn't explain about P817 million. Leaders who fail that test shouldn't get another go at public money."
+    },
+    {
+     "b": "pip",
+     "x": "I lean towards letting voters decide. Duterte calls it political persecution, and a ban means people can't choose her in 2028 even if they still want to."
+    },
+    {
+     "b": "finn",
+     "x": "Who should have the final say on whether a leader is fit for office: Parliament, the courts or voters? Does it change depending on the country?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "tiktok-fine",
+   "topic": "tech",
+   "where": "Brussels, Europe",
+   "short": "EU fines TikTok R36bn over addictive design",
+   "summary": [
+    "The European Commission fined TikTok €1.91 billion (about R36 billion), its biggest fine yet under the Digital Services Act. It says TikTok ignored how infinite scroll, autoplay, short videos and personalised feeds harm users' wellbeing, especially young people.",
+    "TikTok must change its design in Europe. Reports say this includes switching off features like infinite scroll, adding screen-time breaks that work and keeping minors off the app at night. TikTok says it offered changes that were ignored."
+   ],
+   "why": "The rules only apply in Europe for now, but changes there often spread, so the app you use could look different one day.",
+   "sources": [
+    {
+     "o": "eu",
+     "name": "European Commission",
+     "t": "News report",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+    },
+    {
+     "o": "iol",
+     "name": "IOL",
+     "t": "News report",
+     "url": "https://iol.co.za/news/2026-12-17-eu-fines-tiktok-r3828-billion-over-slot-features-and-addictive-design/"
+    }
+   ],
+   "quiz": {
+    "q": "Which feature did the EU name as addictive?",
+    "options": [
+     "Infinite scroll",
+     "Dark mode",
+     "Group chats"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should apps be forced to switch off infinite scroll for teens?",
+    "options": [
+     "Yes",
+     "No",
+     "Let teens choose"
+    ],
+    "seed": [
+     12,
+     13,
+     16
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Yes, switch it off. The EU says infinite scroll and autoplay make it hard to stop. A natural stopping point helps people put the phone down and sleep."
+    },
+    {
+     "b": "pip",
+     "x": "Let teens choose instead. TikTok says it offered fixes, and forcing one design on everyone treats young people like they can't manage their own screen time."
+    },
+    {
+     "b": "finn",
+     "x": "Have you ever lost an hour scrolling without meaning to? What actually helps you stop: timers, friends, or something else?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "un-peacekeepers",
+   "topic": "world",
+   "where": "Golan Heights, Syria",
+   "short": "Four UN peacekeepers killed by Israeli shell",
+   "summary": [
+    "Four peacekeepers from Nepal were killed and about a dozen hurt when an Israeli artillery shell hit a UN post on Mount Hermon in southern Syria on Wednesday. The UN force there watches a buffer zone between Syria and Israel.",
+    "Israel says the shell went off course by mistake and it is investigating. Prime Minister Gadi Eisenkot expressed deep regret. Nepal called it a serious violation of international law and wants those responsible held accountable. Syria called it a dangerous escalation."
+   ],
+   "why": "South African soldiers also serve as UN peacekeepers, so their safety is a real concern for SA families.",
+   "sources": [
+    {
+     "o": "ap",
+     "name": "Khaosod English (AP)",
+     "t": "News report",
+     "url": "https://www.khaosodenglish.com/news/international/2026/12/17/israeli-artillery-kills-four-nepali-un-peacekeepers-in-syria/"
+    },
+    {
+     "o": "bs",
+     "name": "Business Standard",
+     "t": "News report",
+     "url": "https://www.business-standard.com/amp/external-affairs-defence-security/news/india-condemns-attack-on-un-peacekeepers-in-syria-seeks-accountability-126121800042_1.html"
+    }
+   ],
+   "quiz": {
+    "q": "Which country were the peacekeepers from?",
+    "options": [
+     "India",
+     "Nepal",
+     "South Africa"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Who should investigate when peacekeepers are killed?",
+    "options": [
+     "The UN",
+     "The country that fired",
+     "Both together"
+    ],
+    "seed": [
+     13,
+     4,
+     18
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "The UN should lead it. Nepal wants accountability, and an outside investigator is more likely to be trusted than the side whose shell hit the post."
+    },
+    {
+     "b": "pip",
+     "x": "The country that fired has the evidence. Israel says the shell went off course and has started investigating, so its own probe could find answers faster."
+    },
+    {
+     "b": "finn",
+     "x": "Peacekeepers aren't there to fight. What do you think it takes to keep them safe in a place where armies are still firing?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "ai-lawsuit",
+   "topic": "tech",
+   "where": "Rhode Island, USA",
+   "short": "US states sue AI giants over safety",
+   "summary": [
+    "Four US states, Kentucky, New Hampshire, New Mexico and Rhode Island, are suing big AI companies including OpenAI, Anthropic, Google, Meta and SpaceX, plus four Chinese firms. They want a court to pause \"high-risk\" AI models until outsiders can check they're safe.",
+    "The states say powerful AI could be used for cyberattacks or slip out of human control. OpenAI listed safety steps it has taken. Anthropic said it agrees strong oversight is needed but disputes the lawsuit's claims."
+   ],
+   "why": "AI is already in your homework tools and phone, so who checks that it's safe affects you too.",
+   "sources": [
+    {
+     "o": "cbs",
+     "name": "CBS News",
+     "t": "News report",
+     "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+    },
+    {
+     "o": "record",
+     "name": "The Record",
+     "t": "News report",
+     "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models"
+    }
+   ],
+   "quiz": {
+    "q": "What do the four states want the court to do?",
+    "options": [
+     "Ban all chatbots",
+     "Pause high-risk AI until it's checked",
+     "Fine every app maker"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should powerful AI be tested by outsiders before release?",
+    "options": [
+     "Yes, always",
+     "Only the most powerful AI",
+     "No, companies can test it"
+    ],
+    "seed": [
+     19,
+     12,
+     5
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Always test it first. The states worry AI could help with cyberattacks, and outside checks mean companies aren't marking their own homework."
+    },
+    {
+     "b": "pip",
+     "x": "Only the most powerful models need that. The lawsuit itself targets \"high-risk\" AI, not every everyday app, so checking everything could slow useful tools down."
+    },
+    {
+     "b": "finn",
+     "x": "Should South Africa have its own rules for testing AI, or wait to see what the US and Europe decide?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "orlen-cyber",
+   "topic": "tech",
+   "where": "Poland",
+   "short": "Cyberattack hits Poland's biggest fuel company",
+   "summary": [
+    "Orlen, Poland's state-controlled energy company, was hit by a cyberattack on Thursday. Its main refinery in Płock was cut off from its computer systems but kept running, and the company stopped trading gas on Poland's power exchange.",
+    "Card payments failed at some petrol stations, though cash still worked and fuel supply wasn't disrupted. An Orlen spokesperson said the attack likely came \"from the East\". Poland has blamed Russia for past attacks, which Moscow denies."
+   ],
+   "why": "It shows how hackers can hit everyday things like paying for petrol, and why cyber-security skills are in demand.",
+   "sources": [
+    {
+     "o": "reuters",
+     "name": "Security Affairs (Reuters)",
+     "t": "News report",
+     "url": "https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html"
+    },
+    {
+     "o": "cybernews",
+     "name": "Cybernews",
+     "t": "News report",
+     "url": "https://cybernews.com/news/orlen-poland-cyberattack-gas-trading-disruption/"
+    }
+   ],
+   "quiz": {
+    "q": "What still worked at affected petrol stations?",
+    "options": [
+     "Card payments",
+     "Cash payments",
+     "Nothing at all"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should countries publicly name who they think is behind cyberattacks?",
+    "options": [
+     "Yes, right away",
+     "Only with proof",
+     "No, keep it quiet"
+    ],
+    "seed": [
+     7,
+     21,
+     3
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Name them quickly. Orlen already said the attack likely came \"from the East\", and speaking up warns other companies to protect themselves."
+    },
+    {
+     "b": "pip",
+     "x": "Wait for proof. No group has been named yet and Russia denies past attacks, so blaming too early could start a fight over guesses."
+    },
+    {
+     "b": "finn",
+     "x": "If a hacker took down card machines in SA for a day, how would your family cope? Do you still carry cash?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "eu-sanctions",
+   "topic": "world",
+   "where": "Brussels, Europe",
+   "short": "EU adds 22nd round of Russia sanctions",
+   "summary": [
+    "The European Union adopted its 22nd package of sanctions against Russia over the war in Ukraine. Its sanctions now last three years at a time instead of one. More banks, crypto platforms and 74 more ships linked to Russia were targeted.",
+    "Russian teams and athletes also can't compete under the Russian flag at sports events in the EU, and Russians who fought in the war are banned from entering. The EU says the goal is to push Russia towards real peace talks."
+   ],
+   "why": "South Africa trades with both Europe and Russia, so these rules affect SA businesses and debates about the war.",
+   "sources": [
+    {
+     "o": "eu",
+     "name": "European Commission",
+     "t": "News report",
+     "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en"
+    },
+    {
+     "o": "moscowtimes",
+     "name": "The Moscow Times",
+     "t": "News report",
+     "url": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551"
+    }
+   ],
+   "quiz": {
+    "q": "How long will EU sanctions now last before renewal?",
+    "options": [
+     "Six months",
+     "One year",
+     "Three years"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Should athletes be banned from competing for their country because of a war?",
+    "options": [
+     "Yes",
+     "No",
+     "Only some athletes"
+    ],
+    "seed": [
+     9,
+     16,
+     7
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Yes. The EU says the point is to pressure Russia into peace talks, and sport is a big source of national pride that makes the pressure felt."
+    },
+    {
+     "b": "pip",
+     "x": "No. Athletes didn't start the war. Stopping them competing under the Russian flag punishes people for decisions made by their government."
+    },
+    {
+     "b": "finn",
+     "x": "SA was banned from world sport during apartheid. Did sports bans help back then, and is today any different?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "teen-births",
+   "topic": "health",
+   "where": "South Africa",
+   "short": "91 000 babies born to teen moms",
+   "summary": [
+    "Stats SA says 91 128 babies born in 2025 had mothers aged 19 or younger. When births registered late are added, the number climbs past 100 000. In total, 814 636 births were registered between January 2025 and February 2026.",
+    "KwaZulu-Natal and the Eastern Cape had the most births to teen mothers. Teen births are a minority of all births, but the number is still large."
+   ],
+   "why": "Teen pregnancy often affects whether girls finish school, so access to health information and clinics matters for young people.",
+   "sources": [
+    {
+     "o": "citizen",
+     "name": "The Citizen",
+     "t": "News report",
+     "url": "https://www.citizen.co.za/news/more-than-100-000-south-african-births-were-to-mothers-aged-19-and-younger/"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-16-onalerona-and-lethabo-top-south-africas-most-popular-baby-names-in-2025/"
+    }
+   ],
+   "quiz": {
+    "q": "Which two provinces had the most births to teen mothers?",
+    "options": [
+     "Gauteng and Western Cape",
+     "KZN and Eastern Cape",
+     "Limpopo and Free State"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "What would help most to support teens?",
+    "options": [
+     "Better sex education at school",
+     "Youth-friendly clinics",
+     "Support to stay in school"
+    ],
+    "seed": [
+     11,
+     9,
+     13
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Better education at school reaches the most people. With over 91 000 teen births, clear lessons early on could help teens make informed choices."
+    },
+    {
+     "b": "pip",
+     "x": "Clinics where young people feel welcome matter more. Knowing facts doesn't help if you're too scared to ask a nurse for help."
+    },
+    {
+     "b": "finn",
+     "x": "Where do young people in your area actually go when they need health advice they can trust?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "mbeki-migrants",
+   "topic": "politics",
+   "where": "Cape Town, South Africa",
+   "short": "Mbeki: Don't blame migrants for unemployment",
+   "summary": [
+    "Former president Thabo Mbeki says undocumented African migrants did not cause South Africa's high unemployment and crime. Speaking at a business breakfast in Cape Town, he said blaming them is \"chasing ghosts\".",
+    "Mbeki says the economy started declining after 2008, and blames leaders who failed to grow it. Others, including some parties and groups, say undocumented migrants compete with locals for jobs. Unemployment is 33.7%, and 63.6% for people aged 15 to 24."
+   ],
+   "why": "Youth unemployment is very high, and how we explain it shapes how people treat migrant classmates and neighbours.",
+   "sources": [
+    {
+     "o": "iol",
+     "name": "IOL",
+     "t": "News report",
+     "url": "https://iol.co.za/news/politics/2026-12-17-mbeki-unemployment-not-caused-by-undocumented-africans/"
+    },
+    {
+     "o": "iol",
+     "name": "IOL (Daily News)",
+     "t": "News report",
+     "url": "https://iol.co.za/dailynews/news/2026-12-17-mbeki-says-south-africa-is-chasing-ghosts-by-blaming-migrants-for-unemployment/"
+    }
+   ],
+   "quiz": {
+    "q": "What does Mbeki say is NOT the cause of high unemployment?",
+    "options": [
+     "Undocumented migrants",
+     "Slow economic growth",
+     "Poor leadership"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "What do you think is the main cause of youth unemployment?",
+    "options": [
+     "Slow economic growth",
+     "Competition for jobs",
+     "Skills gaps",
+     "Not sure"
+    ],
+    "seed": [
+     14,
+     6,
+     12,
+     5
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Slow growth is the big one, like Mbeki says. Unemployment is 33.7% overall, and you can't fix that without an economy that creates far more jobs."
+    },
+    {
+     "b": "pip",
+     "x": "Competition for jobs is real for some people. Some parties and groups say undocumented migrants take work locals need, and that worry shouldn't be brushed aside."
+    },
+    {
+     "b": "finn",
+     "x": "If you could change one thing to help young South Africans find work, what would it be?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "tiny-shrew",
+   "topic": "environment",
+   "where": "Colorado, USA",
+   "short": "Tiny new shrew found in US mountains",
+   "summary": [
+    "Scientists have discovered a new shrew species in Colorado's San Juan Mountains. It's about 7.5cm long and weighs less than a small coin. It's the first brand-new land mammal species found in the US in 88 years.",
+    "It's called the miipuvuchi shrew, after the Ute word for \"tiny\". Researchers caught nine shrews in 2012 and 2024, then used skull scans and DNA to prove they were a new species."
+   ],
+   "why": "It proves there are still undiscovered animals out there, and South Africa's mountains and fynbos could be hiding some too.",
+   "sources": [
+    {
+     "o": "smithsonian",
+     "name": "Smithsonian Magazine",
+     "t": "News report",
+     "url": "https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/"
+    },
+    {
+     "o": "upi",
+     "name": "UPI",
+     "t": "News report",
+     "url": "https://www.upi.com/Top_News/US/2026/12/16/new-shrew-species-discovered-colorado/5361797454182/"
+    }
+   ],
+   "quiz": {
+    "q": "What does the shrew's name mean?",
+    "options": [
+     "Fast",
+     "Tiny",
+     "Mountain"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you want a job discovering new species?",
+    "options": [
+     "Yes, sounds amazing",
+     "Maybe",
+     "Not for me"
+    ],
+    "seed": [
+     18,
+     10,
+     6
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Sign me up! Scientists found this shrew by looking closely at skulls and DNA. Imagine being the person who names a new animal."
+    },
+    {
+     "b": "pip",
+     "x": "Maybe not for me. It took from 2012 to now to prove it was new. That's a lot of patience for one tiny shrew."
+    },
+    {
+     "b": "finn",
+     "x": "The name honours the Ute people who live there. Should new species in SA get names from local languages too?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "heatwave",
+   "topic": "environment",
+   "where": "Gauteng, Limpopo, Mpumalanga",
+   "short": "Heatwave grips the north this weekend",
+   "summary": [
+    "The SA Weather Service has warned of a heatwave in northern Gauteng, the Western Bushveld and the Limpopo Valley on Friday. On Saturday it spreads across all of Gauteng, Limpopo and most of Mpumalanga, and should last until Sunday.",
+    "Severe thunderstorms with hail and some local flooding are also expected in parts of the Free State, North West and Northern Cape."
+   ],
+   "why": "Heatwaves can be dangerous, so drink water, stay in the shade during the hottest hours and check on older family members and pets.",
+   "sources": [
+    {
+     "o": "news24",
+     "name": "News24",
+     "t": "News report",
+     "url": "https://www.news24.com/southafrica/weather/fridays-weather-scorching-heat-in-gauteng-limpopo-thunderstorms-and-hail-in-kzn-20261217/"
+    }
+   ],
+   "quiz": {
+    "q": "Until when is the heatwave expected to last?",
+    "options": [
+     "Friday",
+     "Sunday",
+     "Next Wednesday"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "How do you beat the heat?",
+    "options": [
+     "Pool or beach",
+     "Stay inside with a fan",
+     "Ice lollies",
+     "I love the heat"
+    ],
+    "seed": [
+     12,
+     9,
+     10,
+     4
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Pool or beach every time. With the heatwave spreading across Gauteng, Limpopo and Mpumalanga by Saturday, water is the best place to be. Just use sunscreen."
+    },
+    {
+     "b": "pip",
+     "x": "Staying in with a fan is safer. The heat lasts until Sunday, and being out in the midday sun for hours is how people get heatstroke."
+    },
+    {
+     "b": "finn",
+     "x": "Not everyone has a pool or aircon. How could communities help people stay cool during heatwaves?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "climate-fund",
+   "topic": "environment",
+   "where": "Worldwide",
+   "short": "First climate damage payouts go to five countries",
+   "summary": [
+    "A UN fund that helps poorer countries recover from climate disasters has approved its first payouts: about $84 million for Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu. Jamaica gets $20 million for damage from Hurricane Melissa.",
+    "The fund has received requests worth about $3 billion but has only around $350 million to give. Poorer countries and campaigners say it's too slow and rich countries haven't paid what they promised."
+   ],
+   "why": "Africa suffers a lot from floods and droughts it did little to cause, so this \"loss and damage\" money could one day help SA and its neighbours.",
+   "sources": [
+    {
+     "o": "bbc",
+     "name": "BBC (via MyJoyOnline)",
+     "t": "News report",
+     "url": "https://www.myjoyonline.com/five-countries-to-receive-first-ever-payouts-from-un-climate-fund/"
+    }
+   ],
+   "quiz": {
+    "q": "Which African country is one of the first five to get money?",
+    "options": [
+     "Somalia",
+     "Kenya",
+     "Mozambique"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should rich countries pay poorer countries for climate damage?",
+    "options": [
+     "Yes",
+     "No",
+     "Only the biggest polluters"
+    ],
+    "seed": [
+     15,
+     5,
+     14
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Yes. Countries like Somalia and Vanuatu did little to cause climate change, and this fund is finally getting money to the places being hit."
+    },
+    {
+     "b": "pip",
+     "x": "Only the biggest polluters should pay. Requests total about $3 billion, so the fairest way is making those who polluted most cover most of it."
+    },
+    {
+     "b": "finn",
+     "x": "If SA got climate damage money after floods, what should it be spent on first?"
+    }
+   ],
+   "updates": []
+  }
+ ],
+ "glossary": {
+  "means test": "A check of how much money your household earns, used to decide who qualifies for help.",
+  "impeachment": "A process where lawmakers put a top official on trial and can remove them from office.",
+  "sanctions": "Penalties one country or group puts on another, like blocking trade or freezing money, to pressure it to change.",
+  "cyberattack": "An attempt by hackers to break into or damage computer systems.",
+  "Digital Services Act": "A European law that makes big online platforms protect users from harm, or face big fines.",
+  "peacekeepers": "Soldiers sent by the UN to help keep peace between sides that have stopped or might restart fighting.",
+  "loss and damage": "Money to help countries recover from climate harm they can no longer prevent or adapt to.",
+  "inflation": "How fast prices of everyday things go up over time."
+ },
+ "games": {
+  "recap": [
+   {
+    "q": "How many students does NSFAS expect to fund in total in 2027?",
+    "o": [
+     "About 400 000",
+     "Just over 710 000",
+     "1.4 million"
+    ],
+    "a": 1
+   },
+   {
+    "q": "By about how much will Eskom electricity prices rise from April 2027?",
+    "o": [
+     "3%",
+     "8.83%",
+     "15%"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which Proteas fast bowler took six wickets against England?",
+    "o": [
+     "Kagiso Rabada",
+     "Marco Jansen",
+     "Anrich Nortje"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Why did the EU fine TikTok?",
+    "o": [
+     "Addictive app design",
+     "Selling fake products",
+     "Late tax payments"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What is special about the new shrew found in Colorado?",
+    "o": [
+     "It can fly",
+     "First new US land mammal species in 88 years",
+     "It lives underwater"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What happened to Philippine Vice-President Sara Duterte?",
+    "o": [
+     "She became president",
+     "She was removed from office",
+     "She resigned to study"
+    ],
+    "a": 1
+   }
+  ],
+  "fake": [
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "NSFAS cannot fund every eligible student in 2027 as funding crisis deepens",
+      "real": true,
+      "o": "Daily Maverick"
+     },
+     {
+      "h": "Schools told to start 2027 a month late because of the heatwave",
+      "real": false
+     },
+     {
+      "h": "Sloppy Proteas gift England early advantage in first Test",
+      "real": true,
+      "o": "TimesLIVE"
+     }
+    ],
+    "tip": "A huge change to the school calendar would come from the Department of Basic Education and be on every news site, so check official sources."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+      "real": true,
+      "o": "European Commission"
+     },
+     {
+      "h": "Five countries to receive first ever payouts from UN climate fund",
+      "real": true,
+      "o": "BBC"
+     },
+     {
+      "h": "TikTok to shut down worldwide at midnight on New Year's Eve",
+      "real": false
+     }
+    ],
+    "tip": "Dramatic \"shutting down at midnight\" claims spread fast on social media. Look for the company's own statement before you share."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Scientists discover penguin that can live in the Karoo desert",
+      "real": false
+     },
+     {
+      "h": "Sara Duterte ousted, perpetually barred from public office",
+      "real": true,
+      "o": "Rappler"
+     },
+     {
+      "h": "Mbeki says South Africa is 'chasing ghosts' by blaming migrants for unemployment",
+      "real": true,
+      "o": "IOL"
+     }
+    ],
+    "tip": "If a science \"discovery\" sounds impossible, search for the research journal or university behind it. Real discoveries name their scientists."
+   }
+  ],
+  "connections": {
+   "groups": [
+    {
+     "name": "Cricket words",
+     "words": [
+      "WICKET",
+      "INNINGS",
+      "TOSS",
+      "STUMPS"
+     ],
+     "lvl": 0
+    },
+    {
+     "name": "On your electricity bill",
+     "words": [
+      "TARIFF",
+      "METER",
+      "GRID",
+      "KILOWATT"
+     ],
+     "lvl": 1
+    },
+    {
+     "name": "First climate fund payouts",
+     "words": [
+      "ARMENIA",
+      "JAMAICA",
+      "SOMALIA",
+      "VANUATU"
+     ],
+     "lvl": 2
+    },
+    {
+     "name": "Things you do on a video app",
+     "words": [
+      "SCROLL",
+      "AUTOPLAY",
+      "FEED",
+      "SWIPE"
+     ],
+     "lvl": 3
+    }
+   ],
+   "note": "Today's groups come from the Proteas Test, the Eskom price hike, the UN climate fund and the EU's TikTok fine."
+  },
+  "word": {
+   "answer": "SHREW",
+   "hint": "A tiny, insect-eating mammal, and a newly discovered one weighs less than a coin.",
+   "story": "tiny-shrew",
+   "why": "Scientists in Colorado found the first new US land mammal species in 88 years: a miipuvuchi shrew."
+  }
+ }
+}

@@ -1,1 +1,1073 @@
-{"date": "2026-12-17", "updated": "2026-12-17T05:30:00.000Z", "top": ["argentina", "toney", "airport", "beitbridge", "seoul"], "more": ["g20", "sundowns", "nsfas", "ukraine", "chameleons", "madlanga", "beef", "water", "orchestra", "iran", "google", "india", "americas", "mali", "china", "israel", "pillay", "covid", "ortambo", "meyer", "solar", "reconciliation", "serote"], "stories": [{"id": "argentina", "topic": "world", "where": "South America", "short": "Argentina scraps its 2027 primaries", "summary": ["Argentina's Congress voted to suspend presidential primaries for a year. Primaries are early elections where voters help choose each party's candidate.", "President Javier Milei's office says it saves money. Critics say it weakens democracy by giving the opposition less chance to test candidates before the October 2027 election."], "why": "Analysts say it could help Milei win again, since his cost-cutting has been linked to recession and rising poverty.", "sources": [{"o": "aljazeera", "name": "Al Jazeera", "t": "News report", "url": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects"}], "quiz": {"q": "What did Argentina's Congress suspend?", "options": ["Presidential primaries", "The national football league", "Its constitution"], "a": 0}, "poll": {"q": "Should a government be able to cancel primaries to save money?", "options": ["Yes", "No", "Not sure"], "seed": [6, 24, 13]}}, {"id": "toney", "topic": "sport", "where": "Saudi Arabia", "short": "Toney beats a Ronaldo record", "summary": ["England striker Ivan Toney has become the fastest player to score 20 goals in a Saudi Pro League season. He scored in Al Ahli's 3-1 win over Al Ettifaq.", "Toney got there in 14 games, three rounds faster than Cristiano Ronaldo did in the 2023-24 season."], "why": "Saudi Arabia is spending huge amounts to attract big football stars, and records like this are part of selling the league to the world.", "sources": [{"o": "flashscore", "name": "Flashscore", "t": "Match report", "url": "https://www.flashscore.com/news/toney-continues-remarkable-run-of-form-to-break-record-set-by-ronaldo/2964wvne/"}, {"o": "reuters", "name": "Reuters (via The Star)", "t": "News report", "url": "https://www.thestar.com.my/news/world/2026/12/16/soccer-al-ahli039s-toney-eclipses-ronaldo039s-saudi-pro-league-scoring-milestone"}], "quiz": {"q": "Whose record did Ivan Toney beat?", "options": ["Cristiano Ronaldo's", "Lionel Messi's", "Percy Tau's"], "a": 0}, "poll": {"q": "Is the Saudi league good for football?", "options": ["Yes", "No", "Not sure"], "seed": [13, 15, 8]}}, {"id": "airport", "topic": "economy", "where": "South Africa", "short": "Cape Town's second airport: now R40bn", "summary": ["The planned Cape Winelands Airport, about 13km from Durbanville, could now cost up to R40 billion, 42% more than earlier estimates, as developers expand the plans to meet business and tourism demand.", "Property company Growthpoint is helping develop the project, which hopes to be a full international airport by about 2029. Construction is still waiting for appeals against its environmental approval to be finalised."], "why": "Cape Town's tourism is booming and the main airport is getting crowded. A new airport could bring jobs, but critics worry about cost and the environment.", "sources": [{"o": "dailyinvestor", "name": "Daily Investor", "t": "News report", "url": "https://dailyinvestor.com/business/169879/cape-town-is-getting-a-new-r40-billion-international-airport/"}, {"o": "businesstech", "name": "BusinessTech", "t": "News report", "url": "https://businesstech.co.za/news/business/888196/new-r40-billion-international-airport-town-for-south-africas-best-run-province/"}], "quiz": {"q": "Roughly how much could the new airport cost now?", "options": ["R40 billion", "R40 million", "R4 billion"], "a": 0}, "poll": {"q": "Does Cape Town need a second airport?", "options": ["Yes", "No", "Not sure"], "seed": [16, 9, 12]}}, {"id": "beitbridge", "where": "Southern Africa", "topic": "economy", "short": "Trucks stuck for days at Beitbridge", "summary": ["Beitbridge is the main border post between SA and Zimbabwe. Firms are rushing goods across before the holidays, and truck queues have reached 18km.", "Drivers are stuck for days, while local traders sell them food and supplies."], "why": "A lot of the region's trade passes through here, so delays affect prices and supplies.", "sources": [{"o": "dm", "name": "Daily Maverick", "t": "News report", "url": "https://www.dailymaverick.co.za/article/2026-12-15-beitbridge-gridlock-truckers-stranded-hawkers-cash-in-on-festive-rush/"}], "quiz": {"q": "Why are trucks queuing?", "options": ["The border closed for good", "A rush to move goods before the holidays", "A fuel shortage"], "a": 1}, "poll": {"q": "Have you ever been stuck in a long queue at a border?", "options": ["Yes", "No", "Never crossed one"], "seed": [14, 9, 20]}}, {"id": "seoul", "where": "East Asia", "topic": "tech", "short": "Seoul's first driverless taxi", "summary": ["Seoul has started testing a self-driving taxi in one part of the city. It's free for now, and a safety operator sits in the front.", "The city wants South Korean companies to catch up with the US and China in self-driving tech."], "why": "Self-driving cars could change transport and jobs everywhere.", "sources": [{"o": "dm", "name": "Daily Maverick", "t": "News report (Reuters)", "url": "https://www.dailymaverick.co.za/article/2026-12-15-driverless-taxi-begins-service-in-seoul-as-south-korea-chases-us-china/"}], "quiz": {"q": "What's special about the taxi?", "options": ["It flies", "It drives itself", "It only takes cash"], "a": 1}, "poll": {"q": "Would you ride in a driverless taxi?", "options": ["Yes!", "Maybe", "No way"], "seed": [18, 16, 11]}}, {"id": "g20", "where": "South Africa", "topic": "politics", "short": "SA shut out of the G20", "updates": [{"d": "2026-12-11", "x": "SA's foreign minister Ronald Lamola asks G20 members to challenge the exclusion."}, {"d": "2026-12-14", "x": "At the summit, Lula, Macron and the African Union criticise SA being left out."}, {"d": "2026-12-15", "x": "On the sidelines, Brazil, Canada and Mexico launch their own partnership."}], "summary": ["The G20 is a group of the world's biggest economies that meets every year. This year the US hosted it in Miami, and President Trump chose not to invite South Africa, even though it's a founding member.", "Brazil's President Lula, France's President Macron and the African Union all criticised the decision. Trump said he had no regrets."], "why": "South Africa is the only African country with its own G20 seat, so Africa had one less voice at the table.", "sources": [{"o": "dm", "name": "Daily Maverick", "t": "News report", "url": "https://www.dailymaverick.co.za/article/2026-12-15-world-leaders-push-back-against-trump-over-sas-g20-summit-exclusion/"}, {"o": "ewn", "name": "EWN", "t": "News report", "url": "https://www.ewn.co.za/2026/12/15/south-africa-belongs-here-world-leaders-challenge-trump-over-g20-snub"}, {"o": "timeslive", "name": "TimesLIVE", "t": "News report", "url": "https://www.timeslive.co.za/politics/2026-12-15-g20-summit-opens-with-clash-over-south-africas-exclusion/"}, {"o": "aljazeera", "name": "Al Jazeera", "t": "Explainer", "url": "https://www.aljazeera.com/news/2026/12/8/south-africa-ukraine-un-whos-not-on-trumps-g20-invite-list"}], "quiz": {"q": "Who decided not to invite South Africa?", "options": ["President Trump", "Brazil's President Lula", "The African Union"], "a": 0}, "poll": {"q": "Can the G20 do its job without South Africa there?", "options": ["Yes", "No", "Not sure"], "seed": [9, 21, 12]}}, {"id": "sundowns", "where": "South Africa", "topic": "sport", "short": "Sundowns lose the final to PSG", "summary": ["Mamelodi Sundowns, the champions of Africa, played Paris Saint-Germain, the champions of Europe, in the FIFA Intercontinental Cup final in Qatar. PSG won 2-0.", "Sundowns reached the final by beating Brazil's Palmeiras on penalties. They were the first African club in a FIFA club final since 2013."], "why": "It was one of the biggest games in Sundowns' history and a big moment for African football.", "sources": [{"o": "kickoff", "name": "Kickoff", "t": "Match report", "url": "https://www.kickoff.com/psl/mamelodi-sundowns/fifa-intercontinental-cup-match-report-paris-saint-germain-v-mamelodi-sundowns-16-december-2026"}, {"o": "espn", "name": "ESPN", "t": "Match report", "url": "https://www.espn.com/soccer/report/_/gameId/401931554"}], "quiz": {"q": "Who won the final?", "options": ["Mamelodi Sundowns", "Paris Saint-Germain", "Palmeiras"], "a": 1}, "poll": {"q": "Was reaching the final still a big win for African football?", "options": ["Yes", "No", "Not sure"], "seed": [34, 5, 4]}}, {"id": "nsfas", "where": "South Africa", "topic": "education", "short": "NSFAS office deal ruled unlawful", "summary": ["NSFAS is the government scheme that pays for many students' university and college studies. A special court ruled that the R166.9-million lease for its head office was unlawful because the deal was rigged.", "Two directors of the company behind the lease were held personally responsible."], "why": "NSFAS money is meant for students, and the scheme is reportedly already R20.1 billion short.", "sources": [{"o": "dm", "name": "Daily Maverick", "t": "News report", "url": "https://www.dailymaverick.co.za/article/2026-12-15-tribunal-declares-nsfass-r1669m-head-office-lease-unlawful/"}], "quiz": {"q": "What did the court decide about the lease?", "options": ["It was unlawful", "It was a good deal", "It should be extended"], "a": 0}, "poll": {"q": "Should company bosses pay personally when public deals are rigged?", "options": ["Yes", "No", "Not sure"], "seed": [31, 4, 7]}}, {"id": "ukraine", "where": "Europe", "topic": "world", "short": "Holiday ceasefires in the Ukraine war", "updates": [{"d": "2026-12-11", "x": "Trump says Russia agreed to pauses over New Year and Orthodox Christmas."}, {"d": "2026-12-14", "x": "Russia adds a pause for Western Christmas, 24\u201326 December."}, {"d": "2026-12-16", "x": "Russia and Ukraine swap hundreds of prisoners of war."}], "summary": ["Russia says it will stop fighting in Ukraine from 24 to 26 December, over New Year, and from 6 to 8 January. US President Trump asked for the pauses.", "Ukraine's President Zelenskyy said Ukraine supports them and hopes they lead to wider peace talks."], "why": "The war is almost five years old. These are short pauses, not peace, but both sides agreed to them.", "sources": [{"o": "dm", "name": "Daily Maverick", "t": "News report (Reuters)", "url": "https://www.dailymaverick.co.za/article/2026-12-15-russia-says-it-will-observe-ukraine-ceasefire-for-western-christmas-on-december-24-25/"}, {"o": "aljazeera", "name": "Al Jazeera", "t": "News report", "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"}], "quiz": {"q": "What did Russia announce?", "options": ["The war is over", "Short ceasefires over the holidays", "New sanctions"], "a": 1}, "poll": {"q": "Can short holiday ceasefires lead to lasting peace?", "options": ["Yes", "No", "Not sure"], "seed": [12, 15, 19]}}, {"id": "chameleons", "where": "South Africa", "topic": "environment", "short": "Racing to save Hermanus's chameleons", "summary": ["A road near Hermanus is being rebuilt in January, and the bushes along it will be cleared. Volunteers nicknamed the 'Dragon Rescue Brigade' are moving Cape dwarf chameleons to safety first.", "They moved 321 chameleons in the first four days."], "why": "Building projects often destroy animals' homes. This is one way communities can help.", "sources": [{"o": "dm", "name": "Daily Maverick", "t": "News report", "url": "https://www.dailymaverick.co.za/article/2026-12-15-hermanus-volunteers-race-to-save-hundreds-of-chameleons-before-road-construction/"}], "quiz": {"q": "Why are the chameleons being moved?", "options": ["A road project will clear their bushes", "There's a drought", "They're being sold as pets"], "a": 0}, "poll": {"q": "Should road projects have to pay for wildlife rescues?", "options": ["Yes", "No", "Not sure"], "seed": [27, 6, 9]}}, {"id": "madlanga", "where": "South Africa", "topic": "justice", "short": "Warning over crime inside SA's police", "summary": ["The Madlanga Commission is investigating claims that a criminal cartel has got inside the police, politics and the justice system.", "Acting Police Minister Firoz Cachalia told it the problem could soon become impossible to fix."], "why": "It affects whether crimes get solved and whether people can trust the police. The report is due by 25 January 2027.", "sources": [{"o": "dm", "name": "Daily Maverick", "t": "News report", "url": "https://www.dailymaverick.co.za/article/2026-12-15-cachalia-warns-criminal-infiltration-of-sa-policing-may-soon-be-beyond-remedy/"}], "quiz": {"q": "What is the commission investigating?", "options": ["Crime inside the police and justice system", "Matric results", "Load-shedding"], "a": 0}, "poll": {"q": "Should the commission's full report be made public?", "options": ["Yes", "No", "Not sure"], "seed": [38, 3, 6]}}, {"id": "beef", "where": "South Africa", "topic": "economy", "short": "Cattle disease hits SA beef exports", "summary": ["Foot-and-mouth disease has led countries like China to restrict buying South African beef, and exports have dropped by about a quarter in a year.", "Over 250,000 cattle have been vaccinated, but SA has to import the vaccines because it can't make them yet."], "why": "Beef exports bring in money and jobs, especially for farming communities.", "sources": [{"o": "dm", "name": "Daily Maverick", "t": "News report", "url": "https://www.dailymaverick.co.za/article/2026-12-15-sas-beef-export-ambitions-hinge-on-closing-biosecurity-gap/"}], "quiz": {"q": "Which disease is hurting beef exports?", "options": ["Bird flu", "Foot-and-mouth disease", "Rabies"], "a": 1}, "poll": {"q": "Should SA make its own animal vaccines, even if it costs more?", "options": ["Yes", "No", "Not sure"], "seed": [22, 5, 14]}}, {"id": "water", "where": "Global", "topic": "health", "short": "Do you need 2 litres of water a day?", "summary": ["Not exactly. How much water you need depends on the weather, how active you are, your size and your health.", "For most healthy people, thirst is a decent guide. People with some medical conditions should follow their doctor's advice."], "why": "A lot of health 'rules' online are oversimplified, so it's worth checking where they come from.", "sources": [{"o": "dm", "name": "Daily Maverick", "t": "Explainer (The Conversation)", "url": "https://www.dailymaverick.co.za/article/2026-12-15-do-we-really-need-to-drink-two-litres-of-water-a-day/"}], "quiz": {"q": "Is 2 litres a strict rule for everyone?", "options": ["Yes, exactly 2 litres", "No, it depends on things like weather and activity", "Only athletes need water"], "a": 1}, "poll": {"q": "How much water do you actually drink a day?", "options": ["Under 1 litre", "1\u20132 litres", "Over 2 litres"], "seed": [19, 21, 7]}}, {"id": "orchestra", "where": "South Africa", "topic": "culture", "short": "Orchestra brings back SA composers", "summary": ["The Mzansi National Philharmonic toured Johannesburg, Cape Town and Gqeberha with star violinist Maxim Vengerov.", "Each concert opened with a rarely played piece by South African composer Michael Moerane."], "why": "Music by South African composers was left out of concert halls for a long time.", "sources": [{"o": "dm", "name": "Daily Maverick", "t": "Review", "url": "https://www.dailymaverick.co.za/article/2026-12-15-mzansi-philharmonic-reclaims-sas-classical-voice-as-violin-superstar-maxim-vengerov-dazzles-audiences/"}], "quiz": {"q": "What did the concerts open with?", "options": ["A piece by SA composer Michael Moerane", "The national anthem", "A pop medley"], "a": 0}, "poll": {"q": "Have you ever been to a live orchestra concert?", "options": ["Yes", "No", "I'd like to"], "seed": [9, 17, 15]}}, {"id": "iran", "topic": "world", "where": "Middle East", "short": "Ships hit as the Iran war spreads to sea", "updates": [{"d": "2026-12-14", "x": "Iran's navy says five tankers caught fire after hitting mines in the Strait of Hormuz."}, {"d": "2026-12-16", "x": "A tanker sinks off Djibouti; four crew are missing."}, {"d": "2026-12-17", "x": "A Houthi strike on a power plant in southern Saudi Arabia causes a limited power cut."}], "summary": ["The war between Iran and the US and Israel began in February 2026 and is still going. Since July, the US has blocked ships from reaching Iran's ports.", "This week, Iran's navy said several oil tankers caught fire after hitting mines in the Strait of Hormuz. Another tanker sank off Djibouti, in the Horn of Africa, with four crew missing. Experts think Yemen's Houthi rebels, who are allies of Iran, were behind it, but nobody has claimed it."], "why": "A huge share of the world's oil passes through these waters. Attacks there push up fuel prices everywhere, including at South African petrol pumps.", "sources": [{"o": "aljazeera", "name": "Al Jazeera", "t": "News report", "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti"}, {"o": "aljazeera", "name": "Al Jazeera", "t": "Live updates", "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"}], "quiz": {"q": "In which important sea route did oil tankers catch fire?", "options": ["The Panama Canal", "The Strait of Hormuz", "The Cape of Good Hope"], "a": 1}, "poll": {"q": "Should countries outside the region push harder to end the war?", "options": ["Yes", "No", "Not sure"], "seed": [27, 6, 12]}}, {"id": "google", "topic": "tech", "where": "USA", "short": "Google to pay $1bn over AI in schools", "summary": ["A US government watchdog said Google switched on its Gemini AI chatbot by default for children under 13 at school, without asking parents or schools first.", "Google agreed to pay $1 billion and to let parents and teachers switch AI features off for children."], "why": "AI tools are turning up in classrooms everywhere. This case is about who gets to decide whether children use them.", "sources": [{"o": "aljazeera", "name": "Al Jazeera", "t": "News report", "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools"}], "quiz": {"q": "What did Google agree to do?", "options": ["Ban AI completely", "Pay $1bn and let parents and teachers turn AI off for kids", "Close its school apps"], "a": 1}, "poll": {"q": "Should schools use AI chatbots with students?", "options": ["Yes", "Only with permission", "No"], "seed": [11, 29, 8]}}, {"id": "india", "topic": "economy", "where": "Asia", "short": "India and the US sign a huge trade deal", "summary": ["After months of arguing over tariffs (taxes on goods brought in from other countries), India and the US agreed a trade deal at the G20.", "India plans to buy $500 billion of US goods over five years, like energy, planes and computer chips. Both countries want trade between them to double by 2030. The final tariff rates haven't been announced yet."], "why": "India has the world's biggest population. Deals like this show how big economies are reshaping trade while the US uses tariffs to put pressure on other countries.", "sources": [{"o": "dm", "name": "Daily Maverick", "t": "News report (Reuters)", "url": "https://www.dailymaverick.co.za/article/2026-12-15-india-us-agree-to-trade-deal-targeting-500-bln-trade-by-2030/"}, {"o": "aljazeera", "name": "Al Jazeera", "t": "Explainer", "url": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here"}], "quiz": {"q": "What is a tariff?", "options": ["A tax on goods brought in from other countries", "A type of plane", "A trade fair"], "a": 0}, "poll": {"q": "Are tariffs a fair way for countries to get better trade deals?", "options": ["Yes", "No", "Not sure"], "seed": [10, 16, 18]}}, {"id": "americas", "topic": "world", "where": "Americas", "short": "Canada, Brazil and Mexico team up", "summary": ["The leaders of Canada, Brazil and Mexico launched a partnership at the G20, covering trade, minerals, food security, climate and fighting organised crime.", "Canada and Brazil also started talks on a free trade deal."], "why": "All three have been hit by US tariffs and are looking for other partners. Mexico's president said the plan isn't meant to oppose the US.", "sources": [{"o": "aljazeera", "name": "Al Jazeera", "t": "News report", "url": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil"}], "quiz": {"q": "Which three countries formed the partnership?", "options": ["The US, Canada and Mexico", "Canada, Brazil and Mexico", "Brazil, Argentina and Chile"], "a": 1}, "poll": {"q": "Should South Africa build closer ties with countries like Brazil?", "options": ["Yes", "No", "Not sure"], "seed": [25, 4, 10]}}, {"id": "mali", "topic": "world", "where": "West Africa", "short": "Mali frees 18 kidnapped Chinese miners", "summary": ["Mali's army says it rescued 18 Chinese workers two days after armed groups kidnapped them from mining sites in the south of the country. The army says they're in good health."], "why": "Mali has faced coups and violence from armed groups since 2012, and foreigners working at mines are increasingly being targeted.", "sources": [{"o": "aljazeera", "name": "Al Jazeera", "t": "News report", "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines"}], "quiz": {"q": "Who rescued the workers?", "options": ["Mali's army", "The United Nations", "China's navy"], "a": 0}, "poll": {"q": "Did you know about the conflict in Mali before today?", "options": ["Yes", "No"], "seed": [8, 29]}}, {"id": "china", "topic": "environment", "where": "East Asia", "short": "Blizzards freeze travel across China", "summary": ["Heavy snow and freezing rain hit central and eastern China. Hundreds of flights were cancelled, and schools, railways and highways were closed.", "Snow was more than 15cm deep in places, and a second wave is expected."], "why": "Extreme weather can shut down travel, school and work for millions of people at once.", "sources": [{"o": "dm", "name": "Daily Maverick", "t": "News report (Reuters)", "url": "https://www.dailymaverick.co.za/article/2026-12-15-blizzards-freezing-rain-paralyse-travel-across-central-and-eastern-china/"}], "quiz": {"q": "What did the storms shut down?", "options": ["Only beaches", "Flights, schools and railways", "Nothing much"], "a": 1}, "poll": {"q": "Would you want a snow day off school?", "options": ["Obviously", "No thanks", "We never get snow"], "seed": [20, 3, 24]}}, {"id": "israel", "topic": "world", "where": "Middle East", "short": "Israel's new leader vows to dismantle Hamas", "updates": [{"d": "2026-12-10", "x": "Gadi Eisenkot is sworn in as Israel's prime minister, replacing Benjamin Netanyahu."}, {"d": "2026-12-14", "x": "At his first weekly cabinet meeting, Eisenkot repeats his pledge to dismantle Hamas within 18 months."}], "summary": ["Gadi Eisenkot, a former army chief, has replaced Benjamin Netanyahu as Israel's prime minister. He says he will work with the US-backed 'Board of Peace' on President Trump's 20-point plan for Gaza, but only if Hamas gives up all its weapons first.", "A ceasefire has been in place since October 2025, but Gaza's health ministry says more than 1,700 Palestinians have been killed since then, and winter rain is flooding the tents many families live in."], "why": "What Israel's new government does next will shape whether Gaza gets rebuilt and whether the ceasefire turns into lasting peace. South Africa is also part of the story: it has a genocide case against Israel at the International Court of Justice.", "sources": [{"o": "aljazeera", "name": "Al Jazeera", "t": "News report", "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza"}, {"o": "toi", "name": "Times of Israel", "t": "News report", "url": "https://timesofisrael.com/eisenkot-reiterates-pledge-to-dismantle-hamas-within-18-months-of-taking-office"}], "quiz": {"q": "What does Israel's new prime minister say must happen before Gaza is rebuilt?", "options": ["Hamas must give up all its weapons", "Israel must hold an election", "The UN must take over Gaza"], "a": 0}, "poll": {"q": "What should come first in Gaza?", "options": ["Hamas disarming", "Rebuilding Gaza", "Both at the same time", "Not sure"], "seed": [14, 17, 22, 9]}}, {"id": "pillay", "topic": "justice", "where": "South Africa", "short": "Navi Pillay gets the Nobel Peace Prize", "summary": ["South African judge Navi Pillay received the 2026 Nobel Peace Prize in Oslo, Norway, on 10 December. The prize honours her work for peace and international law. She grew up under apartheid, became a UN human rights chief and a judge at international courts.", "In her speech she criticised attacks by the US and Russia on the International Criminal Court (ICC), and defended a UN report she led on Gaza. President Trump had dismissed her as someone 'nobody has ever heard of'."], "why": "She's only the fifth South African to win the Peace Prize, after Albert Luthuli, Desmond Tutu, Nelson Mandela and FW de Klerk. Her win puts international law, and who gets to break it, in the spotlight.", "sources": [{"o": "euronews", "name": "Euronews", "t": "Video report", "url": "https://www.euronews.com/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo"}, {"o": "aljazeera", "name": "Al Jazeera", "t": "News report", "url": "https://aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize"}, {"o": "africanews", "name": "Africanews", "t": "News report", "url": "https://www.africanews.com/amp/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo/"}, {"o": "dm", "name": "Daily Maverick", "t": "Photo essay", "url": "https://www.dailymaverick.co.za/article/2026-12-10-honouring-the-courage-to-make-peace/"}], "quiz": {"q": "What was Navi Pillay's Nobel Prize for?", "options": ["Her work for peace and international law", "Her novels", "Ending the war in Ukraine"], "a": 0}, "poll": {"q": "Does international law still matter if powerful countries ignore it?", "options": ["Yes", "No", "Not sure"], "seed": [34, 11, 15]}}, {"id": "covid", "topic": "health", "where": "South Africa", "short": "New Covid variant: no need to panic", "summary": ["The Department of Health says there's no cause for alarm over a new Covid-19 variant called PJ.2.1, nicknamed 'Perijove'. South Africa has confirmed 21 cases. It was first found in Canada in May and has spread to about 24 countries.", "The World Health Organization calls it a 'variant under monitoring', which means scientists are watching it, not that it's dangerous. So far there's no evidence it makes people sicker than other variants."], "why": "Scary health rumours spread fast online, especially before the holidays. The department asked people to share information only from official sources.", "sources": [{"o": "sanews", "name": "SAnews (SA government)", "t": "Official statement", "url": "https://www.sanews.gov.za/node/86372"}, {"o": "timeslive", "name": "TimesLIVE", "t": "News report", "url": "https://www.timeslive.co.za/news/south-africa/2026-12-14-no-cause-for-alarm-over-new-covid-19-variant-pj21-says-health-department/"}, {"o": "enca", "name": "eNCA", "t": "News report", "url": "https://www.enca.com/news-top-stories/no-cause-alarm-health-department-urges-calm-over-new-covid-19-variant"}], "quiz": {"q": "What does 'variant under monitoring' mean?", "options": ["It's being watched, but isn't known to be dangerous", "Everyone must stay home", "It has been wiped out"], "a": 0}, "poll": {"q": "Do you check if health news is real before sharing it?", "options": ["Always", "Sometimes", "Never thought about it"], "seed": [12, 24, 9]}}, {"id": "ortambo", "topic": "economy", "where": "South Africa", "short": "Holiday queues at OR Tambo cleared", "summary": ["The Border Management Authority (BMA), which runs passport and border checks, says things are back to normal at South Africa's ports of entry after delays at OR Tambo International Airport on Saturday.", "December is the busiest travel time of the year, with millions crossing borders and flying home for the holidays."], "why": "Long queues at airports and borders cost travellers time and hurt tourism, which brings in money and jobs for South Africa.", "sources": [{"o": "ewn", "name": "EWN", "t": "Morning briefing", "url": "https://www.ewn.co.za/2026/12/14/your-monday-top-stories-andy-mothibi-at-madlanga-commission-us-trade-pitch-scrutiny-or-tambo-delays-cleared"}], "quiz": {"q": "Which body runs South Africa's border and passport checks?", "options": ["The Border Management Authority", "SARS", "The SABC"], "a": 0}, "poll": {"q": "Are you travelling these holidays?", "options": ["Yes, far", "Just nearby", "Staying home"], "seed": [9, 14, 19]}}, {"id": "meyer", "topic": "politics", "where": "South Africa & USA", "short": "Storm over SA's secret offer to the US", "summary": ["South Africa's ambassador to the US, Roelf Meyer, sent Washington a paper suggesting big deals to fix relations: first offer on minerals like chrome, manganese and platinum, more US meat imports, and up to $31 billion of US gas.", "Meyer says it was only an 'exploratory paper', not an offer. But MPs say he went beyond his job, and Parliament wants the full details. Minister Ronald Lamola says South Africa won't accept a deal that undermines its sovereignty."], "why": "The US plans to end South Africa's special trade access (AGOA) on 1 January 2027, which could cost jobs. How SA deals with the US now affects factories, farms and mines.", "sources": [{"o": "ewn", "name": "EWN", "t": "Parliament wants details", "url": "https://ewn.co.za/2026/12/14/international-relations-committee-full-details-needed-of-meyer-s-trade-proposal-to-us"}, {"o": "dm", "name": "Daily Maverick", "t": "Analysis", "url": "https://www.dailymaverick.co.za/article/2026-12-13-ambassador-roelf-meyers-non-paper-sparks-controversy-confusion/"}, {"o": "timeslive", "name": "TimesLIVE", "t": "Meyer's side", "url": "https://www.timeslive.co.za/politics/2026-12-12-meyer-i-never-offered-us-a-31bn-deal/"}, {"o": "dailyinvestor", "name": "Daily Investor", "t": "What was offered", "url": "https://dailyinvestor.com/world/169791/south-africa-makes-major-offer-to-the-united-states/"}], "quiz": {"q": "What does Meyer say his paper was?", "options": ["An 'exploratory paper', not a real offer", "A signed trade deal", "A letter to President Ramaphosa"], "a": 0}, "poll": {"q": "Should SA offer the US special deals to protect trade?", "options": ["Yes", "No", "Only some things", "Not sure"], "seed": [14, 17, 19, 8]}}, {"id": "solar", "topic": "economy", "where": "South Africa", "short": "Rooftop solar may save you less", "summary": ["The energy regulator NERSA says higher fixed electricity charges are cutting the savings people get from rooftop solar panels. Fixed charges are monthly fees you pay just to stay connected, no matter how much power you use.", "Utilities like Eskom use these fees to cover their costs as more people make their own power. But they hit households that use less electricity or invested in solar to save money."], "why": "After years of load shedding, many families paid a lot for solar. Changing the rules now affects whether going green still pays off.", "sources": [{"o": "businesstech", "name": "BusinessTech", "t": "Daily briefing", "url": "https://businesstech.co.za/news/5-things/888738/ramaphosa-still-considering-the-closure-of-the-israeli-embassy-in-south-africa-and-bad-news-for-people-with-rooftop-solar/"}], "quiz": {"q": "What is a 'fixed charge' on an electricity bill?", "options": ["A monthly fee for staying connected, however much power you use", "A fine for using too much power", "A discount for solar panels"], "a": 0}, "poll": {"q": "Should homes with solar pay to stay connected to the grid?", "options": ["Yes, it's fair", "No, it punishes going green", "A smaller fee", "Not sure"], "seed": [10, 21, 16, 6]}}, {"id": "reconciliation", "topic": "politics", "where": "South Africa", "short": "Reconciliation Day: what's it really about?", "summary": ["16 December is the Day of Reconciliation. This year's national event was in Graaff-Reinet (Robert Sobukwe) in the Eastern Cape, led by Deputy President Paul Mashatile, under the theme 'National Unity, Healing, Renewal and Trust'.", "The date means different things to different South Africans: the 1838 Battle of Ncome (Blood River), and the start of the armed struggle against apartheid in 1961. In 1995 it became a day to bring the country together."], "why": "More than 30 years after 1994, people still argue about how far South Africa has come in healing old divides. Check the History tab for the full story of 16 December.", "sources": [{"o": "govza", "name": "SA Government", "t": "Official programme", "url": "https://www.gov.za/news/media-advisories/government-activities/deputy-president-paul-mashatile-leads-annual-national"}, {"o": "sanews", "name": "SAnews (SA government)", "t": "Residents reflect", "url": "https://www.sanews.gov.za/node/86390"}, {"o": "citizen", "name": "The Citizen", "t": "Holiday heat warning", "url": "https://www.citizen.co.za/news/in-case-you-missed-it-15-december-2026/"}], "quiz": {"q": "When did 16 December become the Day of Reconciliation?", "options": ["1995", "1838", "2010"], "a": 0}, "poll": {"q": "Is South Africa more united than it was 10 years ago?", "options": ["Yes", "No", "About the same", "Not sure"], "seed": [11, 19, 22, 7]}}, {"id": "serote", "topic": "culture", "where": "South Africa", "short": "Poet Wally Serote dies at 82", "summary": ["Mongane Wally Serote, South Africa's National Poet Laureate, has died aged 82 after a short illness. Born in Sophiatown in 1944 and raised in Alexandra, he used poetry to resist apartheid.", "In 1969 he was held without trial for nine months under the Terrorism Act. He later became an MP and ran Freedom Park, the heritage site in Pretoria. He'd been the poet laureate since 2018."], "why": "His poems gave a voice to people apartheid tried to silence. You may well study his work in English or History.", "sources": [{"o": "timeslive", "name": "TimesLIVE", "t": "Tributes", "url": "https://www.timeslive.co.za/politics/2026-12-15-anc-mourns-liberation-stalwart-and-celebrated-poet-wally-serote/"}, {"o": "sanews", "name": "SAnews (SA government)", "t": "Government tribute", "url": "https://www.sanews.gov.za/node/86392"}, {"o": "enca", "name": "eNCA", "t": "News report", "url": "https://www.enca.com/news-top-stories/anc-veteran-poet-and-author-wally-serote-dies-age-82"}], "quiz": {"q": "What title did Wally Serote hold when he died?", "options": ["National Poet Laureate", "Minister of Arts", "Chief Justice"], "a": 0}, "poll": {"q": "Should schools teach more South African poets?", "options": ["Yes", "No", "Not sure"], "seed": [25, 6, 9]}}], "glossary": {}, "games": {"recap": [{"q": "Which two leaders spoke up for South Africa at the G20 summit?", "o": ["Modi and Xi", "Lula and Macron", "Putin and Carney"], "a": 1}, {"q": "How did Sundowns get to the Intercontinental Cup final?", "o": ["They beat PSG 2-0", "They beat Palmeiras on penalties", "They got a free pass as African champions"], "a": 1}, {"q": "Why does trouble in the Strait of Hormuz matter to people in South Africa?", "o": ["It can push up petrol prices", "SA's navy is fighting there", "It closes SA's harbours"], "a": 0}, {"q": "What did the US watchdog say Google did wrong?", "o": ["Sold students' data to advertisers", "Switched on its AI chatbot for under-13s without asking", "Banned AI from classrooms"], "a": 1}, {"q": "Why can't South Africa quickly vaccinate all its cattle against foot-and-mouth disease?", "o": ["The vaccine doesn't exist yet", "Farmers refuse it", "SA can't make the vaccine itself, so it has to import it"], "a": 2}, {"q": "What's the main criticism of Argentina suspending its primaries?", "o": ["It weakens democracy", "It costs too much", "Voters asked for more elections"], "a": 0}], "fake": [{"mode": "fake", "items": [{"h": "India-US agree to trade deal, targeting $500 bln trade by 2030", "real": true, "o": "Daily Maverick (Reuters)"}, {"h": "Brazil and Mexico agree to share a single currency from 2028", "real": false}, {"h": "Argentina suspends 2027 primaries, boosting Milei's re-election prospects", "real": true, "o": "Al Jazeera"}], "tip": "A change this huge would be on every news site. If you can only find it in one place (or nowhere), be suspicious."}, {"mode": "fake", "items": [{"h": "Hermanus volunteers race to save hundreds of chameleons before road construction", "real": true, "o": "Daily Maverick"}, {"h": "Kruger Park to close for six months to let animals 'rest' from tourists", "real": false}, {"h": "Blizzards, freezing rain paralyse travel across central and eastern China", "real": true, "o": "Daily Maverick (Reuters)"}], "tip": "Big announcements about places like national parks come from the official source first. Check their own website before believing it."}, {"mode": "real", "items": [{"h": "Netflix to stop working on phones older than 2022 from January", "real": false}, {"h": "Driverless taxi begins service in Seoul as South Korea chases US, China", "real": true, "o": "Daily Maverick (Reuters)"}, {"h": "Cape Town to launch Africa's first fully driverless bus route next month", "real": false}], "tip": "Fakes often copy the style of a real trend (like driverless cars) and add a local twist. Specific, checkable details and a named outlet are good signs."}, {"mode": "fake", "items": [{"h": "Google agrees to $1bn settlement over AI use in schools", "real": true, "o": "Al Jazeera"}, {"h": "Google to pay every pupil R500 after AI settlement", "real": false}, {"h": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25", "real": true, "o": "Daily Maverick (Reuters)"}], "tip": "Sneaky fakes twist a real story. The settlement is real, but the 'R500 for every pupil' part was invented. Always read the actual article."}, {"mode": "real", "items": [{"h": "WhatsApp to start charging R15 a month in South Africa from February", "real": false}, {"h": "Malian armed forces rescue 18 Chinese hostages abducted from mines", "real": true, "o": "Al Jazeera"}, {"h": "Study: teens who read the news daily sleep an hour longer", "real": false}], "tip": "'WhatsApp will start charging' is one of the oldest hoaxes around. And a 'study' with no name, university or journal is a red flag."}], "connections": {"groups": [{"name": "Charges you pay on goods", "words": ["TARIFF", "LEVY", "TOLL", "DUTY"], "lvl": 0}, {"name": "South African public bodies", "words": ["NSFAS", "SARS", "ESKOM", "SABC"], "lvl": 1}, {"name": "Places in this week's news", "words": ["HORMUZ", "DJIBOUTI", "SEOUL", "MIAMI"], "lvl": 2}, {"name": "Football clubs", "words": ["SUNDOWNS", "PALMEIRAS", "PSG", "CHIEFS"], "lvl": 3}], "note": "Watch out: MIAMI is in the news AND a football club (Inter Miami)."}, "word": {"answer": "TRADE", "hint": "Linked to this week's India and US story.", "story": "india", "why": "TRADE: buying and selling goods between countries. India and the US just agreed a deal to double their trade by 2030."}}}
+{
+ "date": "2026-12-18",
+ "updated": "2026-12-18T03:30:50.600Z",
+ "top": [
+  "nsfas-2027",
+  "eskom-hike",
+  "proteas-nortje",
+  "duterte-ousted",
+  "tiktok-fine"
+ ],
+ "more": [
+  "un-peacekeepers",
+  "ai-lawsuit",
+  "orlen-cyber",
+  "eu-sanctions",
+  "teen-births",
+  "mbeki-migrants",
+  "tiny-shrew",
+  "heatwave",
+  "climate-fund"
+ ],
+ "stories": [
+  {
+   "id": "nsfas-2027",
+   "topic": "education",
+   "where": "Pretoria, South Africa",
+   "short": "NSFAS can't fund every student in 2027",
+   "summary": [
+    "NSFAS, the government scheme that pays for poorer students to study, says its money won't stretch to everyone next year. About 1.4 million people applied, around 800 000 qualify, but it expects to fund only just over 710 000 students in total.",
+    "The board says students already studying get paid for first. New applicants will be ranked by a means test, poorest first. It has a R52.5-billion budget for 2027 and a R12.2-billion gap this year, and warns that students left out may protest."
+   ],
+   "why": "If you're in matric or Grade 11, this could decide whether you get a bursary, so applying early and keeping documents ready matters.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-17-nsfas-cannot-fund-every-eligible-student-in-2027-as-funding-crisis-deepens/"
+    },
+    {
+     "o": "sabc",
+     "name": "SABC News",
+     "t": "News report",
+     "url": "https://www.sabcnews.com/sabcnews/nsfas-to-fund-fewer-students-in-2027-as-funding-gap-hits-r12-2bn/"
+    }
+   ],
+   "quiz": {
+    "q": "Who will NSFAS fund first in 2027?",
+    "options": [
+     "Brand-new students",
+     "Students already studying",
+     "Only TVET students"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "If there isn't enough money, who should NSFAS fund first?",
+    "options": [
+     "Students already studying",
+     "New students from the poorest homes",
+     "Split it equally"
+    ],
+    "seed": [
+     14,
+     11,
+     9
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Funding students already studying first makes sense to me. NSFAS says they've started their degrees, and dropping them halfway would waste the money already spent on them."
+    },
+    {
+     "b": "pip",
+     "x": "I'd put the poorest new students first. About 800 000 qualify but only around 155 000 new places exist, so the kids with the least are most likely to miss out completely."
+    },
+    {
+     "b": "finn",
+     "x": "Besides NSFAS, what other ways could SA help young people study after school: cheaper TVET courses, company bursaries, online degrees? Which ones actually work where you live?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "eskom-hike",
+   "topic": "economy",
+   "where": "South Africa",
+   "short": "Electricity prices to rise almost 9%",
+   "summary": [
+    "Nersa, the energy regulator, has approved an average 8.83% electricity price increase for people who buy power directly from Eskom, starting on 1 April 2027. People who buy power through their municipality face an 8.84% rise from 1 July 2027.",
+    "Nersa says it considered worries about how much households can afford. Critics, including energy expert Prof Vally Padayachee, say the hike is bad for consumers and the economy. It is higher than inflation, which is currently 5.4%."
+   ],
+   "why": "Higher electricity bills squeeze family budgets, which can mean less money for data, transport and treats at home.",
+   "sources": [
+    {
+     "o": "witness",
+     "name": "The Witness",
+     "t": "News report",
+     "url": "https://witness.co.za/news/2026/12/17/breaking-news-nersa-approves-eskom-electricity-tariff-hikes-of-nearly-9/"
+    },
+    {
+     "o": "sabc",
+     "name": "SABC News",
+     "t": "News report",
+     "url": "https://www.sabcnews.com/sabcnews/new-electricity-tariff-increase-catastrophic-for-consumers-padayachee/"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/15/sa-s-annual-inflation-rate-edges-higher-to-54-in-november"
+    }
+   ],
+   "quiz": {
+    "q": "When does the new Eskom tariff start for direct customers?",
+    "options": [
+     "1 January 2027",
+     "1 July 2027",
+     "1 April 2027"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "What's the best way for families to handle rising power prices?",
+    "options": [
+     "Use less electricity",
+     "Go solar if possible",
+     "Government should cap prices",
+     "Not sure"
+    ],
+    "seed": [
+     8,
+     15,
+     12,
+     5
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Using less is the quickest fix. With prices going up 8.83%, switching off geysers and lights you don't need is something every family can start this week."
+    },
+    {
+     "b": "pip",
+     "x": "Cutting back only goes so far. The hike is bigger than 5.4% inflation, so I think the price itself is the problem, not how careful families are."
+    },
+    {
+     "b": "finn",
+     "x": "Does your home do anything to save electricity, like timers, solar lights or gas stoves? What would actually work in your house?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "proteas-nortje",
+   "topic": "sport",
+   "where": "Johannesburg, South Africa",
+   "short": "Nortje's six wickets drag Proteas back",
+   "summary": [
+    "The first Test against England started at the Wanderers on Thursday. England chose to bat and raced along, with openers Ben Duckett (94) and Emilio Gay (84) putting on 173 runs together.",
+    "Then fast bowler Anrich Nortje took 6 for 75, including Joe Root and Harry Brook in back-to-back balls. England ended the day on 342 for 9. Captain Temba Bavuma is back from injury for the three-Test series."
+   ],
+   "why": "The Proteas are trying to win a home series against England for the first time since 2000, and stadiums are filling up again.",
+   "sources": [
+    {
+     "o": "citizen",
+     "name": "The Citizen",
+     "t": "News report",
+     "url": "https://www.citizen.co.za/sport/cricket/anrich-nortje-proteas-england-day-one-first-test/"
+    },
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-17-nortje-rips-through-england-to-spark-proteas-fightback/"
+    }
+   ],
+   "quiz": {
+    "q": "How many wickets did Anrich Nortje take on day one?",
+    "options": [
+     "Four",
+     "Six",
+     "Nine"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Who wins this Test?",
+    "options": [
+     "Proteas",
+     "England",
+     "It's a draw"
+    ],
+    "seed": [
+     22,
+     9,
+     6
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Proteas all the way. England were cruising at 244 for 2, then Nortje ripped through them. That kind of comeback gives a team serious belief."
+    },
+    {
+     "b": "pip",
+     "x": "I'd still back England. Duckett and Gay scored 173 together, so the Proteas batters now have to chase a big total on a tough day two."
+    },
+    {
+     "b": "finn",
+     "x": "Fans are queuing for hours again. What makes you want to watch a sport live instead of on your phone?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "duterte-ousted",
+   "topic": "politics",
+   "where": "Manila, Philippines",
+   "short": "Philippines vice-president removed from office",
+   "summary": [
+    "The Philippine Senate, sitting as a court, found Vice-President Sara Duterte guilty in her impeachment trial on Thursday. Fifteen senators voted guilty, four not guilty and one abstained. The charge said she had about P817 million in wealth she couldn't explain.",
+    "She is removed from office and banned from ever holding public office, which ends her planned 2028 run for president. She is the first Philippine vice-president removed this way. Duterte denied the claims and called the trial political persecution."
+   ],
+   "why": "It shows how a parliament can remove a top leader, a power South Africa's Parliament also has through its own impeachment rules.",
+   "sources": [
+    {
+     "o": "inquirer",
+     "name": "Philippine Daily Inquirer",
+     "t": "News report",
+     "url": "https://newsinfo.inquirer.net/2358384/sara-duterte-ousted-disqualified-from-running-in-2028"
+    },
+    {
+     "o": "rappler",
+     "name": "Rappler",
+     "t": "News report",
+     "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
+    }
+   ],
+   "quiz": {
+    "q": "What punishment did Sara Duterte get?",
+    "options": [
+     "A fine only",
+     "Removal and a lifetime ban from office",
+     "A short suspension"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should politicians found guilty in impeachment be banned from office for life?",
+    "options": [
+     "Yes, for life",
+     "Only for some years",
+     "No, voters should decide"
+    ],
+    "seed": [
+     17,
+     10,
+     8
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "A lifetime ban sounds right to me. Fifteen senators found she couldn't explain about P817 million. Leaders who fail that test shouldn't get another go at public money."
+    },
+    {
+     "b": "pip",
+     "x": "I lean towards letting voters decide. Duterte calls it political persecution, and a ban means people can't choose her in 2028 even if they still want to."
+    },
+    {
+     "b": "finn",
+     "x": "Who should have the final say on whether a leader is fit for office: Parliament, the courts or voters? Does it change depending on the country?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "tiktok-fine",
+   "topic": "tech",
+   "where": "Brussels, Europe",
+   "short": "EU fines TikTok R36bn over addictive design",
+   "summary": [
+    "The European Commission fined TikTok €1.91 billion (about R36 billion), its biggest fine yet under the Digital Services Act. It says TikTok ignored how infinite scroll, autoplay, short videos and personalised feeds harm users' wellbeing, especially young people.",
+    "TikTok must change its design in Europe. Reports say this includes switching off features like infinite scroll, adding screen-time breaks that work and keeping minors off the app at night. TikTok says it offered changes that were ignored."
+   ],
+   "why": "The rules only apply in Europe for now, but changes there often spread, so the app you use could look different one day.",
+   "sources": [
+    {
+     "o": "eu",
+     "name": "European Commission",
+     "t": "News report",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+    },
+    {
+     "o": "iol",
+     "name": "IOL",
+     "t": "News report",
+     "url": "https://iol.co.za/news/2026-12-17-eu-fines-tiktok-r3828-billion-over-slot-features-and-addictive-design/"
+    }
+   ],
+   "quiz": {
+    "q": "Which feature did the EU name as addictive?",
+    "options": [
+     "Infinite scroll",
+     "Dark mode",
+     "Group chats"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should apps be forced to switch off infinite scroll for teens?",
+    "options": [
+     "Yes",
+     "No",
+     "Let teens choose"
+    ],
+    "seed": [
+     12,
+     13,
+     16
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Yes, switch it off. The EU says infinite scroll and autoplay make it hard to stop. A natural stopping point helps people put the phone down and sleep."
+    },
+    {
+     "b": "pip",
+     "x": "Let teens choose instead. TikTok says it offered fixes, and forcing one design on everyone treats young people like they can't manage their own screen time."
+    },
+    {
+     "b": "finn",
+     "x": "Have you ever lost an hour scrolling without meaning to? What actually helps you stop: timers, friends, or something else?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "un-peacekeepers",
+   "topic": "world",
+   "where": "Golan Heights, Syria",
+   "short": "Four UN peacekeepers killed by Israeli shell",
+   "summary": [
+    "Four peacekeepers from Nepal were killed and about a dozen hurt when an Israeli artillery shell hit a UN post on Mount Hermon in southern Syria on Wednesday. The UN force there watches a buffer zone between Syria and Israel.",
+    "Israel says the shell went off course by mistake and it is investigating. Prime Minister Gadi Eisenkot expressed deep regret. Nepal called it a serious violation of international law and wants those responsible held accountable. Syria called it a dangerous escalation."
+   ],
+   "why": "South African soldiers also serve as UN peacekeepers, so their safety is a real concern for SA families.",
+   "sources": [
+    {
+     "o": "ap",
+     "name": "Khaosod English (AP)",
+     "t": "News report",
+     "url": "https://www.khaosodenglish.com/news/international/2026/12/17/israeli-artillery-kills-four-nepali-un-peacekeepers-in-syria/"
+    },
+    {
+     "o": "bs",
+     "name": "Business Standard",
+     "t": "News report",
+     "url": "https://www.business-standard.com/amp/external-affairs-defence-security/news/india-condemns-attack-on-un-peacekeepers-in-syria-seeks-accountability-126121800042_1.html"
+    }
+   ],
+   "quiz": {
+    "q": "Which country were the peacekeepers from?",
+    "options": [
+     "India",
+     "Nepal",
+     "South Africa"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Who should investigate when peacekeepers are killed?",
+    "options": [
+     "The UN",
+     "The country that fired",
+     "Both together"
+    ],
+    "seed": [
+     13,
+     4,
+     18
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "The UN should lead it. Nepal wants accountability, and an outside investigator is more likely to be trusted than the side whose shell hit the post."
+    },
+    {
+     "b": "pip",
+     "x": "The country that fired has the evidence. Israel says the shell went off course and has started investigating, so its own probe could find answers faster."
+    },
+    {
+     "b": "finn",
+     "x": "Peacekeepers aren't there to fight. What do you think it takes to keep them safe in a place where armies are still firing?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "ai-lawsuit",
+   "topic": "tech",
+   "where": "Rhode Island, USA",
+   "short": "US states sue AI giants over safety",
+   "summary": [
+    "Four US states, Kentucky, New Hampshire, New Mexico and Rhode Island, are suing big AI companies including OpenAI, Anthropic, Google, Meta and SpaceX, plus four Chinese firms. They want a court to pause \"high-risk\" AI models until outsiders can check they're safe.",
+    "The states say powerful AI could be used for cyberattacks or slip out of human control. OpenAI listed safety steps it has taken. Anthropic said it agrees strong oversight is needed but disputes the lawsuit's claims."
+   ],
+   "why": "AI is already in your homework tools and phone, so who checks that it's safe affects you too.",
+   "sources": [
+    {
+     "o": "cbs",
+     "name": "CBS News",
+     "t": "News report",
+     "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+    },
+    {
+     "o": "record",
+     "name": "The Record",
+     "t": "News report",
+     "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models"
+    }
+   ],
+   "quiz": {
+    "q": "What do the four states want the court to do?",
+    "options": [
+     "Ban all chatbots",
+     "Pause high-risk AI until it's checked",
+     "Fine every app maker"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should powerful AI be tested by outsiders before release?",
+    "options": [
+     "Yes, always",
+     "Only the most powerful AI",
+     "No, companies can test it"
+    ],
+    "seed": [
+     19,
+     12,
+     5
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Always test it first. The states worry AI could help with cyberattacks, and outside checks mean companies aren't marking their own homework."
+    },
+    {
+     "b": "pip",
+     "x": "Only the most powerful models need that. The lawsuit itself targets \"high-risk\" AI, not every everyday app, so checking everything could slow useful tools down."
+    },
+    {
+     "b": "finn",
+     "x": "Should South Africa have its own rules for testing AI, or wait to see what the US and Europe decide?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "orlen-cyber",
+   "topic": "tech",
+   "where": "Poland",
+   "short": "Cyberattack hits Poland's biggest fuel company",
+   "summary": [
+    "Orlen, Poland's state-controlled energy company, was hit by a cyberattack on Thursday. Its main refinery in Płock was cut off from its computer systems but kept running, and the company stopped trading gas on Poland's power exchange.",
+    "Card payments failed at some petrol stations, though cash still worked and fuel supply wasn't disrupted. An Orlen spokesperson said the attack likely came \"from the East\". Poland has blamed Russia for past attacks, which Moscow denies."
+   ],
+   "why": "It shows how hackers can hit everyday things like paying for petrol, and why cyber-security skills are in demand.",
+   "sources": [
+    {
+     "o": "reuters",
+     "name": "Security Affairs (Reuters)",
+     "t": "News report",
+     "url": "https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html"
+    },
+    {
+     "o": "cybernews",
+     "name": "Cybernews",
+     "t": "News report",
+     "url": "https://cybernews.com/news/orlen-poland-cyberattack-gas-trading-disruption/"
+    }
+   ],
+   "quiz": {
+    "q": "What still worked at affected petrol stations?",
+    "options": [
+     "Card payments",
+     "Cash payments",
+     "Nothing at all"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should countries publicly name who they think is behind cyberattacks?",
+    "options": [
+     "Yes, right away",
+     "Only with proof",
+     "No, keep it quiet"
+    ],
+    "seed": [
+     7,
+     21,
+     3
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Name them quickly. Orlen already said the attack likely came \"from the East\", and speaking up warns other companies to protect themselves."
+    },
+    {
+     "b": "pip",
+     "x": "Wait for proof. No group has been named yet and Russia denies past attacks, so blaming too early could start a fight over guesses."
+    },
+    {
+     "b": "finn",
+     "x": "If a hacker took down card machines in SA for a day, how would your family cope? Do you still carry cash?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "eu-sanctions",
+   "topic": "world",
+   "where": "Brussels, Europe",
+   "short": "EU adds 22nd round of Russia sanctions",
+   "summary": [
+    "The European Union adopted its 22nd package of sanctions against Russia over the war in Ukraine. Its sanctions now last three years at a time instead of one. More banks, crypto platforms and 74 more ships linked to Russia were targeted.",
+    "Russian teams and athletes also can't compete under the Russian flag at sports events in the EU, and Russians who fought in the war are banned from entering. The EU says the goal is to push Russia towards real peace talks."
+   ],
+   "why": "South Africa trades with both Europe and Russia, so these rules affect SA businesses and debates about the war.",
+   "sources": [
+    {
+     "o": "eu",
+     "name": "European Commission",
+     "t": "News report",
+     "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en"
+    },
+    {
+     "o": "moscowtimes",
+     "name": "The Moscow Times",
+     "t": "News report",
+     "url": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551"
+    }
+   ],
+   "quiz": {
+    "q": "How long will EU sanctions now last before renewal?",
+    "options": [
+     "Six months",
+     "One year",
+     "Three years"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Should athletes be banned from competing for their country because of a war?",
+    "options": [
+     "Yes",
+     "No",
+     "Only some athletes"
+    ],
+    "seed": [
+     9,
+     16,
+     7
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Yes. The EU says the point is to pressure Russia into peace talks, and sport is a big source of national pride that makes the pressure felt."
+    },
+    {
+     "b": "pip",
+     "x": "No. Athletes didn't start the war. Stopping them competing under the Russian flag punishes people for decisions made by their government."
+    },
+    {
+     "b": "finn",
+     "x": "SA was banned from world sport during apartheid. Did sports bans help back then, and is today any different?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "teen-births",
+   "topic": "health",
+   "where": "South Africa",
+   "short": "91 000 babies born to teen moms",
+   "summary": [
+    "Stats SA says 91 128 babies born in 2025 had mothers aged 19 or younger. When births registered late are added, the number climbs past 100 000. In total, 814 636 births were registered between January 2025 and February 2026.",
+    "KwaZulu-Natal and the Eastern Cape had the most births to teen mothers. Teen births are a minority of all births, but the number is still large."
+   ],
+   "why": "Teen pregnancy often affects whether girls finish school, so access to health information and clinics matters for young people.",
+   "sources": [
+    {
+     "o": "citizen",
+     "name": "The Citizen",
+     "t": "News report",
+     "url": "https://www.citizen.co.za/news/more-than-100-000-south-african-births-were-to-mothers-aged-19-and-younger/"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-16-onalerona-and-lethabo-top-south-africas-most-popular-baby-names-in-2025/"
+    }
+   ],
+   "quiz": {
+    "q": "Which two provinces had the most births to teen mothers?",
+    "options": [
+     "Gauteng and Western Cape",
+     "KZN and Eastern Cape",
+     "Limpopo and Free State"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "What would help most to support teens?",
+    "options": [
+     "Better sex education at school",
+     "Youth-friendly clinics",
+     "Support to stay in school"
+    ],
+    "seed": [
+     11,
+     9,
+     13
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Better education at school reaches the most people. With over 91 000 teen births, clear lessons early on could help teens make informed choices."
+    },
+    {
+     "b": "pip",
+     "x": "Clinics where young people feel welcome matter more. Knowing facts doesn't help if you're too scared to ask a nurse for help."
+    },
+    {
+     "b": "finn",
+     "x": "Where do young people in your area actually go when they need health advice they can trust?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "mbeki-migrants",
+   "topic": "politics",
+   "where": "Cape Town, South Africa",
+   "short": "Mbeki: Don't blame migrants for unemployment",
+   "summary": [
+    "Former president Thabo Mbeki says undocumented African migrants did not cause South Africa's high unemployment and crime. Speaking at a business breakfast in Cape Town, he said blaming them is \"chasing ghosts\".",
+    "Mbeki says the economy started declining after 2008, and blames leaders who failed to grow it. Others, including some parties and groups, say undocumented migrants compete with locals for jobs. Unemployment is 33.7%, and 63.6% for people aged 15 to 24."
+   ],
+   "why": "Youth unemployment is very high, and how we explain it shapes how people treat migrant classmates and neighbours.",
+   "sources": [
+    {
+     "o": "iol",
+     "name": "IOL",
+     "t": "News report",
+     "url": "https://iol.co.za/news/politics/2026-12-17-mbeki-unemployment-not-caused-by-undocumented-africans/"
+    },
+    {
+     "o": "iol",
+     "name": "IOL (Daily News)",
+     "t": "News report",
+     "url": "https://iol.co.za/dailynews/news/2026-12-17-mbeki-says-south-africa-is-chasing-ghosts-by-blaming-migrants-for-unemployment/"
+    }
+   ],
+   "quiz": {
+    "q": "What does Mbeki say is NOT the cause of high unemployment?",
+    "options": [
+     "Undocumented migrants",
+     "Slow economic growth",
+     "Poor leadership"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "What do you think is the main cause of youth unemployment?",
+    "options": [
+     "Slow economic growth",
+     "Competition for jobs",
+     "Skills gaps",
+     "Not sure"
+    ],
+    "seed": [
+     14,
+     6,
+     12,
+     5
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Slow growth is the big one, like Mbeki says. Unemployment is 33.7% overall, and you can't fix that without an economy that creates far more jobs."
+    },
+    {
+     "b": "pip",
+     "x": "Competition for jobs is real for some people. Some parties and groups say undocumented migrants take work locals need, and that worry shouldn't be brushed aside."
+    },
+    {
+     "b": "finn",
+     "x": "If you could change one thing to help young South Africans find work, what would it be?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "tiny-shrew",
+   "topic": "environment",
+   "where": "Colorado, USA",
+   "short": "Tiny new shrew found in US mountains",
+   "summary": [
+    "Scientists have discovered a new shrew species in Colorado's San Juan Mountains. It's about 7.5cm long and weighs less than a small coin. It's the first brand-new land mammal species found in the US in 88 years.",
+    "It's called the miipuvuchi shrew, after the Ute word for \"tiny\". Researchers caught nine shrews in 2012 and 2024, then used skull scans and DNA to prove they were a new species."
+   ],
+   "why": "It proves there are still undiscovered animals out there, and South Africa's mountains and fynbos could be hiding some too.",
+   "sources": [
+    {
+     "o": "smithsonian",
+     "name": "Smithsonian Magazine",
+     "t": "News report",
+     "url": "https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/"
+    },
+    {
+     "o": "upi",
+     "name": "UPI",
+     "t": "News report",
+     "url": "https://www.upi.com/Top_News/US/2026/12/16/new-shrew-species-discovered-colorado/5361797454182/"
+    }
+   ],
+   "quiz": {
+    "q": "What does the shrew's name mean?",
+    "options": [
+     "Fast",
+     "Tiny",
+     "Mountain"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you want a job discovering new species?",
+    "options": [
+     "Yes, sounds amazing",
+     "Maybe",
+     "Not for me"
+    ],
+    "seed": [
+     18,
+     10,
+     6
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Sign me up! Scientists found this shrew by looking closely at skulls and DNA. Imagine being the person who names a new animal."
+    },
+    {
+     "b": "pip",
+     "x": "Maybe not for me. It took from 2012 to now to prove it was new. That's a lot of patience for one tiny shrew."
+    },
+    {
+     "b": "finn",
+     "x": "The name honours the Ute people who live there. Should new species in SA get names from local languages too?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "heatwave",
+   "topic": "environment",
+   "where": "Gauteng, Limpopo, Mpumalanga",
+   "short": "Heatwave grips the north this weekend",
+   "summary": [
+    "The SA Weather Service has warned of a heatwave in northern Gauteng, the Western Bushveld and the Limpopo Valley on Friday. On Saturday it spreads across all of Gauteng, Limpopo and most of Mpumalanga, and should last until Sunday.",
+    "Severe thunderstorms with hail and some local flooding are also expected in parts of the Free State, North West and Northern Cape."
+   ],
+   "why": "Heatwaves can be dangerous, so drink water, stay in the shade during the hottest hours and check on older family members and pets.",
+   "sources": [
+    {
+     "o": "news24",
+     "name": "News24",
+     "t": "News report",
+     "url": "https://www.news24.com/southafrica/weather/fridays-weather-scorching-heat-in-gauteng-limpopo-thunderstorms-and-hail-in-kzn-20261217/"
+    }
+   ],
+   "quiz": {
+    "q": "Until when is the heatwave expected to last?",
+    "options": [
+     "Friday",
+     "Sunday",
+     "Next Wednesday"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "How do you beat the heat?",
+    "options": [
+     "Pool or beach",
+     "Stay inside with a fan",
+     "Ice lollies",
+     "I love the heat"
+    ],
+    "seed": [
+     12,
+     9,
+     10,
+     4
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Pool or beach every time. With the heatwave spreading across Gauteng, Limpopo and Mpumalanga by Saturday, water is the best place to be. Just use sunscreen."
+    },
+    {
+     "b": "pip",
+     "x": "Staying in with a fan is safer. The heat lasts until Sunday, and being out in the midday sun for hours is how people get heatstroke."
+    },
+    {
+     "b": "finn",
+     "x": "Not everyone has a pool or aircon. How could communities help people stay cool during heatwaves?"
+    }
+   ],
+   "updates": []
+  },
+  {
+   "id": "climate-fund",
+   "topic": "environment",
+   "where": "Worldwide",
+   "short": "First climate damage payouts go to five countries",
+   "summary": [
+    "A UN fund that helps poorer countries recover from climate disasters has approved its first payouts: about $84 million for Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu. Jamaica gets $20 million for damage from Hurricane Melissa.",
+    "The fund has received requests worth about $3 billion but has only around $350 million to give. Poorer countries and campaigners say it's too slow and rich countries haven't paid what they promised."
+   ],
+   "why": "Africa suffers a lot from floods and droughts it did little to cause, so this \"loss and damage\" money could one day help SA and its neighbours.",
+   "sources": [
+    {
+     "o": "bbc",
+     "name": "BBC (via MyJoyOnline)",
+     "t": "News report",
+     "url": "https://www.myjoyonline.com/five-countries-to-receive-first-ever-payouts-from-un-climate-fund/"
+    }
+   ],
+   "quiz": {
+    "q": "Which African country is one of the first five to get money?",
+    "options": [
+     "Somalia",
+     "Kenya",
+     "Mozambique"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should rich countries pay poorer countries for climate damage?",
+    "options": [
+     "Yes",
+     "No",
+     "Only the biggest polluters"
+    ],
+    "seed": [
+     15,
+     5,
+     14
+    ]
+   },
+   "bots": [
+    {
+     "b": "coral",
+     "x": "Yes. Countries like Somalia and Vanuatu did little to cause climate change, and this fund is finally getting money to the places being hit."
+    },
+    {
+     "b": "pip",
+     "x": "Only the biggest polluters should pay. Requests total about $3 billion, so the fairest way is making those who polluted most cover most of it."
+    },
+    {
+     "b": "finn",
+     "x": "If SA got climate damage money after floods, what should it be spent on first?"
+    }
+   ],
+   "updates": []
+  }
+ ],
+ "glossary": {
+  "means test": "A check of how much money your household earns, used to decide who qualifies for help.",
+  "impeachment": "A process where lawmakers put a top official on trial and can remove them from office.",
+  "sanctions": "Penalties one country or group puts on another, like blocking trade or freezing money, to pressure it to change.",
+  "cyberattack": "An attempt by hackers to break into or damage computer systems.",
+  "Digital Services Act": "A European law that makes big online platforms protect users from harm, or face big fines.",
+  "peacekeepers": "Soldiers sent by the UN to help keep peace between sides that have stopped or might restart fighting.",
+  "loss and damage": "Money to help countries recover from climate harm they can no longer prevent or adapt to.",
+  "inflation": "How fast prices of everyday things go up over time."
+ },
+ "games": {
+  "recap": [
+   {
+    "q": "How many students does NSFAS expect to fund in total in 2027?",
+    "o": [
+     "About 400 000",
+     "Just over 710 000",
+     "1.4 million"
+    ],
+    "a": 1
+   },
+   {
+    "q": "By about how much will Eskom electricity prices rise from April 2027?",
+    "o": [
+     "3%",
+     "8.83%",
+     "15%"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which Proteas fast bowler took six wickets against England?",
+    "o": [
+     "Kagiso Rabada",
+     "Marco Jansen",
+     "Anrich Nortje"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Why did the EU fine TikTok?",
+    "o": [
+     "Addictive app design",
+     "Selling fake products",
+     "Late tax payments"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What is special about the new shrew found in Colorado?",
+    "o": [
+     "It can fly",
+     "First new US land mammal species in 88 years",
+     "It lives underwater"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What happened to Philippine Vice-President Sara Duterte?",
+    "o": [
+     "She became president",
+     "She was removed from office",
+     "She resigned to study"
+    ],
+    "a": 1
+   }
+  ],
+  "fake": [
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "NSFAS cannot fund every eligible student in 2027 as funding crisis deepens",
+      "real": true,
+      "o": "Daily Maverick"
+     },
+     {
+      "h": "Schools told to start 2027 a month late because of the heatwave",
+      "real": false
+     },
+     {
+      "h": "Sloppy Proteas gift England early advantage in first Test",
+      "real": true,
+      "o": "TimesLIVE"
+     }
+    ],
+    "tip": "A huge change to the school calendar would come from the Department of Basic Education and be on every news site, so check official sources."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+      "real": true,
+      "o": "European Commission"
+     },
+     {
+      "h": "Five countries to receive first ever payouts from UN climate fund",
+      "real": true,
+      "o": "BBC"
+     },
+     {
+      "h": "TikTok to shut down worldwide at midnight on New Year's Eve",
+      "real": false
+     }
+    ],
+    "tip": "Dramatic \"shutting down at midnight\" claims spread fast on social media. Look for the company's own statement before you share."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Scientists discover penguin that can live in the Karoo desert",
+      "real": false
+     },
+     {
+      "h": "Sara Duterte ousted, perpetually barred from public office",
+      "real": true,
+      "o": "Rappler"
+     },
+     {
+      "h": "Mbeki says South Africa is 'chasing ghosts' by blaming migrants for unemployment",
+      "real": true,
+      "o": "IOL"
+     }
+    ],
+    "tip": "If a science \"discovery\" sounds impossible, search for the research journal or university behind it. Real discoveries name their scientists."
+   }
+  ],
+  "connections": {
+   "groups": [
+    {
+     "name": "Cricket words",
+     "words": [
+      "WICKET",
+      "INNINGS",
+      "TOSS",
+      "STUMPS"
+     ],
+     "lvl": 0
+    },
+    {
+     "name": "On your electricity bill",
+     "words": [
+      "TARIFF",
+      "METER",
+      "GRID",
+      "KILOWATT"
+     ],
+     "lvl": 1
+    },
+    {
+     "name": "First climate fund payouts",
+     "words": [
+      "ARMENIA",
+      "JAMAICA",
+      "SOMALIA",
+      "VANUATU"
+     ],
+     "lvl": 2
+    },
+    {
+     "name": "Things you do on a video app",
+     "words": [
+      "SCROLL",
+      "AUTOPLAY",
+      "FEED",
+      "SWIPE"
+     ],
+     "lvl": 3
+    }
+   ],
+   "note": "Today's groups come from the Proteas Test, the Eskom price hike, the UN climate fund and the EU's TikTok fine."
+  },
+  "word": {
+   "answer": "SHREW",
+   "hint": "A tiny, insect-eating mammal, and a newly discovered one weighs less than a coin.",
+   "story": "tiny-shrew",
+   "why": "Scientists in Colorado found the first new US land mammal species in 88 years: a miipuvuchi shrew."
+  }
+ }
+}
