@@ -1433,7 +1433,7 @@ let edition="today";
 const edDate=()=> edition==="today" ? null : edition;
 function getStory(id){
   const base=STORIES.find(x=>x.id===id) || STORIES[0]; const d=edDate();
-  if(LIVE.on) return {...base, key:base.id, versioned:base.id.includes("@")};
+  if(LIVE.on) return {...base, key:base.key||base.id, versioned:base.id.includes("@")};
   if(!d) return {...base, key:base.id};
   const ups=(base.updates||[]).filter(u=>u.d<=d);
   let o=null, vd=null;
@@ -3721,7 +3721,7 @@ function newGameDay(date){
 function applyDay(data, isToday){
   if(!isToday){ // keep older days' versions separate from today's
     const ren=id=>id+"@"+data.date;
-    data={...data, stories:(data.stories||[]).map(s=>({...s, id:ren(s.id)})), top:(data.top||[]).map(ren), more:(data.more||[]).map(ren)};
+    data={...data, stories:(data.stories||[]).map(s=>({...s, id:ren(s.id), key:s.key||s.id})), top:(data.top||[]).map(ren), more:(data.more||[]).map(ren)};
   }
   upsertStories(data.stories);
   if(data.glossary){ Object.assign(GLOSSARY, data.glossary); rebuildGloss(); }
