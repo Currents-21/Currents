@@ -3697,6 +3697,8 @@ function fixStory(s){
 function upsertStories(list){
   for(const raw of list||[]){
     const s=fixStory(raw), i=STORIES.findIndex(x=>x.id===s.id);
+    // "SA Politics" is only for South African politics; politics anywhere else goes under World.
+    if(s.topic==="politics" && s.where && !/south africa|cape town|johannesburg|pretoria|durban|gauteng|western cape|kwazulu|eastern cape|limpopo|mpumalanga|free state|north west|northern cape|soweto|parliament/i.test(s.where)) s.topic="world";
     if(i>=0) STORIES[i]=s; else STORIES.push(s);
   }
 }
