@@ -3866,6 +3866,8 @@ async function netSignedIn(u){
   const on=document.querySelector(".nav button.on"); const tab=on?on.dataset.tab:"today";
   if(currentStory) { const y=window.scrollY; openStory(currentStory); window.scrollTo(0,y); }
   else if(PAGES[tab]) setView(PAGES[tab](), tab);
+  // once takes and votes have loaded, re-sort Today so the busiest stories are on top (only if the reader hasn't started scrolling)
+  setTimeout(()=>{ const on=document.querySelector(".nav button.on"); if(!currentStory && on && on.dataset.tab==="today" && window.scrollY<80 && !document.querySelector(".overlay.show")) setView(today(),"today"); }, 1800);
 }
 
 /* ---- count devices (no names: just that this phone or browser has opened Currents) ---- */
@@ -4044,7 +4046,7 @@ function userPage(uid){
     const takes=h("div",{class:"box"}, h("h4",{},"Recent takes"));
     const key="ut:"+uid;
     if(!NET.subs[key]) NET.subs[key]=FBX.onSnapshot(FBX.query(C("comments"), FBX.where("uid","==",uid), FBX.where("group","==",null), FBX.limit(40)), snap=>{ NET.comments[key]=snap.docs.map(d=>({id:d.id,...d.data()})); repaint(); }, e=>console.warn(e));
-    const list=(NET.comments[key]||[]).filter(c=>NET.admin || !String(c.k||"").startsWith("debate-")).slice().sort((a,b)=>tsMs(b.at)-tsMs(a.at)).slice(0,10);
+    const list=(NET.comments[key]||[]).filter(c=>!String(c.k||"").startsWith("debate-")).slice().sort((a,b)=>tsMs(b.at)-tsMs(a.at)).slice(0,10);
     if(!list.length) takes.append(h("p",{class:"muted"},"No takes yet."));
     for(const c of list){ const s=STORIES.find(x=>x.id===c.k); takes.append(h("div",{class:"utake", onclick:()=>s&&openStory(s.id,"comments")}, h("small",{}, (c.story||(s&&s.short)||"A story")+" · "+ago(c.at)), h("p",{}, c.x))); }
     page.append(takes);
@@ -4305,13 +4307,34 @@ pollsPage = function(){
   return livePage(page, "polls", ()=>talkMode==="debates"?debatesPage():pollsPage());
 };
 
+/* How much people are engaging with a story: takes count double, plus votes and likes */
+function engScore(K){
+  const takes=remoteComments(K), likes=takes.reduce((a,c)=>a+((c.likedBy||[]).length),0);
+  let votes=(NET.votes[K]||[]).length; const t=NET.tallies[K]; if(t) votes+=Object.values(t).reduce((a,b)=>a+(+b||0),0);
+  return takes.length*3 + votes + likes;
+}
+const _personalTop = personalTop;
+personalTop = function(ed){
+  const r=_personalTop(ed);
+  if(!NET.ready) return r;
+  const keyOf=id=>{ const s=STORIES.find(x=>x.id===id); return s?(s.key||s.id):id; };
+  for(const id of [...r.top, ...r.rest]){ const s=STORIES.find(x=>x.id===id); if(!s) continue; const K=keyOf(id); watchComments(K); if(s.poll){ if(s.anon) watchTally(K); else watchVotes(K); } }
+  const sortBy=list=>list.map((id,i)=>({id,i,e:engScore(keyOf(id))})).sort((a,b)=>b.e-a.e || a.i-b.i).map(x=>x.id);
+  // The most-discussed stories rise to the top; if nobody has engaged yet, the editor's order stays.
+  return {...r, top:sortBy(r.top), rest:sortBy(r.rest)};
+};
 const _debatesPage = debatesPage;
 debatesPage = function(){
   if(!NET.ready || openDebateId) return _debatesPage();
   for(const d of DEBATES){ const st=debateAsStory(d), K=st.id; watchTally(K); watchComments(K);
     const c=voteCounts(K, d.poll.options.length), mine=state.votes[K]; if(mine!=null && c[mine]>0) c[mine]--; d.poll.seed=c;
     const sent=(state.comments[K]||[]).filter(x=>x.sent===true).length; d.takes=Array(Math.max(0, remoteComments(K).length-sent)).fill({x:""}); }
-  return livePage(_debatesPage(), "polls", ()=>PAGES.polls());
+  // the debates people are talking about most float to the top
+  const order=DEBATES.map((d,i)=>({d,i,e:engScore("debate-"+d.id)}));
+  order.sort((a,b)=>b.e-a.e || a.i-b.i);
+  const keep=DEBATES.slice(); DEBATES.length=0; DEBATES.push(...order.map(o=>o.d));
+  const page=_debatesPage(); DEBATES.length=0; DEBATES.push(...keep);
+  return livePage(page, "polls", ()=>PAGES.polls());
 };
 
 /* ---- friends ---- */
