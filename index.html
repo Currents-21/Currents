@@ -711,6 +711,9 @@
   .auth-in { width:100%; box-sizing:border-box; margin:6px 0; border:1.5px solid var(--line); border-radius:14px; padding:12px 14px; font:inherit; font-size:16px; background:#fff; }
   .acct-warn { border:2px solid rgba(242,106,87,.5) !important; }
   .su-login { display:block; margin:-4px 0 12px; }
+
+  .float-nav { position:fixed; left:max(14px, calc(50% - 246px)); bottom:calc(78px + env(safe-area-inset-bottom)); z-index:29; background:var(--sea,#0f4c5c); color:#fff; border:0; border-radius:999px; padding:10px 16px; font:inherit; font-weight:800; font-size:14px; box-shadow:0 6px 18px rgba(15,40,60,.25); cursor:pointer; opacity:0; transform:translateY(12px); pointer-events:none; transition:opacity .2s, transform .2s; max-width:55vw; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .float-nav.on { opacity:1; transform:none; pointer-events:auto; }
 </style>
 </head>
 <body>
@@ -4995,6 +4998,24 @@ postRemote=async function(s,x,group){
   if(!state.human){ await new Promise((res,rej)=>humanCheck(res)); }
   state.lastPost=now; _saveLocal(); return _postRemote(s,x,group);
 };
+
+
+/* ---------- Floating "back" / "top" button, so nobody has to scroll all the way up ---------- */
+(function(){
+  const b=document.createElement("button"); b.className="float-nav"; b.setAttribute("aria-label","Back to top"); document.body.append(b);
+  const pageBack=()=>{ const bk=document.querySelector("#view .back"); return bk && bk.offsetParent!==null ? bk : null; };
+  let shown=false;
+  const update=()=>{
+    const show=window.scrollY>450 && !document.querySelector(".overlay.show");
+    if(show!==shown){ shown=show; b.classList.toggle("on", show); }
+    if(show){ const bk=pageBack(); const label=bk ? "← "+(bk.textContent.replace(/^←\s*/,"").trim()||"Back") : "↑ Top"; if(b.textContent!==label) b.textContent=label; b.setAttribute("aria-label", bk?"Go back":"Back to top"); }
+  };
+  window.addEventListener("scroll", update, {passive:true});
+  new MutationObserver(()=>{ shown=null; update(); }).observe(document.getElementById("view"), {childList:true});
+  b.onclick=()=>{ const bk=pageBack(); if(bk){ bk.click(); window.scrollTo(0,0); } else window.scrollTo({top:0, behavior:"smooth"}); };
+  // tapping the tab you're already on also jumps to the top
+  document.querySelectorAll(".nav button").forEach(n=>n.addEventListener("click", ()=>{ if(n.classList.contains("on")) setTimeout(()=>window.scrollTo({top:0, behavior:"smooth"}),0); }, true));
+})();
 
 /* ---------- Final version: no made-up people or numbers ---------- */
 FRIENDS.length=0; FEED.length=0; DEMO_IDEAS.length=0;
