@@ -726,6 +726,41 @@
   .news-status.good { border:2px solid rgba(46,157,91,.45); }
   .news-status.bad { border:2px solid rgba(192,57,43,.55); background:#fff5f3; }
   .news-status .ns-main { font-weight:800; margin:0; font-size:16px; }
+
+  .debate-talk textarea, .reply-compose textarea { width:100%; box-sizing:border-box; border:1.5px solid var(--line); border-radius:14px; padding:12px 14px; font:inherit; font-size:15px; background:#fff; resize:vertical; margin:8px 0 4px; }
+  .rc-row { display:flex; align-items:center; gap:8px; justify-content:flex-end; }
+  .rc-row .count { margin-right:auto; color:var(--muted); font-size:12px; }
+  .stance-bar { margin:4px 0 14px; }
+  .stance-bar .sb-head { display:flex; justify-content:space-between; align-items:baseline; margin-bottom:6px; }
+  .stance-bar .sb-head small { color:var(--muted); }
+  .stance-pick { display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+  .sp-label { font-weight:800; font-size:13px; margin-right:2px; }
+  .stance-tag { display:inline-block; font-size:11px; font-weight:800; padding:2px 8px; border-radius:999px; border:0; margin-left:4px; color:#fff; background:#9aa9b4; }
+  .stance-tag.a { background:#4f97d1 !important; } .stance-tag.b { background:#e0765c !important; } .stance-tag.m { background:#8f9aa3 !important; }
+  .stance-tag, .who .stance-tag { color:#fff !important; }
+  .debate-talk .c-actions { flex-wrap:wrap; row-gap:2px; }
+  .debate-talk .c-actions button { white-space:nowrap; }
+  .stance-tag.big { font-size:13px; padding:6px 12px; margin:0; cursor:pointer; opacity:.55; }
+  .stance-tag.big.on { opacity:1; box-shadow:0 0 0 3px rgba(0,0,0,.12); }
+  .da-toggle { font:inherit; font-size:13px; font-weight:800; padding:6px 12px; border-radius:999px; border:1.5px dashed #8b5cf6; background:#fff; color:#6d28d9; cursor:pointer; }
+  .da-toggle.on { background:#ede9fe; border-style:solid; }
+  .da-tag { font-size:11px; font-weight:800; color:#6d28d9; background:#ede9fe; border-radius:999px; padding:2px 8px; margin-left:4px; }
+  .title-row { display:flex; flex-wrap:wrap; gap:6px; margin:4px 0; }
+  .title-chip { font-size:12px; font-weight:800; background:#fff4d6; color:#8a5a00; border:1px solid #f3d27a; border-radius:999px; padding:2px 9px; }
+  .prof-titles { margin:8px 0 4px; }
+  .dtake { border-top:1px solid var(--line); padding-top:6px; margin-top:6px; }
+  .dtake:first-child { border-top:0; }
+  .dtext { white-space:pre-wrap; }
+  .thread { margin-left:28px; border-left:3px solid var(--line); padding-left:10px; }
+  .c-actions .mind, .c-actions .reply-btn { font:inherit; font-size:13px; font-weight:700; background:none; border:0; color:var(--muted); cursor:pointer; padding:4px 6px; }
+  .c-actions .mind.on { color:#2f7d8c; }
+  .reply-compose { margin:6px 0 10px 28px; }
+  .muted-time { color:var(--muted); font-weight:600; font-size:12px; }
+  .champs .champ-row { display:flex; gap:10px; align-items:flex-start; width:100%; text-align:left; background:none; border:0; border-top:1px solid var(--line); padding:10px 0; font:inherit; cursor:pointer; }
+  .champs .champ-row:first-of-type { border-top:0; }
+  .champs .ch-e { font-size:24px; }
+  .champs .ch-t small { display:block; font-size:13px; margin-top:2px; }
+  .d-compose { background:#f7f9fa; border-radius:16px; padding:12px; margin-bottom:10px; }
 </style>
 </head>
 <body>
@@ -5058,6 +5093,232 @@ postRemote=async function(s,x,group){
   // tapping the tab you're already on also jumps to the top
   document.querySelectorAll(".nav button").forEach(n=>n.addEventListener("click", ()=>{ if(n.classList.contains("on")) setTimeout(()=>window.scrollTo({top:0, behavior:"smooth"}),0); }, true));
 })();
+
+
+/* =========================================================
+   DEBATE TALK: longer takes, stances, reply threads, "changed my mind", weekly titles
+   ========================================================= */
+const STANCES=d=>[
+  {k:"a", label:d.sides[0].name.replace(/ say$/,""), cls:"a"},
+  {k:"b", label:d.sides[1].name.replace(/ say$/,""), cls:"b"},
+  {k:"m", label:"In between", cls:"m"}];
+const TITLES={
+  best:{e:"🏆", name:"Best argument", how:"the most-liked debate take this week"},
+  persuasive:{e:"🔄", name:"Most persuasive", how:"changed the most minds this week"},
+  devil:{e:"😈", name:"Best devil's advocate", how:"the most-liked devil's advocate take this week"},
+  rebuttal:{e:"⚔️", name:"Sharpest rebuttal", how:"the most-liked reply this week"}
+};
+function allDebateTakes(){ let all=[]; for(const d of DEBATES) all=all.concat((NET.comments["debate-"+d.id]||[]).map(c=>({...c, debateId:d.id}))); return all; }
+function weeklyTitles(){
+  const week=Date.now()-7*86400000, takes=allDebateTakes().filter(c=>tsMs(c.at)>=week);
+  const likes=c=>(c.likedBy||[]).filter(u=>u!==c.uid).length, minds=c=>(c.mindBy||[]).filter(u=>u!==c.uid).length;
+  const top=(list, score)=>{ let best=null, bs=0; for(const c of list){ const v=score(c); if(v>bs){ bs=v; best=c; } } return best; };
+  const out={};
+  const w1=top(takes.filter(c=>!c.parent), likes); if(w1) out.best=w1;
+  const w2=top(takes, minds); if(w2) out.persuasive=w2;
+  const w3=top(takes.filter(c=>c.da), likes); if(w3) out.devil=w3;
+  const w4=top(takes.filter(c=>c.parent), likes); if(w4) out.rebuttal=w4;
+  return out;
+}
+function titlesFor(cid, tl){ return Object.entries(tl).filter(([k,c])=>c.id===cid).map(([k])=>k); }
+// If you hold a title, it goes on your profile (friends can see it) and you get a notification. The take itself stays anonymous.
+function claimTitles(){
+  if(!NET.ready || !state.profile) return;
+  const tl=weeklyTitles(), wk=(()=>{ const t=new Date(); const day=(t.getDay()+6)%7; t.setDate(t.getDate()-day); return t.toISOString().slice(0,10); })();
+  state.titles ||= {};
+  for(const [k,c] of Object.entries(tl)){
+    if(c.uid!==NET.uid) continue;
+    const key=k+":"+wk;
+    if(!state.titles[key]){ state.titles[key]={k, wk, at:Date.now()}; _saveLocal();
+      try{ notify("title:"+key, {kind:"title", text:"You won "+TITLES[k].e+" "+TITLES[k].name+" this week! Your take "+TITLES[k].how.replace(/^the /,"was the ")+".", go:"debate", id:c.debateId}); }catch(e){} }
+  }
+  const mine=Object.values(state.titles||{}).map(t=>t.k);
+  if(NET.me) FBX.setDoc(D("users",NET.uid,"stats","main"), {titles:[...new Set(mine)]}, {merge:true}).catch(()=>{});
+}
+
+function debateTalk(s){
+  const d=s.debate, K=s.key||s.id, ST=STANCES(d);
+  watchComments(K);
+  const box=h("div",{class:"box debate-talk"}, h("h4",{}, h("span",{}, ic("chat"), "The debate floor"), h("span",{class:"reward"},"+"+POINTS.comment+" pearls")));
+  const bar=h("div",{class:"stance-bar"}), list=h("div",{}), awards=h("div",{});
+  let showN=10, openReplies=new Set(), replyingTo=null;
+  const stanceOf=k=>ST.find(x=>x.k===k);
+  const tag=c=>{ const st=stanceOf(c.stance); return h("span",{class:"stance-tag "+(st?st.cls:"n")}, st?st.label:"No side"); };
+  async function postTake(x, extra){
+    if(!state.profile){ openSignup(); toast("Make a profile to join the debate"); return false; }
+    if(NET.me && NET.me.banned){ toast("Your account can't post right now"); return false; }
+    const problem=checkTake(x); if(problem){ splash.now(problem,"thinking","wiggle",5200); return false; }
+    if(!state.rulesOk){ openRules(()=>{}); return false; }
+    const arr=(state.comments[s.id] ||= []); const item={t:"now", x, sent:false}; arr.push(item); _saveLocal();
+    try{ item.rid=await postRemote(s, x, null, extra); item.sent=true; save(); track("debate/take/"+d.id, "Debate take: "+d.title); checkBadges(); return true; }
+    catch(e){ console.warn(e); if(e.message!=="rate") toast("Couldn't post. Try again."); arr.splice(arr.indexOf(item),1); _saveLocal(); return false; }
+  }
+  function paint(){
+    const all=remoteComments(K).filter(c=>!state.reported["c:"+c.id]);
+    const roots=all.filter(c=>!c.parent), kids={};
+    for(const c of all) if(c.parent) (kids[c.parent] ||= []).push(c);
+    // live stance bar
+    bar.innerHTML="";
+    const cnt={a:0,b:0,m:0}; for(const c of roots) if(cnt[c.stance]!=null) cnt[c.stance]++;
+    const tot=cnt.a+cnt.b+cnt.m;
+    bar.append(h("div",{class:"sb-head"}, h("b",{}, "Where the takes stand"), h("small",{}, tot?tot+" take"+(tot===1?"":"s"):"No takes yet")),
+      h("div",{class:"split"}, ST.map(x=>h("i",{class:x.cls, style:"width:"+(tot?cnt[x.k]/tot*100:33.3)+"%"}))),
+      h("div",{class:"split-leg"}, ST.map(x=>h("span",{}, h("b",{class:"dot "+x.cls}), x.label+" "+(tot?Math.round(cnt[x.k]/tot*100):0)+"%"))));
+    // weekly titles on the floor
+    const tl=weeklyTitles();
+    list.innerHTML="";
+    const score=c=>(c.likedBy||[]).length+2*(c.mindBy||[]).length+(kids[c.id]||[]).length;
+    roots.sort((a,b)=>score(b)-score(a) || tsMs(b.at)-tsMs(a.at));
+    if(!roots.length) list.append(h("p",{class:"muted"},"No takes yet. Pick a side and start the debate!"));
+    for(const c of roots.slice(0,showN)) list.append(takeEl(c, kids[c.id]||[], tl));
+    if(roots.length>showN) list.append(h("button",{class:"more", onclick:()=>{ showN+=10; paint(); }}, "Show more takes ("+(roots.length-showN)+")"));
+    claimTitles();
+  }
+  function who(c){ const mine=c.uid===NET.uid; return h("b",{class:mine?"":"who-anon"}, mine?"You":"Anonymous"); }
+  function actions(c, isReply, nReplies){
+    const mine=c.uid===NET.uid, liked=(c.likedBy||[]).includes(NET.uid), mind=(c.mindBy||[]).includes(NET.uid);
+    const tog=(field, on)=>FBX.updateDoc(D("comments",c.id), {[field]: on?FBX.arrayRemove(NET.uid):FBX.arrayUnion(NET.uid)}).catch(()=>toast("Couldn't do that right now"));
+    return h("div",{class:"c-actions"},
+      h("button",{class:"like"+(liked?" on":""), onclick:()=>tog("likedBy",liked)}, ic(liked?"heart-fill":"heart"), String((c.likedBy||[]).length)),
+      mine ? null : h("button",{class:"mind"+(mind?" on":""), title:"This take changed my mind", onclick:()=>{ tog("mindBy",mind); if(!mind) splash.now("Respect! Changing your mind takes guts. 🔄", "excited", null, 2600); }}, "🔄 Changed my mind", ((c.mindBy||[]).length?" · "+(c.mindBy||[]).length:"")),
+      isReply ? null : h("button",{class:"reply-btn", onclick:()=>{ replyingTo=replyingTo===c.id?null:c.id; openReplies.add(c.id); paint(); setTimeout(()=>{ const t=list.querySelector(".reply-compose textarea"); if(t) t.focus(); },50); }}, "↩ ", mine?"Reply":"Challenge", nReplies?" · "+nReplies:""),
+      (mine||NET.admin) ? h("button",{class:"report", onclick:()=>{ if(confirm(mine?"Delete your take?":"Delete this take for everyone?")) FBX.deleteDoc(D("comments",c.id)).catch(()=>toast("Couldn't delete")); }},"Delete") : null,
+      mine ? null : h("button",{class:"report", onclick:()=>openReport("c:"+c.id, paint, c)}, ic("flag"), "Report"));
+  }
+  function titleChips(c, tl){ return titlesFor(c.id, tl).map(k=>h("span",{class:"title-chip"}, TITLES[k].e+" "+TITLES[k].name)); }
+  function takeEl(c, replies, tl){
+    replies.sort((a,b)=>tsMs(a.at)-tsMs(b.at));
+    const wrap=h("div",{class:"dtake"},
+      h("div",{class:"comment"}, h("span",{class:"av lg av-anon", style:"--c:#9aa9b4"}, c.uid===NET.uid?"🫵":"?"),
+        h("div",{style:"flex:1;min-width:0"},
+          h("div",{class:"who"}, who(c), " ", tag(c), c.da?h("span",{class:"da-tag"},"😈 Devil's advocate"):null, " ", h("span",{class:"muted-time"},"· "+ago(c.at))),
+          titleChips(c, tl).length ? h("div",{class:"title-row"}, ...titleChips(c, tl)) : null,
+          h("p",{class:"dtext"}, c.x),
+          actions(c, false, replies.length))));
+    const open=openReplies.has(c.id) || replies.length<=2;
+    if(replies.length){
+      const thread=h("div",{class:"thread"});
+      for(const r of (open?replies:replies.slice(-1))) thread.append(h("div",{class:"comment reply"}, h("span",{class:"av av-anon", style:"--c:#b5c0c8"}, r.uid===NET.uid?"🫵":"?"),
+        h("div",{style:"flex:1;min-width:0"}, h("div",{class:"who"}, who(r), " ", r.stance?tag(r):null, " ", h("span",{class:"muted-time"},"· "+ago(r.at)), titleChips(r, tl).length?h("span",{}, " ", ...titleChips(r, tl)):null),
+          h("p",{class:"dtext"}, r.x), actions(r, true, 0))));
+      if(!open) thread.prepend(h("button",{class:"linkish", onclick:()=>{ openReplies.add(c.id); paint(); }}, "See all "+replies.length+" replies"));
+      wrap.append(thread);
+    }
+    if(replyingTo===c.id){
+      const ta=h("textarea",{rows:"3", maxlength:"1000", placeholder:c.uid===NET.uid?"Reply to the people challenging you…":"Challenge this take. Be sharp, not rude…"});
+      const n=h("small",{class:"count"},"0/1000"); ta.addEventListener("input",()=>{ n.textContent=ta.value.length+"/1000"; });
+      wrap.append(h("div",{class:"reply-compose"}, ta, h("div",{class:"rc-row"}, n, h("button",{class:"pill ghost small", onclick:()=>{ replyingTo=null; paint(); }},"Cancel"),
+        h("button",{class:"pill small", onclick:async e=>{ const x=ta.value.trim(); if(!x) return; e.target.disabled=true;
+          const ok=await postTake(x, {parent:c.id, to:c.uid}); if(ok){ replyingTo=null; openReplies.add(c.id); splash.now("Challenge sent! They'll get a notification. +"+POINTS.comment+" pearls", "excited", null, 3000); } else e.target.disabled=false; paint(); }}, c.uid===NET.uid?"Reply":"Send challenge"))));
+    }
+    return wrap;
+  }
+  // composer
+  let pick=null, da=false;
+  const ta=h("textarea",{rows:"4", maxlength:"1000", placeholder:"Make your argument. Give a reason, explain how it works, and why it matters…"});
+  const count=h("small",{class:"count"},"0/1000"); ta.addEventListener("input",()=>{ count.textContent=ta.value.length+"/1000"; });
+  const chips=h("div",{class:"stance-pick"});
+  const paintChips=()=>{ chips.innerHTML=""; chips.append(h("span",{class:"sp-label"},"Your side:"), ...ST.map(x=>h("button",{class:"stance-tag big "+x.cls+(pick===x.k?" on":""), onclick:()=>{ pick=x.k; paintChips(); }}, x.label)),
+    h("button",{class:"da-toggle"+(da?" on":""), onclick:()=>{ da=!da; paintChips(); }, title:"Argue a side you don't actually believe, to test the arguments"}, "😈 Devil's advocate")); };
+  paintChips();
+  const post=h("button",{class:"pill"},"Post take");
+  post.onclick=async()=>{ const x=ta.value.trim(); if(!x) return; if(!pick){ toast("Pick a side first (or 'In between')"); return; }
+    post.disabled=true; const ok=await postTake(x, {stance:pick, da}); post.disabled=false;
+    if(ok){ ta.value=""; count.textContent="0/1000"; da=false; paintChips(); splash.now("Your take is on the floor! People can now challenge it. +"+POINTS.comment+" pearls", "excited", "jump", 3400); } paint(); };
+  paint(); live(list, paint); live(bar, ()=>{});
+  box.append(bar,
+    h("div",{class:"d-compose"}, chips, ta, h("div",{class:"rc-row"}, count, post)),
+    h("p",{class:"hint"}, "Debate takes are always anonymous, even to friends. Tap ↩ Challenge to argue back, and 🔄 if a take changes your mind. Each week the floor awards ", ...Object.values(TITLES).map((t,i)=>h("span",{}, (i?", ":"")+t.e+" "+t.name)), ". ", h("button",{class:"linkish", onclick:()=>openRules()},"House rules")),
+    list);
+  return box;
+}
+const _cbDebate = commentsBox;
+commentsBox = function(s){ if(NET.ready && s.debate) return debateTalk(s); return _cbDebate(s); };
+
+/* longer takes and extra fields in debates */
+async function postRemoteDebate(s, x, extra){
+  const k=s.key||s.id;
+  const data={k, uid:NET.uid, x, at:FBX.serverTimestamp(), group:null, likedBy:[], mindBy:[], story:String((s.debate&&s.debate.title)||s.short||"").slice(0,80),
+    parent:extra.parent||null, to:extra.to||null, stance:extra.stance||null, da:!!extra.da};
+  const ref=await FBX.addDoc(C("comments"), data);
+  return ref.id;
+}
+const _postRemoteRL = postRemote;
+postRemote = async function(s,x,group,extra){
+  if(!extra) return _postRemoteRL(s,x,group);
+  const now=Date.now(); if(state.lastPost && now-state.lastPost<15000){ toast("Slow down a little: one take every 15 seconds"); throw new Error("rate"); }
+  if(!state.human){ await new Promise(res=>humanCheck(res)); }
+  state.lastPost=now; _saveLocal(); return postRemoteDebate(s,x,extra);
+};
+
+/* notifications: someone challenged your take, or your take changed a mind */
+const _nwi2 = netWatchInbox;
+netWatchInbox = function(){
+  _nwi2();
+  NET.subs.replies=FBX.onSnapshot(FBX.query(C("comments"), FBX.where("to","==",NET.uid)), snap=>{
+    NET.comments.toMe=snap.docs.map(d=>({id:d.id, ...d.data()})).filter(c=>c.uid!==NET.uid);
+    const seed=!state.ninit["replies"+NET.uid];
+    for(const c of NET.comments.toMe){ const did=String(c.k||"").replace(/^debate-/,""); notify("reply:"+c.id, {kind:"reply", story:c.story||"", go:"debate", id:did}, seed); }
+    if(seed){ state.ninit["replies"+NET.uid]=1; _saveLocal(); }
+    repaint();
+  }, e=>console.warn("replies", e));
+};
+const _notifSocial2 = notifSocial;
+notifSocial = function(src){
+  _notifSocial2(src);
+  if(src!=="mine" || !NET.ready) return;
+  state.nminds ||= {};
+  const seed=!state.ninit["minds"+NET.uid];
+  for(const c of (NET.comments.mine||[])){ const n=(c.mindBy||[]).filter(u=>u!==NET.uid).length, was=state.nminds[c.id]||0;
+    if(n>was && !seed) notify("mind:"+c.id+":"+n, {kind:"mind", story:c.story||"", go:"debate", id:String(c.k||"").replace(/^debate-/,"")});
+    state.nminds[c.id]=n; }
+  if(seed) state.ninit["minds"+NET.uid]=1; _saveLocal();
+};
+const _notifText2 = notifText;
+notifText = function(n){
+  if(n.kind==="reply") return "Someone challenged your take"+(n.story?" on “"+n.story+"”":"")+". Reply?";
+  if(n.kind==="mind") return "🔄 Your take changed someone's mind"+(n.story?" on “"+n.story+"”":"")+"!";
+  if(n.kind==="title") return n.text;
+  return _notifText2(n);
+};
+const _openNotif2 = openNotif;
+openNotif = function(n){
+  if(n.go==="debate" && n.id && DEBATES.some(d=>d.id===n.id)){ closeSheet(); talkMode="debates"; openDebateId=n.id; setView(PAGES.polls(),"polls"); setTimeout(()=>document.querySelector(".debate-talk")?.scrollIntoView({behavior:"smooth", block:"start"}),400); return; }
+  return _openNotif2(n);
+};
+
+/* titles show on your profile (and to friends on theirs) */
+const _mePage3 = mePage;
+mePage = function(){
+  const page=_mePage3();
+  const mine=[...new Set(Object.values(state.titles||{}).map(t=>t.k))];
+  if(mine.length){ const head=page.querySelector(".prof-head"); const row=h("div",{class:"title-row prof-titles"}, ...mine.map(k=>h("span",{class:"title-chip"}, TITLES[k].e+" "+TITLES[k].name)));
+    if(head) head.after(row); }
+  return page;
+};
+const _userPage3 = userPage;
+userPage = function(uid){
+  const page=_userPage3(uid);
+  const st=NET.stats[uid];
+  if(st && st.titles && st.titles.length){ const head=page.querySelector(".prof-head"); if(head) head.after(h("div",{class:"title-row prof-titles"}, ...st.titles.filter(k=>TITLES[k]).map(k=>h("span",{class:"title-chip"}, TITLES[k].e+" "+TITLES[k].name)))); }
+  return page;
+};
+
+/* This week's champions at the top of the Debates list */
+const _debatesPage3 = debatesPage;
+debatesPage = function(){
+  const page=_debatesPage3();
+  if(!NET.ready || openDebateId) return page;
+  const tl=weeklyTitles(), ents=Object.entries(tl);
+  const box=h("div",{class:"box champs"}, h("h4",{}, h("span",{}, "🏆 This week's debate titles")));
+  if(!ents.length) box.append(h("p",{class:"muted"}, "No titles yet this week. Post a take, challenge someone, or change your mind to get things going!"));
+  for(const [k,c] of ents){ const d=DEBATES.find(x=>x.id===c.debateId);
+    box.append(h("button",{class:"champ-row", onclick:()=>{ openDebateId=c.debateId; setView(PAGES.polls(),"polls"); }},
+      h("span",{class:"ch-e"}, TITLES[k].e), h("span",{class:"ch-t"}, h("b",{}, TITLES[k].name+(c.uid===NET.uid?" · that's you!":"")), h("small",{}, "“"+String(c.x).slice(0,90)+(String(c.x).length>90?"…":"")+"”"), h("small",{class:"muted"}, d?d.title:"")))); }
+  box.append(h("p",{class:"muted",style:"font-size:12px;margin:8px 0 0"}, "Titles are worked out from the last 7 days. Winners stay anonymous on the debate floor, but the title shows on their profile."));
+  const tabs=page.querySelector(".tabs"); if(tabs) tabs.after(box); else page.prepend(box);
+  return page;
+};
 
 /* ---------- Final version: no made-up people or numbers ---------- */
 FRIENDS.length=0; FEED.length=0; DEMO_IDEAS.length=0;

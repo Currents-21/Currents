@@ -15,10 +15,16 @@ service cloud.firestore {
     function friends(u) { return accepted(me(), u) || accepted(u, me()); }
     function isMember(g) { return exists(/databases/$(database)/documents/groups/$(g)/members/$(me())); }
     function validTake(d) {
-      return d.keys().hasOnly(['k', 'uid', 'name', 'x', 'at', 'group', 'likedBy', 'story'])
+      return d.keys().hasOnly(['k', 'uid', 'name', 'x', 'at', 'group', 'likedBy', 'story', 'mindBy', 'parent', 'to', 'stance', 'da'])
         && d.uid == me()
         && hasProfile(me())
-        && d.x is string && d.x.size() > 0 && d.x.size() <= 280
+        && d.x is string && d.x.size() > 0
+        && (d.x.size() <= 280 || (d.k.matches('debate-.*') && d.x.size() <= 1000))
+        && (!('mindBy' in d) || (d.mindBy is list && d.mindBy.size() == 0))
+        && (!('parent' in d) || d.parent == null || d.parent is string)
+        && (!('to' in d) || d.to == null || d.to is string)
+        && (!('stance' in d) || d.stance == null || d.stance in ['a', 'b', 'm'])
+        && (!('da' in d) || d.da is bool)
         && d.k is string && d.k.size() <= 120
         && d.story is string && d.story.size() <= 80
         && d.likedBy is list && d.likedBy.size() == 0
@@ -116,7 +122,11 @@ service cloud.firestore {
         && !('name' in request.resource.data);
       allow update: if (signedIn()
         && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['likedBy'])
-        && onlyMeToggled(request.resource.data.likedBy, resource.data.likedBy)) || isAdmin();
+        && onlyMeToggled(request.resource.data.likedBy, resource.data.likedBy))
+        || (signedIn()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['mindBy'])
+        && onlyMeToggled(request.resource.data.mindBy, resource.data.get('mindBy', [])))
+        || isAdmin();
       allow delete: if signedIn() && (resource.data.uid == me() || isAdmin());
     }
 
