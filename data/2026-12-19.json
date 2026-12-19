@@ -1,0 +1,811 @@
+{
+ "date": "2026-12-19",
+ "updated": "2026-12-19T03:34:55.000Z",
+ "top": [
+  "matric-marking",
+  "joburg-cash",
+  "eisenkot-gaza",
+  "china-car-ban",
+  "earl-street"
+ ],
+ "more": [
+  "proteas-day-two",
+  "lords-abolish",
+  "crimea-bridge",
+  "concourt-anc",
+  "mexico-smog",
+  "dehoop-penguins",
+  "netball-ban",
+  "khaya-majola",
+  "festive-ems",
+  "serote-tribute"
+ ],
+ "stories": [
+  {
+   "id": "matric-marking",
+   "topic": "education",
+   "where": "Pretoria, South Africa",
+   "short": "Matric marking done, results on 12 January",
+   "summary": [
+    "Basic Education Minister Siviwe Gwarube says marking of the 2026 matric exams is finished. About 57 000 markers checked more than 12.4 million exam scripts at 196 marking centres around the country. The department says no paper leaks were confirmed this year.",
+    "The marks still have to go through checks and be approved by Umalusi, the exams watchdog. Gwarube is set to announce the national results on 11 January 2027, and learners can get their own results from 12 January at their school or exam centre, or online."
+   ],
+   "why": "If you just wrote matric, or will next year, this tells you exactly when results arrive and where to find them.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/18/gwarube-says-marking-of-2026-nsc-exams-complete"
+    },
+    {
+     "o": "iol",
+     "name": "The Star",
+     "t": "News report",
+     "url": "https://thestar.co.za/lifestyle/2026-12-18-2026-matric-results-where-to-get-your-results/"
+    }
+   ],
+   "quiz": {
+    "q": "From what date can matrics get their own results?",
+    "options": [
+     "24 December 2026",
+     "5 January 2027",
+     "12 January 2027"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "How do you prefer to get exam results?",
+    "options": [
+     "At school with friends",
+     "Online, privately",
+     "In the newspaper"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "joburg-cash",
+   "topic": "economy",
+   "where": "Johannesburg, South Africa",
+   "short": "Joburg collects R200m to stay afloat",
+   "summary": [
+    "Johannesburg says it has collected more than R200 million in unpaid bills since it launched a debt drive called Operation Buya Mthetho on 8 December. Mayor Herman Mashaba warned earlier this month that the city had only about eight days of cash left. That has now grown to nearly 14 days.",
+    "The city is going after big debtors, including estates, hotels and businesses, and cutting power to those who don't pay. Some of those named dispute what they owe. Joburg is still owed R78 billion and owes Eskom more than R6 billion. The ANC opposition says the drive must be fair."
+   ],
+   "why": "When a city runs short of money, things like water, electricity, clinics and roads can suffer, and that affects every family living there.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-18-joburgs-cash-buffer-rises-to-nearly-14-days-after-r200m-collection-drive/"
+    }
+   ],
+   "quiz": {
+    "q": "About how many days of cash does Joburg now have?",
+    "options": [
+     "Nearly 14 days",
+     "About 3 days",
+     "Six months"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should cities cut off services to people and businesses who don't pay?",
+    "options": [
+     "Yes, everyone must pay",
+     "Only big businesses",
+     "No, find other ways"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "eisenkot-gaza",
+   "topic": "world",
+   "where": "Israel and Gaza",
+   "short": "Israel's new PM: troops stay in Gaza",
+   "summary": [
+    "Israel's new prime minister, Gadi Eisenkot, says Israeli soldiers will stay in Gaza for a \"very long time\". Eisenkot, a former army chief, took over on 10 December, leading a minority government after Benjamin Netanyahu's government was pushed out. He says Israel still aims to destroy Hamas's military power.",
+    "A ceasefire was signed in October 2025, but strikes in Gaza have continued and about 2 million people there are mostly displaced. Meanwhile, Netanyahu has called for protests against the new government, and police arrested 11 people after a rally in Jerusalem turned violent. Eisenkot's side blames Netanyahu for stirring it up."
+   ],
+   "why": "South Africa has taken Israel to the International Court of Justice over Gaza, so changes in Israel's government are closely watched here.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent"
+    }
+   ],
+   "quiz": {
+    "q": "Who is Israel's new prime minister?",
+    "options": [
+     "Benjamin Netanyahu",
+     "Gadi Eisenkot",
+     "Yair Lapid"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Does a change of leader usually change how a war goes?",
+    "options": [
+     "Yes, a lot",
+     "A little",
+     "Hardly at all",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "china-car-ban",
+   "topic": "world",
+   "where": "Washington, USA",
+   "short": "US votes to ban Chinese cars",
+   "summary": [
+    "The US Congress has passed a law that bans Chinese-made cars from being imported, made or sold in America for at least 15 years. It also blocks some car software and parts linked to China, Russia, Iran and North Korea. Both main parties supported it, and it now goes to President Trump to sign.",
+    "Supporters say it protects national security and gives American carmakers time to catch up with Chinese rivals. China's foreign ministry told the US to stop \"weaponising\" trade and said Beijing will protect its companies. Some critics in the US say the ban hurts buyers and competition."
+   ],
+   "why": "Chinese brands are fast becoming popular in South Africa, so this shows how car trade is turning into a fight between big countries.",
+   "sources": [
+    {
+     "o": "pbs",
+     "name": "PBS NewsHour (AP)",
+     "t": "News report",
+     "url": "https://www.pbs.org/newshour/politics/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years-its-a-boon-for-us-automakers"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/18/congress-passes-ban-on-us-imports-of-chinese-autos"
+    }
+   ],
+   "quiz": {
+    "q": "For how long does the US law ban Chinese cars?",
+    "options": [
+     "One year",
+     "At least 15 years",
+     "Forever"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should countries block products from rival countries?",
+    "options": [
+     "Yes, for safety",
+     "No, let buyers choose",
+     "Only in special cases"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "earl-street",
+   "topic": "justice",
+   "where": "Woodstock, Cape Town",
+   "short": "Court clears way for Woodstock affordable homes",
+   "summary": [
+    "The Western Cape High Court has ruled in favour of the City of Cape Town in a long fight over building affordable housing on Earl Street in Woodstock. The city plans about 150 homes there, close to jobs, schools and transport. Some residents objected because of the site's history and the building work.",
+    "A tribunal had blocked the city's heritage approval, but three judges found it went beyond its powers and didn't weigh the history of the site against the need for homes. The approval, delayed for about three years, is back. The city still has to finish other planning steps before building starts."
+   ],
+   "why": "Where affordable homes get built decides whether young people can one day live near work and school instead of travelling for hours.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/18/city-of-cape-town-wins-earl-street-housing-battle"
+    }
+   ],
+   "quiz": {
+    "q": "About how many homes does the city plan on Earl Street?",
+    "options": [
+     "15",
+     "1 500",
+     "150"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "What matters more when building new homes in an old area?",
+    "options": [
+     "Getting homes built fast",
+     "Protecting heritage",
+     "Both equally"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "proteas-day-two",
+   "topic": "sport",
+   "where": "Wanderers, Johannesburg",
+   "short": "Proteas collapse as England take huge lead",
+   "summary": [
+    "It was a tough second day for the Proteas in the first Test against England at the Wanderers. England finished their first innings on 372, then bowled South Africa out for only 150. Sonny Baker took three wickets for 18 runs, and Ryan Rickelton top-scored for the Proteas with 40.",
+    "England batted again and reached 88 for 2 by close of play, with debutant Asa Tribe on 35 not out and Joe Root on 20. That gives England a lead of 310 runs with three days left, so the Proteas need something special to fight back."
+   ],
+   "why": "Test cricket rewards patience, and this match shows how one bad batting session can swing a whole game.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-18-englands-bowlers-show-up-proteas-on-chastening-day-for-home-team/"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/sport/cricket/2026-12-18-just-a-bad-day-all-round-as-proteas-left-with-mountain-to-climb/"
+    }
+   ],
+   "quiz": {
+    "q": "How many runs did the Proteas score in their first innings?",
+    "options": [
+     "150",
+     "372",
+     "88"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Can the Proteas still save this Test?",
+    "options": [
+     "Yes, they can win",
+     "A draw is possible",
+     "No, England will win"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "lords-abolish",
+   "topic": "world",
+   "where": "London, United Kingdom",
+   "short": "UK plans to scrap the House of Lords",
+   "summary": [
+    "UK Prime Minister Andy Burnham says Britain will abolish the House of Lords, one of the two parts of its parliament. Its 800-plus members are appointed, not elected, and many sit for life. Burnham wants an elected \"Senate of the Nations and Regions\" instead, after the next election due by 2029.",
+    "The idea is part of a 10-year plan for the country. The Lords Speaker warned it could cause \"gridlock\" like in the US, and opposition leader Kemi Badenoch called the plan a \"wish list\". Supporters say lawmakers should be chosen by voters."
+   ],
+   "why": "South Africa's Parliament also has two houses, the National Assembly and the NCOP, so this is a chance to think about how lawmakers should be chosen.",
+   "sources": [
+    {
+     "o": "pbs",
+     "name": "PBS NewsHour (AP)",
+     "t": "News report",
+     "url": "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030"
+    }
+   ],
+   "quiz": {
+    "q": "What does Burnham want to replace the House of Lords with?",
+    "options": [
+     "Nothing at all",
+     "An elected senate",
+     "A council of judges"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should all lawmakers be elected by voters?",
+    "options": [
+     "Yes, always",
+     "Mostly, with some experts",
+     "No, appointing works"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "crimea-bridge",
+   "topic": "world",
+   "where": "Crimea, Black Sea",
+   "short": "Ukraine targets key Crimea bridge again",
+   "summary": [
+    "The Russian-installed leader of Crimea says the bridge linking Russia to the Crimean peninsula was attacked again on Thursday. He gave no details of damage. Ukraine did not immediately say it was responsible. Russia says it shot down 341 Ukrainian drones overnight. Both sides reported deaths from attacks.",
+    "On the same day, drones hit three ships off Romania's Black Sea coast, and one captain is missing. Romania did not say where the drones came from. All this comes as three short holiday ceasefires are planned between 24 December and 8 January, pushed by US President Donald Trump."
+   ],
+   "why": "The war affects food and fuel prices worldwide, including in South Africa, because grain and oil travel through the Black Sea.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+    }
+   ],
+   "quiz": {
+    "q": "How many short holiday ceasefires are planned?",
+    "options": [
+     "One",
+     "Three",
+     "Ten"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Do short holiday ceasefires help bring peace?",
+    "options": [
+     "Yes, they build trust",
+     "Only a little",
+     "No, fighting just restarts"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "concourt-anc",
+   "topic": "politics",
+   "where": "Johannesburg, South Africa",
+   "short": "ConCourt backs ANC in candidate list case",
+   "summary": [
+    "The Constitutional Court has ruled that the ANC followed the rules when it handed in candidate lists for six municipalities before last month's local elections. The question was whether the party had to click a \"submit as final\" button on the Electoral Commission's online system.",
+    "The court found that button was just a convenience for the IEC, not something the law demands. Earlier, the court had already ordered the IEC to include 181 ANC candidates on the ballots. The IEC says the ruling will help it review how parties nominate candidates."
+   ],
+   "why": "Clear election rules protect every vote, and the 2029 national election will be the first one many of today's teens can vote in.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/18/anc-candidates-list-battle-concourt-rules-submit-as-final-button-not-legally-required"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/18/anc-candidate-list-case-iec-says-concourt-ruling-paves-way-for-review-of-candidate-nomination-processes"
+    }
+   ],
+   "quiz": {
+    "q": "What did the court say about the \"submit as final\" button?",
+    "options": [
+     "It is required by law",
+     "It was not legally required",
+     "It must be removed"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should election websites be strict about every step?",
+    "options": [
+     "Yes, rules are rules",
+     "No, what matters is the law",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "mexico-smog",
+   "topic": "environment",
+   "where": "Mexico City, Mexico",
+   "short": "Mexico City's clean-air days drop sharply",
+   "summary": [
+    "Mexico City had only 22 clean-air days this year, down from 64 last year and more than 100 a year between 2020 and 2023. The main problem is ozone, a gas that forms when car and factory fumes react in sunlight. The city's location also stops the dirty air from blowing away.",
+    "Ozone can irritate lungs and make asthma worse for the more than 20 million people in the area. Officials have proposed about a dozen fixes, such as tighter limits on which cars can drive each day, cleaner petrol and stricter emissions tests from 2027."
+   ],
+   "why": "Gauteng and Mpumalanga also battle air pollution from cars and coal, so how other big cities clean their air could guide SA.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/world/2026-12-18-mexico-city-struggles-to-curb-pollution-as-clean-air-days-plunge/"
+    }
+   ],
+   "quiz": {
+    "q": "How many clean-air days did Mexico City have this year?",
+    "options": [
+     "64",
+     "22",
+     "100"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you support limits on which days cars may drive?",
+    "options": [
+     "Yes, for cleaner air",
+     "No, too hard for families",
+     "Only with better buses and trains"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "dehoop-penguins",
+   "topic": "environment",
+   "where": "De Hoop, Western Cape",
+   "short": "Hand-raised penguins help revive a colony",
+   "summary": [
+    "A project to bring African penguins back to De Hoop Nature Reserve in the Western Cape has had a boost. Conservation group SANCCOB says 127 penguins have now helped the effort. Penguins first bred at De Hoop in 2022, the first time in 15 years.",
+    "Staff rescue abandoned eggs and weak chicks, hatch and raise them in a seabird nursery, then release them. SANCCOB works with BirdLife South Africa and CapeNature on the project, which started in 2018. African penguin numbers are now only about 1% of what they once were."
+   ],
+   "why": "African penguins live only in southern Africa, so whether they survive depends on what South Africans do.",
+   "sources": [
+    {
+     "o": "getaway",
+     "name": "Getaway",
+     "t": "News report",
+     "url": "https://www.getaway.co.za/news/african-penguins-de-hoop-nature-reserve/"
+    }
+   ],
+   "quiz": {
+    "q": "When did penguins first breed at De Hoop after 15 years?",
+    "options": [
+     "2022",
+     "2018",
+     "2010"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Which would you most like to help protect?",
+    "options": [
+     "Penguins",
+     "Rhinos",
+     "Sharks",
+     "Bees"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "netball-ban",
+   "topic": "sport",
+   "where": "South Africa",
+   "short": "Ex-Netball SA boss banned for five years",
+   "summary": [
+    "World Netball has banned former Netball SA president Cecilia Molokwane from the sport until December 2031 and from holding any office until 2033. An independent panel cleared her of misusing money but found she had intimidated and humiliated staff and board members.",
+    "She must also complete training on leadership, ethics and anti-bullying before she can return. In her defence, she said she simply speaks loudly and with authority, but the panel rejected that. She can appeal to the Court of Arbitration for Sport within 21 days."
+   ],
+   "why": "It shows that bullying is taken seriously even at the top of sport, and that leaders can be held to account.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-18-former-netball-sa-president-cecilia-molokwane-suspended-for-five-years/"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/sport/2026-12-17-former-netball-sa-president-cecilia-molokwane-banned-from-the-sport-for-five-years/"
+    }
+   ],
+   "quiz": {
+    "q": "Until when is Molokwane banned from netball activities?",
+    "options": [
+     "2027",
+     "2040",
+     "2031"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "How should sports bodies deal with bullying leaders?",
+    "options": [
+     "Ban them",
+     "Training first, then a second chance",
+     "Let members vote"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "khaya-majola",
+   "topic": "sport",
+   "where": "Stellenbosch, Western Cape",
+   "short": "Schoolboys smash centuries at Khaya Majola Week",
+   "summary": [
+    "The Under-19 Khaya Majola Week, a top schoolboy cricket tournament, has started in Stellenbosch. On the first day Janko Webb of Boland hit an unbeaten 105 off 102 balls to help his team beat the Titans by five wickets.",
+    "Aqeel Waggie of Western Province scored 103 as his side beat Free State by 57 runs. The tournament runs over several days, with provincial teams playing each other to show off South Africa's best young cricketers."
+   ],
+   "why": "These players are your age, and doing well here can lead to SA Under-19 selection and even a Proteas cap one day.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/webb-and-waggie-shine-with-centuries-as-emeris-khaya-majola-week-gets-underway"
+    }
+   ],
+   "quiz": {
+    "q": "Where is this year's Khaya Majola Week being played?",
+    "options": [
+     "Durban",
+     "Stellenbosch",
+     "Bloemfontein"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you watch school sport if it was streamed live?",
+    "options": [
+     "Yes, definitely",
+     "Only my school",
+     "No, I prefer pro sport"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "festive-ems",
+   "topic": "health",
+   "where": "South Africa",
+   "short": "Ambulance services on high alert for holidays",
+   "summary": [
+    "The national Health Department says emergency medical services in all nine provinces are running special plans for the festive season, until 13 January 2027. Ambulances, fast-response vehicles, air ambulances and disaster buses have been placed at busy hot spots, working with police and traffic officials.",
+    "The department is asking drivers to rest every two hours and never drink and drive, and parents to keep a close eye on children. It also asks people not to attack paramedics, who sometimes face violence while trying to help."
+   ],
+   "why": "The holidays are busy on roads and at pools and beaches, so knowing help is ready, and keeping paramedics safe, matters for everyone.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/health-department-outlines-festive-plans"
+    }
+   ],
+   "quiz": {
+    "q": "Until when will the festive emergency plans run?",
+    "options": [
+     "13 January 2027",
+     "25 December 2026",
+     "31 March 2027"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "What's the best way to stay safe these holidays?",
+    "options": [
+     "Swim only where there are lifeguards",
+     "Travel with someone",
+     "Drink lots of water in the heat"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "serote-tribute",
+   "topic": "culture",
+   "where": "South Africa",
+   "short": "SA mourns poet Mongane Wally Serote",
+   "summary": [
+    "South Africa is paying tribute to Mongane Wally Serote, the country's National Poet Laureate, who died this week in hospital aged 82 after a short illness. His first poetry collection, Yakhal'inkomo, came out in 1972, and he also wrote novels.",
+    "Serote was jailed without trial in 1969, went into exile, and worked with the ANC and its armed wing before returning in 1990. President Cyril Ramaphosa called him \"a patriot and a giant\" whose writing proved \"the pen is mightier than the sword\"."
+   ],
+   "why": "You may study his poems at school, and his life shows how writing can help change a country.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/opinionista/2026-12-18-farewell-to-a-giant-of-sa-letters-and-culture-remembering-mongane-wally-serote/"
+    },
+    {
+     "o": "national",
+     "name": "The National",
+     "t": "News report",
+     "url": "https://thenational.co.za/culture/2026-12-17-mongane-wally-serote-the-poet-who-turned-words-into-weapons-of-liberation-dies-at-82/"
+    }
+   ],
+   "quiz": {
+    "q": "What was the name of Serote's first poetry collection?",
+    "options": [
+     "Long Walk",
+     "Yakhal'inkomo",
+     "Cry, the Beloved Country"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Can poems and songs really change a country?",
+    "options": [
+     "Yes, they move people",
+     "A little",
+     "No, only actions do"
+    ]
+   },
+   "updates": []
+  }
+ ],
+ "glossary": {
+  "Umalusi": "The independent body that checks school exams are fair and approves the matric results before they are released.",
+  "minority government": "A government whose parties don't hold more than half the seats in parliament, so it needs other parties' votes to pass laws.",
+  "ceasefire": "An agreement by both sides in a fight to stop attacking each other, for a while or for good.",
+  "national security": "Keeping a country and its people safe from threats like attacks, spying or hacking.",
+  "tribunal": "A special panel, a bit like a court, that settles a particular kind of dispute.",
+  "ozone": "A gas that protects us high in the sky, but at ground level forms smog that harms our lungs.",
+  "National Poet Laureate": "A poet chosen to represent the country and write about important national moments.",
+  "debtors": "People or businesses that owe money."
+ },
+ "games": {
+  "recap": [
+   {
+    "q": "On which date will matric learners be able to get their own results?",
+    "o": [
+     "11 January",
+     "12 January",
+     "20 January"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is Johannesburg's debt-collection drive called?",
+    "o": [
+     "Operation Buya Mthetho",
+     "Operation Vulindlela",
+     "Operation Clean Sweep"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which country's parliament voted to ban Chinese cars?",
+    "o": [
+     "United Kingdom",
+     "Mexico",
+     "United States"
+    ],
+    "a": 2
+   },
+   {
+    "q": "What does UK PM Andy Burnham want to abolish?",
+    "o": [
+     "The monarchy",
+     "The House of Lords",
+     "The BBC"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which gas is the main cause of Mexico City's dirty-air days?",
+    "o": [
+     "Ozone",
+     "Helium",
+     "Oxygen"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Where are hand-raised African penguins helping to rebuild a colony?",
+    "o": [
+     "Robben Island",
+     "Kruger Park",
+     "De Hoop"
+    ],
+    "a": 2
+   }
+  ],
+  "fake": [
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Gwarube says marking of 2026 NSC exams complete",
+      "real": true,
+      "o": "EWN"
+     },
+     {
+      "h": "Matric results to be sent to learners by WhatsApp voice note this year",
+      "real": false
+     },
+     {
+      "h": "Joburg's cash buffer rises to nearly 14 days after R200m collection drive",
+      "real": true,
+      "o": "Daily Maverick"
+     }
+    ],
+    "tip": "Results news always comes from the Department of Basic Education, so check its website before believing a new way of getting marks."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Cape Town to ban beach umbrellas on all beaches this festive season",
+      "real": false
+     },
+     {
+      "h": "Drones hit three ships off Romania, leaving one captain missing",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "Mexico City struggles to curb pollution as clean-air days plunge",
+      "real": true,
+      "o": "TimesLIVE"
+     }
+    ],
+    "tip": "If a rule would affect millions of holidaymakers, every big news site would report it, so search for it before you share."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "City of Cape Town wins Earl Street housing battle",
+      "real": true,
+      "o": "EWN"
+     },
+     {
+      "h": "Just a bad day all round as Proteas left with mountain to climb",
+      "real": true,
+      "o": "TimesLIVE"
+     },
+     {
+      "h": "Scientists teach Boulders Beach penguins to use a lift to reach their nests",
+      "real": false
+     }
+    ],
+    "tip": "Funny animal stories are fun, but real ones name the scientists or group involved, so look for who said it."
+   }
+  ],
+  "connections": {
+   "groups": [
+    {
+     "name": "Things a city bills you for",
+     "words": [
+      "WATER",
+      "ELECTRICITY",
+      "RATES",
+      "REFUSE"
+     ],
+     "lvl": 0
+    },
+    {
+     "name": "Matric marking words",
+     "words": [
+      "SCRIPT",
+      "MARKER",
+      "CENTRE",
+      "RESULTS"
+     ],
+     "lvl": 1
+    },
+    {
+     "name": "Kinds of ships",
+     "words": [
+      "TANKER",
+      "FREIGHTER",
+      "LINER",
+      "TRAWLER"
+     ],
+     "lvl": 2
+    },
+    {
+     "name": "Parliaments and their parts",
+     "words": [
+      "SENATE",
+      "LORDS",
+      "COMMONS",
+      "KNESSET"
+     ],
+     "lvl": 3
+    }
+   ],
+   "note": "Today's groups come from Joburg's debt drive, matric marking, the ships hit in the Black Sea and the parliaments of the UK and Israel."
+  },
+  "word": {
+   "answer": "OZONE",
+   "hint": "A gas that forms smog when car fumes meet sunshine.",
+   "story": "mexico-smog",
+   "why": "Ozone is the main reason Mexico City had only 22 clean-air days this year."
+  }
+ }
+}
