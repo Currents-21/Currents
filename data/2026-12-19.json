@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "updated": "2026-12-19T03:34:55.000Z",
+ "updated": "2026-12-19T09:56:56.000Z",
  "top": [
   "matric-marking",
   "joburg-cash",
@@ -9,6 +9,7 @@
   "earl-street"
  ],
  "more": [
+  "un-caretaker",
   "proteas-day-two",
   "lords-abolish",
   "crimea-bridge",
@@ -625,6 +626,44 @@
     ]
    },
    "updates": []
+  },
+  {
+   "id": "un-caretaker",
+   "topic": "world",
+   "where": "New York, USA",
+   "short": "UN can't agree on a new boss, picks a stand-in",
+   "summary": [
+    "The UN Security Council has failed to choose who will replace Secretary-General António Guterres, whose term ends on 31 December. After 11 rounds of voting since July, none of the seven candidates won the support of all five permanent members, who each have a veto.",
+    "Diplomats say Catherine Pollard, a senior UN official from Guyana who manages its budgets, has been put forward as a caretaker for an initial two months. Council members meet again on Monday to confirm the choice. It's the first time since 1961 the UN has been in this position."
+   ],
+   "why": "The secretary-general is the face of the United Nations, and a long gap at the top could weaken it at a time of wars and budget cuts.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
+    }
+   ],
+   "quiz": {
+    "q": "How many permanent members of the Security Council can veto a candidate?",
+    "options": [
+     "Five",
+     "Fifteen",
+     "Seven"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should one country be able to block the choice of the UN's leader?",
+    "options": [
+     "Yes, it keeps things balanced",
+     "No, majority should decide",
+     "Not sure"
+    ]
+   },
+   "updates": [],
+   "breaking": true
   }
  ],
  "glossary": {
