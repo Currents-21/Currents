@@ -1,811 +1,811 @@
 {
-  "date": "2026-12-20",
-  "updated": "2026-12-20T10:07:16.906Z",
-  "top": [
-    "heatwave-storms",
-    "ackerman-ton",
-    "korea-troops",
-    "duterte-removed",
-    "drc-ebola-un"
-  ],
-  "more": [
-    "matric-rankings",
-    "gauteng-late-apps",
-    "stormers-davids",
-    "msawawa",
-    "fifa-netflix",
-    "andes-floods",
-    "us-measles",
-    "tiny-shrew",
-    "guantanamo-ruling",
-    "festive-scams"
-  ],
-  "stories": [
+ "date": "2026-12-20",
+ "updated": "2026-12-20T10:07:16.906Z",
+ "top": [
+  "heatwave-storms",
+  "ackerman-ton",
+  "korea-troops",
+  "duterte-removed",
+  "drc-ebola-un"
+ ],
+ "more": [
+  "matric-rankings",
+  "gauteng-late-apps",
+  "stormers-davids",
+  "msawawa",
+  "fifa-netflix",
+  "andes-floods",
+  "us-measles",
+  "tiny-shrew",
+  "guantanamo-ruling",
+  "festive-scams"
+ ],
+ "stories": [
+  {
+   "id": "heatwave-storms",
+   "topic": "environment",
+   "where": "Gauteng, Limpopo, Mpumalanga and more",
+   "short": "Heatwave, fire danger and storms hit SA",
+   "summary": [
+    "The South African Weather Service says very hot weather continues on Sunday in Gauteng, Mpumalanga and Limpopo, while the heatwave in North West and parts of the Free State should last until at least Tuesday. Parts of Limpopo and northern Gauteng could see extreme heat.",
+    "There is also an extremely high fire danger over much of the central interior. At the same time, severe thunderstorms with large hail, damaging winds and flooding of roads and bridges are possible in northern KwaZulu-Natal and parts of Mpumalanga. The UV index in Gauteng is extreme."
+   ],
+   "why": "If you're outside this holiday, drink water, find shade around midday, use sunscreen and never start fires in dry veld.",
+   "sources": [
     {
-      "id": "heatwave-storms",
-      "topic": "environment",
-      "where": "Gauteng, Limpopo, Mpumalanga and more",
-      "short": "Heatwave, fire danger and storms hit SA",
-      "summary": [
-        "The South African Weather Service says very hot weather continues on Sunday in Gauteng, Mpumalanga and Limpopo, while the heatwave in North West and parts of the Free State should last until at least Tuesday. Parts of Limpopo and northern Gauteng could see extreme heat.",
-        "There is also an extremely high fire danger over much of the central interior. At the same time, severe thunderstorms with large hail, damaging winds and flooding of roads and bridges are possible in northern KwaZulu-Natal and parts of Mpumalanga. The UV index in Gauteng is extreme."
-      ],
-      "why": "If you're outside this holiday, drink water, find shade around midday, use sunscreen and never start fires in dry veld.",
-      "sources": [
-        {
-          "o": "citizen",
-          "name": "The Citizen",
-          "t": "News report",
-          "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-20-december-2026/"
-        },
-        {
-          "o": "iol",
-          "name": "IOL",
-          "t": "Latest update",
-          "url": "https://iol.co.za/capetimes/news/2026-12-20-watch-helicopter-support-as-kleinmond-wildfire-enters-second-day/"
-        }
-      ],
-      "quiz": {
-        "q": "Until when should the heatwave in North West last?",
-        "options": [
-          "Only Sunday",
-          "At least Tuesday",
-          "New Year's Day"
-        ],
-        "a": 1
-      },
-      "poll": {
-        "q": "How do you beat the heat?",
-        "options": [
-          "Swimming",
-          "Staying indoors",
-          "Ice lollies",
-          "Long naps"
-        ]
-      },
-      "updates": [
-        {
-          "d": "2026-12-20",
-          "x": "A mountain wildfire above Kleinmond in the Western Cape burned into a second day, with a helicopter and firefighting teams tackling hotspots."
-        }
-      ]
+     "o": "citizen",
+     "name": "The Citizen",
+     "t": "News report",
+     "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-20-december-2026/"
     },
     {
-      "id": "ackerman-ton",
-      "topic": "sport",
-      "where": "Wanderers, Johannesburg",
-      "short": "Ackerman ton gives Proteas a fighting chance",
-      "summary": [
-        "England's Joe Root scored 148, his 42nd Test century, moving past Ricky Ponting into third place on the all-time list. England then declared at 328 for 8, setting the Proteas a massive 551 to win the first Test at the Wanderers.",
-        "South Africa fought back. Marques Ackerman hit 108 not out off just 95 balls, his third Test hundred, and the Proteas closed day three on 160 for 2. They still need 391 more runs. No team has ever chased more than 418 to win a Test."
-      ],
-      "why": "A record chase on home soil would be one of the greatest moments in SA sport, and it shows young batters how to stay positive under pressure.",
-      "sources": [
-        {
-          "o": "national",
-          "name": "The National",
-          "t": "News report",
-          "url": "https://thenational.co.za/sport/2026-12-19-barmy-army-revel-in-wanderers-dominance-despite-marques-ackerman-fighting-century/"
-        },
-        {
-          "o": "iol",
-          "name": "IOL",
-          "t": "News report",
-          "url": "https://iol.co.za/sport/cricket/proteas/2026-12-19-root-masterclass-leaves-proteas-facing-everest-sized-551-run-chase-at-the-wanderers/"
-        }
-      ],
-      "quiz": {
-        "q": "How many runs did England set the Proteas to win?",
-        "options": [
-          "418",
-          "551",
-          "328"
-        ],
-        "a": 1
-      },
-      "poll": {
-        "q": "Can the Proteas chase down 551?",
-        "options": [
-          "Yes, believe!",
-          "Maybe a draw",
-          "No chance"
-        ]
-      },
-      "updates": []
-    },
-    {
-      "id": "korea-troops",
-      "topic": "world",
-      "where": "Florida, USA and Seoul, South Korea",
-      "short": "Trump threatens to pull troops from South Korea",
-      "summary": [
-        "US President Donald Trump told South Korea's President Lee Jae Myung that America could pull its roughly 28 500 troops out of South Korea unless the two countries agree on trade and military costs. Trump pointed to a $90 billion trade deficit, meaning the US buys far more from South Korea than it sells there.",
-        "Lee said South Korea is already raising its defence spending and will defend itself. The US Congress has passed limits on cutting troop numbers, so a big change may need its approval. US troops have been in South Korea since the Korean War in the 1950s."
-      ],
-      "why": "It shows how trade and security are linked, something that also matters for SA's own trade deals with the US.",
-      "sources": [
-        {
-          "o": "aljazeera",
-          "name": "Al Jazeera",
-          "t": "News report",
-          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
-        }
-      ],
-      "quiz": {
-        "q": "About how many US troops are in South Korea?",
-        "options": [
-          "2 850",
-          "28 500",
-          "285 000"
-        ],
-        "a": 1
-      },
-      "poll": {
-        "q": "Should countries pay for foreign troops that protect them?",
-        "options": [
-          "Yes",
-          "No",
-          "Depends on the deal"
-        ]
-      },
-      "updates": []
-    },
-    {
-      "id": "duterte-removed",
-      "topic": "world",
-      "where": "Manila, Philippines",
-      "short": "Philippines Senate removes Sara Duterte",
-      "summary": [
-        "The Philippine Senate, acting as an impeachment court, found former vice president Sara Duterte guilty of gathering wealth she could not explain. Fifteen senators voted to convict. She was removed from office and banned from ever holding a government job, which ends her plan to run for president in 2028.",
-        "Duterte denies doing anything wrong and says the trial was rigged against her, but she said she would obey the ruling and asked supporters not to protest. Al Jazeera reported that the number of votes needed was lowered during the trial. She may still go to the Supreme Court."
-      ],
-      "why": "It's a real-life lesson in how parliaments can hold top leaders to account, and how fiercely such cases get argued.",
-      "sources": [
-        {
-          "o": "aljazeera",
-          "name": "Al Jazeera",
-          "t": "News report",
-          "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest"
-        }
-      ],
-      "quiz": {
-        "q": "What was Sara Duterte found guilty of?",
-        "options": [
-          "Unexplained wealth",
-          "Election fraud",
-          "Treason"
-        ],
-        "a": 0
-      },
-      "poll": {
-        "q": "Should leaders found guilty be banned from office for life?",
-        "options": [
-          "Yes, always",
-          "Only for serious cases",
-          "No, voters should decide"
-        ]
-      },
-      "updates": []
-    },
-    {
-      "id": "drc-ebola-un",
-      "topic": "health",
-      "where": "Eastern DR Congo",
-      "short": "UN keeps peacekeepers in DRC as Ebola spreads",
-      "summary": [
-        "The UN Security Council voted unanimously to keep its peacekeeping mission in the Democratic Republic of Congo for another year, with up to 11 500 soldiers. It called on the M23 rebels to stop fighting and on Rwanda to withdraw its troops. Rwanda says it will only leave once another armed group is disarmed.",
-        "Meanwhile, an Ebola outbreak caused by the rare Bundibugyo strain has infected more than 13 000 people, and there is no approved vaccine for it. Fighting has made it harder to treat patients. The IMF has released about $755 million to help the DRC, including money to fight Ebola."
-      ],
-      "why": "The DRC is part of SADC, our regional bloc, and conflict and disease there affect the whole region, including South Africa.",
-      "sources": [
-        {
-          "o": "aljazeera",
-          "name": "Al Jazeera",
-          "t": "News report",
-          "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year"
-        },
-        {
-          "o": "timeslive",
-          "name": "TimesLIVE",
-          "t": "News report",
-          "url": "https://www.timeslive.co.za/news/africa/2026-12-19-imf-unlocks-755m-for-drc-as-ebola-outbreak-spreads/"
-        }
-      ],
-      "quiz": {
-        "q": "Which body voted to extend the DRC peacekeeping mission?",
-        "options": [
-          "The African Union",
-          "The UN Security Council",
-          "SADC"
-        ],
-        "a": 1
-      },
-      "poll": {
-        "q": "What should the world focus on most in the DRC?",
-        "options": [
-          "Ending the fighting",
-          "Stopping Ebola",
-          "Both equally"
-        ]
-      },
-      "updates": []
-    },
-    {
-      "id": "matric-rankings",
-      "topic": "education",
-      "where": "Pretoria, South Africa",
-      "short": "No more province rankings for matric results",
-      "summary": [
-        "Basic Education Minister Siviwe Gwarube says the department will stop ranking provinces by their overall matric pass rate. She said a province should not be judged only on how many learners pass, but also on how many make it to matric and how well they do.",
-        "Instead, each province will be measured on things like Bachelor's passes, distinctions and results in maths, physical sciences, accounting and economics. Independent schools will be reported separately. The new approach will be used when the 2026 results come out in January 2027."
-      ],
-      "why": "How results are reported shapes how schools and provinces are judged, and puts more focus on subjects that open doors to university.",
-      "sources": [
-        {
-          "o": "sanews",
-          "name": "SAnews",
-          "t": "News report",
-          "url": "https://www.sanews.gov.za/south-africa/basic-education-scrap-provincial-matric-pass-rate-rankings"
-        }
-      ],
-      "quiz": {
-        "q": "What will no longer be ranked?",
-        "options": [
-          "Schools by fees",
-          "Provinces by overall pass rate",
-          "Learners by marks"
-        ],
-        "a": 1
-      },
-      "poll": {
-        "q": "Is dropping province rankings a good idea?",
-        "options": [
-          "Yes, fairer",
-          "No, rankings motivate",
-          "Not sure"
-        ]
-      },
-      "updates": []
-    },
-    {
-      "id": "gauteng-late-apps",
-      "topic": "education",
-      "where": "Gauteng, South Africa",
-      "short": "Gauteng opens late Grade 1 and 8 applications",
-      "summary": [
-        "Gauteng's education department has opened late applications for Grade 1 and Grade 8 places in public schools for 2027. Parents who missed the official window can apply online at gdeadmissions.gov.za until midnight on 31 January 2027, choosing one school that still has space.",
-        "Placements made through late applications are final and cannot be appealed. The department says about 99.5% of learners who applied on time have already been placed, while about 1 400 are still waiting. MEC Lebogang Maile urged parents to accept offers even if the school wasn't their first choice."
-      ],
-      "why": "If you or a younger sibling still need a Grade 8 place in Gauteng, this is the way to get one before school starts.",
-      "sources": [
-        {
-          "o": "timeslive",
-          "name": "TimesLIVE",
-          "t": "News report",
-          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-18-gauteng-opens-late-applications-for-2027-grade-1-and-8-placements/"
-        },
-        {
-          "o": "sanews",
-          "name": "SAnews",
-          "t": "News report",
-          "url": "https://www.sanews.gov.za/south-africa/gauteng-opens-late-applications-2027-grade-1-and-8-placements"
-        }
-      ],
-      "quiz": {
-        "q": "When do Gauteng late applications close?",
-        "options": [
-          "24 December 2026",
-          "31 January 2027",
-          "12 January 2027"
-        ],
-        "a": 1
-      },
-      "poll": {
-        "q": "Did you get into your first-choice high school?",
-        "options": [
-          "Yes",
-          "No",
-          "Still waiting",
-          "Already in high school"
-        ]
-      },
-      "updates": []
-    },
-    {
-      "id": "stormers-davids",
-      "topic": "sport",
-      "where": "Cape Town, South Africa",
-      "short": "Four-try Davids stars as Stormers thrash Lions",
-      "summary": [
-        "The Stormers beat the Lions 57-15 in a United Rugby Championship derby at Cape Town's DHL Stadium on Saturday, scoring eight tries to two. The win ended a run of two defeats, to the Sharks and to Bordeaux.",
-        "The star was wing Lleyton Davids, who scored four tries. Only months ago he was playing club rugby in Boland. He hurt his hamstring while scoring his fourth try, so the Stormers will be hoping it isn't serious."
-      ],
-      "why": "Davids' jump from club rugby to the big stage shows that the path to the top is open to players outside the big-name schools.",
-      "sources": [
-        {
-          "o": "timeslive",
-          "name": "Sunday Times",
-          "t": "News report",
-          "url": "https://www.sundaytimes.timeslive.co.za/sport/2026-12-19-four-tries-for-lleyton-davids-as-stormers-thump-lions/"
-        },
-        {
-          "o": "news24",
-          "name": "News24",
-          "t": "News report",
-          "url": "https://www.news24.com/sport/live-urc-stormers-v-lions-20261219/"
-        }
-      ],
-      "quiz": {
-        "q": "How many tries did Lleyton Davids score?",
-        "options": [
-          "Two",
-          "Three",
-          "Four"
-        ],
-        "a": 2
-      },
-      "poll": {
-        "q": "Which SA URC team will finish highest this season?",
-        "options": [
-          "Stormers",
-          "Bulls",
-          "Sharks",
-          "Lions"
-        ]
-      },
-      "updates": []
-    },
-    {
-      "id": "msawawa",
-      "topic": "culture",
-      "where": "KwaZulu-Natal, South Africa",
-      "short": "Kwaito child star Msawawa dies at 37",
-      "summary": [
-        "Kwaito musician Siboniso Dlamini, known as Msawawa, has died at the age of 37 after a period of illness. He became famous as a child in the early 2000s with his hit Bowungakanani, making him one of the youngest kwaito recording artists in the country.",
-        "He started performing at just seven years old. Later he returned to music, tried business and did charity work in Durban, and he was still booked for shows. His friend, musician Mafenswa, said he wants Msawawa remembered for his music and for being respectful to people."
-      ],
-      "why": "Kwaito is a big part of SA youth culture, and Msawawa proved that young people can make a mark on music history.",
-      "sources": [
-        {
-          "o": "timeslive",
-          "name": "TimesLIVE",
-          "t": "News report",
-          "url": "https://www.timeslive.co.za/tshisa-live/2026-12-18-kwaito-star-msawawa-dies-aged-37/"
-        },
-        {
-          "o": "iol",
-          "name": "IOL",
-          "t": "News report",
-          "url": "https://iol.co.za/entertainment/celebrity-news/2026-12-18-bowungakanani-hitmaker-msawawa-has-passed-away-at-the-age-of-37/"
-        }
-      ],
-      "quiz": {
-        "q": "What was Msawawa's famous early hit?",
-        "options": [
-          "Bowungakanani",
-          "Nkalakatha",
-          "Kortes"
-        ],
-        "a": 0
-      },
-      "poll": {
-        "q": "Should kwaito make a big comeback?",
-        "options": [
-          "Yes!",
-          "It never left",
-          "I prefer amapiano"
-        ]
-      },
-      "updates": []
-    },
-    {
-      "id": "fifa-netflix",
-      "topic": "sport",
-      "where": "United States",
-      "short": "Netflix World Cup deal faces questions",
-      "summary": [
-        "Netflix has won the rights to show the 2030 and 2034 men's football World Cups in the United States in English and Spanish, after an earlier deal for the 2027 and 2031 Women's World Cups. Reports say the deal is worth about $4 billion.",
-        "Three US lawmakers have written to FIFA, worried that fans without a subscription or good internet could miss out. They want answers by 28 December. FIFA has said Netflix will offer free watch parties through community groups and businesses. Netflix did not comment."
-      ],
-      "why": "Big sport is moving to streaming apps, and that raises the question of whether you'll need to pay to watch the biggest games in future.",
-      "sources": [
-        {
-          "o": "timeslive",
-          "name": "TimesLIVE",
-          "t": "News report",
-          "url": "https://www.timeslive.co.za/sport/soccer/2026-12-19-lawmakers-press-fifa-on-netflix-world-cup-broadcast-deal/"
-        }
-      ],
-      "quiz": {
-        "q": "Which World Cups did Netflix win US rights for?",
-        "options": [
-          "2026 and 2030",
-          "2030 and 2034",
-          "Only 2034"
-        ],
-        "a": 1
-      },
-      "poll": {
-        "q": "Should big sports events always be free to watch on TV?",
-        "options": [
-          "Yes",
-          "No",
-          "Only national team games"
-        ]
-      },
-      "updates": []
-    },
-    {
-      "id": "andes-floods",
-      "topic": "environment",
-      "where": "Peru and Ecuador",
-      "short": "Floods and mudslides hit Peru and Ecuador",
-      "summary": [
-        "Heavy rain linked to El Niño has caused deadly disasters in South America. In Peru's Huancavelica region, a water channel burst after days of rain and hail, causing a mudslide that killed 21 people and destroyed about 40 homes. Around 350 people moved into school shelters.",
-        "In western Ecuador, floods in San Vicente and Manta killed at least 11 people, with 12 missing. Ecuador's President Daniel Noboa declared a state of emergency, and Peru is already under a national emergency because of El Niño."
-      ],
-      "why": "El Niño also changes our weather in Southern Africa, often bringing heat and drought, so it's worth understanding.",
-      "sources": [
-        {
-          "o": "aljazeera",
-          "name": "Al Jazeera",
-          "t": "News report",
-          "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
-        },
-        {
-          "o": "aljazeera",
-          "name": "Al Jazeera",
-          "t": "News report",
-          "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
-        }
-      ],
-      "quiz": {
-        "q": "Which weather pattern is linked to the heavy rain?",
-        "options": [
-          "El Niño",
-          "La Niña",
-          "Monsoon"
-        ],
-        "a": 0
-      },
-      "poll": {
-        "q": "Should SA do more to prepare for extreme weather?",
-        "options": [
-          "Yes, a lot more",
-          "We're doing okay",
-          "Not sure"
-        ]
-      },
-      "updates": []
-    },
-    {
-      "id": "us-measles",
-      "topic": "health",
-      "where": "Pennsylvania, USA",
-      "short": "US measles outbreak keeps growing",
-      "summary": [
-        "Pennsylvania has now recorded 1 978 measles cases this year, with 442 people needing hospital care and 11 deaths. Across the US, health officials counted more than 9 200 cases by 17 December.",
-        "Measles spreads very easily, and experts link the outbreak to fewer people getting vaccinated. In November the US lost its official status as a country that had wiped out measles, after cases hit their highest level in 35 years."
-      ],
-      "why": "Measles can spread anywhere vaccine rates drop, so checking your Road to Health booklet for your measles jabs is smart.",
-      "sources": [
-        {
-          "o": "timeslive",
-          "name": "TimesLIVE",
-          "t": "News report",
-          "url": "https://www.timeslive.co.za/news/world/2026-12-19-pennsylvania-measles-cases-rise-to-1978-as-outbreak-surges/"
-        }
-      ],
-      "quiz": {
-        "q": "What do experts say is driving the outbreak?",
-        "options": [
-          "Hot weather",
-          "Fewer vaccinations",
-          "Contaminated water"
-        ],
-        "a": 1
-      },
-      "poll": {
-        "q": "Do you know if your vaccinations are up to date?",
-        "options": [
-          "Yes",
-          "No",
-          "I'll check"
-        ]
-      },
-      "updates": []
-    },
-    {
-      "id": "tiny-shrew",
-      "topic": "tech",
-      "where": "Colorado, USA",
-      "short": "Scientists find a shrew lighter than a coin",
-      "summary": [
-        "Scientists have described the first brand-new land mammal species found in the United States in 88 years: a tiny shrew from Colorado's San Juan Mountains. It is about 7 cm long and weighs less than a small US coin.",
-        "Ecologist Christy McCain caught nine of the shrews and noticed their skulls and teeth looked different under a microscope. DNA tests confirmed a new species. It is called the miipuvuchi shrew, from the Ute word for 'tiny', a name suggested by the local Southern Ute people."
-      ],
-      "why": "There are still unknown animals out there, and careful science, even with microscopes and DNA, is how we find them.",
-      "sources": [
-        {
-          "o": "smithsonian",
-          "name": "Smithsonian Magazine",
-          "t": "News report",
-          "url": "https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/"
-        }
-      ],
-      "quiz": {
-        "q": "What does 'miipuvuchi' mean?",
-        "options": [
-          "Fast",
-          "Tiny",
-          "Mountain"
-        ],
-        "a": 1
-      },
-      "poll": {
-        "q": "Would you like to discover a new species?",
-        "options": [
-          "Yes, sign me up",
-          "Only if it's cute",
-          "I'll leave it to scientists"
-        ]
-      },
-      "updates": []
-    },
-    {
-      "id": "guantanamo-ruling",
-      "topic": "justice",
-      "where": "Washington DC, USA",
-      "short": "US judge blocks Guantanamo migrant detentions",
-      "summary": [
-        "A US federal judge, Sparkle Sooknanan, has ruled that the government is not allowed by law to hold immigrants waiting for deportation at overseas sites such as the Guantanamo Bay military base in Cuba. She said Congress's power to choose detention places stops at the US border.",
-        "The case was certified as a class action, so the ruling covers all detainees in the same situation. A Homeland Security lawyer accused the judge of 'judicial activism'. It was not immediately clear if the government would appeal. Hundreds of migrants have been sent there since early 2025."
-      ],
-      "why": "Courts acting as a check on governments is a key part of democracy, in the US and in South Africa.",
-      "sources": [
-        {
-          "o": "aljazeera",
-          "name": "Al Jazeera",
-          "t": "News report",
-          "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation"
-        }
-      ],
-      "quiz": {
-        "q": "Where did the judge say migrants may not be held?",
-        "options": [
-          "Overseas sites like Guantanamo",
-          "Any US prison",
-          "Airports"
-        ],
-        "a": 0
-      },
-      "poll": {
-        "q": "Should judges be able to overrule a president's policies?",
-        "options": [
-          "Yes",
-          "No",
-          "Only in some cases"
-        ]
-      },
-      "updates": []
-    },
-    {
-      "id": "festive-scams",
-      "topic": "economy",
-      "where": "South Africa",
-      "short": "Watch out for festive season scams",
-      "summary": [
-        "The National Financial Ombud is warning South Africans about scams this festive season, including fake holiday bookings, fake delivery messages and people pretending to be from banks or stores. It says South Africans lost about R2.4 billion to digital banking crime in 2025.",
-        "Its tips: never share your PIN, password or one-time PIN, because banks will never ask for them. Check payment requests using contact details you find yourself, switch on account alerts, and save some money for January. It also warns that AI can clone voices to make scams sound real."
-      ],
-      "why": "Teens shop and pay online more than ever, and scammers often target young people with fake deals on social media.",
-      "sources": [
-        {
-          "o": "sanews",
-          "name": "SAnews",
-          "t": "News report",
-          "url": "https://www.sanews.gov.za/south-africa/beware-fraudsters-festive-season"
-        }
-      ],
-      "quiz": {
-        "q": "What should you never share, according to the ombud?",
-        "options": [
-          "Your favourite song",
-          "Your one-time PIN",
-          "Your shoe size"
-        ],
-        "a": 1
-      },
-      "poll": {
-        "q": "Have you ever seen a scam message?",
-        "options": [
-          "Yes, often",
-          "Once or twice",
-          "Never"
-        ]
-      },
-      "updates": []
+     "o": "iol",
+     "name": "IOL",
+     "t": "Latest update",
+     "url": "https://iol.co.za/capetimes/news/2026-12-20-watch-helicopter-support-as-kleinmond-wildfire-enters-second-day/"
     }
-  ],
-  "glossary": {
-    "heatwave": "A stretch of several days when it is much hotter than normal for that place.",
-    "declared": "In cricket, when a captain chooses to end the team's innings early to give the bowlers time to win.",
-    "trade deficit": "When a country buys more goods from another country than it sells to it.",
-    "impeachment": "A formal process where lawmakers put a top official on trial and can remove them from office.",
-    "peacekeeping": "When the UN sends soldiers and police to help keep a fragile peace in a conflict zone.",
-    "El Niño": "A natural warming of the Pacific Ocean that shifts weather around the world, causing floods in some places and drought in others.",
-    "class action": "A court case brought on behalf of a whole group of people in the same situation.",
-    "subscription": "A regular payment you make to keep using a service, like a streaming app."
+   ],
+   "quiz": {
+    "q": "Until when should the heatwave in North West last?",
+    "options": [
+     "Only Sunday",
+     "At least Tuesday",
+     "New Year's Day"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "How do you beat the heat?",
+    "options": [
+     "Swimming",
+     "Staying indoors",
+     "Ice lollies",
+     "Long naps"
+    ]
+   },
+   "updates": [
+    {
+     "d": "2026-12-20",
+     "x": "A mountain wildfire above Kleinmond in the Western Cape burned into a second day, with a helicopter and firefighting teams tackling hotspots."
+    }
+   ]
   },
-  "games": {
-    "recap": [
-      {
-        "q": "How many runs did Marques Ackerman score on day three?",
-        "o": [
-          "58",
-          "108",
-          "148"
-        ],
-        "a": 1
-      },
-      {
-        "q": "Which country's troops did Trump threaten to pull out of South Korea?",
-        "o": [
-          "The US",
-          "China",
-          "Japan"
-        ],
-        "a": 0
-      },
-      {
-        "q": "Who scored four tries for the Stormers against the Lions?",
-        "o": [
-          "Lleyton Davids",
-          "Joe Root",
-          "Siboniso Dlamini"
-        ],
-        "a": 0
-      },
-      {
-        "q": "Which streaming service won US rights to the 2030 and 2034 men's World Cups?",
-        "o": [
-          "Showmax",
-          "YouTube",
-          "Netflix"
-        ],
-        "a": 2
-      },
-      {
-        "q": "What new animal species was found in Colorado?",
-        "o": [
-          "A bat",
-          "A shrew",
-          "A frog"
-        ],
-        "a": 1
-      },
-      {
-        "q": "When do Gauteng late school applications close?",
-        "o": [
-          "31 January 2027",
-          "1 March 2027",
-          "24 December 2026"
-        ],
-        "a": 0
-      }
-    ],
-    "fake": [
-      {
-        "mode": "fake",
-        "items": [
-          {
-            "h": "Four tries for Lleyton Davids as Stormers thump Lions",
-            "real": true,
-            "o": "Sunday Times"
-          },
-          {
-            "h": "URC to award bonus point for tries scored from inside your own half",
-            "real": false
-          },
-          {
-            "h": "Legislators press Fifa on Netflix World Cup broadcast deal",
-            "real": true,
-            "o": "TimesLIVE"
-          }
-        ],
-        "tip": "A big rule change would be announced by the league itself, so check its official website or account first."
-      },
-      {
-        "mode": "fake",
-        "items": [
-          {
-            "h": "Basic Education to scrap provincial matric pass rate rankings",
-            "real": true,
-            "o": "SAnews"
-          },
-          {
-            "h": "Gauteng opens late applications for 2027 grade 1 and 8 placements",
-            "real": true,
-            "o": "TimesLIVE"
-          },
-          {
-            "h": "Schools to start 2027 a week late because of the heatwave",
-            "real": false
-          }
-        ],
-        "tip": "School calendar changes always come from the Department of Basic Education, so check its website before sharing."
-      },
-      {
-        "mode": "fake",
-        "items": [
-          {
-            "h": "Scientists teach tiny Colorado shrew to recognise its own name",
-            "real": false
-          },
-          {
-            "h": "UN extends peacekeeping mission in DR Congo for a year",
-            "real": true,
-            "o": "Al Jazeera"
-          },
-          {
-            "h": "Trump threatens to pull US troops from South Korea over trade deficit",
-            "real": true,
-            "o": "Al Jazeera"
-          }
-        ],
-        "tip": "If a science story sounds too cute to be true, look for the actual study or a report from a trusted outlet."
-      }
-    ],
-    "connections": {
-      "groups": [
-        {
-          "name": "Cricket words",
-          "words": [
-            "CENTURY",
-            "WICKET",
-            "DECLARE",
-            "INNINGS"
-          ],
-          "lvl": 0
-        },
-        {
-          "name": "Hot weather words",
-          "words": [
-            "HEATWAVE",
-            "SUNSCREEN",
-            "SHADE",
-            "THIRST"
-          ],
-          "lvl": 1
-        },
-        {
-          "name": "Ways to watch",
-          "words": [
-            "STREAM",
-            "BROADCAST",
-            "SUBSCRIBE",
-            "APP"
-          ],
-          "lvl": 2
-        },
-        {
-          "name": "Rugby positions",
-          "words": [
-            "WING",
-            "HOOKER",
-            "PROP",
-            "LOCK"
-          ],
-          "lvl": 3
-        }
-      ],
-      "note": "This week's Proteas chase, the heatwave, the Netflix World Cup deal and the Stormers' big win all inspired these groups."
+  {
+   "id": "ackerman-ton",
+   "topic": "sport",
+   "where": "Wanderers, Johannesburg",
+   "short": "Ackerman ton gives Proteas a fighting chance",
+   "summary": [
+    "England's Joe Root scored 148, his 42nd Test century, moving past Ricky Ponting into third place on the all-time list. England then declared at 328 for 8, setting the Proteas a massive 551 to win the first Test at the Wanderers.",
+    "South Africa fought back. Marques Ackerman hit 108 not out off just 95 balls, his third Test hundred, and the Proteas closed day three on 160 for 2. They still need 391 more runs. No team has ever chased more than 418 to win a Test."
+   ],
+   "why": "A record chase on home soil would be one of the greatest moments in SA sport, and it shows young batters how to stay positive under pressure.",
+   "sources": [
+    {
+     "o": "national",
+     "name": "The National",
+     "t": "News report",
+     "url": "https://thenational.co.za/sport/2026-12-19-barmy-army-revel-in-wanderers-dominance-despite-marques-ackerman-fighting-century/"
     },
-    "word": {
-      "answer": "SHREW",
-      "hint": "A tiny furry animal, newly found in Colorado's mountains.",
-      "story": "tiny-shrew",
-      "why": "Scientists named a new shrew species that weighs less than a coin."
+    {
+     "o": "iol",
+     "name": "IOL",
+     "t": "News report",
+     "url": "https://iol.co.za/sport/cricket/proteas/2026-12-19-root-masterclass-leaves-proteas-facing-everest-sized-551-run-chase-at-the-wanderers/"
     }
+   ],
+   "quiz": {
+    "q": "How many runs did England set the Proteas to win?",
+    "options": [
+     "418",
+     "551",
+     "328"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Can the Proteas chase down 551?",
+    "options": [
+     "Yes, believe!",
+     "Maybe a draw",
+     "No chance"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "korea-troops",
+   "topic": "world",
+   "where": "Florida, USA and Seoul, South Korea",
+   "short": "Trump threatens to pull troops from South Korea",
+   "summary": [
+    "US President Donald Trump told South Korea's President Lee Jae Myung that America could pull its roughly 28 500 troops out of South Korea unless the two countries agree on trade and military costs. Trump pointed to a $90 billion trade deficit, meaning the US buys far more from South Korea than it sells there.",
+    "Lee said South Korea is already raising its defence spending and will defend itself. The US Congress has passed limits on cutting troop numbers, so a big change may need its approval. US troops have been in South Korea since the Korean War in the 1950s."
+   ],
+   "why": "It shows how trade and security are linked, something that also matters for SA's own trade deals with the US.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+    }
+   ],
+   "quiz": {
+    "q": "About how many US troops are in South Korea?",
+    "options": [
+     "2 850",
+     "28 500",
+     "285 000"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should countries pay for foreign troops that protect them?",
+    "options": [
+     "Yes",
+     "No",
+     "Depends on the deal"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "duterte-removed",
+   "topic": "world",
+   "where": "Manila, Philippines",
+   "short": "Philippines Senate removes Sara Duterte",
+   "summary": [
+    "The Philippine Senate, acting as an impeachment court, found former vice president Sara Duterte guilty of gathering wealth she could not explain. Fifteen senators voted to convict. She was removed from office and banned from ever holding a government job, which ends her plan to run for president in 2028.",
+    "Duterte denies doing anything wrong and says the trial was rigged against her, but she said she would obey the ruling and asked supporters not to protest. Al Jazeera reported that the number of votes needed was lowered during the trial. She may still go to the Supreme Court."
+   ],
+   "why": "It's a real-life lesson in how parliaments can hold top leaders to account, and how fiercely such cases get argued.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest"
+    }
+   ],
+   "quiz": {
+    "q": "What was Sara Duterte found guilty of?",
+    "options": [
+     "Unexplained wealth",
+     "Election fraud",
+     "Treason"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should leaders found guilty be banned from office for life?",
+    "options": [
+     "Yes, always",
+     "Only for serious cases",
+     "No, voters should decide"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "drc-ebola-un",
+   "topic": "health",
+   "where": "Eastern DR Congo",
+   "short": "UN keeps peacekeepers in DRC as Ebola spreads",
+   "summary": [
+    "The UN Security Council voted unanimously to keep its peacekeeping mission in the Democratic Republic of Congo for another year, with up to 11 500 soldiers. It called on the M23 rebels to stop fighting and on Rwanda to withdraw its troops. Rwanda says it will only leave once another armed group is disarmed.",
+    "Meanwhile, an Ebola outbreak caused by the rare Bundibugyo strain has infected more than 13 000 people, and there is no approved vaccine for it. Fighting has made it harder to treat patients. The IMF has released about $755 million to help the DRC, including money to fight Ebola."
+   ],
+   "why": "The DRC is part of SADC, our regional bloc, and conflict and disease there affect the whole region, including South Africa.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/africa/2026-12-19-imf-unlocks-755m-for-drc-as-ebola-outbreak-spreads/"
+    }
+   ],
+   "quiz": {
+    "q": "Which body voted to extend the DRC peacekeeping mission?",
+    "options": [
+     "The African Union",
+     "The UN Security Council",
+     "SADC"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "What should the world focus on most in the DRC?",
+    "options": [
+     "Ending the fighting",
+     "Stopping Ebola",
+     "Both equally"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "matric-rankings",
+   "topic": "education",
+   "where": "Pretoria, South Africa",
+   "short": "No more province rankings for matric results",
+   "summary": [
+    "Basic Education Minister Siviwe Gwarube says the department will stop ranking provinces by their overall matric pass rate. She said a province should not be judged only on how many learners pass, but also on how many make it to matric and how well they do.",
+    "Instead, each province will be measured on things like Bachelor's passes, distinctions and results in maths, physical sciences, accounting and economics. Independent schools will be reported separately. The new approach will be used when the 2026 results come out in January 2027."
+   ],
+   "why": "How results are reported shapes how schools and provinces are judged, and puts more focus on subjects that open doors to university.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/basic-education-scrap-provincial-matric-pass-rate-rankings"
+    }
+   ],
+   "quiz": {
+    "q": "What will no longer be ranked?",
+    "options": [
+     "Schools by fees",
+     "Provinces by overall pass rate",
+     "Learners by marks"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Is dropping province rankings a good idea?",
+    "options": [
+     "Yes, fairer",
+     "No, rankings motivate",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "gauteng-late-apps",
+   "topic": "education",
+   "where": "Gauteng, South Africa",
+   "short": "Gauteng opens late Grade 1 and 8 applications",
+   "summary": [
+    "Gauteng's education department has opened late applications for Grade 1 and Grade 8 places in public schools for 2027. Parents who missed the official window can apply online at gdeadmissions.gov.za until midnight on 31 January 2027, choosing one school that still has space.",
+    "Placements made through late applications are final and cannot be appealed. The department says about 99.5% of learners who applied on time have already been placed, while about 1 400 are still waiting. MEC Lebogang Maile urged parents to accept offers even if the school wasn't their first choice."
+   ],
+   "why": "If you or a younger sibling still need a Grade 8 place in Gauteng, this is the way to get one before school starts.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-18-gauteng-opens-late-applications-for-2027-grade-1-and-8-placements/"
+    },
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/gauteng-opens-late-applications-2027-grade-1-and-8-placements"
+    }
+   ],
+   "quiz": {
+    "q": "When do Gauteng late applications close?",
+    "options": [
+     "24 December 2026",
+     "31 January 2027",
+     "12 January 2027"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Did you get into your first-choice high school?",
+    "options": [
+     "Yes",
+     "No",
+     "Still waiting",
+     "Already in high school"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "stormers-davids",
+   "topic": "sport",
+   "where": "Cape Town, South Africa",
+   "short": "Four-try Davids stars as Stormers thrash Lions",
+   "summary": [
+    "The Stormers beat the Lions 57-15 in a United Rugby Championship derby at Cape Town's DHL Stadium on Saturday, scoring eight tries to two. The win ended a run of two defeats, to the Sharks and to Bordeaux.",
+    "The star was wing Lleyton Davids, who scored four tries. Only months ago he was playing club rugby in Boland. He hurt his hamstring while scoring his fourth try, so the Stormers will be hoping it isn't serious."
+   ],
+   "why": "Davids' jump from club rugby to the big stage shows that the path to the top is open to players outside the big-name schools.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "Sunday Times",
+     "t": "News report",
+     "url": "https://www.sundaytimes.timeslive.co.za/sport/2026-12-19-four-tries-for-lleyton-davids-as-stormers-thump-lions/"
+    },
+    {
+     "o": "news24",
+     "name": "News24",
+     "t": "News report",
+     "url": "https://www.news24.com/sport/live-urc-stormers-v-lions-20261219/"
+    }
+   ],
+   "quiz": {
+    "q": "How many tries did Lleyton Davids score?",
+    "options": [
+     "Two",
+     "Three",
+     "Four"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Which SA URC team will finish highest this season?",
+    "options": [
+     "Stormers",
+     "Bulls",
+     "Sharks",
+     "Lions"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "msawawa",
+   "topic": "culture",
+   "where": "KwaZulu-Natal, South Africa",
+   "short": "Kwaito child star Msawawa dies at 37",
+   "summary": [
+    "Kwaito musician Siboniso Dlamini, known as Msawawa, has died at the age of 37 after a period of illness. He became famous as a child in the early 2000s with his hit Bowungakanani, making him one of the youngest kwaito recording artists in the country.",
+    "He started performing at just seven years old. Later he returned to music, tried business and did charity work in Durban, and he was still booked for shows. His friend, musician Mafenswa, said he wants Msawawa remembered for his music and for being respectful to people."
+   ],
+   "why": "Kwaito is a big part of SA youth culture, and Msawawa proved that young people can make a mark on music history.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/tshisa-live/2026-12-18-kwaito-star-msawawa-dies-aged-37/"
+    },
+    {
+     "o": "iol",
+     "name": "IOL",
+     "t": "News report",
+     "url": "https://iol.co.za/entertainment/celebrity-news/2026-12-18-bowungakanani-hitmaker-msawawa-has-passed-away-at-the-age-of-37/"
+    }
+   ],
+   "quiz": {
+    "q": "What was Msawawa's famous early hit?",
+    "options": [
+     "Bowungakanani",
+     "Nkalakatha",
+     "Kortes"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should kwaito make a big comeback?",
+    "options": [
+     "Yes!",
+     "It never left",
+     "I prefer amapiano"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "fifa-netflix",
+   "topic": "sport",
+   "where": "United States",
+   "short": "Netflix World Cup deal faces questions",
+   "summary": [
+    "Netflix has won the rights to show the 2030 and 2034 men's football World Cups in the United States in English and Spanish, after an earlier deal for the 2027 and 2031 Women's World Cups. Reports say the deal is worth about $4 billion.",
+    "Three US lawmakers have written to FIFA, worried that fans without a subscription or good internet could miss out. They want answers by 28 December. FIFA has said Netflix will offer free watch parties through community groups and businesses. Netflix did not comment."
+   ],
+   "why": "Big sport is moving to streaming apps, and that raises the question of whether you'll need to pay to watch the biggest games in future.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/sport/soccer/2026-12-19-lawmakers-press-fifa-on-netflix-world-cup-broadcast-deal/"
+    }
+   ],
+   "quiz": {
+    "q": "Which World Cups did Netflix win US rights for?",
+    "options": [
+     "2026 and 2030",
+     "2030 and 2034",
+     "Only 2034"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should big sports events always be free to watch on TV?",
+    "options": [
+     "Yes",
+     "No",
+     "Only national team games"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "andes-floods",
+   "topic": "environment",
+   "where": "Peru and Ecuador",
+   "short": "Floods and mudslides hit Peru and Ecuador",
+   "summary": [
+    "Heavy rain linked to El Niño has caused deadly disasters in South America. In Peru's Huancavelica region, a water channel burst after days of rain and hail, causing a mudslide that killed 21 people and destroyed about 40 homes. Around 350 people moved into school shelters.",
+    "In western Ecuador, floods in San Vicente and Manta killed at least 11 people, with 12 missing. Ecuador's President Daniel Noboa declared a state of emergency, and Peru is already under a national emergency because of El Niño."
+   ],
+   "why": "El Niño also changes our weather in Southern Africa, often bringing heat and drought, so it's worth understanding.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
+    }
+   ],
+   "quiz": {
+    "q": "Which weather pattern is linked to the heavy rain?",
+    "options": [
+     "El Niño",
+     "La Niña",
+     "Monsoon"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should SA do more to prepare for extreme weather?",
+    "options": [
+     "Yes, a lot more",
+     "We're doing okay",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "us-measles",
+   "topic": "health",
+   "where": "Pennsylvania, USA",
+   "short": "US measles outbreak keeps growing",
+   "summary": [
+    "Pennsylvania has now recorded 1 978 measles cases this year, with 442 people needing hospital care and 11 deaths. Across the US, health officials counted more than 9 200 cases by 17 December.",
+    "Measles spreads very easily, and experts link the outbreak to fewer people getting vaccinated. In November the US lost its official status as a country that had wiped out measles, after cases hit their highest level in 35 years."
+   ],
+   "why": "Measles can spread anywhere vaccine rates drop, so checking your Road to Health booklet for your measles jabs is smart.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/world/2026-12-19-pennsylvania-measles-cases-rise-to-1978-as-outbreak-surges/"
+    }
+   ],
+   "quiz": {
+    "q": "What do experts say is driving the outbreak?",
+    "options": [
+     "Hot weather",
+     "Fewer vaccinations",
+     "Contaminated water"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Do you know if your vaccinations are up to date?",
+    "options": [
+     "Yes",
+     "No",
+     "I'll check"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "tiny-shrew",
+   "topic": "tech",
+   "where": "Colorado, USA",
+   "short": "Scientists find a shrew lighter than a coin",
+   "summary": [
+    "Scientists have described the first brand-new land mammal species found in the United States in 88 years: a tiny shrew from Colorado's San Juan Mountains. It is about 7 cm long and weighs less than a small US coin.",
+    "Ecologist Christy McCain caught nine of the shrews and noticed their skulls and teeth looked different under a microscope. DNA tests confirmed a new species. It is called the miipuvuchi shrew, from the Ute word for 'tiny', a name suggested by the local Southern Ute people."
+   ],
+   "why": "There are still unknown animals out there, and careful science, even with microscopes and DNA, is how we find them.",
+   "sources": [
+    {
+     "o": "smithsonian",
+     "name": "Smithsonian Magazine",
+     "t": "News report",
+     "url": "https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/"
+    }
+   ],
+   "quiz": {
+    "q": "What does 'miipuvuchi' mean?",
+    "options": [
+     "Fast",
+     "Tiny",
+     "Mountain"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you like to discover a new species?",
+    "options": [
+     "Yes, sign me up",
+     "Only if it's cute",
+     "I'll leave it to scientists"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "guantanamo-ruling",
+   "topic": "justice",
+   "where": "Washington DC, USA",
+   "short": "US judge blocks Guantanamo migrant detentions",
+   "summary": [
+    "A US federal judge, Sparkle Sooknanan, has ruled that the government is not allowed by law to hold immigrants waiting for deportation at overseas sites such as the Guantanamo Bay military base in Cuba. She said Congress's power to choose detention places stops at the US border.",
+    "The case was certified as a class action, so the ruling covers all detainees in the same situation. A Homeland Security lawyer accused the judge of 'judicial activism'. It was not immediately clear if the government would appeal. Hundreds of migrants have been sent there since early 2025."
+   ],
+   "why": "Courts acting as a check on governments is a key part of democracy, in the US and in South Africa.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation"
+    }
+   ],
+   "quiz": {
+    "q": "Where did the judge say migrants may not be held?",
+    "options": [
+     "Overseas sites like Guantanamo",
+     "Any US prison",
+     "Airports"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should judges be able to overrule a president's policies?",
+    "options": [
+     "Yes",
+     "No",
+     "Only in some cases"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "festive-scams",
+   "topic": "economy",
+   "where": "South Africa",
+   "short": "Watch out for festive season scams",
+   "summary": [
+    "The National Financial Ombud is warning South Africans about scams this festive season, including fake holiday bookings, fake delivery messages and people pretending to be from banks or stores. It says South Africans lost about R2.4 billion to digital banking crime in 2025.",
+    "Its tips: never share your PIN, password or one-time PIN, because banks will never ask for them. Check payment requests using contact details you find yourself, switch on account alerts, and save some money for January. It also warns that AI can clone voices to make scams sound real."
+   ],
+   "why": "Teens shop and pay online more than ever, and scammers often target young people with fake deals on social media.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/beware-fraudsters-festive-season"
+    }
+   ],
+   "quiz": {
+    "q": "What should you never share, according to the ombud?",
+    "options": [
+     "Your favourite song",
+     "Your one-time PIN",
+     "Your shoe size"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Have you ever seen a scam message?",
+    "options": [
+     "Yes, often",
+     "Once or twice",
+     "Never"
+    ]
+   },
+   "updates": []
   }
+ ],
+ "glossary": {
+  "heatwave": "A stretch of several days when it is much hotter than normal for that place.",
+  "declared": "In cricket, when a captain chooses to end the team's innings early to give the bowlers time to win.",
+  "trade deficit": "When a country buys more goods from another country than it sells to it.",
+  "impeachment": "A formal process where lawmakers put a top official on trial and can remove them from office.",
+  "peacekeeping": "When the UN sends soldiers and police to help keep a fragile peace in a conflict zone.",
+  "El Niño": "A natural warming of the Pacific Ocean that shifts weather around the world, causing floods in some places and drought in others.",
+  "class action": "A court case brought on behalf of a whole group of people in the same situation.",
+  "subscription": "A regular payment you make to keep using a service, like a streaming app."
+ },
+ "games": {
+  "recap": [
+   {
+    "q": "How many runs did Marques Ackerman score on day three?",
+    "o": [
+     "58",
+     "108",
+     "148"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which country's troops did Trump threaten to pull out of South Korea?",
+    "o": [
+     "The US",
+     "China",
+     "Japan"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Who scored four tries for the Stormers against the Lions?",
+    "o": [
+     "Lleyton Davids",
+     "Joe Root",
+     "Siboniso Dlamini"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which streaming service won US rights to the 2030 and 2034 men's World Cups?",
+    "o": [
+     "Showmax",
+     "YouTube",
+     "Netflix"
+    ],
+    "a": 2
+   },
+   {
+    "q": "What new animal species was found in Colorado?",
+    "o": [
+     "A bat",
+     "A shrew",
+     "A frog"
+    ],
+    "a": 1
+   },
+   {
+    "q": "When do Gauteng late school applications close?",
+    "o": [
+     "31 January 2027",
+     "1 March 2027",
+     "24 December 2026"
+    ],
+    "a": 0
+   }
+  ],
+  "fake": [
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Four tries for Lleyton Davids as Stormers thump Lions",
+      "real": true,
+      "o": "Sunday Times"
+     },
+     {
+      "h": "URC to award bonus point for tries scored from inside your own half",
+      "real": false
+     },
+     {
+      "h": "Legislators press Fifa on Netflix World Cup broadcast deal",
+      "real": true,
+      "o": "TimesLIVE"
+     }
+    ],
+    "tip": "A big rule change would be announced by the league itself, so check its official website or account first."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Basic Education to scrap provincial matric pass rate rankings",
+      "real": true,
+      "o": "SAnews"
+     },
+     {
+      "h": "Gauteng opens late applications for 2027 grade 1 and 8 placements",
+      "real": true,
+      "o": "TimesLIVE"
+     },
+     {
+      "h": "Schools to start 2027 a week late because of the heatwave",
+      "real": false
+     }
+    ],
+    "tip": "School calendar changes always come from the Department of Basic Education, so check its website before sharing."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Scientists teach tiny Colorado shrew to recognise its own name",
+      "real": false
+     },
+     {
+      "h": "UN extends peacekeeping mission in DR Congo for a year",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "Trump threatens to pull US troops from South Korea over trade deficit",
+      "real": true,
+      "o": "Al Jazeera"
+     }
+    ],
+    "tip": "If a science story sounds too cute to be true, look for the actual study or a report from a trusted outlet."
+   }
+  ],
+  "connections": {
+   "groups": [
+    {
+     "name": "Cricket words",
+     "words": [
+      "CENTURY",
+      "WICKET",
+      "DECLARE",
+      "INNINGS"
+     ],
+     "lvl": 0
+    },
+    {
+     "name": "Hot weather words",
+     "words": [
+      "HEATWAVE",
+      "SUNSCREEN",
+      "SHADE",
+      "THIRST"
+     ],
+     "lvl": 1
+    },
+    {
+     "name": "Ways to watch",
+     "words": [
+      "STREAM",
+      "BROADCAST",
+      "SUBSCRIBE",
+      "APP"
+     ],
+     "lvl": 2
+    },
+    {
+     "name": "Rugby positions",
+     "words": [
+      "WING",
+      "HOOKER",
+      "PROP",
+      "LOCK"
+     ],
+     "lvl": 3
+    }
+   ],
+   "note": "This week's Proteas chase, the heatwave, the Netflix World Cup deal and the Stormers' big win all inspired these groups."
+  },
+  "word": {
+   "answer": "SHREW",
+   "hint": "A tiny furry animal, newly found in Colorado's mountains.",
+   "story": "tiny-shrew",
+   "why": "Scientists named a new shrew species that weighs less than a coin."
+  }
+ }
 }
