@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "updated": "2026-12-21T03:40:41.473291Z",
+ "updated": "2026-12-21T09:51:47.132Z",
  "top": [
   "school-meals-2027",
   "mayors-social-media",
@@ -272,6 +272,18 @@
      "name": "EWN",
      "t": "Earlier report",
      "url": "https://www.ewn.co.za/kzn-disaster-teams-on-high-alert-ahead-of-severe-thunderstorms"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "Latest update",
+     "url": "https://www.ewn.co.za/2026/12/21/large-parts-of-kzn-must-brace-for-thunderstorms-flooding-damaging-winds-saws"
+    },
+    {
+     "o": "witness",
+     "name": "The Witness",
+     "t": "Latest update",
+     "url": "https://witness.co.za/news/2026/12/21/five-dead-1-300-homes-damaged-as-kzn-braces-for-further-storms/"
     }
    ],
    "quiz": {
@@ -291,7 +303,12 @@
      "Never"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2026-12-21",
+     "x": "KZN officials say weekend storms killed five people, including a child, destroyed 639 homes and left 251 people homeless."
+    }
+   ]
   },
   {
    "id": "iran-energy-crisis",
