@@ -1,0 +1,784 @@
+{
+ "date": "2026-12-21",
+ "updated": "2026-12-21T03:40:41.473291Z",
+ "top": [
+  "school-meals-2027",
+  "mayors-social-media",
+  "israel-protest-eisenkot",
+  "ai-poll-chalamet",
+  "cuba-us-tension"
+ ],
+ "more": [
+  "proteas-lose-first-test",
+  "kzn-storm-warning",
+  "iran-energy-crisis",
+  "durban-festive-visitors",
+  "ombud-spend-wisely",
+  "diabetes-holiday",
+  "brixton-window-wanderland",
+  "pirates-win-cameroon",
+  "bulls-beat-sharks",
+  "trust-fund-arrest"
+ ],
+ "stories": [
+  {
+   "id": "school-meals-2027",
+   "topic": "education",
+   "where": "South Africa",
+   "short": "School meals will continue in 2027",
+   "summary": [
+    "The Department of Basic Education says the National School Nutrition Programme will keep running in 2027, even though posts online claimed its money was being cut. Minister Siviwe Gwarube says the R10 billion set aside for it is protected and no learner who gets meals now will lose them.",
+    "The programme feeds about 9.7 million learners at nearly 19,700 schools, mostly no-fee schools. But a separate plan to feed about 26,600 young children at early childhood centres in the Eastern Cape is stuck: the tender deadline was pushed back at least eight times, and no food supplier has been appointed yet."
+   ],
+   "why": "For millions of learners, a school meal is the most reliable food of the day, and it helps them concentrate in class.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-20-empty-plates-and-unspent-millions-eastern-capes-ecd-stalled-nutrition-pilot/"
+    }
+   ],
+   "quiz": {
+    "q": "How many learners does the school meals programme feed?",
+    "options": [
+     "About 1 million",
+     "About 9.7 million",
+     "About 26 million"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should every public school get free meals?",
+    "options": [
+     "Yes, all schools",
+     "Only schools that need it most",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "mayors-social-media",
+   "topic": "politics",
+   "where": "Johannesburg, Tshwane and eThekwini",
+   "short": "New mayors take their work to social media",
+   "summary": [
+    "After the 4 November local elections, several new mayors are posting videos of themselves at work, from raiding hijacked buildings to inspecting water reservoirs. TimesLIVE names Johannesburg's Herman Mashaba, Tshwane's Nasiphi Moya of ActionSA and eThekwini's Mxolisi Phakathi of the MK Party among them.",
+    "Clayson Monyela called the trend the 'mayoral Olympics' and praised the competition, while some critics call it a populist gimmick. The ANC in Johannesburg says it must explain its work better and wants its own leaders to follow. The MK Party says it has not told its mayors to publicise their work."
+   ],
+   "why": "Mayors run services you use every day, like water, roads and electricity, so it helps to know how to judge what they actually deliver.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/politics/2026-12-19-newly-minted-mayors-keen-to-shine-on-the-socials/"
+    }
+   ],
+   "quiz": {
+    "q": "What did Clayson Monyela call the trend?",
+    "options": [
+     "Mayor Idols",
+     "City TikTok Cup",
+     "Mayoral Olympics"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Do mayors' social media videos help you trust them?",
+    "options": [
+     "Yes, I like seeing the work",
+     "No, it's just for show",
+     "Depends on results"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "israel-protest-eisenkot",
+   "topic": "world",
+   "where": "Tel Aviv, Israel",
+   "short": "Big protest against Israel's new government",
+   "summary": [
+    "Thousands of people protested in Tel Aviv at the weekend against Israel's new government, led by Prime Minister Gadi Eisenkot, a former army chief who took office this month. Arab parties backed him in a confidence vote but are not part of his coalition. Police said 43 officers were hurt and 45 people arrested.",
+    "Former prime minister Benjamin Netanyahu, now in opposition, called for the protests and says the government is illegitimate. Eisenkot called for calm after some protesters attacked Arab drivers and passers-by, and one of his ministers accused Netanyahu of fuelling hatred. Netanyahu says he condemns violence."
+   ],
+   "why": "It shows how divided Israel is, and politics there affects the war in Gaza and peace efforts across the Middle East.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+    }
+   ],
+   "quiz": {
+    "q": "Who leads Israel's new government?",
+    "options": [
+     "Gadi Eisenkot",
+     "Benjamin Netanyahu",
+     "Yair Golan"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should protests always stay peaceful, even when people are very angry?",
+    "options": [
+     "Always",
+     "Mostly",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "ai-poll-chalamet",
+   "topic": "tech",
+   "where": "United States",
+   "short": "Chalamet joins Americans worried about AI",
+   "summary": [
+    "A new Washington Post-Ipsos poll of about 2,500 American adults found that 70% believe artificial intelligence could lead to a doomsday-type disaster in the US within 10 years. Many also worry that AI will do more harm than good for society.",
+    "Actor Timothée Chalamet, hosting the comedy show Saturday Night Live, ended its Christmas episode by saying he is no AI expert, but that experts want 'guardrails' and people in power should put them in place. US senators Elizabeth Warren and Chuck Schumer backed his message."
+   ],
+   "why": "You'll grow up using AI at school and work, so the safety rules being argued about now will shape your future.",
+   "sources": [
+    {
+     "o": "npr",
+     "name": "NPR",
+     "t": "News report",
+     "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai"
+    }
+   ],
+   "quiz": {
+    "q": "What share of people in the poll think AI could cause a disaster within 10 years?",
+    "options": [
+     "30%",
+     "50%",
+     "70%"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "How do you feel about AI?",
+    "options": [
+     "Excited",
+     "Worried",
+     "A bit of both",
+     "Don't think about it"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "cuba-us-tension",
+   "topic": "world",
+   "where": "Cuba and the United States",
+   "short": "Cuba prepares as US pressure grows",
+   "summary": [
+    "Tension between the United States and Cuba is rising. The US has added new sanctions and blocked Venezuelan fuel shipments to the island, and US media report that Marines will hold an exercise at the US base at Guantanamo Bay. Cuba's government says its economy will shrink by 12% this year.",
+    "Cuban President Miguel Díaz-Canel says Cuba will defend itself but wants talks, not war. US President Donald Trump would not discuss toppling Cuba's government, but said something 'very dramatic and positive' would happen there within two years. The US says its sanctions target the Cuban government's 'malign activities'."
+   ],
+   "why": "Fuel shortages and sanctions hit ordinary families hardest, and a crisis so close to the US could shake world politics.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government"
+    }
+   ],
+   "quiz": {
+    "q": "By how much does Cuba say its economy will shrink this year?",
+    "options": [
+     "12%",
+     "2%",
+     "40%"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "What's the best way to solve tensions between countries?",
+    "options": [
+     "Talks",
+     "Sanctions",
+     "Wait and see"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "proteas-lose-first-test",
+   "topic": "sport",
+   "where": "Wanderers, Johannesburg",
+   "short": "England crush Proteas in first Test",
+   "summary": [
+    "England beat South Africa by 218 runs on Sunday to win the first of three Tests at the Wanderers in Johannesburg. Joe Root's unbeaten 148 helped England declare their second innings, setting the Proteas a huge target. South Africa were bowled out for 332.",
+    "Marques Ackerman scored 124 and captain Temba Bavuma made 81, but it wasn't enough after the Proteas collapsed for just 150 in their first innings. Bavuma has asked his players to take a hard look at themselves. The second Test starts at Centurion on 26 December."
+   ],
+   "why": "The Boxing Day Test is a big holiday tradition, and the Proteas need a win there to keep the series alive.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-20-dominant-england-are-deserved-winners-but-proteas-have-been-here-before/"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/sport/cricket/2026-12-20-bavuma-demands-proteas-self-reflect-after-horror-start-to-series/"
+    }
+   ],
+   "quiz": {
+    "q": "By how many runs did England win?",
+    "options": [
+     "118",
+     "218",
+     "318"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Can the Proteas still win the series?",
+    "options": [
+     "Yes!",
+     "Maybe",
+     "No chance"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "kzn-storm-warning",
+   "topic": "environment",
+   "where": "eThekwini and KwaZulu-Natal",
+   "short": "Orange level 5 storm warning for KZN",
+   "summary": [
+    "A fierce storm hit eThekwini on Saturday evening, flooding homes, blowing off roofs, knocking down trees and cutting power. About 150 households in areas like KwaMashu, Phoenix, Verulam and Inanda were affected, and some places got up to 55mm of rain in two hours. No injuries were reported from that storm.",
+    "The South African Weather Service has issued an orange level 5 warning for severe thunderstorms over most of KZN on Monday, with yellow warnings for Mpumalanga, Gauteng and Limpopo. Officials say never drive or walk through flooded roads, and stay away from fallen power lines."
+   ],
+   "why": "Lots of families travel during the holidays, so checking weather warnings can keep you and your family safe.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-20-orange-level-5-warning-issued-for-kzn-after-fierce-storm-hits-ethekwini/"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "Earlier report",
+     "url": "https://www.ewn.co.za/kzn-disaster-teams-on-high-alert-ahead-of-severe-thunderstorms"
+    }
+   ],
+   "quiz": {
+    "q": "What level of warning was issued for most of KZN on Monday?",
+    "options": [
+     "Orange level 5",
+     "Yellow level 2",
+     "Red level 10"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Do you check the weather before going out?",
+    "options": [
+     "Always",
+     "Sometimes",
+     "Never"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "iran-energy-crisis",
+   "topic": "world",
+   "where": "Iran",
+   "short": "Iran faces gas shortages as winter bites",
+   "summary": [
+    "Iran is facing a serious energy crisis as winter arrives. Blackouts have hit Tehran and other cities, gas is being rationed, government offices are working shorter hours until March, and universities have moved classes online until the end of the semester.",
+    "Al Jazeera reports that Israeli attacks in March damaged gas plants, and a US naval blockade and sanctions have slashed Iran's oil income. Older problems like poor management and ageing equipment also play a part. President Masoud Pezeshkian has asked people to use less energy."
+   ],
+   "why": "It shows how war and sanctions reach into ordinary homes, schools and jobs, something South Africans who lived through load shedding can understand.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in"
+    }
+   ],
+   "quiz": {
+    "q": "Where have Iran's university classes moved?",
+    "options": [
+     "To other countries",
+     "Online",
+     "Outdoors"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "How does your family save electricity?",
+    "options": [
+     "Switch off lights",
+     "Use fewer appliances",
+     "Solar power",
+     "We don't really"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "durban-festive-visitors",
+   "topic": "economy",
+   "where": "Durban",
+   "short": "Durban expects 1.2 million holiday visitors",
+   "summary": [
+    "eThekwini expects about 1.2 million visitors in Durban this festive season, spending an estimated R2.9 billion and creating around 14,700 temporary jobs. Sixty-five events have been approved, including the Durban Jazz Festival and New Year's Eve fireworks on the beachfront.",
+    "About 1,500 Metro Police and SAPS officers will be on duty, and 400,000 wristbands will help reunite lost children with their families. Visitors are asked to swim only at beaches with lifeguards and to follow their instructions. Water quality testing at beaches has been increased."
+   ],
+   "why": "Tourism brings holiday jobs, including for young people, and the safety tips matter if you're heading to the beach.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/durban-ready-welcome-12-million-festive-season-visitors"
+    }
+   ],
+   "quiz": {
+    "q": "How many temporary jobs are expected?",
+    "options": [
+     "About 1,470",
+     "About 147,000",
+     "About 14,700"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Where would you spend a holiday day?",
+    "options": [
+     "Beach",
+     "Mall",
+     "Home",
+     "Park"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "ombud-spend-wisely",
+   "topic": "economy",
+   "where": "South Africa",
+   "short": "Ombud warns: don't borrow for festive fun",
+   "summary": [
+    "The National Financial Ombud of South Africa is urging people not to take on unnecessary debt over the holidays. Personal loans, store accounts and credit cards used for festive spending can cause real trouble in January, when school fees, uniforms and transport costs come due.",
+    "Nerosha Maseti, who leads the ombud's banking and credit division, says borrowing isn't always wrong, but people must understand the full cost and whether they can keep up repayments. Anyone struggling should talk to their lender early, instead of borrowing more to pay old debt."
+   ],
+   "why": "Back-to-school costs hit families in January, and learning how debt works now will help you manage your own money later.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/financial-ombud-urges-consumers-spend-wisely"
+    }
+   ],
+   "quiz": {
+    "q": "When does the ombud say money gets tight for families?",
+    "options": [
+     "January",
+     "June",
+     "October"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Would you rather save up or buy now and pay later?",
+    "options": [
+     "Save up",
+     "Pay later",
+     "Depends"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "diabetes-holiday",
+   "topic": "health",
+   "where": "South Africa",
+   "short": "Diabetes doesn't take a holiday, advocate warns",
+   "summary": [
+    "In an opinion piece for TimesLIVE, diabetes advocate Pitso Molemane reminds South Africans to look after their health over the festive season. He points to Stats SA figures showing diabetes is the country's leading natural underlying cause of death, with nearly 79 people dying from it every day.",
+    "Warning signs include extreme thirst, peeing often, tiredness, blurred vision and wounds that heal slowly. Type 1 diabetes can't be prevented, but the risk of Type 2 can be lowered by choosing water over sugary drinks, eating more vegetables, staying active and going for regular check-ups."
+   ],
+   "why": "Holiday treats and fizzy drinks add up, and healthy habits you build as a teen can protect you for life.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "Opinion",
+     "url": "https://www.timeslive.co.za/ideas/2026-12-20-pitso-molemane-diabetes-does-not-take-a-holiday-dont-let-your-health-take-a-backseat/"
+    }
+   ],
+   "quiz": {
+    "q": "Which type of diabetes cannot be prevented by lifestyle changes?",
+    "options": [
+     "Type 2",
+     "Both types",
+     "Type 1"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "What's your go-to holiday drink?",
+    "options": [
+     "Water",
+     "Fizzy drink",
+     "Juice",
+     "Iced tea"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "brixton-window-wanderland",
+   "topic": "culture",
+   "where": "Brixton, Johannesburg",
+   "short": "Brixton windows light up Joburg nights",
+   "summary": [
+    "The Joburg suburb of Brixton is the first place in Africa to join Window Wanderland, a movement that started in Britain and turns neighbourhoods into outdoor galleries of lit-up windows. Since 1 December, residents have unveiled a new decorated window every evening, and it runs until Christmas Eve.",
+    "Each design must include one of Brixton's landmark towers. They're made from cheap things like black cardboard, tissue paper, baking paper and fairy lights, so they look like stained glass. Visitors can walk the route after dark, and photos are posted on Instagram."
+   ],
+   "why": "It shows you don't need much money to make art that brings a whole community together.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-20-from-a-mothers-christmas-decorations-to-an-african-first-brixton-lights-up/"
+    }
+   ],
+   "quiz": {
+    "q": "Where did Window Wanderland start?",
+    "options": [
+     "Kenya",
+     "Britain",
+     "Brazil"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you decorate your window for an event like this?",
+    "options": [
+     "Definitely",
+     "Maybe",
+     "No way"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "pirates-win-cameroon",
+   "topic": "sport",
+   "where": "Yaoundé, Cameroon",
+   "short": "Pirates win in Cameroon to boost hopes",
+   "summary": [
+    "Orlando Pirates beat Cameroon's Colombe Sportive 1-0 away in Yaoundé on Sunday in the CAF Champions League. Oswin Appollis scored the only goal in the 50th minute.",
+    "The win moves Pirates up to second in Group C with five points, behind RS Berkane on seven. Simba have two points and Colombe one, which puts Pirates right back on track for the knockout rounds."
+   ],
+   "why": "Pirates are one of SA's biggest clubs, and doing well in Africa's top club competition boosts the whole PSL's reputation.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/sport/soccer/2026-12-20-pirates-earn-big-three-points-in-cameroon-to-be-right-back-on-track-for-knockouts/"
+    }
+   ],
+   "quiz": {
+    "q": "Who scored Pirates' winning goal?",
+    "options": [
+     "Lyle Foster",
+     "Curwin Bosch",
+     "Oswin Appollis"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Which PSL club do you support?",
+    "options": [
+     "Pirates",
+     "Chiefs",
+     "Sundowns",
+     "Another club"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "bulls-beat-sharks",
+   "topic": "sport",
+   "where": "Kings Park, Durban",
+   "short": "Bulls beat Sharks after long rain delay",
+   "summary": [
+    "The Bulls beat the Sharks 23-14 in the United Rugby Championship at Kings Park in Durban on Saturday night. Heavy rain pushed the 6.30pm kick-off back by nearly three hours, to about 9pm.",
+    "Former Sharks flyhalf Curwin Bosch starred for the Bulls against his old team. Sharks coach JP Pietersen said afterwards that the Bulls were 'mentally more prepared' than his side."
+   ],
+   "why": "It's one of SA's biggest rugby rivalries, and it shows how wild weather can disrupt big events.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/sport/rugby/2026-12-20-bulls-were-mentally-more-prepared-than-us-pietersen-on-sharks-defeat/"
+    }
+   ],
+   "quiz": {
+    "q": "What was the final score?",
+    "options": [
+     "Bulls 23, Sharks 14",
+     "Sharks 23, Bulls 14",
+     "Bulls 30, Sharks 10"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Would you wait three hours in the rain for a match?",
+    "options": [
+     "Yes, for my team!",
+     "Only for a final",
+     "No way"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "trust-fund-arrest",
+   "topic": "justice",
+   "where": "Pietermaritzburg, KwaZulu-Natal",
+   "short": "Court official arrested over community trust money",
+   "summary": [
+    "An official at the Master of the High Court office in Pietermaritzburg has been arrested over the alleged misuse of millions of rand from a community trust fund. The fund was set up in 2002 to benefit the Swartberg community. Three other people were arrested the week before.",
+    "The arrest was made by the KwaZulu-Natal political killings task team. The accused face charges including obstructing justice, money laundering and corruption, and were expected in court in Pietermaritzburg on Monday. They have not been found guilty of anything yet."
+   ],
+   "why": "Trust funds are meant to help whole communities, so protecting them from misuse matters for everyone who depends on them.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/2026-12-20-masters-court-official-arrested-over-misappropriation-of-community-trust-funds/"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/20/high-court-official-among-suspects-arrested-over-kzn-trust-fund-fraud"
+    }
+   ],
+   "quiz": {
+    "q": "Which team made the arrest?",
+    "options": [
+     "The traffic police",
+     "A political killings task team",
+     "A cybercrime unit"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Who should check how community money is spent?",
+    "options": [
+     "The community",
+     "Government",
+     "Independent auditors"
+    ]
+   },
+   "updates": []
+  }
+ ],
+ "glossary": {
+  "coalition": "A team-up of political parties that work together to run a government.",
+  "confidence vote": "A vote in parliament to show whether a leader has enough support to govern.",
+  "sanctions": "Penalties, like trade bans, that countries use to pressure another country's government.",
+  "guardrails": "Rules and limits that keep a technology from being used in harmful ways.",
+  "declare": "In cricket, when a captain ends their team's innings early to give the bowlers time to win.",
+  "money laundering": "Hiding where illegal money came from so it looks like it was earned honestly.",
+  "rationed": "When something is shared out in limited amounts because there isn't enough for everyone.",
+  "tender": "An official process where companies compete to win a government contract."
+ },
+ "games": {
+  "recap": [
+   {
+    "q": "Who scored an unbeaten 148 for England?",
+    "o": [
+     "Joe Root",
+     "Ben Duckett",
+     "Temba Bavuma"
+    ],
+    "a": 0
+   },
+   {
+    "q": "About how many households were affected by the eThekwini storm?",
+    "o": [
+     "15",
+     "150",
+     "1,500"
+    ],
+    "a": 1
+   },
+   {
+    "q": "How much money is protected for school meals?",
+    "o": [
+     "R1 billion",
+     "R5 billion",
+     "R10 billion"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which actor spoke about AI guardrails on Saturday Night Live?",
+    "o": [
+     "Tom Holland",
+     "Timothée Chalamet",
+     "Zendaya"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is Brixton the first place in Africa to join?",
+    "o": [
+     "Window Wanderland",
+     "Winter Wonderland",
+     "Wall Wanderers"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which team did Orlando Pirates beat in Cameroon?",
+    "o": [
+     "Simba",
+     "RS Berkane",
+     "Colombe Sportive"
+    ],
+    "a": 2
+   }
+  ],
+  "fake": [
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Pirates earn big three points in Cameroon to be right back on track for knockouts",
+      "real": true,
+      "o": "TimesLIVE"
+     },
+     {
+      "h": "Proteas to play Boxing Day Test with a pink ball under lights at Centurion",
+      "real": false
+     },
+     {
+      "h": "'Bulls were mentally more prepared than us': Pietersen on Sharks' defeat",
+      "real": true,
+      "o": "TimesLIVE"
+     }
+    ],
+    "tip": "Big changes to a match are announced by the sport's official body, so check Cricket South Africa's own channels."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Durban beaches to hand out free sunscreen at every lifeguard tower",
+      "real": false
+     },
+     {
+      "h": "Durban ready to welcome 1.2 million festive season visitors",
+      "real": true,
+      "o": "SAnews"
+     },
+     {
+      "h": "Financial Ombud urges consumers to spend wisely",
+      "real": true,
+      "o": "SAnews"
+     }
+    ],
+    "tip": "If a freebie sounds great but no official city or government site mentions it, be suspicious."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Dozens injured at Israel's biggest protest yet against new government",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "How severe is Iran's energy crisis as winter sets in?",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "US and Cuba agree to play a friendly baseball match on Christmas Day",
+      "real": false
+     }
+    ],
+    "tip": "When a headline doesn't match the mood of other news on the same topic, search for it on several trusted outlets."
+   }
+  ],
+  "connections": {
+   "groups": [
+    {
+     "name": "Cricket words",
+     "words": [
+      "TEST",
+      "WICKET",
+      "INNINGS",
+      "CENTURY"
+     ],
+     "lvl": 0
+    },
+    {
+     "name": "Storm warnings",
+     "words": [
+      "HAIL",
+      "LIGHTNING",
+      "FLOOD",
+      "THUNDER"
+     ],
+     "lvl": 1
+    },
+    {
+     "name": "Brixton window materials",
+     "words": [
+      "CARDBOARD",
+      "TISSUE",
+      "LIGHTS",
+      "PAPER"
+     ],
+     "lvl": 2
+    },
+    {
+     "name": "POWER ___",
+     "words": [
+      "CUT",
+      "LINE",
+      "PLANT",
+      "PLAY"
+     ],
+     "lvl": 3
+    }
+   ],
+   "note": "Power cuts hit Iran, power lines fell in eThekwini, and a powerplay is part of cricket."
+  },
+  "word": {
+   "answer": "STORM",
+   "hint": "It brought hail, wind and floods to eThekwini.",
+   "story": "kzn-storm-warning",
+   "why": "A fierce storm hit eThekwini and an orange level 5 warning is out for KZN today."
+  }
+ }
+}

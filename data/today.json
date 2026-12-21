@@ -1,697 +1,670 @@
 {
- "date": "2026-12-20",
- "updated": "2026-12-20T10:07:16.906Z",
+ "date": "2026-12-21",
+ "updated": "2026-12-21T03:40:41.473291Z",
  "top": [
-  "heatwave-storms",
-  "ackerman-ton",
-  "korea-troops",
-  "duterte-removed",
-  "drc-ebola-un"
+  "school-meals-2027",
+  "mayors-social-media",
+  "israel-protest-eisenkot",
+  "ai-poll-chalamet",
+  "cuba-us-tension"
  ],
  "more": [
-  "matric-rankings",
-  "gauteng-late-apps",
-  "stormers-davids",
-  "msawawa",
-  "fifa-netflix",
-  "andes-floods",
-  "us-measles",
-  "tiny-shrew",
-  "guantanamo-ruling",
-  "festive-scams"
+  "proteas-lose-first-test",
+  "kzn-storm-warning",
+  "iran-energy-crisis",
+  "durban-festive-visitors",
+  "ombud-spend-wisely",
+  "diabetes-holiday",
+  "brixton-window-wanderland",
+  "pirates-win-cameroon",
+  "bulls-beat-sharks",
+  "trust-fund-arrest"
  ],
  "stories": [
   {
-   "id": "heatwave-storms",
-   "topic": "environment",
-   "where": "Gauteng, Limpopo, Mpumalanga and more",
-   "short": "Heatwave, fire danger and storms hit SA",
+   "id": "school-meals-2027",
+   "topic": "education",
+   "where": "South Africa",
+   "short": "School meals will continue in 2027",
    "summary": [
-    "The South African Weather Service says very hot weather continues on Sunday in Gauteng, Mpumalanga and Limpopo, while the heatwave in North West and parts of the Free State should last until at least Tuesday. Parts of Limpopo and northern Gauteng could see extreme heat.",
-    "There is also an extremely high fire danger over much of the central interior. At the same time, severe thunderstorms with large hail, damaging winds and flooding of roads and bridges are possible in northern KwaZulu-Natal and parts of Mpumalanga. The UV index in Gauteng is extreme."
+    "The Department of Basic Education says the National School Nutrition Programme will keep running in 2027, even though posts online claimed its money was being cut. Minister Siviwe Gwarube says the R10 billion set aside for it is protected and no learner who gets meals now will lose them.",
+    "The programme feeds about 9.7 million learners at nearly 19,700 schools, mostly no-fee schools. But a separate plan to feed about 26,600 young children at early childhood centres in the Eastern Cape is stuck: the tender deadline was pushed back at least eight times, and no food supplier has been appointed yet."
    ],
-   "why": "If you're outside this holiday, drink water, find shade around midday, use sunscreen and never start fires in dry veld.",
+   "why": "For millions of learners, a school meal is the most reliable food of the day, and it helps them concentrate in class.",
    "sources": [
     {
-     "o": "citizen",
-     "name": "The Citizen",
+     "o": "dm",
+     "name": "Daily Maverick",
      "t": "News report",
-     "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-20-december-2026/"
-    },
-    {
-     "o": "iol",
-     "name": "IOL",
-     "t": "Latest update",
-     "url": "https://iol.co.za/capetimes/news/2026-12-20-watch-helicopter-support-as-kleinmond-wildfire-enters-second-day/"
+     "url": "https://www.dailymaverick.co.za/article/2026-12-20-empty-plates-and-unspent-millions-eastern-capes-ecd-stalled-nutrition-pilot/"
     }
    ],
    "quiz": {
-    "q": "Until when should the heatwave in North West last?",
+    "q": "How many learners does the school meals programme feed?",
     "options": [
-     "Only Sunday",
-     "At least Tuesday",
-     "New Year's Day"
+     "About 1 million",
+     "About 9.7 million",
+     "About 26 million"
     ],
     "a": 1
    },
    "poll": {
-    "q": "How do you beat the heat?",
+    "q": "Should every public school get free meals?",
     "options": [
-     "Swimming",
-     "Staying indoors",
-     "Ice lollies",
-     "Long naps"
+     "Yes, all schools",
+     "Only schools that need it most",
+     "Not sure"
     ]
    },
-   "updates": [
-    {
-     "d": "2026-12-20",
-     "x": "A mountain wildfire above Kleinmond in the Western Cape burned into a second day, with a helicopter and firefighting teams tackling hotspots."
-    }
-   ]
+   "updates": []
   },
   {
-   "id": "ackerman-ton",
-   "topic": "sport",
-   "where": "Wanderers, Johannesburg",
-   "short": "Ackerman ton gives Proteas a fighting chance",
+   "id": "mayors-social-media",
+   "topic": "politics",
+   "where": "Johannesburg, Tshwane and eThekwini",
+   "short": "New mayors take their work to social media",
    "summary": [
-    "England's Joe Root scored 148, his 42nd Test century, moving past Ricky Ponting into third place on the all-time list. England then declared at 328 for 8, setting the Proteas a massive 551 to win the first Test at the Wanderers.",
-    "South Africa fought back. Marques Ackerman hit 108 not out off just 95 balls, his third Test hundred, and the Proteas closed day three on 160 for 2. They still need 391 more runs. No team has ever chased more than 418 to win a Test."
+    "After the 4 November local elections, several new mayors are posting videos of themselves at work, from raiding hijacked buildings to inspecting water reservoirs. TimesLIVE names Johannesburg's Herman Mashaba, Tshwane's Nasiphi Moya of ActionSA and eThekwini's Mxolisi Phakathi of the MK Party among them.",
+    "Clayson Monyela called the trend the 'mayoral Olympics' and praised the competition, while some critics call it a populist gimmick. The ANC in Johannesburg says it must explain its work better and wants its own leaders to follow. The MK Party says it has not told its mayors to publicise their work."
    ],
-   "why": "A record chase on home soil would be one of the greatest moments in SA sport, and it shows young batters how to stay positive under pressure.",
+   "why": "Mayors run services you use every day, like water, roads and electricity, so it helps to know how to judge what they actually deliver.",
    "sources": [
     {
-     "o": "national",
-     "name": "The National",
+     "o": "timeslive",
+     "name": "TimesLIVE",
      "t": "News report",
-     "url": "https://thenational.co.za/sport/2026-12-19-barmy-army-revel-in-wanderers-dominance-despite-marques-ackerman-fighting-century/"
-    },
-    {
-     "o": "iol",
-     "name": "IOL",
-     "t": "News report",
-     "url": "https://iol.co.za/sport/cricket/proteas/2026-12-19-root-masterclass-leaves-proteas-facing-everest-sized-551-run-chase-at-the-wanderers/"
+     "url": "https://www.timeslive.co.za/politics/2026-12-19-newly-minted-mayors-keen-to-shine-on-the-socials/"
     }
    ],
    "quiz": {
-    "q": "How many runs did England set the Proteas to win?",
+    "q": "What did Clayson Monyela call the trend?",
     "options": [
-     "418",
-     "551",
-     "328"
+     "Mayor Idols",
+     "City TikTok Cup",
+     "Mayoral Olympics"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Do mayors' social media videos help you trust them?",
+    "options": [
+     "Yes, I like seeing the work",
+     "No, it's just for show",
+     "Depends on results"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "israel-protest-eisenkot",
+   "topic": "world",
+   "where": "Tel Aviv, Israel",
+   "short": "Big protest against Israel's new government",
+   "summary": [
+    "Thousands of people protested in Tel Aviv at the weekend against Israel's new government, led by Prime Minister Gadi Eisenkot, a former army chief who took office this month. Arab parties backed him in a confidence vote but are not part of his coalition. Police said 43 officers were hurt and 45 people arrested.",
+    "Former prime minister Benjamin Netanyahu, now in opposition, called for the protests and says the government is illegitimate. Eisenkot called for calm after some protesters attacked Arab drivers and passers-by, and one of his ministers accused Netanyahu of fuelling hatred. Netanyahu says he condemns violence."
+   ],
+   "why": "It shows how divided Israel is, and politics there affects the war in Gaza and peace efforts across the Middle East.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+    }
+   ],
+   "quiz": {
+    "q": "Who leads Israel's new government?",
+    "options": [
+     "Gadi Eisenkot",
+     "Benjamin Netanyahu",
+     "Yair Golan"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should protests always stay peaceful, even when people are very angry?",
+    "options": [
+     "Always",
+     "Mostly",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "ai-poll-chalamet",
+   "topic": "tech",
+   "where": "United States",
+   "short": "Chalamet joins Americans worried about AI",
+   "summary": [
+    "A new Washington Post-Ipsos poll of about 2,500 American adults found that 70% believe artificial intelligence could lead to a doomsday-type disaster in the US within 10 years. Many also worry that AI will do more harm than good for society.",
+    "Actor Timothée Chalamet, hosting the comedy show Saturday Night Live, ended its Christmas episode by saying he is no AI expert, but that experts want 'guardrails' and people in power should put them in place. US senators Elizabeth Warren and Chuck Schumer backed his message."
+   ],
+   "why": "You'll grow up using AI at school and work, so the safety rules being argued about now will shape your future.",
+   "sources": [
+    {
+     "o": "npr",
+     "name": "NPR",
+     "t": "News report",
+     "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai"
+    }
+   ],
+   "quiz": {
+    "q": "What share of people in the poll think AI could cause a disaster within 10 years?",
+    "options": [
+     "30%",
+     "50%",
+     "70%"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "How do you feel about AI?",
+    "options": [
+     "Excited",
+     "Worried",
+     "A bit of both",
+     "Don't think about it"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "cuba-us-tension",
+   "topic": "world",
+   "where": "Cuba and the United States",
+   "short": "Cuba prepares as US pressure grows",
+   "summary": [
+    "Tension between the United States and Cuba is rising. The US has added new sanctions and blocked Venezuelan fuel shipments to the island, and US media report that Marines will hold an exercise at the US base at Guantanamo Bay. Cuba's government says its economy will shrink by 12% this year.",
+    "Cuban President Miguel Díaz-Canel says Cuba will defend itself but wants talks, not war. US President Donald Trump would not discuss toppling Cuba's government, but said something 'very dramatic and positive' would happen there within two years. The US says its sanctions target the Cuban government's 'malign activities'."
+   ],
+   "why": "Fuel shortages and sanctions hit ordinary families hardest, and a crisis so close to the US could shake world politics.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government"
+    }
+   ],
+   "quiz": {
+    "q": "By how much does Cuba say its economy will shrink this year?",
+    "options": [
+     "12%",
+     "2%",
+     "40%"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "What's the best way to solve tensions between countries?",
+    "options": [
+     "Talks",
+     "Sanctions",
+     "Wait and see"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "proteas-lose-first-test",
+   "topic": "sport",
+   "where": "Wanderers, Johannesburg",
+   "short": "England crush Proteas in first Test",
+   "summary": [
+    "England beat South Africa by 218 runs on Sunday to win the first of three Tests at the Wanderers in Johannesburg. Joe Root's unbeaten 148 helped England declare their second innings, setting the Proteas a huge target. South Africa were bowled out for 332.",
+    "Marques Ackerman scored 124 and captain Temba Bavuma made 81, but it wasn't enough after the Proteas collapsed for just 150 in their first innings. Bavuma has asked his players to take a hard look at themselves. The second Test starts at Centurion on 26 December."
+   ],
+   "why": "The Boxing Day Test is a big holiday tradition, and the Proteas need a win there to keep the series alive.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-20-dominant-england-are-deserved-winners-but-proteas-have-been-here-before/"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/sport/cricket/2026-12-20-bavuma-demands-proteas-self-reflect-after-horror-start-to-series/"
+    }
+   ],
+   "quiz": {
+    "q": "By how many runs did England win?",
+    "options": [
+     "118",
+     "218",
+     "318"
     ],
     "a": 1
    },
    "poll": {
-    "q": "Can the Proteas chase down 551?",
+    "q": "Can the Proteas still win the series?",
     "options": [
-     "Yes, believe!",
-     "Maybe a draw",
+     "Yes!",
+     "Maybe",
      "No chance"
     ]
    },
    "updates": []
   },
   {
-   "id": "korea-troops",
-   "topic": "world",
-   "where": "Florida, USA and Seoul, South Korea",
-   "short": "Trump threatens to pull troops from South Korea",
+   "id": "kzn-storm-warning",
+   "topic": "environment",
+   "where": "eThekwini and KwaZulu-Natal",
+   "short": "Orange level 5 storm warning for KZN",
    "summary": [
-    "US President Donald Trump told South Korea's President Lee Jae Myung that America could pull its roughly 28 500 troops out of South Korea unless the two countries agree on trade and military costs. Trump pointed to a $90 billion trade deficit, meaning the US buys far more from South Korea than it sells there.",
-    "Lee said South Korea is already raising its defence spending and will defend itself. The US Congress has passed limits on cutting troop numbers, so a big change may need its approval. US troops have been in South Korea since the Korean War in the 1950s."
+    "A fierce storm hit eThekwini on Saturday evening, flooding homes, blowing off roofs, knocking down trees and cutting power. About 150 households in areas like KwaMashu, Phoenix, Verulam and Inanda were affected, and some places got up to 55mm of rain in two hours. No injuries were reported from that storm.",
+    "The South African Weather Service has issued an orange level 5 warning for severe thunderstorms over most of KZN on Monday, with yellow warnings for Mpumalanga, Gauteng and Limpopo. Officials say never drive or walk through flooded roads, and stay away from fallen power lines."
    ],
-   "why": "It shows how trade and security are linked, something that also matters for SA's own trade deals with the US.",
+   "why": "Lots of families travel during the holidays, so checking weather warnings can keep you and your family safe.",
    "sources": [
     {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
+     "o": "dm",
+     "name": "Daily Maverick",
      "t": "News report",
-     "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+     "url": "https://www.dailymaverick.co.za/article/2026-12-20-orange-level-5-warning-issued-for-kzn-after-fierce-storm-hits-ethekwini/"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "Earlier report",
+     "url": "https://www.ewn.co.za/kzn-disaster-teams-on-high-alert-ahead-of-severe-thunderstorms"
     }
    ],
    "quiz": {
-    "q": "About how many US troops are in South Korea?",
+    "q": "What level of warning was issued for most of KZN on Monday?",
     "options": [
-     "2 850",
-     "28 500",
-     "285 000"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Should countries pay for foreign troops that protect them?",
-    "options": [
-     "Yes",
-     "No",
-     "Depends on the deal"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "duterte-removed",
-   "topic": "world",
-   "where": "Manila, Philippines",
-   "short": "Philippines Senate removes Sara Duterte",
-   "summary": [
-    "The Philippine Senate, acting as an impeachment court, found former vice president Sara Duterte guilty of gathering wealth she could not explain. Fifteen senators voted to convict. She was removed from office and banned from ever holding a government job, which ends her plan to run for president in 2028.",
-    "Duterte denies doing anything wrong and says the trial was rigged against her, but she said she would obey the ruling and asked supporters not to protest. Al Jazeera reported that the number of votes needed was lowered during the trial. She may still go to the Supreme Court."
-   ],
-   "why": "It's a real-life lesson in how parliaments can hold top leaders to account, and how fiercely such cases get argued.",
-   "sources": [
-    {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
-     "t": "News report",
-     "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest"
-    }
-   ],
-   "quiz": {
-    "q": "What was Sara Duterte found guilty of?",
-    "options": [
-     "Unexplained wealth",
-     "Election fraud",
-     "Treason"
+     "Orange level 5",
+     "Yellow level 2",
+     "Red level 10"
     ],
     "a": 0
    },
    "poll": {
-    "q": "Should leaders found guilty be banned from office for life?",
+    "q": "Do you check the weather before going out?",
     "options": [
-     "Yes, always",
-     "Only for serious cases",
-     "No, voters should decide"
+     "Always",
+     "Sometimes",
+     "Never"
     ]
    },
    "updates": []
   },
   {
-   "id": "drc-ebola-un",
-   "topic": "health",
-   "where": "Eastern DR Congo",
-   "short": "UN keeps peacekeepers in DRC as Ebola spreads",
+   "id": "iran-energy-crisis",
+   "topic": "world",
+   "where": "Iran",
+   "short": "Iran faces gas shortages as winter bites",
    "summary": [
-    "The UN Security Council voted unanimously to keep its peacekeeping mission in the Democratic Republic of Congo for another year, with up to 11 500 soldiers. It called on the M23 rebels to stop fighting and on Rwanda to withdraw its troops. Rwanda says it will only leave once another armed group is disarmed.",
-    "Meanwhile, an Ebola outbreak caused by the rare Bundibugyo strain has infected more than 13 000 people, and there is no approved vaccine for it. Fighting has made it harder to treat patients. The IMF has released about $755 million to help the DRC, including money to fight Ebola."
+    "Iran is facing a serious energy crisis as winter arrives. Blackouts have hit Tehran and other cities, gas is being rationed, government offices are working shorter hours until March, and universities have moved classes online until the end of the semester.",
+    "Al Jazeera reports that Israeli attacks in March damaged gas plants, and a US naval blockade and sanctions have slashed Iran's oil income. Older problems like poor management and ageing equipment also play a part. President Masoud Pezeshkian has asked people to use less energy."
    ],
-   "why": "The DRC is part of SADC, our regional bloc, and conflict and disease there affect the whole region, including South Africa.",
+   "why": "It shows how war and sanctions reach into ordinary homes, schools and jobs, something South Africans who lived through load shedding can understand.",
    "sources": [
     {
      "o": "aljazeera",
      "name": "Al Jazeera",
      "t": "News report",
-     "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year"
-    },
-    {
-     "o": "timeslive",
-     "name": "TimesLIVE",
-     "t": "News report",
-     "url": "https://www.timeslive.co.za/news/africa/2026-12-19-imf-unlocks-755m-for-drc-as-ebola-outbreak-spreads/"
+     "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in"
     }
    ],
    "quiz": {
-    "q": "Which body voted to extend the DRC peacekeeping mission?",
+    "q": "Where have Iran's university classes moved?",
     "options": [
-     "The African Union",
-     "The UN Security Council",
-     "SADC"
+     "To other countries",
+     "Online",
+     "Outdoors"
     ],
     "a": 1
    },
    "poll": {
-    "q": "What should the world focus on most in the DRC?",
+    "q": "How does your family save electricity?",
     "options": [
-     "Ending the fighting",
-     "Stopping Ebola",
-     "Both equally"
+     "Switch off lights",
+     "Use fewer appliances",
+     "Solar power",
+     "We don't really"
     ]
    },
    "updates": []
   },
   {
-   "id": "matric-rankings",
-   "topic": "education",
-   "where": "Pretoria, South Africa",
-   "short": "No more province rankings for matric results",
+   "id": "durban-festive-visitors",
+   "topic": "economy",
+   "where": "Durban",
+   "short": "Durban expects 1.2 million holiday visitors",
    "summary": [
-    "Basic Education Minister Siviwe Gwarube says the department will stop ranking provinces by their overall matric pass rate. She said a province should not be judged only on how many learners pass, but also on how many make it to matric and how well they do.",
-    "Instead, each province will be measured on things like Bachelor's passes, distinctions and results in maths, physical sciences, accounting and economics. Independent schools will be reported separately. The new approach will be used when the 2026 results come out in January 2027."
+    "eThekwini expects about 1.2 million visitors in Durban this festive season, spending an estimated R2.9 billion and creating around 14,700 temporary jobs. Sixty-five events have been approved, including the Durban Jazz Festival and New Year's Eve fireworks on the beachfront.",
+    "About 1,500 Metro Police and SAPS officers will be on duty, and 400,000 wristbands will help reunite lost children with their families. Visitors are asked to swim only at beaches with lifeguards and to follow their instructions. Water quality testing at beaches has been increased."
    ],
-   "why": "How results are reported shapes how schools and provinces are judged, and puts more focus on subjects that open doors to university.",
+   "why": "Tourism brings holiday jobs, including for young people, and the safety tips matter if you're heading to the beach.",
    "sources": [
     {
      "o": "sanews",
      "name": "SAnews",
      "t": "News report",
-     "url": "https://www.sanews.gov.za/south-africa/basic-education-scrap-provincial-matric-pass-rate-rankings"
+     "url": "https://www.sanews.gov.za/south-africa/durban-ready-welcome-12-million-festive-season-visitors"
     }
    ],
    "quiz": {
-    "q": "What will no longer be ranked?",
+    "q": "How many temporary jobs are expected?",
     "options": [
-     "Schools by fees",
-     "Provinces by overall pass rate",
-     "Learners by marks"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Is dropping province rankings a good idea?",
-    "options": [
-     "Yes, fairer",
-     "No, rankings motivate",
-     "Not sure"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "gauteng-late-apps",
-   "topic": "education",
-   "where": "Gauteng, South Africa",
-   "short": "Gauteng opens late Grade 1 and 8 applications",
-   "summary": [
-    "Gauteng's education department has opened late applications for Grade 1 and Grade 8 places in public schools for 2027. Parents who missed the official window can apply online at gdeadmissions.gov.za until midnight on 31 January 2027, choosing one school that still has space.",
-    "Placements made through late applications are final and cannot be appealed. The department says about 99.5% of learners who applied on time have already been placed, while about 1 400 are still waiting. MEC Lebogang Maile urged parents to accept offers even if the school wasn't their first choice."
-   ],
-   "why": "If you or a younger sibling still need a Grade 8 place in Gauteng, this is the way to get one before school starts.",
-   "sources": [
-    {
-     "o": "timeslive",
-     "name": "TimesLIVE",
-     "t": "News report",
-     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-18-gauteng-opens-late-applications-for-2027-grade-1-and-8-placements/"
-    },
-    {
-     "o": "sanews",
-     "name": "SAnews",
-     "t": "News report",
-     "url": "https://www.sanews.gov.za/south-africa/gauteng-opens-late-applications-2027-grade-1-and-8-placements"
-    }
-   ],
-   "quiz": {
-    "q": "When do Gauteng late applications close?",
-    "options": [
-     "24 December 2026",
-     "31 January 2027",
-     "12 January 2027"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Did you get into your first-choice high school?",
-    "options": [
-     "Yes",
-     "No",
-     "Still waiting",
-     "Already in high school"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "stormers-davids",
-   "topic": "sport",
-   "where": "Cape Town, South Africa",
-   "short": "Four-try Davids stars as Stormers thrash Lions",
-   "summary": [
-    "The Stormers beat the Lions 57-15 in a United Rugby Championship derby at Cape Town's DHL Stadium on Saturday, scoring eight tries to two. The win ended a run of two defeats, to the Sharks and to Bordeaux.",
-    "The star was wing Lleyton Davids, who scored four tries. Only months ago he was playing club rugby in Boland. He hurt his hamstring while scoring his fourth try, so the Stormers will be hoping it isn't serious."
-   ],
-   "why": "Davids' jump from club rugby to the big stage shows that the path to the top is open to players outside the big-name schools.",
-   "sources": [
-    {
-     "o": "timeslive",
-     "name": "Sunday Times",
-     "t": "News report",
-     "url": "https://www.sundaytimes.timeslive.co.za/sport/2026-12-19-four-tries-for-lleyton-davids-as-stormers-thump-lions/"
-    },
-    {
-     "o": "news24",
-     "name": "News24",
-     "t": "News report",
-     "url": "https://www.news24.com/sport/live-urc-stormers-v-lions-20261219/"
-    }
-   ],
-   "quiz": {
-    "q": "How many tries did Lleyton Davids score?",
-    "options": [
-     "Two",
-     "Three",
-     "Four"
+     "About 1,470",
+     "About 147,000",
+     "About 14,700"
     ],
     "a": 2
    },
    "poll": {
-    "q": "Which SA URC team will finish highest this season?",
+    "q": "Where would you spend a holiday day?",
     "options": [
-     "Stormers",
-     "Bulls",
-     "Sharks",
-     "Lions"
+     "Beach",
+     "Mall",
+     "Home",
+     "Park"
     ]
    },
    "updates": []
   },
   {
-   "id": "msawawa",
-   "topic": "culture",
-   "where": "KwaZulu-Natal, South Africa",
-   "short": "Kwaito child star Msawawa dies at 37",
-   "summary": [
-    "Kwaito musician Siboniso Dlamini, known as Msawawa, has died at the age of 37 after a period of illness. He became famous as a child in the early 2000s with his hit Bowungakanani, making him one of the youngest kwaito recording artists in the country.",
-    "He started performing at just seven years old. Later he returned to music, tried business and did charity work in Durban, and he was still booked for shows. His friend, musician Mafenswa, said he wants Msawawa remembered for his music and for being respectful to people."
-   ],
-   "why": "Kwaito is a big part of SA youth culture, and Msawawa proved that young people can make a mark on music history.",
-   "sources": [
-    {
-     "o": "timeslive",
-     "name": "TimesLIVE",
-     "t": "News report",
-     "url": "https://www.timeslive.co.za/tshisa-live/2026-12-18-kwaito-star-msawawa-dies-aged-37/"
-    },
-    {
-     "o": "iol",
-     "name": "IOL",
-     "t": "News report",
-     "url": "https://iol.co.za/entertainment/celebrity-news/2026-12-18-bowungakanani-hitmaker-msawawa-has-passed-away-at-the-age-of-37/"
-    }
-   ],
-   "quiz": {
-    "q": "What was Msawawa's famous early hit?",
-    "options": [
-     "Bowungakanani",
-     "Nkalakatha",
-     "Kortes"
-    ],
-    "a": 0
-   },
-   "poll": {
-    "q": "Should kwaito make a big comeback?",
-    "options": [
-     "Yes!",
-     "It never left",
-     "I prefer amapiano"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "fifa-netflix",
-   "topic": "sport",
-   "where": "United States",
-   "short": "Netflix World Cup deal faces questions",
-   "summary": [
-    "Netflix has won the rights to show the 2030 and 2034 men's football World Cups in the United States in English and Spanish, after an earlier deal for the 2027 and 2031 Women's World Cups. Reports say the deal is worth about $4 billion.",
-    "Three US lawmakers have written to FIFA, worried that fans without a subscription or good internet could miss out. They want answers by 28 December. FIFA has said Netflix will offer free watch parties through community groups and businesses. Netflix did not comment."
-   ],
-   "why": "Big sport is moving to streaming apps, and that raises the question of whether you'll need to pay to watch the biggest games in future.",
-   "sources": [
-    {
-     "o": "timeslive",
-     "name": "TimesLIVE",
-     "t": "News report",
-     "url": "https://www.timeslive.co.za/sport/soccer/2026-12-19-lawmakers-press-fifa-on-netflix-world-cup-broadcast-deal/"
-    }
-   ],
-   "quiz": {
-    "q": "Which World Cups did Netflix win US rights for?",
-    "options": [
-     "2026 and 2030",
-     "2030 and 2034",
-     "Only 2034"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Should big sports events always be free to watch on TV?",
-    "options": [
-     "Yes",
-     "No",
-     "Only national team games"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "andes-floods",
-   "topic": "environment",
-   "where": "Peru and Ecuador",
-   "short": "Floods and mudslides hit Peru and Ecuador",
-   "summary": [
-    "Heavy rain linked to El Niño has caused deadly disasters in South America. In Peru's Huancavelica region, a water channel burst after days of rain and hail, causing a mudslide that killed 21 people and destroyed about 40 homes. Around 350 people moved into school shelters.",
-    "In western Ecuador, floods in San Vicente and Manta killed at least 11 people, with 12 missing. Ecuador's President Daniel Noboa declared a state of emergency, and Peru is already under a national emergency because of El Niño."
-   ],
-   "why": "El Niño also changes our weather in Southern Africa, often bringing heat and drought, so it's worth understanding.",
-   "sources": [
-    {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
-     "t": "News report",
-     "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
-    },
-    {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
-     "t": "News report",
-     "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
-    }
-   ],
-   "quiz": {
-    "q": "Which weather pattern is linked to the heavy rain?",
-    "options": [
-     "El Niño",
-     "La Niña",
-     "Monsoon"
-    ],
-    "a": 0
-   },
-   "poll": {
-    "q": "Should SA do more to prepare for extreme weather?",
-    "options": [
-     "Yes, a lot more",
-     "We're doing okay",
-     "Not sure"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "us-measles",
-   "topic": "health",
-   "where": "Pennsylvania, USA",
-   "short": "US measles outbreak keeps growing",
-   "summary": [
-    "Pennsylvania has now recorded 1 978 measles cases this year, with 442 people needing hospital care and 11 deaths. Across the US, health officials counted more than 9 200 cases by 17 December.",
-    "Measles spreads very easily, and experts link the outbreak to fewer people getting vaccinated. In November the US lost its official status as a country that had wiped out measles, after cases hit their highest level in 35 years."
-   ],
-   "why": "Measles can spread anywhere vaccine rates drop, so checking your Road to Health booklet for your measles jabs is smart.",
-   "sources": [
-    {
-     "o": "timeslive",
-     "name": "TimesLIVE",
-     "t": "News report",
-     "url": "https://www.timeslive.co.za/news/world/2026-12-19-pennsylvania-measles-cases-rise-to-1978-as-outbreak-surges/"
-    }
-   ],
-   "quiz": {
-    "q": "What do experts say is driving the outbreak?",
-    "options": [
-     "Hot weather",
-     "Fewer vaccinations",
-     "Contaminated water"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Do you know if your vaccinations are up to date?",
-    "options": [
-     "Yes",
-     "No",
-     "I'll check"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "tiny-shrew",
-   "topic": "tech",
-   "where": "Colorado, USA",
-   "short": "Scientists find a shrew lighter than a coin",
-   "summary": [
-    "Scientists have described the first brand-new land mammal species found in the United States in 88 years: a tiny shrew from Colorado's San Juan Mountains. It is about 7 cm long and weighs less than a small US coin.",
-    "Ecologist Christy McCain caught nine of the shrews and noticed their skulls and teeth looked different under a microscope. DNA tests confirmed a new species. It is called the miipuvuchi shrew, from the Ute word for 'tiny', a name suggested by the local Southern Ute people."
-   ],
-   "why": "There are still unknown animals out there, and careful science, even with microscopes and DNA, is how we find them.",
-   "sources": [
-    {
-     "o": "smithsonian",
-     "name": "Smithsonian Magazine",
-     "t": "News report",
-     "url": "https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/"
-    }
-   ],
-   "quiz": {
-    "q": "What does 'miipuvuchi' mean?",
-    "options": [
-     "Fast",
-     "Tiny",
-     "Mountain"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Would you like to discover a new species?",
-    "options": [
-     "Yes, sign me up",
-     "Only if it's cute",
-     "I'll leave it to scientists"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "guantanamo-ruling",
-   "topic": "justice",
-   "where": "Washington DC, USA",
-   "short": "US judge blocks Guantanamo migrant detentions",
-   "summary": [
-    "A US federal judge, Sparkle Sooknanan, has ruled that the government is not allowed by law to hold immigrants waiting for deportation at overseas sites such as the Guantanamo Bay military base in Cuba. She said Congress's power to choose detention places stops at the US border.",
-    "The case was certified as a class action, so the ruling covers all detainees in the same situation. A Homeland Security lawyer accused the judge of 'judicial activism'. It was not immediately clear if the government would appeal. Hundreds of migrants have been sent there since early 2025."
-   ],
-   "why": "Courts acting as a check on governments is a key part of democracy, in the US and in South Africa.",
-   "sources": [
-    {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
-     "t": "News report",
-     "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation"
-    }
-   ],
-   "quiz": {
-    "q": "Where did the judge say migrants may not be held?",
-    "options": [
-     "Overseas sites like Guantanamo",
-     "Any US prison",
-     "Airports"
-    ],
-    "a": 0
-   },
-   "poll": {
-    "q": "Should judges be able to overrule a president's policies?",
-    "options": [
-     "Yes",
-     "No",
-     "Only in some cases"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "festive-scams",
+   "id": "ombud-spend-wisely",
    "topic": "economy",
    "where": "South Africa",
-   "short": "Watch out for festive season scams",
+   "short": "Ombud warns: don't borrow for festive fun",
    "summary": [
-    "The National Financial Ombud is warning South Africans about scams this festive season, including fake holiday bookings, fake delivery messages and people pretending to be from banks or stores. It says South Africans lost about R2.4 billion to digital banking crime in 2025.",
-    "Its tips: never share your PIN, password or one-time PIN, because banks will never ask for them. Check payment requests using contact details you find yourself, switch on account alerts, and save some money for January. It also warns that AI can clone voices to make scams sound real."
+    "The National Financial Ombud of South Africa is urging people not to take on unnecessary debt over the holidays. Personal loans, store accounts and credit cards used for festive spending can cause real trouble in January, when school fees, uniforms and transport costs come due.",
+    "Nerosha Maseti, who leads the ombud's banking and credit division, says borrowing isn't always wrong, but people must understand the full cost and whether they can keep up repayments. Anyone struggling should talk to their lender early, instead of borrowing more to pay old debt."
    ],
-   "why": "Teens shop and pay online more than ever, and scammers often target young people with fake deals on social media.",
+   "why": "Back-to-school costs hit families in January, and learning how debt works now will help you manage your own money later.",
    "sources": [
     {
      "o": "sanews",
      "name": "SAnews",
      "t": "News report",
-     "url": "https://www.sanews.gov.za/south-africa/beware-fraudsters-festive-season"
+     "url": "https://www.sanews.gov.za/south-africa/financial-ombud-urges-consumers-spend-wisely"
     }
    ],
    "quiz": {
-    "q": "What should you never share, according to the ombud?",
+    "q": "When does the ombud say money gets tight for families?",
     "options": [
-     "Your favourite song",
-     "Your one-time PIN",
-     "Your shoe size"
+     "January",
+     "June",
+     "October"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Would you rather save up or buy now and pay later?",
+    "options": [
+     "Save up",
+     "Pay later",
+     "Depends"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "diabetes-holiday",
+   "topic": "health",
+   "where": "South Africa",
+   "short": "Diabetes doesn't take a holiday, advocate warns",
+   "summary": [
+    "In an opinion piece for TimesLIVE, diabetes advocate Pitso Molemane reminds South Africans to look after their health over the festive season. He points to Stats SA figures showing diabetes is the country's leading natural underlying cause of death, with nearly 79 people dying from it every day.",
+    "Warning signs include extreme thirst, peeing often, tiredness, blurred vision and wounds that heal slowly. Type 1 diabetes can't be prevented, but the risk of Type 2 can be lowered by choosing water over sugary drinks, eating more vegetables, staying active and going for regular check-ups."
+   ],
+   "why": "Holiday treats and fizzy drinks add up, and healthy habits you build as a teen can protect you for life.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "Opinion",
+     "url": "https://www.timeslive.co.za/ideas/2026-12-20-pitso-molemane-diabetes-does-not-take-a-holiday-dont-let-your-health-take-a-backseat/"
+    }
+   ],
+   "quiz": {
+    "q": "Which type of diabetes cannot be prevented by lifestyle changes?",
+    "options": [
+     "Type 2",
+     "Both types",
+     "Type 1"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "What's your go-to holiday drink?",
+    "options": [
+     "Water",
+     "Fizzy drink",
+     "Juice",
+     "Iced tea"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "brixton-window-wanderland",
+   "topic": "culture",
+   "where": "Brixton, Johannesburg",
+   "short": "Brixton windows light up Joburg nights",
+   "summary": [
+    "The Joburg suburb of Brixton is the first place in Africa to join Window Wanderland, a movement that started in Britain and turns neighbourhoods into outdoor galleries of lit-up windows. Since 1 December, residents have unveiled a new decorated window every evening, and it runs until Christmas Eve.",
+    "Each design must include one of Brixton's landmark towers. They're made from cheap things like black cardboard, tissue paper, baking paper and fairy lights, so they look like stained glass. Visitors can walk the route after dark, and photos are posted on Instagram."
+   ],
+   "why": "It shows you don't need much money to make art that brings a whole community together.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-20-from-a-mothers-christmas-decorations-to-an-african-first-brixton-lights-up/"
+    }
+   ],
+   "quiz": {
+    "q": "Where did Window Wanderland start?",
+    "options": [
+     "Kenya",
+     "Britain",
+     "Brazil"
     ],
     "a": 1
    },
    "poll": {
-    "q": "Have you ever seen a scam message?",
+    "q": "Would you decorate your window for an event like this?",
     "options": [
-     "Yes, often",
-     "Once or twice",
-     "Never"
+     "Definitely",
+     "Maybe",
+     "No way"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "pirates-win-cameroon",
+   "topic": "sport",
+   "where": "Yaoundé, Cameroon",
+   "short": "Pirates win in Cameroon to boost hopes",
+   "summary": [
+    "Orlando Pirates beat Cameroon's Colombe Sportive 1-0 away in Yaoundé on Sunday in the CAF Champions League. Oswin Appollis scored the only goal in the 50th minute.",
+    "The win moves Pirates up to second in Group C with five points, behind RS Berkane on seven. Simba have two points and Colombe one, which puts Pirates right back on track for the knockout rounds."
+   ],
+   "why": "Pirates are one of SA's biggest clubs, and doing well in Africa's top club competition boosts the whole PSL's reputation.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/sport/soccer/2026-12-20-pirates-earn-big-three-points-in-cameroon-to-be-right-back-on-track-for-knockouts/"
+    }
+   ],
+   "quiz": {
+    "q": "Who scored Pirates' winning goal?",
+    "options": [
+     "Lyle Foster",
+     "Curwin Bosch",
+     "Oswin Appollis"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Which PSL club do you support?",
+    "options": [
+     "Pirates",
+     "Chiefs",
+     "Sundowns",
+     "Another club"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "bulls-beat-sharks",
+   "topic": "sport",
+   "where": "Kings Park, Durban",
+   "short": "Bulls beat Sharks after long rain delay",
+   "summary": [
+    "The Bulls beat the Sharks 23-14 in the United Rugby Championship at Kings Park in Durban on Saturday night. Heavy rain pushed the 6.30pm kick-off back by nearly three hours, to about 9pm.",
+    "Former Sharks flyhalf Curwin Bosch starred for the Bulls against his old team. Sharks coach JP Pietersen said afterwards that the Bulls were 'mentally more prepared' than his side."
+   ],
+   "why": "It's one of SA's biggest rugby rivalries, and it shows how wild weather can disrupt big events.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/sport/rugby/2026-12-20-bulls-were-mentally-more-prepared-than-us-pietersen-on-sharks-defeat/"
+    }
+   ],
+   "quiz": {
+    "q": "What was the final score?",
+    "options": [
+     "Bulls 23, Sharks 14",
+     "Sharks 23, Bulls 14",
+     "Bulls 30, Sharks 10"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Would you wait three hours in the rain for a match?",
+    "options": [
+     "Yes, for my team!",
+     "Only for a final",
+     "No way"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "trust-fund-arrest",
+   "topic": "justice",
+   "where": "Pietermaritzburg, KwaZulu-Natal",
+   "short": "Court official arrested over community trust money",
+   "summary": [
+    "An official at the Master of the High Court office in Pietermaritzburg has been arrested over the alleged misuse of millions of rand from a community trust fund. The fund was set up in 2002 to benefit the Swartberg community. Three other people were arrested the week before.",
+    "The arrest was made by the KwaZulu-Natal political killings task team. The accused face charges including obstructing justice, money laundering and corruption, and were expected in court in Pietermaritzburg on Monday. They have not been found guilty of anything yet."
+   ],
+   "why": "Trust funds are meant to help whole communities, so protecting them from misuse matters for everyone who depends on them.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/2026-12-20-masters-court-official-arrested-over-misappropriation-of-community-trust-funds/"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/20/high-court-official-among-suspects-arrested-over-kzn-trust-fund-fraud"
+    }
+   ],
+   "quiz": {
+    "q": "Which team made the arrest?",
+    "options": [
+     "The traffic police",
+     "A political killings task team",
+     "A cybercrime unit"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Who should check how community money is spent?",
+    "options": [
+     "The community",
+     "Government",
+     "Independent auditors"
     ]
    },
    "updates": []
   }
  ],
  "glossary": {
-  "heatwave": "A stretch of several days when it is much hotter than normal for that place.",
-  "declared": "In cricket, when a captain chooses to end the team's innings early to give the bowlers time to win.",
-  "trade deficit": "When a country buys more goods from another country than it sells to it.",
-  "impeachment": "A formal process where lawmakers put a top official on trial and can remove them from office.",
-  "peacekeeping": "When the UN sends soldiers and police to help keep a fragile peace in a conflict zone.",
-  "El Niño": "A natural warming of the Pacific Ocean that shifts weather around the world, causing floods in some places and drought in others.",
-  "class action": "A court case brought on behalf of a whole group of people in the same situation.",
-  "subscription": "A regular payment you make to keep using a service, like a streaming app."
+  "coalition": "A team-up of political parties that work together to run a government.",
+  "confidence vote": "A vote in parliament to show whether a leader has enough support to govern.",
+  "sanctions": "Penalties, like trade bans, that countries use to pressure another country's government.",
+  "guardrails": "Rules and limits that keep a technology from being used in harmful ways.",
+  "declare": "In cricket, when a captain ends their team's innings early to give the bowlers time to win.",
+  "money laundering": "Hiding where illegal money came from so it looks like it was earned honestly.",
+  "rationed": "When something is shared out in limited amounts because there isn't enough for everyone.",
+  "tender": "An official process where companies compete to win a government contract."
  },
  "games": {
   "recap": [
    {
-    "q": "How many runs did Marques Ackerman score on day three?",
+    "q": "Who scored an unbeaten 148 for England?",
     "o": [
-     "58",
-     "108",
-     "148"
+     "Joe Root",
+     "Ben Duckett",
+     "Temba Bavuma"
+    ],
+    "a": 0
+   },
+   {
+    "q": "About how many households were affected by the eThekwini storm?",
+    "o": [
+     "15",
+     "150",
+     "1,500"
     ],
     "a": 1
    },
    {
-    "q": "Which country's troops did Trump threaten to pull out of South Korea?",
+    "q": "How much money is protected for school meals?",
     "o": [
-     "The US",
-     "China",
-     "Japan"
-    ],
-    "a": 0
-   },
-   {
-    "q": "Who scored four tries for the Stormers against the Lions?",
-    "o": [
-     "Lleyton Davids",
-     "Joe Root",
-     "Siboniso Dlamini"
-    ],
-    "a": 0
-   },
-   {
-    "q": "Which streaming service won US rights to the 2030 and 2034 men's World Cups?",
-    "o": [
-     "Showmax",
-     "YouTube",
-     "Netflix"
+     "R1 billion",
+     "R5 billion",
+     "R10 billion"
     ],
     "a": 2
    },
    {
-    "q": "What new animal species was found in Colorado?",
+    "q": "Which actor spoke about AI guardrails on Saturday Night Live?",
     "o": [
-     "A bat",
-     "A shrew",
-     "A frog"
+     "Tom Holland",
+     "Timothée Chalamet",
+     "Zendaya"
     ],
     "a": 1
    },
    {
-    "q": "When do Gauteng late school applications close?",
+    "q": "What is Brixton the first place in Africa to join?",
     "o": [
-     "31 January 2027",
-     "1 March 2027",
-     "24 December 2026"
+     "Window Wanderland",
+     "Winter Wonderland",
+     "Wall Wanderers"
     ],
     "a": 0
+   },
+   {
+    "q": "Which team did Orlando Pirates beat in Cameroon?",
+    "o": [
+     "Simba",
+     "RS Berkane",
+     "Colombe Sportive"
+    ],
+    "a": 2
    }
   ],
   "fake": [
@@ -699,61 +672,61 @@
     "mode": "fake",
     "items": [
      {
-      "h": "Four tries for Lleyton Davids as Stormers thump Lions",
+      "h": "Pirates earn big three points in Cameroon to be right back on track for knockouts",
       "real": true,
-      "o": "Sunday Times"
+      "o": "TimesLIVE"
      },
      {
-      "h": "URC to award bonus point for tries scored from inside your own half",
+      "h": "Proteas to play Boxing Day Test with a pink ball under lights at Centurion",
       "real": false
      },
      {
-      "h": "Legislators press Fifa on Netflix World Cup broadcast deal",
+      "h": "'Bulls were mentally more prepared than us': Pietersen on Sharks' defeat",
       "real": true,
       "o": "TimesLIVE"
      }
     ],
-    "tip": "A big rule change would be announced by the league itself, so check its official website or account first."
+    "tip": "Big changes to a match are announced by the sport's official body, so check Cricket South Africa's own channels."
    },
    {
     "mode": "fake",
     "items": [
      {
-      "h": "Basic Education to scrap provincial matric pass rate rankings",
+      "h": "Durban beaches to hand out free sunscreen at every lifeguard tower",
+      "real": false
+     },
+     {
+      "h": "Durban ready to welcome 1.2 million festive season visitors",
       "real": true,
       "o": "SAnews"
      },
      {
-      "h": "Gauteng opens late applications for 2027 grade 1 and 8 placements",
+      "h": "Financial Ombud urges consumers to spend wisely",
       "real": true,
-      "o": "TimesLIVE"
-     },
-     {
-      "h": "Schools to start 2027 a week late because of the heatwave",
-      "real": false
+      "o": "SAnews"
      }
     ],
-    "tip": "School calendar changes always come from the Department of Basic Education, so check its website before sharing."
+    "tip": "If a freebie sounds great but no official city or government site mentions it, be suspicious."
    },
    {
     "mode": "fake",
     "items": [
      {
-      "h": "Scientists teach tiny Colorado shrew to recognise its own name",
+      "h": "Dozens injured at Israel's biggest protest yet against new government",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "How severe is Iran's energy crisis as winter sets in?",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "US and Cuba agree to play a friendly baseball match on Christmas Day",
       "real": false
-     },
-     {
-      "h": "UN extends peacekeeping mission in DR Congo for a year",
-      "real": true,
-      "o": "Al Jazeera"
-     },
-     {
-      "h": "Trump threatens to pull US troops from South Korea over trade deficit",
-      "real": true,
-      "o": "Al Jazeera"
      }
     ],
-    "tip": "If a science story sounds too cute to be true, look for the actual study or a report from a trusted outlet."
+    "tip": "When a headline doesn't match the mood of other news on the same topic, search for it on several trusted outlets."
    }
   ],
   "connections": {
@@ -761,51 +734,51 @@
     {
      "name": "Cricket words",
      "words": [
-      "CENTURY",
+      "TEST",
       "WICKET",
-      "DECLARE",
-      "INNINGS"
+      "INNINGS",
+      "CENTURY"
      ],
      "lvl": 0
     },
     {
-     "name": "Hot weather words",
+     "name": "Storm warnings",
      "words": [
-      "HEATWAVE",
-      "SUNSCREEN",
-      "SHADE",
-      "THIRST"
+      "HAIL",
+      "LIGHTNING",
+      "FLOOD",
+      "THUNDER"
      ],
      "lvl": 1
     },
     {
-     "name": "Ways to watch",
+     "name": "Brixton window materials",
      "words": [
-      "STREAM",
-      "BROADCAST",
-      "SUBSCRIBE",
-      "APP"
+      "CARDBOARD",
+      "TISSUE",
+      "LIGHTS",
+      "PAPER"
      ],
      "lvl": 2
     },
     {
-     "name": "Rugby positions",
+     "name": "POWER ___",
      "words": [
-      "WING",
-      "HOOKER",
-      "PROP",
-      "LOCK"
+      "CUT",
+      "LINE",
+      "PLANT",
+      "PLAY"
      ],
      "lvl": 3
     }
    ],
-   "note": "This week's Proteas chase, the heatwave, the Netflix World Cup deal and the Stormers' big win all inspired these groups."
+   "note": "Power cuts hit Iran, power lines fell in eThekwini, and a powerplay is part of cricket."
   },
   "word": {
-   "answer": "SHREW",
-   "hint": "A tiny furry animal, newly found in Colorado's mountains.",
-   "story": "tiny-shrew",
-   "why": "Scientists named a new shrew species that weighs less than a coin."
+   "answer": "STORM",
+   "hint": "It brought hail, wind and floods to eThekwini.",
+   "story": "kzn-storm-warning",
+   "why": "A fierce storm hit eThekwini and an orange level 5 warning is out for KZN today."
   }
  }
 }
