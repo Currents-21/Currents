@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "updated": "2026-12-22T03:29:14.000Z",
+ "updated": "2026-12-22T09:52:00.000Z",
  "top": [
   "openai-agents-wedding",
   "party-donations",
@@ -9,6 +9,7 @@
   "china-mers"
  ],
  "more": [
+  "iran-kuwait-strike",
   "festive-scams",
   "border-queues",
   "reclaimers-waste-rules",
@@ -584,6 +585,50 @@
      "Yes",
      "Not really",
      "I'd like to learn"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "iran-kuwait-strike",
+   "topic": "world",
+   "where": "Kuwait and Iran",
+   "breaking": true,
+   "short": "Iran says it fired missiles at a US base in Kuwait",
+   "summary": [
+    "Iran's Revolutionary Guards (IRGC) said on Tuesday that they fired missiles at a US Patriot air defence system at Ali Al Salem Air Base in Kuwait. They said it was payback for what they called a failed US attack near Jask in southern Iran. Sirens sounded across Kuwait, and its military said air defences were stopping missiles and drones.",
+    "Kuwait did not report any damage or injuries, and the US has not commented officially. Kuwait's foreign ministry condemned what it called repeated Iranian attacks and said it has the right to defend itself. This is the fourth attack on Kuwait since mid-November, as the war between Iran and the US and Israel, which began in February, continues."
+   ],
+   "why": "When the war spreads to neighbouring countries, more people are put at risk, and fuel prices around the world, including in South Africa, can rise.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "Live updates",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"
+    }
+   ],
+   "quiz": {
+    "q": "What did Iran say it was aiming at in Kuwait?",
+    "options": [
+     "An oil refinery",
+     "A US Patriot air defence system",
+     "A shipping port"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should other countries do more to help end the Iran war?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
     ]
    },
    "updates": []
