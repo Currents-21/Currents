@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "updated": "2026-12-23T03:44:18.000Z",
+ "updated": "2026-12-23T09:57:37.000Z",
  "top": [
   "nsfas-funding-gap",
   "phala-phala-appeal",
@@ -9,6 +9,7 @@
   "wally-serote-farewell"
  ],
  "more": [
+  "clint-eastwood-dies",
   "nasa-space-force",
   "asml-chip-law",
   "wc-road-deaths",
@@ -455,6 +456,12 @@
      "name": "EWN",
      "t": "News report",
      "url": "https://www.ewn.co.za/2026/12/22/who-are-the-six-people-on-trial-over-maradonas-death"
+    },
+    {
+     "o": "reuters",
+     "name": "Reuters",
+     "t": "Latest update",
+     "url": "https://sg.news.yahoo.com/argentine-court-convicts-members-maradonas-154005468.html"
     }
    ],
    "quiz": {
@@ -475,7 +482,12 @@
      "Ronaldo"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2026-12-23",
+     "x": "Verdict in: an Argentine court convicted members of Maradona's medical team of negligent homicide. His doctor, Leopoldo Luque, got 10 years in prison."
+    }
+   ]
   },
   {
    "id": "el-nino-impacts",
@@ -493,6 +505,12 @@
      "name": "EWN",
      "t": "News report",
      "url": "https://www.ewn.co.za/2026/12/22/el-nino-watch-the-impacts-around-the-world-this-week-2"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "Latest update",
+     "url": "https://www.ewn.co.za/2026/12/23/el-nino-linked-drought-robbing-mozambican-farmers-of-livelihoods"
     }
    ],
    "quiz": {
@@ -512,7 +530,12 @@
      "Not really"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2026-12-23",
+     "x": "Next door in Mozambique, El Niño drought has left one district without rain for three months, putting about 19,000 people at risk of hunger."
+    }
+   ]
   },
   {
    "id": "benin-bees-match",
@@ -593,6 +616,45 @@
     ]
    },
    "updates": []
+  },
+  {
+   "id": "clint-eastwood-dies",
+   "topic": "culture",
+   "where": "California, USA",
+   "short": "Film legend Clint Eastwood dies at 96",
+   "summary": [
+    "Clint Eastwood, one of Hollywood's biggest names, has died at the age of 96 at his home in Carmel, California. A family spokesperson confirmed the news, but no cause of death was given.",
+    "He became famous in cowboy films in the 1960s, starting with A Fistful of Dollars, and later played tough cop Dirty Harry. As a director he won Oscars for Best Picture and Best Director for Unforgiven and Million Dollar Baby, and had more than 100 film credits."
+   ],
+   "why": "Eastwood shaped film for over 60 years, showing how one person can succeed both in front of and behind the camera.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/23/hollywood-giant-clint-eastwood-dead-at-96"
+    }
+   ],
+   "quiz": {
+    "q": "Which film won Clint Eastwood Oscars for Best Picture and Best Director?",
+    "options": [
+     "A Fistful of Dollars",
+     "Unforgiven",
+     "Dirty Harry"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Have you ever watched an old classic film?",
+    "options": [
+     "Yes, I love them",
+     "A few",
+     "Never",
+     "Not my thing"
+    ]
+   },
+   "updates": [],
+   "breaking": true
   }
  ],
  "glossary": {
