@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "updated": "2026-12-24T03:29:41.000Z",
+ "updated": "2026-12-24T09:52:21.007Z",
  "top": [
   "ukraine-christmas-truce",
   "sa-g20-return",
@@ -9,6 +9,8 @@
   "christmas-heatwave"
  ],
  "more": [
+  "limpopo-lightning",
+  "un-first-woman-chief",
   "mchunu-probe",
   "trump-eisenkot-iran",
   "iraq-oil-tankers",
@@ -43,6 +45,12 @@
      "name": "Al Jazeera",
      "t": "News report",
      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "Latest update",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
     }
    ],
    "quiz": {
@@ -62,7 +70,12 @@
      "Not sure"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2026-12-24",
+     "x": "The 48-hour Christmas ceasefire began on Wednesday night. Officials say Russian strikes the day before killed at least 20 people across Ukraine."
+    }
+   ]
   },
   {
    "id": "sa-g20-return",
@@ -591,6 +604,96 @@
     "options": [
      "Yes",
      "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "limpopo-lightning",
+   "topic": "environment",
+   "where": "Raphahlelo, Limpopo",
+   "short": "Lightning kills six at Limpopo football match",
+   "breaking": true,
+   "summary": [
+    "Six people died and 11 were hurt when lightning struck during a football game at a sports ground in Raphahlelo village in Limpopo on Wednesday, 23 December. Officials have not yet released details about the people who died.",
+    "The local mayor said the community and families are devastated. The SA Weather Service had warned that day of severe thunderstorms in Limpopo, with heavy rain, hail and lots of lightning. Storms are expected in parts of Gauteng and Mpumalanga too over the festive season."
+   ],
+   "why": "Summer storms are common in SA. If you hear thunder, stop playing and get indoors or into a closed car right away. Open fields are not safe.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/24/lightning-strike-kills-six-during-football-match-in-limpopo"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match"
+    }
+   ],
+   "quiz": {
+    "q": "In which province did the lightning strike happen?",
+    "options": [
+     "KwaZulu-Natal",
+     "Limpopo",
+     "Western Cape"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Does your school or club stop games when there's thunder?",
+    "options": [
+     "Yes, always",
+     "Sometimes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "un-first-woman-chief",
+   "topic": "world",
+   "where": "New York, USA",
+   "short": "A woman will lead the UN for the first time",
+   "breaking": true,
+   "summary": [
+    "The UN General Assembly has approved Catherine Pollard, a senior UN official from Guyana, as 'caretaker' Secretary-General from 1 January to 28 February 2027. She will be the first woman to lead the UN in its 81-year history.",
+    "Current chief António Guterres leaves on 31 December. The Security Council has failed in many votes to agree on a permanent successor, because the five permanent members can veto choices. Pollard will run day-to-day work and cannot be picked for the full job. It's the UN's first interim leader since 1961."
+   ],
+   "why": "The UN deals with wars, climate and aid that affect Africa. Who leads it, and how they're chosen, shapes how the world solves big problems.",
+   "sources": [
+    {
+     "o": "ap",
+     "name": "AP",
+     "t": "News report",
+     "url": "https://www.clickondetroit.com/news/world/2026/12/23/un-set-to-give-final-approval-to-catherine-pollard-as-caretaker-secretary-general/"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "Explainer",
+     "url": "https://aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next"
+    }
+   ],
+   "quiz": {
+    "q": "Which country is Catherine Pollard from?",
+    "options": [
+     "Guyana",
+     "Ghana",
+     "Portugal"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should the UN have had a woman leader sooner?",
+    "options": [
+     "Yes",
+     "No",
+     "It doesn't matter",
      "Not sure"
     ]
    },
