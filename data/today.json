@@ -1,727 +1,667 @@
 {
- "date": "2026-12-23",
- "updated": "2026-12-23T09:57:37.000Z",
+ "date": "2026-12-24",
+ "updated": "2026-12-24T03:29:41.000Z",
  "top": [
-  "nsfas-funding-gap",
-  "phala-phala-appeal",
-  "south-sudan-famine",
-  "un-interim-chief",
-  "wally-serote-farewell"
+  "ukraine-christmas-truce",
+  "sa-g20-return",
+  "women-graduates",
+  "kenya-ebola-free",
+  "christmas-heatwave"
  ],
  "more": [
-  "clint-eastwood-dies",
-  "nasa-space-force",
-  "asml-chip-law",
-  "wc-road-deaths",
-  "owlet-monitor-recall",
-  "identikidz-beaches",
-  "siu-tender-freeze",
-  "maradona-trial",
-  "el-nino-impacts",
-  "benin-bees-match",
-  "proteas-boxing-day"
+  "mchunu-probe",
+  "trump-eisenkot-iran",
+  "iraq-oil-tankers",
+  "sundowns-prize-money",
+  "beach-wheelchairs",
+  "sa-concert-gap",
+  "spain-eurovision",
+  "bird-flu-vaccine",
+  "chile-copper-mine",
+  "musk-record-wealth"
  ],
  "stories": [
   {
-   "id": "nsfas-funding-gap",
+   "id": "ukraine-christmas-truce",
+   "topic": "world",
+   "where": "Ukraine and Russia",
+   "short": "Ukraine pounded hours before Christmas truce",
+   "summary": [
+    "Russia launched a huge wave of missiles and drones at Ukraine on 22 and 23 December, hitting Kyiv, Zaporizhzhia, Odesa and other areas. Ukrainian officials reported more than a dozen deaths. A drone also hit the Red Cross office in Kyiv. Russia said it targeted military, energy and port sites.",
+    "Hours later, the first of three short ceasefires brokered by US President Donald Trump was due to begin. More pauses are planned over New Year and Orthodox Christmas in early January. Both sides have said they will observe them, but Ukraine's President Zelenskyy strongly condemned the attacks."
+   ],
+   "why": "Short truces are often tested steps towards bigger peace talks, and the war affects food and fuel prices that reach South African families too.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+    }
+   ],
+   "quiz": {
+    "q": "Who brokered the Christmas ceasefires?",
+    "options": [
+     "The United Nations",
+     "US President Donald Trump",
+     "The Red Cross"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Do you think short holiday truces help bring peace?",
+    "options": [
+     "Yes, they build trust",
+     "No, they change little",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "sa-g20-return",
+   "topic": "politics",
+   "where": "Pretoria and London",
+   "short": "SA heads back to the G20 in 2027",
+   "summary": [
+    "South Africa will rejoin the G20, a club of the world's biggest economies, in 2027 when the United Kingdom takes over as chair. The UK Foreign Office confirmed SA will take part fully. SA was left out of the 2026 meetings run by the United States after diplomatic tensions between Pretoria and Washington.",
+    "Washington had accused SA of discrimination against Afrikaners, which the SA government disputes. Minister Ronald Lamola met UK Foreign Secretary Ed Miliband in November. SA wants to push ideas from its own 2025 G20 year, like fairer debt rules, critical minerals and AI. The first UK-led meetings are expected in London in January."
+   ],
+   "why": "G20 decisions shape trade, jobs and debt rules, so having a seat at the table affects SA's economy and your future job market.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/23/south-africa-set-to-return-to-g20-in-2027-under-uk-presidency"
+    }
+   ],
+   "quiz": {
+    "q": "Which country will chair the G20 in 2027?",
+    "options": [
+     "The United States",
+     "The United Kingdom",
+     "South Africa"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "How important is it for SA to be in the G20?",
+    "options": [
+     "Very important",
+     "Somewhat",
+     "Not important"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "women-graduates",
    "topic": "education",
    "where": "South Africa",
-   "short": "NSFAS warns 100,000 students could miss out",
+   "short": "Women far outnumber men at SA graduations",
    "summary": [
-    "NSFAS, which pays for poorer students to study at university and college, says almost 100,000 students could be left without funding in 2027 unless more money is found. Most of them are new applicants, people hoping to start studying next year.",
-    "The interim board chair, Adv Richardt Tlou Ramashia, says NSFAS is working with Treasury, the Department of Higher Education and Parliament, and is using its reserves. Final decisions are expected in the second week of January. A parliamentary committee chair says students must not be excluded."
+    "New figures from the Council on Higher Education show women are pulling ahead at SA universities. In 2024, public universities produced about 151,500 women graduates compared with about 76,000 men. Between 2019 and 2024 male enrolment dropped by 6.5% while female enrolment grew by 10.7%.",
+    "Men are also more likely to drop out and less likely to finish on time. Women now make up just over half of university academic staff, but only about a third of professors. An education expert said universities need to study who leaves, when and why, so they can support students sooner."
    ],
-   "why": "If you're in matric or close to it and hoping for NSFAS help, this decides whether thousands of young people can start studying next year.",
+   "why": "If you're heading to university, these numbers show how much finishing matters: unemployment is far lower for graduates than for people with only matric.",
    "sources": [
     {
-     "o": "ewn",
-     "name": "EWN",
+     "o": "timeslive",
+     "name": "TimesLIVE",
      "t": "News report",
-     "url": "https://www.ewn.co.za/2026/12/22/nsfas-still-trying-to-resolve-funding-crisis"
+     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-23-women-dominate-university-graduations-as-male-numbers-fall/"
     }
    ],
    "quiz": {
-    "q": "About how many students could be left without NSFAS funding in 2027?",
+    "q": "What happened to male enrolment at public universities from 2019 to 2024?",
     "options": [
-     "10,000",
-     "100,000",
-     "1 million"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Who should pay most for university students who can't afford it?",
-    "options": [
-     "Government",
-     "Universities",
-     "Companies and bursaries",
-     "A mix of all"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "phala-phala-appeal",
-   "topic": "politics",
-   "where": "Cape Town",
-   "short": "Phala Phala court fight heads into 2027",
-   "summary": [
-    "In November the Western Cape High Court set aside an independent panel's report which found President Ramaphosa may have a case to answer over money stolen from his Phala Phala farm. That ruling stopped Parliament's impeachment inquiry, which the Constitutional Court had ordered in May.",
-    "Now the MK Party and the UAT party have gone to the Constitutional Court to appeal, and also asked for permission to appeal at the Supreme Court of Appeal as a backup. They argue the High Court got the law wrong. Ramaphosa won that case, and the inquiry stays on hold until the courts decide."
-   ],
-   "why": "It shows how courts and Parliament check the power of a president, a key part of how SA's democracy works.",
-   "sources": [
-    {
-     "o": "ewn",
-     "name": "EWN",
-     "t": "News report",
-     "url": "https://www.ewn.co.za/2026/12/22/phala-phala-impeachment-inquiry-legal-battles-set-to-continue-in-new-year"
-    }
-   ],
-   "quiz": {
-    "q": "Which court did MK and UAT approach directly to appeal?",
-    "options": [
-     "Supreme Court of Appeal",
-     "Constitutional Court",
-     "Labour Court"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Should Parliament be allowed to investigate a sitting president?",
-    "options": [
-     "Yes, always",
-     "Only with strong evidence",
-     "Leave it to the courts",
-     "Not sure"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "south-sudan-famine",
-   "topic": "world",
-   "where": "South Sudan",
-   "short": "Experts warn famine is coming to South Sudan",
-   "summary": [
-    "Independent food experts linked to the UN say famine is expected in three counties of Jonglei State in South Sudan by the end of March. A UN-backed report says 7.3 million people, more than half the country, will face severe hunger between December and March.",
-    "Fighting between government and opposition forces since January has forced about 465,000 people from their homes. Dry spells linked to El Niño, a weak economy and cuts to aid funding have made things worse. The World Food Programme says it is working to prevent famine."
-   ],
-   "why": "South Sudan is a fellow African country, and the same pressures of conflict, climate and aid cuts can affect food prices and stability across the continent.",
-   "sources": [
-    {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
-     "t": "News report",
-     "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn"
-    }
-   ],
-   "quiz": {
-    "q": "By when do experts expect famine in parts of South Sudan?",
-    "options": [
-     "End of March",
-     "Next week",
-     "End of 2027"
-    ],
-    "a": 0
-   },
-   "poll": {
-    "q": "What should rich countries do about famine warnings?",
-    "options": [
-     "Send more aid now",
-     "Help end the fighting",
-     "Both",
-     "Not their job"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "un-interim-chief",
-   "topic": "world",
-   "where": "New York, USA",
-   "short": "UN set to get first woman leader, briefly",
-   "summary": [
-    "The UN Security Council has agreed to recommend Catherine Pollard, a 66-year-old diplomat from Guyana, as interim head of the UN. Antonio Guterres steps down on 31 December after ten years, but the council could not agree on a permanent replacement after 11 votes.",
-    "If the 193-member General Assembly approves her, Pollard will lead the UN from 1 January to 28 February 2027 and would be the first woman to do the job. The resolution says she can't be picked for the permanent post."
-   ],
-   "why": "The UN deals with wars, hunger and climate change, so who leads it matters for Africa and the whole world.",
-   "sources": [
-    {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
-     "t": "News report",
-     "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
-    }
-   ],
-   "quiz": {
-    "q": "Which country is Catherine Pollard from?",
-    "options": [
-     "Ghana",
-     "Jamaica",
-     "Guyana"
+     "It rose by 10.7%",
+     "It stayed the same",
+     "It fell by 6.5%"
     ],
     "a": 2
    },
    "poll": {
-    "q": "Should the next permanent UN leader be a woman?",
+    "q": "Why do you think fewer young men are finishing university?",
     "options": [
-     "Yes, it's time",
-     "Best person, any gender",
+     "Money pressure",
+     "Lack of support",
+     "Other options like work",
      "Not sure"
     ]
    },
    "updates": []
   },
   {
-   "id": "wally-serote-farewell",
-   "topic": "culture",
-   "where": "Pretoria",
-   "short": "SA says goodbye to poet Wally Serote",
-   "summary": [
-    "South Africa held a special official funeral at the State Theatre in Pretoria for Dr Mongane Wally Serote, a famous poet and anti-apartheid activist who died on 15 December aged 82. Former president Thabo Mbeki and other leaders attended.",
-    "Minister Angie Motshekga said that although the poet has fallen silent, his poetry will keep speaking. His son read Serote's poem Alexandra. Mbeki said Serote's papers and writings will be kept and digitised at a presidential library being built by the Mbeki Foundation."
-   ],
-   "why": "Serote showed how words and poems can fight injustice, and his work is part of the history you might study at school.",
-   "sources": [
-    {
-     "o": "ewn",
-     "name": "EWN",
-     "t": "News report",
-     "url": "https://www.ewn.co.za/2026/12/22/family-friends-struggle-veterans-pay-homage-to-wally-serote"
-    }
-   ],
-   "quiz": {
-    "q": "Which of Serote's poems did his son read at the funeral?",
-    "options": [
-     "Alexandra",
-     "Soweto",
-     "Durban"
-    ],
-    "a": 0
-   },
-   "poll": {
-    "q": "Should more SA poets be studied at school?",
-    "options": [
-     "Yes, definitely",
-     "We have enough",
-     "Only modern ones"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "nasa-space-force",
-   "topic": "tech",
-   "where": "Houston, USA",
-   "short": "NASA boss says moon trips need military guards",
-   "summary": [
-    "NASA's head, Jared Isaacman, said US missions to the Moon will need protection from the US Space Force. He said space is no longer as peaceful as it once was, pointing to the race with China to build a base on the Moon.",
-    "He compared the Space Force to a navy keeping sea routes open. Reuters reported, citing unnamed sources, that China tested a space weapon in orbit. The US has also confirmed it is deploying its own space weapons."
-   ],
-   "why": "Space is becoming a place of competition between superpowers, which could shape the satellites we rely on for phones, GPS and weather forecasts.",
-   "sources": [
-    {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
-     "t": "News report",
-     "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets"
-    }
-   ],
-   "quiz": {
-    "q": "Which country is the US racing to build a Moon base?",
-    "options": [
-     "Russia",
-     "China",
-     "India"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Should space stay free of weapons?",
-    "options": [
-     "Yes, totally",
-     "Some protection is fine",
-     "Not sure"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "asml-chip-law",
-   "topic": "economy",
-   "where": "Netherlands / USA",
-   "short": "Chip giant warns US law could cause shortages",
-   "summary": [
-    "US lawmakers have passed a bill called the Match Act to tighten export controls on equipment used to make advanced computer chips, the kind used for AI. It still needs President Trump's signature. It pushes US allies, especially in Europe, to tighten their own controls.",
-    "Dutch company ASML, Europe's most valuable company and a key maker of chipmaking machines, warned the law could further disrupt global chip supplies. China accused the US of breaking international rules and promised countermeasures. Supporters say it keeps the US ahead in the tech race."
-   ],
-   "why": "Chips are in every phone, laptop and game console, so supply problems can push up prices for gadgets in SA too.",
-   "sources": [
-    {
-     "o": "ewn",
-     "name": "EWN",
-     "t": "News report",
-     "url": "https://www.ewn.co.za/2026/12/22/us-chip-restrictions-could-disrupt-global-supplies-asml"
-    },
-    {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
-     "t": "News report",
-     "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
-    }
-   ],
-   "quiz": {
-    "q": "What is the name of the new US chip bill?",
-    "options": [
-     "Match Act",
-     "Chip Act",
-     "Moon Act"
-    ],
-    "a": 0
-   },
-   "poll": {
-    "q": "Should countries limit who can buy advanced tech?",
-    "options": [
-     "Yes, for safety",
-     "No, trade should be free",
-     "Not sure"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "wc-road-deaths",
+   "id": "kenya-ebola-free",
    "topic": "health",
-   "where": "Western Cape",
-   "short": "70 killed on Western Cape roads this December",
+   "where": "Kenya",
+   "short": "Kenya declared free of Ebola",
    "summary": [
-    "Seventy people died on Western Cape roads in the first 20 days of December, the province says. That is 19% fewer than the 86 deaths in the same period last year, but two crashes in one week alone claimed 11 lives.",
-    "Mobility MEC Isaac Sileku urged drivers to stick to speed limits, never drink and drive, make sure everyone wears a seatbelt and take breaks on long trips. He also asked pedestrians to stay alert. Extra road safety operations will continue through the holidays."
+    "Kenya's Ministry of Health declared the country Ebola-free on 23 December, after 42 days with no new cases. The outbreak began in October when a person returned from the Democratic Republic of Congo (DRC) through Uganda. Kenya had nine cases and two deaths, all linked to that first patient.",
+    "Health officials say they will keep extra checks at borders, clinics and communities for 90 days. The bigger outbreak in the DRC is still serious, with thousands of cases, and the World Health Organization warns it could get worse because of fighting there."
    ],
-   "why": "Many teens are on the road with family this festive season, and buckling up in the back seat too can save your life.",
-   "sources": [
-    {
-     "o": "ewn",
-     "name": "EWN",
-     "t": "News report",
-     "url": "https://www.ewn.co.za/2026/12/22/western-cape-road-deaths-reach-70-as-festive-season-travel-intensifies"
-    }
-   ],
-   "quiz": {
-    "q": "Compared with last year, road deaths in the same period are...",
-    "options": [
-     "19% higher",
-     "The same",
-     "19% lower"
-    ],
-    "a": 2
-   },
-   "poll": {
-    "q": "What would make SA roads safest?",
-    "options": [
-     "More traffic cops",
-     "Better roads",
-     "Better public transport",
-     "Stricter licences"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "owlet-monitor-recall",
-   "topic": "health",
-   "where": "South Africa",
-   "short": "Baby monitor cable guards recalled for safety",
-   "summary": [
-    "The National Consumer Commission has recalled 7,533 Owlet baby camera monitors sold in South Africa since August 2022. The plastic guards that cover the power cables can come loose, leaving cables that could be dangerous to babies and toddlers.",
-    "The cameras themselves are fine. Owners should update the Owlet Dream app, keep the camera and cables more than 91 cm from the cot, remove the old guards and request free replacements through the app."
-   ],
-   "why": "If you have a baby brother, sister or cousin at home, this is worth passing on to the adults right away.",
-   "sources": [
-    {
-     "o": "ewn",
-     "name": "EWN",
-     "t": "News report",
-     "url": "https://www.ewn.co.za/2026/12/22/national-consumer-commission-recalls-over-7-500-owlet-baby-monitors-over-strangulation-risk"
-    }
-   ],
-   "quiz": {
-    "q": "How far from the cot should the cables be kept?",
-    "options": [
-     "30 cm",
-     "More than 91 cm",
-     "5 metres"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Should companies have to pay extra when products are unsafe?",
-    "options": [
-     "Yes",
-     "Only if someone gets hurt",
-     "No, a recall is enough"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "identikidz-beaches",
-   "topic": "culture",
-   "where": "Cape Town",
-   "short": "30,000 kids tagged on Cape Town beaches",
-   "summary": [
-    "The City of Cape Town's Identikidz programme gave more than 30,000 children identity wristbands at beaches in its first week of the holidays, 19% more than last year. The bands help staff reunite lost children with their families.",
-    "So far, 52 children have been reunited with their caregivers, up from 30 last year. The project runs on selected days until 17 January. The City says the tags help, but adults must still keep an eye on kids at all times."
-   ],
-   "why": "If you're babysitting younger siblings at the beach, getting them tagged is an easy way to keep them safe.",
-   "sources": [
-    {
-     "o": "ewn",
-     "name": "EWN",
-     "t": "News report",
-     "url": "https://www.ewn.co.za/2026/12/22/over-30-000-kids-tagged-on-cape-town-beaches-this-festive-city-urges-supervision"
-    }
-   ],
-   "quiz": {
-    "q": "How many children have been reunited with families so far?",
-    "options": [
-     "5",
-     "52",
-     "520"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Have you ever been lost in a crowd as a kid?",
-    "options": [
-     "Yes!",
-     "Almost",
-     "Never"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "siu-tender-freeze",
-   "topic": "justice",
-   "where": "Free State",
-   "short": "SIU freezes R40m over security contract",
-   "summary": [
-    "The Special Investigating Unit has frozen more than R40 million in assets, including vehicles and a bank account, belonging to a Durban security company. The company was hired in 2019 by the Moqhaka Local Municipality in the Free State on an R87 million contract.",
-    "The SIU alleges the company was paid more than R219 million over three years, even though it did not fully do the work and used unarmed guards where armed ones were needed. Some senior municipal officials are also being investigated. These are allegations, not yet proven."
-   ],
-   "why": "Money lost to bad tenders is money that could fix schools, clinics and roads in your community.",
-   "sources": [
-    {
-     "o": "ewn",
-     "name": "EWN",
-     "t": "News report",
-     "url": "https://www.ewn.co.za/2026/12/22/siu-freezes-over-r40m-in-assets-in-alleged-r219m-free-state-security-tender-fraud"
-    }
-   ],
-   "quiz": {
-    "q": "What was the contract's original value?",
-    "options": [
-     "R87 million",
-     "R219 million",
-     "R40 million"
-    ],
-    "a": 0
-   },
-   "poll": {
-    "q": "What's the best way to stop tender fraud?",
-    "options": [
-     "Publish all tenders online",
-     "Tougher sentences",
-     "Better auditing",
-     "All of these"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "maradona-trial",
-   "topic": "justice",
-   "where": "Argentina",
-   "short": "Six on trial over Maradona's death",
-   "summary": [
-    "In Argentina, six members of Diego Maradona's medical team are on trial over the football legend's death in 2020. Prosecutors say they failed to care for him properly while he recovered at home after brain surgery.",
-    "Three face a more serious homicide charge and three face involuntary manslaughter. Prosecutors want sentences of four to 12 years. The accused deny wrongdoing, with several saying others made the key decisions. No verdict date has been reported."
-   ],
-   "why": "Maradona is one of football's greatest players, and the case raises big questions about how famous people are cared for.",
-   "sources": [
-    {
-     "o": "ewn",
-     "name": "EWN",
-     "t": "News report",
-     "url": "https://www.ewn.co.za/2026/12/22/who-are-the-six-people-on-trial-over-maradonas-death"
-    },
-    {
-     "o": "reuters",
-     "name": "Reuters",
-     "t": "Latest update",
-     "url": "https://sg.news.yahoo.com/argentine-court-convicts-members-maradonas-154005468.html"
-    }
-   ],
-   "quiz": {
-    "q": "In which year did Maradona die?",
-    "options": [
-     "2018",
-     "2020",
-     "2023"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Who is the greatest footballer ever?",
-    "options": [
-     "Maradona",
-     "Pelé",
-     "Messi",
-     "Ronaldo"
-    ]
-   },
-   "updates": [
-    {
-     "d": "2026-12-23",
-     "x": "Verdict in: an Argentine court convicted members of Maradona's medical team of negligent homicide. His doctor, Leopoldo Luque, got 10 years in prison."
-    }
-   ]
-  },
-  {
-   "id": "el-nino-impacts",
-   "topic": "environment",
-   "where": "Global",
-   "short": "Record El Niño brings floods and drought",
-   "summary": [
-    "The World Meteorological Organization says this El Niño is the strongest since records began in 1950. It is bringing heavy rain and floods to parts of South America and East Africa, and drought across the Pacific.",
-    "In Ecuador, floods have killed 19 people since Friday. Tanzania has had deadly heavy rain, and Fiji extended a state of disaster because of drought. El Niño is a natural warming of the Pacific Ocean that returns every two to seven years."
-   ],
-   "why": "El Niño often means hotter, drier weather in southern Africa, which can affect water, farming and food prices at home.",
-   "sources": [
-    {
-     "o": "ewn",
-     "name": "EWN",
-     "t": "News report",
-     "url": "https://www.ewn.co.za/2026/12/22/el-nino-watch-the-impacts-around-the-world-this-week-2"
-    },
-    {
-     "o": "ewn",
-     "name": "EWN",
-     "t": "Latest update",
-     "url": "https://www.ewn.co.za/2026/12/23/el-nino-linked-drought-robbing-mozambican-farmers-of-livelihoods"
-    }
-   ],
-   "quiz": {
-    "q": "Since when has this El Niño been the strongest on record?",
-    "options": [
-     "1950",
-     "1990",
-     "2010"
-    ],
-    "a": 0
-   },
-   "poll": {
-    "q": "How worried are you about extreme weather?",
-    "options": [
-     "Very",
-     "A bit",
-     "Not really"
-    ]
-   },
-   "updates": [
-    {
-     "d": "2026-12-23",
-     "x": "Next door in Mozambique, El Niño drought has left one district without rain for three months, putting about 19,000 people at risk of hunger."
-    }
-   ]
-  },
-  {
-   "id": "benin-bees-match",
-   "topic": "sport",
-   "where": "Benin",
-   "short": "Bee swarm stops football match in Benin",
-   "summary": [
-    "A football match between Espoir FC and Djeffa FC in Benin was stopped when a swarm of bees flew onto the pitch. Players and officials ran for cover until the bees moved on.",
-    "Once the swarm had gone, the game carried on and ended in a 2-2 draw. No injuries were reported in the video report."
-   ],
-   "why": "A fun reminder that nature can interrupt even the biggest plans, and that keeping calm is the best move around bees.",
+   "why": "Diseases can cross borders fast, so strong health checks in other African countries also help keep South Africa safe.",
    "sources": [
     {
      "o": "aljazeera",
      "name": "Al Jazeera",
      "t": "News report",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch"
+     "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry"
     }
    ],
    "quiz": {
-    "q": "How did the match end?",
+    "q": "How many days without a new case did Kenya need to be declared Ebola-free?",
     "options": [
-     "1-0",
-     "2-2",
-     "It was cancelled"
+     "14",
+     "42",
+     "90"
     ],
     "a": 1
    },
    "poll": {
-    "q": "What would you do if bees invaded your game?",
-    "options": [
-     "Run!",
-     "Lie flat",
-     "Keep playing"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "proteas-boxing-day",
-   "topic": "sport",
-   "where": "Centurion",
-   "short": "Proteas must bounce back on Boxing Day",
-   "summary": [
-    "The Proteas lost the first Test against England at the Wanderers by 218 runs, and England lead the three-match series 1-0. Chasing 551, South Africa were bowled out for 332.",
-    "Captain Temba Bavuma called the first-innings batting timid and said every player must ask themselves questions. Batter Lhuan-dre Pretorius broke his thumb and is out of the series. The second Test starts on Boxing Day, 26 December, at Centurion."
-   ],
-   "why": "Boxing Day Test cricket is a big SA holiday tradition, and the Proteas need a win to keep the series alive.",
-   "sources": [
-    {
-     "o": "citizen",
-     "name": "The Citizen",
-     "t": "News report",
-     "url": "https://www.citizen.co.za/sport/rugby/backs-against-the-wall-proteas-throw-punches-bavuma/"
-    },
-    {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
-     "t": "News report",
-     "url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson"
-    }
-   ],
-   "quiz": {
-    "q": "Where is the second Test being played?",
-    "options": [
-     "Newlands",
-     "Centurion",
-     "Kingsmead"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Will the Proteas win the second Test?",
+    "q": "Should SA increase health checks at its borders?",
     "options": [
      "Yes",
      "No",
-     "Draw"
+     "Only during outbreaks"
     ]
    },
    "updates": []
   },
   {
-   "id": "clint-eastwood-dies",
-   "topic": "culture",
-   "where": "California, USA",
-   "short": "Film legend Clint Eastwood dies at 96",
+   "id": "christmas-heatwave",
+   "topic": "environment",
+   "where": "Western and Northern Cape",
+   "short": "Up to 40°C heat forecast for Christmas",
    "summary": [
-    "Clint Eastwood, one of Hollywood's biggest names, has died at the age of 96 at his home in Carmel, California. A family spokesperson confirmed the news, but no cause of death was given.",
-    "He became famous in cowboy films in the 1960s, starting with A Fistful of Dollars, and later played tough cop Dirty Harry. As a director he won Oscars for Best Picture and Best Director for Unforgiven and Million Dollar Baby, and had more than 100 film credits."
+    "The South African Weather Service says parts of the Northern Cape and Western Cape, including Cape Town and the Karoo, could be very hot from Christmas Day to Sunday 27 December, with highs of 36°C to 40°C. Inland, Gauteng, Limpopo, Mpumalanga and the Free State could still get thunderstorms.",
+    "Forecasters say people should stay out of strong sun, drink lots of water and check on older people. Drivers should never cross flowing water and must never leave children or pets in parked cars. Weekend storms in KwaZulu-Natal already damaged homes and caused flooding."
    ],
-   "why": "Eastwood shaped film for over 60 years, showing how one person can succeed both in front of and behind the camera.",
+   "why": "Heat and storms can be dangerous on holiday, so knowing the forecast helps you keep yourself, your family and your pets safe.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-23-scorching-heat-in-the-west-thunderstorms-inland-what-to-expect-this-christmas/"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-23-summer-showers-and-temperatures-of-up-to-40c-expected-this-christmas/"
+    }
+   ],
+   "quiz": {
+    "q": "What should you never leave in a parked car, according to the advice?",
+    "options": [
+     "Children or pets",
+     "Water bottles",
+     "Sunglasses"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "How do you beat the heat?",
+    "options": [
+     "Swimming",
+     "Staying indoors",
+     "Ice cream",
+     "Shade and water"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "mchunu-probe",
+   "topic": "justice",
+   "where": "Parliament, Cape Town",
+   "short": "MPs call for criminal probe into Mchunu",
+   "summary": [
+    "A parliamentary committee has recommended a criminal investigation into suspended police minister Senzo Mchunu's relationship with businessman Brown Mogotsi, including whether there was improper influence. It also said Mchunu is politically accountable for disbanding a police task team that investigated political killings.",
+    "The committee did not recommend that he be fired from cabinet. Mchunu disputes several findings and says the task team was meant to be closed in phases for practical reasons. The committee found no evidence that President Ramaphosa approved the decision or took part in wrongdoing."
+   ],
+   "why": "How leaders are held accountable affects trust in the police, who are supposed to keep every community safe.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/politics/2026-12-23-parliament-urges-criminal-probe-into-mchunu-mogotsi-ties/"
+    }
+   ],
+   "quiz": {
+    "q": "What did the committee NOT recommend?",
+    "options": [
+     "A criminal probe",
+     "Firing Mchunu from cabinet",
+     "An ethics investigation"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should Parliament have more power to discipline ministers?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "trump-eisenkot-iran",
+   "topic": "world",
+   "where": "Florida, USA",
+   "short": "Trump: no immediate plan for new Iran strikes",
+   "summary": [
+    "US President Donald Trump met Israel's new prime minister, Gadi Eisenkot, in Florida on 22 December. Trump said there was 'no immediate plan' for new military action against Iran, though he warned Iran to 'behave'. Eisenkot, a former army chief, took over from Benjamin Netanyahu earlier this month.",
+    "Eisenkot said he backs Trump's Gaza peace plan, which calls for Hamas to disarm. Before the meeting, Netanyahu had called for new strikes on Iran. Tension in the region remains high, with attacks on ships and in Iraq this week."
+   ],
+   "why": "Conflict in the Middle East affects global oil prices, which can push up petrol and taxi fares in South Africa.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+    }
+   ],
+   "quiz": {
+    "q": "Who is Israel's new prime minister?",
+    "options": [
+     "Benjamin Netanyahu",
+     "Gadi Eisenkot",
+     "Ali al-Zaidi"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should world leaders meet more often face to face?",
+    "options": [
+     "Yes",
+     "No",
+     "Doesn't matter"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "iraq-oil-tankers",
+   "topic": "economy",
+   "where": "Basra, Iraq",
+   "short": "Drone attacks halt Iraq's oil exports",
+   "summary": [
+    "Drones attacked three oil tankers near the port of Basra in southern Iraq on 23 December, and an official said Iraq could not export oil that day. It follows other tanker attacks this month. Iraqi investigators said the drones did not come from Iraqi territory, but no one has been named.",
+    "Iraq's government called the attacks a threat to its economy, since oil brings in about 90% of its money. Separately, Iran blamed the US for a drone strike in Iraq on Monday that killed a militia commander and three Iranians, and vowed to respond."
+   ],
+   "why": "When oil supply is disrupted, fuel prices can rise worldwide, and SA imports most of its fuel.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/23/iran-vows-decisive-and-harsh-response-after-attack-in-iraq"
+    }
+   ],
+   "quiz": {
+    "q": "About how much of Iraq's government money comes from oil?",
+    "options": [
+     "10%",
+     "50%",
+     "90%"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Would higher petrol prices change how you get around?",
+    "options": [
+     "Yes, a lot",
+     "A little",
+     "Not at all"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "sundowns-prize-money",
+   "topic": "sport",
+   "where": "Pretoria",
+   "short": "Sundowns earned about R430m in 18 months",
+   "summary": [
+    "Mamelodi Sundowns have earned about R430 million in prize money and FIFA and CAF payments over the past 18 months, EWN calculates. The biggest chunk, about R223 million, came from the 2025 FIFA Club World Cup. Winning the CAF Champions League in May added a record R106 million.",
+    "They also earned about R71 million as runners-up to PSG in the FIFA Intercontinental Cup this month. FIFA also paid clubs for players at the World Cup, and eight Sundowns players were in the Bafana Bafana squad."
+   ],
+   "why": "It shows how winning in Africa and beyond can turn a SA club into a big business that can afford top players and coaches.",
    "sources": [
     {
      "o": "ewn",
      "name": "EWN",
      "t": "News report",
-     "url": "https://www.ewn.co.za/2026/12/23/hollywood-giant-clint-eastwood-dead-at-96"
+     "url": "https://www.ewn.co.za/2026/12/23/mamelodi-sundowns-the-r430-million-business-of-conquering-africa-and-the-world"
     }
    ],
    "quiz": {
-    "q": "Which film won Clint Eastwood Oscars for Best Picture and Best Director?",
+    "q": "Which competition earned Sundowns the most money?",
     "options": [
-     "A Fistful of Dollars",
-     "Unforgiven",
-     "Dirty Harry"
+     "CAF Champions League",
+     "2025 FIFA Club World Cup",
+     "CAF Super Cup"
     ],
     "a": 1
    },
    "poll": {
-    "q": "Have you ever watched an old classic film?",
+    "q": "Is big prize money good for SA football?",
     "options": [
-     "Yes, I love them",
-     "A few",
-     "Never",
-     "Not my thing"
+     "Yes, it helps clubs grow",
+     "No, it makes it unequal",
+     "Bit of both"
     ]
    },
-   "updates": [],
-   "breaking": true
+   "updates": []
+  },
+  {
+   "id": "beach-wheelchairs",
+   "topic": "culture",
+   "where": "Cape Town",
+   "short": "Free beach wheelchairs at nine Cape beaches",
+   "summary": [
+    "The City of Cape Town has rolled out 10 special amphibious wheelchairs at nine beaches, including Muizenberg, Camps Bay, Fish Hoek and Strandfontein. They can roll over sand and even go into the water, so people with mobility challenges can enjoy the sea with family.",
+    "The wheelchairs are free and need no booking. You just ask the lifeguards at a participating beach, and at least two lifeguards help the person into the water. Muizenberg has two of the chairs."
+   ],
+   "why": "Beaches belong to everyone, and small changes like this help people with disabilities and older relatives join family outings.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/city-cape-town-introduces-wheelchairs-nine-beaches"
+    }
+   ],
+   "quiz": {
+    "q": "Who do you ask to use a beach wheelchair?",
+    "options": [
+     "The lifeguards",
+     "The police",
+     "The mayor's office"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should every coastal city offer beach wheelchairs?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "sa-concert-gap",
+   "topic": "culture",
+   "where": "Johannesburg",
+   "short": "Why SA misses out on mega concert tours",
+   "summary": [
+    "J. Cole's sold-out show at FNB Stadium on 12 December drew 76,000 fans, which organisers Live Nation call SA's biggest international headline concert of its kind. Live Nation estimates it brought more than R1 billion to the local economy, but Daily Maverick questions whether that figure is too high.",
+    "Promoters say stars like Taylor Swift skip SA because the weak rand means lower ticket earnings, freight is costly, stadium dates are limited and other cities pay subsidies. SA has also lacked a big indoor arena since Joburg's Ticketpro Dome closed in 2021."
+   ],
+   "why": "If you dream of seeing global stars at home, this explains the money and venue problems that decide which tours come to SA.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-23-j-coles-r100m-concert-boom-reveals-sas-live-music-gap-crippling-mega-tours/"
+    }
+   ],
+   "quiz": {
+    "q": "How many fans attended J. Cole's FNB Stadium show?",
+    "options": [
+     "20,000",
+     "76,000",
+     "150,000"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should government help pay to attract mega concerts?",
+    "options": [
+     "Yes, it brings jobs",
+     "No, other priorities first",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "spain-eurovision",
+   "topic": "culture",
+   "where": "Spain",
+   "short": "Spain pulls out of Eurovision 2027",
+   "summary": [
+    "Spain's public broadcaster RTVE says Spain will not take part in the Eurovision Song Contest in 2027, the second year in a row, in protest over Israel's war in Gaza. RTVE called Israel's participation 'deeply painful'.",
+    "Spain is the third country to withdraw from the 2027 contest, after Ireland and the Netherlands. Organisers, the European Broadcasting Union, allowed Israel to compete in 2026. The 2027 show is planned for Bulgaria in May."
+   ],
+   "why": "It shows how world conflicts spill into music and entertainment, and how countries use boycotts to make a point.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year"
+    }
+   ],
+   "quiz": {
+    "q": "Where will Eurovision 2027 be held?",
+    "options": [
+     "Spain",
+     "Ireland",
+     "Bulgaria"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Should music contests stay out of politics?",
+    "options": [
+     "Yes",
+     "No",
+     "It's impossible"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "bird-flu-vaccine",
+   "topic": "tech",
+   "where": "South Africa",
+   "short": "Plan to vaccinate chickens against bird flu",
+   "summary": [
+    "Agriculture Minister Willie Aucamp has published a draft plan to vaccinate poultry against bird flu and wants farmers, vets and the public to comment within 45 days. The plan was agreed with the SA Poultry Association.",
+    "It would use only registered vaccines, keep them at the right temperature, track every dose and keep testing vaccinated farms to catch the virus early and protect exports. Aucamp says it aims to protect flocks and jobs and keep chicken and eggs affordable."
+   ],
+   "why": "Bird flu outbreaks have caused egg shortages before, so protecting chickens helps keep food on your table affordable.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-23-farmers-urged-to-join-workable-bird-flu-vaccine-plan/"
+    }
+   ],
+   "quiz": {
+    "q": "How long do people have to comment on the plan?",
+    "options": [
+     "7 days",
+     "45 days",
+     "1 year"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you comment on a government plan if you could?",
+    "options": [
+     "Yes",
+     "No",
+     "Maybe"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "chile-copper-mine",
+   "topic": "environment",
+   "where": "Santiago, Chile",
+   "short": "Chile shuts big copper mine over pollution",
+   "summary": [
+    "Chile's mining regulator has ordered Anglo American's Los Bronces copper mine near the capital Santiago to shut until it can operate safely. Acidic, metal-filled liquid allegedly flowed from the mine into a stream that feeds a river supplying the city of more than 7 million people.",
+    "The spills reportedly started on 25 November after a power failure stopped pumps, and the company is accused of taking four days to report it. A criminal complaint has been filed against mine managers. The mine produced more than 164,000 tonnes of copper last year."
+   ],
+   "why": "Anglo American also mines in SA, and the case shows why mining companies must protect water that communities depend on.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis"
+    }
+   ],
+   "quiz": {
+    "q": "What allegedly flowed into the stream?",
+    "options": [
+     "Clean rainwater",
+     "Acidic, metal-filled liquid",
+     "Seawater"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should polluting mines be shut down until fixed?",
+    "options": [
+     "Always",
+     "Only if serious",
+     "No, jobs come first"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "musk-record-wealth",
+   "topic": "economy",
+   "where": "Worldwide",
+   "short": "Elon Musk's wealth jumped by $203bn this year",
+   "summary": [
+    "Forbes estimates SA-born billionaire Elon Musk's fortune grew by a record $203 billion in 2026, to about $930 billion. That is bigger than the whole economy of Belgium. Al Jazeera says it was driven mainly by SpaceX, which listed on the stock market in June and took over his AI company xAI.",
+    "Forbes says Musk has gained more wealth than anyone else for four years in a row. About 1,700 billionaires grew richer this year. Musk also gave about $486 million to Republicans in the US midterm elections."
+   ],
+   "why": "It sparks big debates about inequality, and in SA, one of the world's most unequal countries, that conversation matters.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026"
+    }
+   ],
+   "quiz": {
+    "q": "Which company mainly drove Musk's wealth jump this year?",
+    "options": [
+     "SpaceX",
+     "Netflix",
+     "Shoprite"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should the super-rich pay higher taxes?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
   }
  ],
  "glossary": {
-  "famine": "When so many people in an area have no food that people start dying from hunger, officially declared by experts.",
-  "impeachment": "A process in which Parliament can remove a president from office for serious misconduct.",
-  "interim": "Temporary, filling a role only until a permanent choice is made.",
-  "appeal": "Asking a higher court to change a decision made by a lower court.",
-  "export controls": "Government rules that limit what goods can be sold to other countries.",
-  "El Niño": "A natural warming of the Pacific Ocean that shifts weather patterns around the world.",
-  "recalled": "When a company or regulator asks people to return or fix a product because it may be unsafe.",
-  "tender": "A process where companies compete to win a government contract."
+  "ceasefire": "An agreement to stop fighting for a set time.",
+  "G20": "A group of 19 countries plus the EU and African Union whose leaders meet to discuss the world economy.",
+  "enrolment": "The number of students signed up to study at a school or university.",
+  "outbreak": "When a disease suddenly spreads among more people than usual.",
+  "accountable": "Having to explain and take responsibility for your decisions.",
+  "amphibious": "Able to work both on land and in water.",
+  "subsidies": "Money a government gives to help pay for something.",
+  "regulator": "An official body that makes sure companies follow the rules."
  },
  "games": {
   "recap": [
    {
-    "q": "About how many students could miss NSFAS funding in 2027?",
+    "q": "Which country is rejoining the G20 in 2027?",
     "o": [
-     "100,000",
-     "10,000",
-     "5,000"
-    ],
-    "a": 0
-   },
-   {
-    "q": "Who could become the UN's first woman leader?",
-    "o": [
-     "Lana Nusseibeh",
-     "Catherine Pollard",
-     "Angie Motshekga"
+     "Kenya",
+     "South Africa",
+     "Spain"
     ],
     "a": 1
    },
    {
-    "q": "Which famous SA poet was honoured at a funeral in Pretoria?",
+    "q": "How hot could parts of the Western and Northern Cape get over Christmas?",
     "o": [
-     "Wally Serote",
-     "Gcina Mhlophe",
-     "Antjie Krog"
+     "Up to 40°C",
+     "Up to 25°C",
+     "Up to 50°C"
     ],
     "a": 0
    },
    {
-    "q": "What interrupted a football match in Benin?",
+    "q": "Which country was declared Ebola-free?",
     "o": [
-     "Rain",
-     "A power cut",
-     "Bees"
+     "Uganda",
+     "DRC",
+     "Kenya"
     ],
     "a": 2
    },
    {
-    "q": "Where does the Proteas' Boxing Day Test take place?",
+    "q": "Who earned about R430 million in 18 months?",
     "o": [
-     "Centurion",
-     "Wanderers",
-     "Newlands"
+     "Mamelodi Sundowns",
+     "Kaizer Chiefs",
+     "The Proteas"
     ],
     "a": 0
    },
    {
-    "q": "Which company warned about the US chip law?",
+    "q": "Which country pulled out of Eurovision 2027?",
     "o": [
-     "Nvidia",
-     "ASML",
-     "Samsung"
+     "Bulgaria",
+     "Spain",
+     "Israel"
     ],
     "a": 1
+   },
+   {
+    "q": "Which metal does Chile's Los Bronces mine produce?",
+    "o": [
+     "Gold",
+     "Platinum",
+     "Copper"
+    ],
+    "a": 2
    }
   ],
   "fake": [
@@ -729,113 +669,113 @@
     "mode": "fake",
     "items": [
      {
-      "h": "Famine to hit several areas of South Sudan imminently, experts warn",
+      "h": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
       "real": true,
       "o": "Al Jazeera"
      },
      {
-      "h": "Durban lifeguards train dolphins to help spot lost swimmers",
+      "h": "Cape Town penguins given tiny sun hats to survive Christmas heatwave",
       "real": false
      },
      {
-      "h": "Western Cape road deaths reach 70 as festive season travel intensifies",
+      "h": "Women dominate university graduations as male numbers fall",
       "real": true,
-      "o": "EWN"
+      "o": "TimesLIVE"
      }
     ],
-    "tip": "If a story is surprising, check if trusted outlets like EWN or Al Jazeera are reporting it too."
+    "tip": "Cute, too-good-to-be-true animal stories spread fast, so check whether a trusted outlet actually reported it."
    },
    {
     "mode": "fake",
     "items": [
      {
-      "h": "Kruger Park elephants filmed 'queuing' politely at new watering hole",
+      "h": "Johannesburg to build Africa's first floating football stadium on Zoo Lake",
       "real": false
      },
      {
-      "h": "Over 30,000 kids tagged on Cape Town beaches this festive, city urges supervision",
-      "real": true,
-      "o": "EWN"
-     },
-     {
-      "h": "NASA chief urges Space Force protection amid 'threatening assets'",
+      "h": "Spain withdraws from Eurovision over Gaza for second consecutive year",
       "real": true,
       "o": "Al Jazeera"
+     },
+     {
+      "h": "South Africa set to return to G20 in 2027 under UK presidency",
+      "real": true,
+      "o": "EWN"
      }
     ],
-    "tip": "Cute animal stories spread fast online, so look for a named outlet and a date before you share."
+    "tip": "If a huge project has no details like cost, dates or officials quoted, be suspicious."
    },
    {
     "mode": "fake",
     "items": [
      {
-      "h": "UN Security Council recommends Catherine Pollard as interim chief",
+      "h": "Farmers urged to join 'workable' bird flu vaccine plan",
+      "real": true,
+      "o": "TimesLIVE"
+     },
+     {
+      "h": "Chile shuts down major copper mine amid environmental contamination crisis",
       "real": true,
       "o": "Al Jazeera"
      },
      {
-      "h": "US chip restrictions could disrupt global supplies: ASML",
-      "real": true,
-      "o": "EWN"
-     },
-     {
-      "h": "Joburg library gives free ice cream for every book returned on time",
+      "h": "Scientists say eating mango every day makes teens grow 5cm taller",
       "real": false
      }
     ],
-    "tip": "Real news usually names who said it and where; fake stories are often vague about sources."
+    "tip": "Health claims with exact, amazing results usually need a named study; search for it before you share."
    }
   ],
   "connections": {
    "groups": [
     {
-     "name": "Cricket words",
+     "name": "Christmas weather",
      "words": [
-      "WICKET",
-      "INNINGS",
-      "BOWLER",
-      "BOUNDARY"
+      "HEAT",
+      "STORM",
+      "RAIN",
+      "THUNDER"
      ],
      "lvl": 0
     },
     {
-     "name": "Poetry words",
+     "name": "Beach day essentials",
      "words": [
-      "POEM",
-      "VERSE",
-      "RHYME",
-      "STANZA"
+      "SAND",
+      "WAVES",
+      "TOWEL",
+      "UMBRELLA"
      ],
      "lvl": 1
     },
     {
-     "name": "Space travel",
+     "name": "Metals that are mined",
      "words": [
-      "MOON",
-      "ORBIT",
-      "ROCKET",
-      "ASTRONAUT"
+      "COPPER",
+      "GOLD",
+      "PLATINUM",
+      "IRON"
      ],
      "lvl": 2
     },
     {
-     "name": "Extreme weather",
+     "name": "Live music",
      "words": [
-      "DROUGHT",
-      "FLOOD",
-      "STORM",
-      "HEATWAVE"
+      "CONCERT",
+      "STAGE",
+      "TOUR",
+      "ENCORE"
      ],
      "lvl": 3
     }
    ],
-   "note": "Linked to the Proteas, Wally Serote, NASA and the record El Niño in today's news."
+   "note": "Today's news brought a heatwave, beach wheelchairs, a copper mine shutdown and SA's concert gap."
   },
   "word": {
-   "answer": "VERSE",
-   "hint": "A line or group of lines in a poem.",
-   "story": "wally-serote-farewell",
-   "why": "Wally Serote used his verse to speak out against apartheid."
+   "answer": "TRUCE",
+   "hint": "A short break in fighting that both sides agree to.",
+   "story": "ukraine-christmas-truce",
+   "why": "The first of three US-brokered Christmas truces between Russia and Ukraine was due to start."
   }
  }
 }

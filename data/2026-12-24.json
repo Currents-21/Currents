@@ -1,0 +1,781 @@
+{
+ "date": "2026-12-24",
+ "updated": "2026-12-24T03:29:41.000Z",
+ "top": [
+  "ukraine-christmas-truce",
+  "sa-g20-return",
+  "women-graduates",
+  "kenya-ebola-free",
+  "christmas-heatwave"
+ ],
+ "more": [
+  "mchunu-probe",
+  "trump-eisenkot-iran",
+  "iraq-oil-tankers",
+  "sundowns-prize-money",
+  "beach-wheelchairs",
+  "sa-concert-gap",
+  "spain-eurovision",
+  "bird-flu-vaccine",
+  "chile-copper-mine",
+  "musk-record-wealth"
+ ],
+ "stories": [
+  {
+   "id": "ukraine-christmas-truce",
+   "topic": "world",
+   "where": "Ukraine and Russia",
+   "short": "Ukraine pounded hours before Christmas truce",
+   "summary": [
+    "Russia launched a huge wave of missiles and drones at Ukraine on 22 and 23 December, hitting Kyiv, Zaporizhzhia, Odesa and other areas. Ukrainian officials reported more than a dozen deaths. A drone also hit the Red Cross office in Kyiv. Russia said it targeted military, energy and port sites.",
+    "Hours later, the first of three short ceasefires brokered by US President Donald Trump was due to begin. More pauses are planned over New Year and Orthodox Christmas in early January. Both sides have said they will observe them, but Ukraine's President Zelenskyy strongly condemned the attacks."
+   ],
+   "why": "Short truces are often tested steps towards bigger peace talks, and the war affects food and fuel prices that reach South African families too.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+    }
+   ],
+   "quiz": {
+    "q": "Who brokered the Christmas ceasefires?",
+    "options": [
+     "The United Nations",
+     "US President Donald Trump",
+     "The Red Cross"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Do you think short holiday truces help bring peace?",
+    "options": [
+     "Yes, they build trust",
+     "No, they change little",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "sa-g20-return",
+   "topic": "politics",
+   "where": "Pretoria and London",
+   "short": "SA heads back to the G20 in 2027",
+   "summary": [
+    "South Africa will rejoin the G20, a club of the world's biggest economies, in 2027 when the United Kingdom takes over as chair. The UK Foreign Office confirmed SA will take part fully. SA was left out of the 2026 meetings run by the United States after diplomatic tensions between Pretoria and Washington.",
+    "Washington had accused SA of discrimination against Afrikaners, which the SA government disputes. Minister Ronald Lamola met UK Foreign Secretary Ed Miliband in November. SA wants to push ideas from its own 2025 G20 year, like fairer debt rules, critical minerals and AI. The first UK-led meetings are expected in London in January."
+   ],
+   "why": "G20 decisions shape trade, jobs and debt rules, so having a seat at the table affects SA's economy and your future job market.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/23/south-africa-set-to-return-to-g20-in-2027-under-uk-presidency"
+    }
+   ],
+   "quiz": {
+    "q": "Which country will chair the G20 in 2027?",
+    "options": [
+     "The United States",
+     "The United Kingdom",
+     "South Africa"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "How important is it for SA to be in the G20?",
+    "options": [
+     "Very important",
+     "Somewhat",
+     "Not important"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "women-graduates",
+   "topic": "education",
+   "where": "South Africa",
+   "short": "Women far outnumber men at SA graduations",
+   "summary": [
+    "New figures from the Council on Higher Education show women are pulling ahead at SA universities. In 2024, public universities produced about 151,500 women graduates compared with about 76,000 men. Between 2019 and 2024 male enrolment dropped by 6.5% while female enrolment grew by 10.7%.",
+    "Men are also more likely to drop out and less likely to finish on time. Women now make up just over half of university academic staff, but only about a third of professors. An education expert said universities need to study who leaves, when and why, so they can support students sooner."
+   ],
+   "why": "If you're heading to university, these numbers show how much finishing matters: unemployment is far lower for graduates than for people with only matric.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-23-women-dominate-university-graduations-as-male-numbers-fall/"
+    }
+   ],
+   "quiz": {
+    "q": "What happened to male enrolment at public universities from 2019 to 2024?",
+    "options": [
+     "It rose by 10.7%",
+     "It stayed the same",
+     "It fell by 6.5%"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Why do you think fewer young men are finishing university?",
+    "options": [
+     "Money pressure",
+     "Lack of support",
+     "Other options like work",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "kenya-ebola-free",
+   "topic": "health",
+   "where": "Kenya",
+   "short": "Kenya declared free of Ebola",
+   "summary": [
+    "Kenya's Ministry of Health declared the country Ebola-free on 23 December, after 42 days with no new cases. The outbreak began in October when a person returned from the Democratic Republic of Congo (DRC) through Uganda. Kenya had nine cases and two deaths, all linked to that first patient.",
+    "Health officials say they will keep extra checks at borders, clinics and communities for 90 days. The bigger outbreak in the DRC is still serious, with thousands of cases, and the World Health Organization warns it could get worse because of fighting there."
+   ],
+   "why": "Diseases can cross borders fast, so strong health checks in other African countries also help keep South Africa safe.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry"
+    }
+   ],
+   "quiz": {
+    "q": "How many days without a new case did Kenya need to be declared Ebola-free?",
+    "options": [
+     "14",
+     "42",
+     "90"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should SA increase health checks at its borders?",
+    "options": [
+     "Yes",
+     "No",
+     "Only during outbreaks"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "christmas-heatwave",
+   "topic": "environment",
+   "where": "Western and Northern Cape",
+   "short": "Up to 40°C heat forecast for Christmas",
+   "summary": [
+    "The South African Weather Service says parts of the Northern Cape and Western Cape, including Cape Town and the Karoo, could be very hot from Christmas Day to Sunday 27 December, with highs of 36°C to 40°C. Inland, Gauteng, Limpopo, Mpumalanga and the Free State could still get thunderstorms.",
+    "Forecasters say people should stay out of strong sun, drink lots of water and check on older people. Drivers should never cross flowing water and must never leave children or pets in parked cars. Weekend storms in KwaZulu-Natal already damaged homes and caused flooding."
+   ],
+   "why": "Heat and storms can be dangerous on holiday, so knowing the forecast helps you keep yourself, your family and your pets safe.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-23-scorching-heat-in-the-west-thunderstorms-inland-what-to-expect-this-christmas/"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-23-summer-showers-and-temperatures-of-up-to-40c-expected-this-christmas/"
+    }
+   ],
+   "quiz": {
+    "q": "What should you never leave in a parked car, according to the advice?",
+    "options": [
+     "Children or pets",
+     "Water bottles",
+     "Sunglasses"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "How do you beat the heat?",
+    "options": [
+     "Swimming",
+     "Staying indoors",
+     "Ice cream",
+     "Shade and water"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "mchunu-probe",
+   "topic": "justice",
+   "where": "Parliament, Cape Town",
+   "short": "MPs call for criminal probe into Mchunu",
+   "summary": [
+    "A parliamentary committee has recommended a criminal investigation into suspended police minister Senzo Mchunu's relationship with businessman Brown Mogotsi, including whether there was improper influence. It also said Mchunu is politically accountable for disbanding a police task team that investigated political killings.",
+    "The committee did not recommend that he be fired from cabinet. Mchunu disputes several findings and says the task team was meant to be closed in phases for practical reasons. The committee found no evidence that President Ramaphosa approved the decision or took part in wrongdoing."
+   ],
+   "why": "How leaders are held accountable affects trust in the police, who are supposed to keep every community safe.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/politics/2026-12-23-parliament-urges-criminal-probe-into-mchunu-mogotsi-ties/"
+    }
+   ],
+   "quiz": {
+    "q": "What did the committee NOT recommend?",
+    "options": [
+     "A criminal probe",
+     "Firing Mchunu from cabinet",
+     "An ethics investigation"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should Parliament have more power to discipline ministers?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "trump-eisenkot-iran",
+   "topic": "world",
+   "where": "Florida, USA",
+   "short": "Trump: no immediate plan for new Iran strikes",
+   "summary": [
+    "US President Donald Trump met Israel's new prime minister, Gadi Eisenkot, in Florida on 22 December. Trump said there was 'no immediate plan' for new military action against Iran, though he warned Iran to 'behave'. Eisenkot, a former army chief, took over from Benjamin Netanyahu earlier this month.",
+    "Eisenkot said he backs Trump's Gaza peace plan, which calls for Hamas to disarm. Before the meeting, Netanyahu had called for new strikes on Iran. Tension in the region remains high, with attacks on ships and in Iraq this week."
+   ],
+   "why": "Conflict in the Middle East affects global oil prices, which can push up petrol and taxi fares in South Africa.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+    }
+   ],
+   "quiz": {
+    "q": "Who is Israel's new prime minister?",
+    "options": [
+     "Benjamin Netanyahu",
+     "Gadi Eisenkot",
+     "Ali al-Zaidi"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should world leaders meet more often face to face?",
+    "options": [
+     "Yes",
+     "No",
+     "Doesn't matter"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "iraq-oil-tankers",
+   "topic": "economy",
+   "where": "Basra, Iraq",
+   "short": "Drone attacks halt Iraq's oil exports",
+   "summary": [
+    "Drones attacked three oil tankers near the port of Basra in southern Iraq on 23 December, and an official said Iraq could not export oil that day. It follows other tanker attacks this month. Iraqi investigators said the drones did not come from Iraqi territory, but no one has been named.",
+    "Iraq's government called the attacks a threat to its economy, since oil brings in about 90% of its money. Separately, Iran blamed the US for a drone strike in Iraq on Monday that killed a militia commander and three Iranians, and vowed to respond."
+   ],
+   "why": "When oil supply is disrupted, fuel prices can rise worldwide, and SA imports most of its fuel.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/23/iran-vows-decisive-and-harsh-response-after-attack-in-iraq"
+    }
+   ],
+   "quiz": {
+    "q": "About how much of Iraq's government money comes from oil?",
+    "options": [
+     "10%",
+     "50%",
+     "90%"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Would higher petrol prices change how you get around?",
+    "options": [
+     "Yes, a lot",
+     "A little",
+     "Not at all"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "sundowns-prize-money",
+   "topic": "sport",
+   "where": "Pretoria",
+   "short": "Sundowns earned about R430m in 18 months",
+   "summary": [
+    "Mamelodi Sundowns have earned about R430 million in prize money and FIFA and CAF payments over the past 18 months, EWN calculates. The biggest chunk, about R223 million, came from the 2025 FIFA Club World Cup. Winning the CAF Champions League in May added a record R106 million.",
+    "They also earned about R71 million as runners-up to PSG in the FIFA Intercontinental Cup this month. FIFA also paid clubs for players at the World Cup, and eight Sundowns players were in the Bafana Bafana squad."
+   ],
+   "why": "It shows how winning in Africa and beyond can turn a SA club into a big business that can afford top players and coaches.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/23/mamelodi-sundowns-the-r430-million-business-of-conquering-africa-and-the-world"
+    }
+   ],
+   "quiz": {
+    "q": "Which competition earned Sundowns the most money?",
+    "options": [
+     "CAF Champions League",
+     "2025 FIFA Club World Cup",
+     "CAF Super Cup"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Is big prize money good for SA football?",
+    "options": [
+     "Yes, it helps clubs grow",
+     "No, it makes it unequal",
+     "Bit of both"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "beach-wheelchairs",
+   "topic": "culture",
+   "where": "Cape Town",
+   "short": "Free beach wheelchairs at nine Cape beaches",
+   "summary": [
+    "The City of Cape Town has rolled out 10 special amphibious wheelchairs at nine beaches, including Muizenberg, Camps Bay, Fish Hoek and Strandfontein. They can roll over sand and even go into the water, so people with mobility challenges can enjoy the sea with family.",
+    "The wheelchairs are free and need no booking. You just ask the lifeguards at a participating beach, and at least two lifeguards help the person into the water. Muizenberg has two of the chairs."
+   ],
+   "why": "Beaches belong to everyone, and small changes like this help people with disabilities and older relatives join family outings.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/city-cape-town-introduces-wheelchairs-nine-beaches"
+    }
+   ],
+   "quiz": {
+    "q": "Who do you ask to use a beach wheelchair?",
+    "options": [
+     "The lifeguards",
+     "The police",
+     "The mayor's office"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should every coastal city offer beach wheelchairs?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "sa-concert-gap",
+   "topic": "culture",
+   "where": "Johannesburg",
+   "short": "Why SA misses out on mega concert tours",
+   "summary": [
+    "J. Cole's sold-out show at FNB Stadium on 12 December drew 76,000 fans, which organisers Live Nation call SA's biggest international headline concert of its kind. Live Nation estimates it brought more than R1 billion to the local economy, but Daily Maverick questions whether that figure is too high.",
+    "Promoters say stars like Taylor Swift skip SA because the weak rand means lower ticket earnings, freight is costly, stadium dates are limited and other cities pay subsidies. SA has also lacked a big indoor arena since Joburg's Ticketpro Dome closed in 2021."
+   ],
+   "why": "If you dream of seeing global stars at home, this explains the money and venue problems that decide which tours come to SA.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-23-j-coles-r100m-concert-boom-reveals-sas-live-music-gap-crippling-mega-tours/"
+    }
+   ],
+   "quiz": {
+    "q": "How many fans attended J. Cole's FNB Stadium show?",
+    "options": [
+     "20,000",
+     "76,000",
+     "150,000"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should government help pay to attract mega concerts?",
+    "options": [
+     "Yes, it brings jobs",
+     "No, other priorities first",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "spain-eurovision",
+   "topic": "culture",
+   "where": "Spain",
+   "short": "Spain pulls out of Eurovision 2027",
+   "summary": [
+    "Spain's public broadcaster RTVE says Spain will not take part in the Eurovision Song Contest in 2027, the second year in a row, in protest over Israel's war in Gaza. RTVE called Israel's participation 'deeply painful'.",
+    "Spain is the third country to withdraw from the 2027 contest, after Ireland and the Netherlands. Organisers, the European Broadcasting Union, allowed Israel to compete in 2026. The 2027 show is planned for Bulgaria in May."
+   ],
+   "why": "It shows how world conflicts spill into music and entertainment, and how countries use boycotts to make a point.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year"
+    }
+   ],
+   "quiz": {
+    "q": "Where will Eurovision 2027 be held?",
+    "options": [
+     "Spain",
+     "Ireland",
+     "Bulgaria"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Should music contests stay out of politics?",
+    "options": [
+     "Yes",
+     "No",
+     "It's impossible"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "bird-flu-vaccine",
+   "topic": "tech",
+   "where": "South Africa",
+   "short": "Plan to vaccinate chickens against bird flu",
+   "summary": [
+    "Agriculture Minister Willie Aucamp has published a draft plan to vaccinate poultry against bird flu and wants farmers, vets and the public to comment within 45 days. The plan was agreed with the SA Poultry Association.",
+    "It would use only registered vaccines, keep them at the right temperature, track every dose and keep testing vaccinated farms to catch the virus early and protect exports. Aucamp says it aims to protect flocks and jobs and keep chicken and eggs affordable."
+   ],
+   "why": "Bird flu outbreaks have caused egg shortages before, so protecting chickens helps keep food on your table affordable.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-23-farmers-urged-to-join-workable-bird-flu-vaccine-plan/"
+    }
+   ],
+   "quiz": {
+    "q": "How long do people have to comment on the plan?",
+    "options": [
+     "7 days",
+     "45 days",
+     "1 year"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you comment on a government plan if you could?",
+    "options": [
+     "Yes",
+     "No",
+     "Maybe"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "chile-copper-mine",
+   "topic": "environment",
+   "where": "Santiago, Chile",
+   "short": "Chile shuts big copper mine over pollution",
+   "summary": [
+    "Chile's mining regulator has ordered Anglo American's Los Bronces copper mine near the capital Santiago to shut until it can operate safely. Acidic, metal-filled liquid allegedly flowed from the mine into a stream that feeds a river supplying the city of more than 7 million people.",
+    "The spills reportedly started on 25 November after a power failure stopped pumps, and the company is accused of taking four days to report it. A criminal complaint has been filed against mine managers. The mine produced more than 164,000 tonnes of copper last year."
+   ],
+   "why": "Anglo American also mines in SA, and the case shows why mining companies must protect water that communities depend on.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis"
+    }
+   ],
+   "quiz": {
+    "q": "What allegedly flowed into the stream?",
+    "options": [
+     "Clean rainwater",
+     "Acidic, metal-filled liquid",
+     "Seawater"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should polluting mines be shut down until fixed?",
+    "options": [
+     "Always",
+     "Only if serious",
+     "No, jobs come first"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "musk-record-wealth",
+   "topic": "economy",
+   "where": "Worldwide",
+   "short": "Elon Musk's wealth jumped by $203bn this year",
+   "summary": [
+    "Forbes estimates SA-born billionaire Elon Musk's fortune grew by a record $203 billion in 2026, to about $930 billion. That is bigger than the whole economy of Belgium. Al Jazeera says it was driven mainly by SpaceX, which listed on the stock market in June and took over his AI company xAI.",
+    "Forbes says Musk has gained more wealth than anyone else for four years in a row. About 1,700 billionaires grew richer this year. Musk also gave about $486 million to Republicans in the US midterm elections."
+   ],
+   "why": "It sparks big debates about inequality, and in SA, one of the world's most unequal countries, that conversation matters.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026"
+    }
+   ],
+   "quiz": {
+    "q": "Which company mainly drove Musk's wealth jump this year?",
+    "options": [
+     "SpaceX",
+     "Netflix",
+     "Shoprite"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should the super-rich pay higher taxes?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  }
+ ],
+ "glossary": {
+  "ceasefire": "An agreement to stop fighting for a set time.",
+  "G20": "A group of 19 countries plus the EU and African Union whose leaders meet to discuss the world economy.",
+  "enrolment": "The number of students signed up to study at a school or university.",
+  "outbreak": "When a disease suddenly spreads among more people than usual.",
+  "accountable": "Having to explain and take responsibility for your decisions.",
+  "amphibious": "Able to work both on land and in water.",
+  "subsidies": "Money a government gives to help pay for something.",
+  "regulator": "An official body that makes sure companies follow the rules."
+ },
+ "games": {
+  "recap": [
+   {
+    "q": "Which country is rejoining the G20 in 2027?",
+    "o": [
+     "Kenya",
+     "South Africa",
+     "Spain"
+    ],
+    "a": 1
+   },
+   {
+    "q": "How hot could parts of the Western and Northern Cape get over Christmas?",
+    "o": [
+     "Up to 40°C",
+     "Up to 25°C",
+     "Up to 50°C"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which country was declared Ebola-free?",
+    "o": [
+     "Uganda",
+     "DRC",
+     "Kenya"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Who earned about R430 million in 18 months?",
+    "o": [
+     "Mamelodi Sundowns",
+     "Kaizer Chiefs",
+     "The Proteas"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which country pulled out of Eurovision 2027?",
+    "o": [
+     "Bulgaria",
+     "Spain",
+     "Israel"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which metal does Chile's Los Bronces mine produce?",
+    "o": [
+     "Gold",
+     "Platinum",
+     "Copper"
+    ],
+    "a": 2
+   }
+  ],
+  "fake": [
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "Cape Town penguins given tiny sun hats to survive Christmas heatwave",
+      "real": false
+     },
+     {
+      "h": "Women dominate university graduations as male numbers fall",
+      "real": true,
+      "o": "TimesLIVE"
+     }
+    ],
+    "tip": "Cute, too-good-to-be-true animal stories spread fast, so check whether a trusted outlet actually reported it."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Johannesburg to build Africa's first floating football stadium on Zoo Lake",
+      "real": false
+     },
+     {
+      "h": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "South Africa set to return to G20 in 2027 under UK presidency",
+      "real": true,
+      "o": "EWN"
+     }
+    ],
+    "tip": "If a huge project has no details like cost, dates or officials quoted, be suspicious."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Farmers urged to join 'workable' bird flu vaccine plan",
+      "real": true,
+      "o": "TimesLIVE"
+     },
+     {
+      "h": "Chile shuts down major copper mine amid environmental contamination crisis",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "Scientists say eating mango every day makes teens grow 5cm taller",
+      "real": false
+     }
+    ],
+    "tip": "Health claims with exact, amazing results usually need a named study; search for it before you share."
+   }
+  ],
+  "connections": {
+   "groups": [
+    {
+     "name": "Christmas weather",
+     "words": [
+      "HEAT",
+      "STORM",
+      "RAIN",
+      "THUNDER"
+     ],
+     "lvl": 0
+    },
+    {
+     "name": "Beach day essentials",
+     "words": [
+      "SAND",
+      "WAVES",
+      "TOWEL",
+      "UMBRELLA"
+     ],
+     "lvl": 1
+    },
+    {
+     "name": "Metals that are mined",
+     "words": [
+      "COPPER",
+      "GOLD",
+      "PLATINUM",
+      "IRON"
+     ],
+     "lvl": 2
+    },
+    {
+     "name": "Live music",
+     "words": [
+      "CONCERT",
+      "STAGE",
+      "TOUR",
+      "ENCORE"
+     ],
+     "lvl": 3
+    }
+   ],
+   "note": "Today's news brought a heatwave, beach wheelchairs, a copper mine shutdown and SA's concert gap."
+  },
+  "word": {
+   "answer": "TRUCE",
+   "hint": "A short break in fighting that both sides agree to.",
+   "story": "ukraine-christmas-truce",
+   "why": "The first of three US-brokered Christmas truces between Russia and Ukraine was due to start."
+  }
+ }
+}
