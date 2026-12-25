@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "updated": "2026-12-25T05:34:55+02:00",
+ "updated": "2026-12-25T11:57:49+02:00",
  "top": [
   "school-staff-vetting",
   "kzn-storm-christmas",
@@ -80,6 +80,12 @@
      "name": "SAnews",
      "t": "News report",
      "url": "https://www.sanews.gov.za/south-africa/simelane-deploys-team-assist-kzn-storm-hit-families"
+    },
+    {
+     "o": "iol",
+     "name": "IOL",
+     "t": "Latest update",
+     "url": "https://iol.co.za/news/south-africa/2026-12-25-kzn-weather-death-toll-rises-to-11-after-additional-fatalities-in-umsinga-and-richmond/"
     }
    ],
    "quiz": {
@@ -99,7 +105,12 @@
      "Push for better drains and roads"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2026-12-25",
+     "x": "Four more weather-related deaths were confirmed in uMsinga and Richmond, raising the KZN toll to 11. Officials urged people to stay careful."
+    }
+   ]
   },
   {
    "id": "us-china-trade-truce",
@@ -296,7 +307,12 @@
      "Maybe"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2026-12-25",
+     "x": "Both sides say the other broke the truce, but Putin says it is mostly holding. European leaders want one unbroken ceasefire until 8 January."
+    }
+   ]
   },
   {
    "id": "finland-flying-object",
