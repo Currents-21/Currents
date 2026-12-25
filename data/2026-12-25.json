@@ -1,0 +1,782 @@
+{
+ "date": "2026-12-25",
+ "updated": "2026-12-25T05:34:55+02:00",
+ "top": [
+  "school-staff-vetting",
+  "kzn-storm-christmas",
+  "us-china-trade-truce",
+  "meta-glasses-ban",
+  "proteas-boxing-day"
+ ],
+ "more": [
+  "langa-fire",
+  "ukraine-truce-longer",
+  "finland-flying-object",
+  "bethlehem-christmas-eve",
+  "iss-spacewalk",
+  "hookah-vape-warning",
+  "mashatile-christmas",
+  "border-christmas-rush",
+  "tsitsikamma-bridge",
+  "somali-refugees-court"
+ ],
+ "stories": [
+  {
+   "id": "school-staff-vetting",
+   "topic": "education",
+   "where": "South Africa",
+   "short": "683 000 school workers checked for child safety",
+   "summary": [
+    "The Department of Basic Education says it has checked 683,250 people working at public schools against the Child Protection Register, a list of people found unsuitable to work with children. That includes teachers and support staff. So far, none of them were found on the register.",
+    "The checks come from a 2026 court-backed settlement with SECTION27, acting for the Teddy Bear Foundation. All current public school workers must finish this vetting by 31 March 2027. The department also wants these checks to become a normal step whenever new school staff are hired."
+   ],
+   "why": "Schools should be safe places, and these checks are meant to make sure the adults around learners can be trusted.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/dbe-reports-progress-vetting-683-250-public-school-employees"
+    }
+   ],
+   "quiz": {
+    "q": "By when must all current public school workers be vetted?",
+    "options": [
+     "31 March 2027",
+     "1 January 2027",
+     "31 December 2026"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should every school worker be checked again every few years?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "kzn-storm-christmas",
+   "topic": "environment",
+   "where": "KwaZulu-Natal",
+   "short": "KZN storm families spend Christmas in a hall",
+   "summary": [
+    "A severe storm hit Durban on 19 December, with up to 55mm of rain in two hours in some areas. In eThekwini, 29 homes were destroyed and 64 damaged. About 113 people who lost their homes are staying in the Waterloo community hall in Verulam over Christmas.",
+    "Across KZN, officials counted more than 3,900 people affected and 639 houses destroyed, and seven people have died. Government teams handed out food parcels, blankets and roof sheets. The weather service warned of more severe thunderstorms and damaging winds over Christmas Eve."
+   ],
+   "why": "Summer storms are hitting SA hard, so knowing weather warnings and how to stay safe in lightning and floods really matters.",
+   "sources": [
+    {
+     "o": "iol",
+     "name": "IOL",
+     "t": "News report",
+     "url": "https://iol.co.za/news/south-africa/2026-12-24-kzn-storm-victims-to-spend-christmas-at-waterloo-hall-after-95-homes-damaged-in-durban/"
+    },
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/simelane-deploys-team-assist-kzn-storm-hit-families"
+    }
+   ],
+   "quiz": {
+    "q": "Where are displaced Durban families staying over Christmas?",
+    "options": [
+     "A school",
+     "A stadium",
+     "A community hall"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "What should your community do first to help storm victims?",
+    "options": [
+     "Collect food and clothes",
+     "Help rebuild homes",
+     "Push for better drains and roads"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "us-china-trade-truce",
+   "topic": "economy",
+   "where": "USA and China",
+   "short": "US and China extend their trade truce",
+   "summary": [
+    "The United States and China have agreed to extend their trade truce by six months, until 10 July 2027. It was due to end on 10 January. Under the truce, both countries keep their taxes on each other's goods, called tariffs, much lower than the very high levels of 2025.",
+    "US officials said the deal avoids unnecessary damage to the economy. China said it brings more certainty and stability. But the two biggest economies still disagree about technology, including the export of advanced AI chips."
+   ],
+   "why": "When the world's two biggest economies fight over trade, prices and jobs everywhere can be hit, including in South Africa.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+    }
+   ],
+   "quiz": {
+    "q": "Until when has the US-China trade truce been extended?",
+    "options": [
+     "10 January 2027",
+     "10 July 2027",
+     "31 December 2027"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Do trade fights between big countries affect your life?",
+    "options": [
+     "Yes, a lot",
+     "A little",
+     "Not really"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "meta-glasses-ban",
+   "topic": "tech",
+   "where": "Netherlands",
+   "short": "Dutch court halts Meta smart glasses sales",
+   "summary": [
+    "A court in Amsterdam has ordered Meta to stop selling its camera smart glasses in the Netherlands right away. The court said the glasses look like normal eyewear and the small recording light is not clear enough, so people could be filmed without knowing.",
+    "The court also banned Meta from using recordings of people in the Netherlands to train AI. The case was brought by a consumer group and digital rights groups. Meta says the ruling is wrong, that its glasses are safer for privacy than phones, and it will appeal."
+   ],
+   "why": "Wearable cameras are becoming common, and this case asks a big question: do people have a right to know when they are being filmed?",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+    }
+   ],
+   "quiz": {
+    "q": "Why did the court worry about the glasses?",
+    "options": [
+     "They were too expensive",
+     "People could be filmed without knowing",
+     "They broke easily"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should smart glasses with cameras be allowed at schools?",
+    "options": [
+     "Yes",
+     "No",
+     "Only with rules"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "proteas-boxing-day",
+   "topic": "sport",
+   "where": "Centurion",
+   "short": "Proteas must bounce back in Boxing Day Test",
+   "summary": [
+    "The Proteas play England in the second Test at SuperSport Park in Centurion from 26 December. England lead the three-match series 1-0 after winning the first Test at the Wanderers by 218 runs. Marques Ackerman scored 124 for South Africa, but it was not enough.",
+    "Young batter Lhuan-dré Pretorius is out of the series with a broken thumb. Coach Shukri Conrad and Ryan Rickelton have called for more confidence and fight. The final Test is at Newlands in Cape Town from 3 to 7 January."
+   ],
+   "why": "The Boxing Day Test is a big holiday tradition, and the Proteas need a win to keep the series alive.",
+   "sources": [
+    {
+     "o": "iol",
+     "name": "Diamond Fields Advertiser (IOL)",
+     "t": "Preview",
+     "url": "https://dfa.co.za/sport/2026-12-24-boxing-day-test-proteas-face-an-examination-of-character-at-centurion/"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "Match report",
+     "url": "https://www.ewn.co.za/2026/12/21/england-crush-proteas-by-218-runs-in-first-test-at-wanderers"
+    }
+   ],
+   "quiz": {
+    "q": "By how many runs did England win the first Test?",
+    "options": [
+     "118",
+     "218",
+     "318"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Can the Proteas still win the series?",
+    "options": [
+     "Yes, easily",
+     "Maybe, it'll be tough",
+     "No chance"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "langa-fire",
+   "topic": "environment",
+   "where": "Langa, Cape Town",
+   "short": "Fire leaves Langa families without homes",
+   "summary": [
+    "A big fire swept through the Joe Slovo informal settlement in Langa, Cape Town, on the night of 23 December. Many families lost their homes just before Christmas. The exact number of homes destroyed was not yet known.",
+    "The City of Cape Town's disaster team said damage checks would start once the area was declared safe. It will then ask SASSA, Social Development and Human Settlements for help, and call on charities for food and shelter in the meantime."
+   ],
+   "why": "Shack fires are common in hot, windy summers, and quick community help can make a huge difference to affected families.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/24/devastating-fire-leaves-cape-towns-langa-township-residence-homeless"
+    },
+    {
+     "o": "iol",
+     "name": "IOL",
+     "t": "News report",
+     "url": "https://iol.co.za/news/south-africa/2026-12-23-massive-fire-engulfs-hundreds-of-homes-in-langas-joe-slovo-settlement/"
+    }
+   ],
+   "quiz": {
+    "q": "Which settlement in Langa was hit by fire?",
+    "options": [
+     "Joe Slovo",
+     "Masiphumelele",
+     "Khayelitsha"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "What would help most to prevent shack fires?",
+    "options": [
+     "Safer electricity",
+     "More fire stations",
+     "Fire safety lessons"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "ukraine-truce-longer",
+   "topic": "world",
+   "where": "Ukraine and Russia",
+   "short": "Zelenskyy asks for a two-week truce",
+   "summary": [
+    "A short Christmas ceasefire between Russia and Ukraine began on the night of 24 December and runs until the end of 25 December. More short pauses are planned for New Year and Orthodox Christmas in early January.",
+    "Ukraine's President Zelenskyy proposed joining the pauses into one two-week truce until 7 January. The Kremlin said there had been no talk of that yet. Russia accused Ukraine of breaking the ceasefire with drone attacks; Ukraine had not responded immediately."
+   ],
+   "why": "Every pause in fighting is a test of whether a bigger peace deal could work in a war that affects prices worldwide.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    }
+   ],
+   "quiz": {
+    "q": "Until when did Zelenskyy suggest the truce should last?",
+    "options": [
+     "31 December",
+     "7 January",
+     "1 February"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Can short truces lead to lasting peace?",
+    "options": [
+     "Yes",
+     "No",
+     "Maybe"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "finland-flying-object",
+   "topic": "world",
+   "where": "Finland",
+   "short": "Finland shoots down mystery flying object",
+   "summary": [
+    "Finnish fighter jets shot down a suspected drone or missile over central Finland on 23 December after it crossed in from the direction of the Russian border. It came down over a quiet area and nobody was hurt.",
+    "It is believed to be the first time Finland has fired at a hostile target inside its borders since World War II. Finland, a NATO member since 2023, is investigating. Russia had not commented. Stray drones have entered several European countries near the Ukraine war."
+   ],
+   "why": "It shows how the Ukraine war is making nearby countries nervous, and how drones are changing safety and defence.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation"
+    }
+   ],
+   "quiz": {
+    "q": "When did Finland join NATO?",
+    "options": [
+     "2019",
+     "2023",
+     "2025"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Are drones making the world less safe?",
+    "options": [
+     "Yes",
+     "No",
+     "They can be good and bad"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "bethlehem-christmas-eve",
+   "topic": "culture",
+   "where": "Bethlehem, West Bank",
+   "short": "Quiet Christmas Eve in Bethlehem",
+   "summary": [
+    "Hundreds of Palestinians gathered in Manger Square in Bethlehem, the town Christians believe Jesus was born in, for Christmas Eve. Scouts marched through the streets and Midnight Mass was held at the Church of the Nativity.",
+    "But crowds were small. Shops were empty, about half the town's hotels are closed, and tourist numbers have dropped sharply. Locals blamed tighter Israeli checkpoints and a tough economy. A UN agency reported a record number of settler attacks in the West Bank this year."
+   ],
+   "why": "Bethlehem's Christmas is watched by Christians worldwide, including millions in South Africa, and shows how conflict affects ordinary life.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations"
+    }
+   ],
+   "quiz": {
+    "q": "Where is Bethlehem's Christmas Eve gathering held?",
+    "options": [
+     "Manger Square",
+     "Times Square",
+     "Freedom Square"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "How does your family mark Christmas?",
+    "options": [
+     "Church",
+     "Big family meal",
+     "Braai and beach",
+     "We don't celebrate it"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "iss-spacewalk",
+   "topic": "tech",
+   "where": "International Space Station",
+   "short": "Astronauts spacewalk to fix space station",
+   "summary": [
+    "Two astronauts, NASA's Anil Menon and Canada's Joshua Kutryk, spent more than five hours outside the International Space Station to replace a broken ammonia pump. The pump is part of one of the station's two cooling systems and shut down on 21 December.",
+    "The other cooling loop is working normally, and NASA says the seven crew members are not in immediate danger. At least two more spacewalks are planned in the coming days to finish the job."
+   ],
+   "why": "Fixing machines in space over the holidays shows the teamwork and engineering skills behind space science careers.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment"
+    }
+   ],
+   "quiz": {
+    "q": "What broke on the space station?",
+    "options": [
+     "A solar panel",
+     "An ammonia pump",
+     "A toilet"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you go on a spacewalk?",
+    "options": [
+     "Yes!",
+     "No way",
+     "Only on a robot's camera"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "hookah-vape-warning",
+   "topic": "health",
+   "where": "Gauteng",
+   "short": "Gauteng warns about hubbly and vapes",
+   "summary": [
+    "Gauteng's health department has warned parents about more children using hookah pipes, also called hubbly bubbly, and vapes. It said these are not healthy alternatives to cigarettes.",
+    "Spokesperson Steve Mabona said it is a myth that hubbly is safe because the smoke passes through water. The water does not remove the harmful chemicals or carbon monoxide, which can cause breathing problems and heart disease. Parents were urged to watch out during the festive season."
+   ],
+   "why": "Hubbly and vapes are often shared at holiday parties, so knowing the real risks helps you make your own choices.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/23/gauteng-health-warns-parents-over-rising-hookah-pipe-vape-use-among-children"
+    }
+   ],
+   "quiz": {
+    "q": "What myth did the department correct?",
+    "options": [
+     "Water makes hubbly smoke safe",
+     "Vapes are expensive",
+     "Hubbly is illegal"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should vapes be banned for under-18s everywhere?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "mashatile-christmas",
+   "topic": "politics",
+   "where": "South Africa",
+   "short": "Mashatile's Christmas message: jobs and safety",
+   "summary": [
+    "Deputy President Paul Mashatile wished South Africans a peaceful Christmas after what he called a difficult 2026. He said the economy grew by 0.4% in the third quarter, which is progress but too slow, while unemployment is 33.7%.",
+    "He promised support for small businesses and jobs, especially for young people. He called gender-based violence a national crisis, asked men to speak out against abuse, and urged everyone to travel safely and never drink and drive."
+   ],
+   "why": "With youth unemployment so high, government promises about jobs directly affect your future.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/deputy-president-calls-hope-and-unity-christmas-message"
+    }
+   ],
+   "quiz": {
+    "q": "What is SA's unemployment rate according to the message?",
+    "options": [
+     "23.7%",
+     "33.7%",
+     "43.7%"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "What should government focus on most in 2027?",
+    "options": [
+     "Jobs",
+     "Crime",
+     "Education",
+     "Electricity"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "border-christmas-rush",
+   "topic": "economy",
+   "where": "SA borders",
+   "short": "Border rush as families head home",
+   "summary": [
+    "The Border Management Authority expected Christmas Eve to be the busiest day at South Africa's borders, with thousands travelling to neighbouring countries to see family. Teams were sent to ports of entry like Lebombo and Beitbridge.",
+    "Earlier traffic jams at Beitbridge were cleared, and extra staff were added at OR Tambo airport after delays. Truck drivers were told to have all customs papers ready. Officials asked all travellers to carry the right documents before leaving."
+   ],
+   "why": "Holiday travel keeps families together and moves goods across the region, so smooth borders matter for southern Africa.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/all-systems-go-christmas-eve-cross-border-travel-surge"
+    }
+   ],
+   "quiz": {
+    "q": "Which day was expected to be busiest at the borders?",
+    "options": [
+     "Christmas Eve",
+     "New Year's Day",
+     "Boxing Day"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Have you ever crossed a border by road?",
+    "options": [
+     "Yes",
+     "No",
+     "Not yet, but I want to"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "tsitsikamma-bridge",
+   "topic": "culture",
+   "where": "Garden Route",
+   "short": "Tsitsikamma's bridge reopens for holidays",
+   "summary": [
+    "SANParks has opened a newly refurbished suspension bridge in the Tsitsikamma section of the Garden Route National Park. A new restaurant area with a curio shop, activity space and boat storage has also opened.",
+    "SANParks says its 22 national parks are ready for the festive season rush. It asked visitors to book ahead, follow park rules and take care during activities like hiking and swimming."
+   ],
+   "why": "National parks are a great way to explore SA's nature, and tourism creates jobs in local communities.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/sanparks-opens-refurbished-bridge-and-new-restaurant-precinct-it-readies-festive"
+    }
+   ],
+   "quiz": {
+    "q": "How many national parks does SANParks run?",
+    "options": [
+     "12",
+     "22",
+     "32"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Which holiday trip sounds best?",
+    "options": [
+     "National park",
+     "Beach",
+     "City",
+     "Staying home"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "somali-refugees-court",
+   "topic": "justice",
+   "where": "United States",
+   "short": "US judge pauses plan to expel Somali refugees",
+   "summary": [
+    "A federal judge in Boston has temporarily blocked a US government order for more than 4,400 Somali refugees to leave the country by 15 February. The pause lasts at least until 8 January while the court looks at a wider legal challenge.",
+    "The government says it acted for foreign policy and security reasons, though it gave no evidence. Advocacy groups who sued say refugees who were already checked cannot be expelled as a whole group without individual assessments. A senior White House aide criticised the ruling."
+   ],
+   "why": "Courts checking government power is a key part of democracy, in the US and in South Africa too.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees"
+    }
+   ],
+   "quiz": {
+    "q": "Until at least when is the order paused?",
+    "options": [
+     "8 January",
+     "15 February",
+     "31 March"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should courts be able to stop government decisions?",
+    "options": [
+     "Yes",
+     "No",
+     "Only sometimes"
+    ]
+   },
+   "updates": []
+  }
+ ],
+ "glossary": {
+  "vetting": "Checking someone's background to make sure they are safe and suitable for a job.",
+  "tariffs": "Taxes a country charges on goods brought in from other countries.",
+  "truce": "An agreement to stop fighting or arguing for a while.",
+  "appeal": "Asking a higher court to change a decision.",
+  "ceasefire": "A pause in fighting that both sides agree to.",
+  "NATO": "A military alliance of countries in Europe and North America that promise to defend each other.",
+  "suspension bridge": "A bridge that hangs from strong cables.",
+  "unemployment": "When people who want a job can't find one."
+ },
+ "games": {
+  "recap": [
+   {
+    "q": "How many school workers have been checked so far?",
+    "o": [
+     "68,325",
+     "683,250",
+     "6.8 million"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which company was told to stop selling smart glasses in the Netherlands?",
+    "o": [
+     "Apple",
+     "Google",
+     "Meta"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Where is the Boxing Day Test being played?",
+    "o": [
+     "Centurion",
+     "Newlands",
+     "Kingsmead"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which two countries extended a trade truce?",
+    "o": [
+     "US and China",
+     "UK and India",
+     "SA and Brazil"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which country shot down a mystery flying object?",
+    "o": [
+     "Norway",
+     "Finland",
+     "Poland"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What did astronauts fix on the space station?",
+    "o": [
+     "A pump",
+     "A window",
+     "A radio"
+    ],
+    "a": 0
+   }
+  ],
+  "fake": [
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "Tsitsikamma bridge to charge tolls in bitcoin from January",
+      "real": false
+     },
+     {
+      "h": "US and China extend trade truce by 6 months",
+      "real": true,
+      "o": "Al Jazeera"
+     }
+    ],
+    "tip": "If a story mixes a real place with a strange, techy twist and no official is quoted, check the official website."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Astronauts spacewalk to fix International Space Station cooling equipment",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "Finland shoots down flying object, probes suspected airspace violation",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "Astronauts deliver Christmas presents to the Moon for the first time",
+      "real": false
+     }
+    ],
+    "tip": "Fun 'first time ever' space stories should be checked on NASA's or a trusted outlet's site."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Schools to close until March so teachers can be vetted",
+      "real": false
+     },
+     {
+      "h": "Gauteng Health warns parents over rising hookah pipe & vape use among children",
+      "real": true,
+      "o": "EWN"
+     },
+     {
+      "h": "England crush Proteas by 218 runs in first Test at Wanderers",
+      "real": true,
+      "o": "EWN"
+     }
+    ],
+    "tip": "Big changes to school dates are always announced by the Department of Basic Education, so check its official channels."
+   }
+  ],
+  "connections": {
+   "groups": [
+    {
+     "name": "Cricket words",
+     "words": [
+      "WICKET",
+      "INNINGS",
+      "BOUNDARY",
+      "OVER"
+     ],
+     "lvl": 0
+    },
+    {
+     "name": "Christmas things",
+     "words": [
+      "TINSEL",
+      "CAROL",
+      "STOCKING",
+      "MANGER"
+     ],
+     "lvl": 1
+    },
+    {
+     "name": "In the sky",
+     "words": [
+      "DRONE",
+      "MISSILE",
+      "SATELLITE",
+      "JET"
+     ],
+     "lvl": 2
+    },
+    {
+     "name": "Words for a pause",
+     "words": [
+      "TRUCE",
+      "BREAK",
+      "HALT",
+      "RECESS"
+     ],
+     "lvl": 3
+    }
+   ],
+   "note": "The Boxing Day Test, Bethlehem's Christmas Eve, Finland's flying object and the US-China truce all inspired today's groups."
+  },
+  "word": {
+   "answer": "TRUCE",
+   "hint": "An agreement to stop fighting or arguing for a while.",
+   "story": "us-china-trade-truce",
+   "why": "The US and China extended their trade truce, and Russia and Ukraine began a Christmas one."
+  }
+ }
+}
