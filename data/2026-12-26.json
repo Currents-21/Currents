@@ -1,0 +1,782 @@
+{
+ "date": "2026-12-26",
+ "updated": "2026-12-26T05:35:06+02:00",
+ "top": [
+  "munyai-dies",
+  "kinshasa-floods",
+  "ai-chip-bill",
+  "kzn-vaccinations",
+  "councillor-training"
+ ],
+ "more": [
+  "kyiv-truce-ends",
+  "pope-christmas",
+  "king-charles-tech",
+  "holiday-scam",
+  "beach-rescue-robot",
+  "boxing-day-weather",
+  "us-storms-travel",
+  "raf-ruling",
+  "cuba-tensions",
+  "qaraqosh-christmas"
+ ],
+ "stories": [
+  {
+   "id": "munyai-dies",
+   "topic": "sport",
+   "where": "Johannesburg, South Africa",
+   "short": "SA sprint record holder Clarence Munyai dies",
+   "summary": [
+    "Clarence Munyai, who holds South Africa's men's 200m record, has died at the age of 28. His family confirmed that he passed away on Thursday, 24 December. They have not shared a cause of death and have asked for privacy while they plan the funeral.",
+    "Munyai ran 200m in 19.69 seconds at the SA Championships in Pretoria in 2018, and nobody in South Africa has run faster since. He competed at two Olympic Games. His family called him a much-loved son and brother, and the athletics world has shared tributes."
+   ],
+   "why": "Munyai inspired many young South African runners, and his national record still stands as the target for the next generation of sprinters.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-25-athlete-clarence-munyai-dies-on-christmas-eve-aged-28/"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/25/sa-mourns-passing-of-athletic-sprinter-clarence-munyai"
+    }
+   ],
+   "quiz": {
+    "q": "What is Munyai's 200m record time?",
+    "options": [
+     "20.01 seconds",
+     "19.69 seconds",
+     "19.19 seconds"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should SA name a school sports award after him?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "kinshasa-floods",
+   "topic": "environment",
+   "where": "Kinshasa, DR Congo",
+   "short": "Floods kill at least 115 in Kinshasa",
+   "summary": [
+    "Days of heavy rain caused deadly floods in Kinshasa, the capital of the Democratic Republic of Congo, from Monday to Thursday. Local authorities say at least 115 people died, 12 are missing and about 5,600 households were affected. At least 10 clinics were damaged.",
+    "The Ndjili River and a smaller river overflowed, and walls collapsed in landslides. Kinshasa has nearly 17 million people, and many live along riverbanks because the city has grown fast while drains and roads have not kept up. Forecasters expect heavy rain until at least February."
+   ],
+   "why": "Fast-growing African cities, including ours, face the same mix of heavy storms and weak drainage, so Kinshasa shows why planning matters.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households"
+    }
+   ],
+   "quiz": {
+    "q": "Which river overflowed in Kinshasa?",
+    "options": [
+     "The Nile",
+     "The Limpopo",
+     "The Ndjili"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Who should do most to prevent city floods?",
+    "options": [
+     "Government",
+     "Residents",
+     "Both together"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "ai-chip-bill",
+   "topic": "tech",
+   "where": "Washington, USA",
+   "short": "US law to track powerful AI chips",
+   "summary": [
+    "The US Congress has unanimously passed the Export Controls Modernisation Act, and President Donald Trump says he will sign it. The law would make companies add tracking to the most advanced computer chips, check where they end up, and report any that are sent somewhere they should not go.",
+    "Supporters say it stops top AI chips reaching China. China says the US is turning trade and technology into weapons and promised to hit back if it becomes law. Japan and the Netherlands, home to big chip-tool makers, also raised concerns. Fines would rise to $1.2 million."
+   ],
+   "why": "AI chips power the apps and tools teens use every day, and fights over who gets them can change prices and who leads in technology.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "Explainer",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+    }
+   ],
+   "quiz": {
+    "q": "What would the law make chipmakers add?",
+    "options": [
+     "Tracking",
+     "Price tags",
+     "Solar panels"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should countries limit who can buy AI chips?",
+    "options": [
+     "Yes",
+     "No",
+     "Only in some cases",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "kzn-vaccinations",
+   "topic": "health",
+   "where": "KwaZulu-Natal",
+   "short": "KZN worried as babies miss vaccinations",
+   "summary": [
+    "KwaZulu-Natal's Health MEC Nomagugu Simelane says more than 14% of children in the province are not getting their routine vaccinations. She spoke while visiting St Mary's Hospital in Pinetown on Christmas Day, where she welcomed some of the 69 babies born in KZN by midday.",
+    "The province's vaccination rate is about 85%, but it wants at least 90%. Simelane said more parents are choosing not to vaccinate and some children miss their scheduled jabs. She warned that unvaccinated children can get diseases that cause serious illness, disability or death."
+   ],
+   "why": "Vaccines protect whole communities, including younger siblings, and enough people need to be vaccinated to stop dangerous diseases spreading.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/concerns-over-14-percent-of-children-in-kzn-not-receiving-routine-vaccinations"
+    }
+   ],
+   "quiz": {
+    "q": "What vaccination rate does KZN want to reach?",
+    "options": [
+     "At least 90%",
+     "75%",
+     "50%"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should schools teach more about how vaccines work?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "councillor-training",
+   "topic": "politics",
+   "where": "South Africa",
+   "short": "New councillors must go back to school",
+   "summary": [
+    "The South African Local Government Association (SALGA) says all new and returning councillors, chosen in November's local government elections, must attend a five-day induction course between January and March 2027. SALGA President Bheke Stofile urged councillors and political parties to take part.",
+    "The course covers ethical leadership, how municipalities are run, budgets and money, planning and holding officials accountable. SALGA pointed to National Treasury figures showing people and businesses owed municipalities R484 billion by March 2026, with most of it unpaid for more than 90 days."
+   ],
+   "why": "Councillors decide on water, roads, rubbish and electricity in your area, so how well they are trained affects daily life.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/councillor-induction-programme-be-implemented-2027"
+    }
+   ],
+   "quiz": {
+    "q": "How long is the councillor course?",
+    "options": [
+     "One day",
+     "Five days",
+     "Six months"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should councillors pass a test before starting work?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "kyiv-truce-ends",
+   "topic": "world",
+   "where": "Kyiv, Ukraine",
+   "short": "Missiles hit Kyiv after Christmas truce ends",
+   "summary": [
+    "A 48-hour Christmas ceasefire between Russia and Ukraine, brokered by the US, ended on Friday night. About an hour later, Russian missiles struck Kyiv, Ukraine's capital. The mayor told people to take cover, and there were reports of power and water cuts. Damage and injuries were not yet clear.",
+    "Ukraine had asked to extend the pause to 8 January, but Russia refused. Each side accused the other of breaking the truce. Two more 48-hour pauses are planned, for New Year and for Orthodox Christmas in early January."
+   ],
+   "why": "Short truces show how hard it is to make peace, and this war affects food and fuel prices around the world, including in SA.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+    }
+   ],
+   "quiz": {
+    "q": "How long did the Christmas ceasefire last?",
+    "options": [
+     "One week",
+     "12 hours",
+     "48 hours"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Do you think short holiday truces help peace?",
+    "options": [
+     "Yes",
+     "No",
+     "A little",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "pope-christmas",
+   "topic": "culture",
+   "where": "Vatican City",
+   "short": "Pope Leo calls for peace at Christmas",
+   "summary": [
+    "Pope Leo XIV gave his Christmas blessing, called 'Urbi et Orbi', from a balcony at St Peter's Basilica to about 25,000 people. He spoke about suffering in Ukraine, Gaza and Sudan, saying children there face cold, hunger and too little aid.",
+    "Earlier, in his Christmas sermon, he warned about the risks of artificial intelligence. He said technology is only good when people stay at its centre, and criticised societies driven mostly by profit and success."
+   ],
+   "why": "The pope leads more than a billion Catholics, so his words can push world leaders to think about children caught in wars.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing"
+    }
+   ],
+   "quiz": {
+    "q": "About how many people gathered to hear the pope?",
+    "options": [
+     "25,000",
+     "2,500",
+     "250,000"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should religious leaders speak out about wars?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "king-charles-tech",
+   "topic": "tech",
+   "where": "Gloucestershire, UK",
+   "short": "King Charles warns about technology's harm",
+   "summary": [
+    "Britain's King Charles III used his Christmas message to talk about technology. Filmed for the first time at Highgrove, his home in the countryside, he said new technology can do great good but also great harm, and must never outshine the kindness inside people.",
+    "He said qualities like compassion and putting others first are things machines cannot copy. He also spoke about truth, forgiveness and nature, and mentioned a 'complex and troubled world' without naming any conflict."
+   ],
+   "why": "Two world leaders warned about AI on the same day, showing how big the debate about technology in our lives has become.",
+   "sources": [
+    {
+     "o": "abcau",
+     "name": "ABC News (Australia)",
+     "t": "News report",
+     "url": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "Video",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message"
+    }
+   ],
+   "quiz": {
+    "q": "Where was the King's message filmed?",
+    "options": [
+     "Buckingham Palace",
+     "Highgrove",
+     "Windsor Castle"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Is technology doing more good or harm?",
+    "options": [
+     "More good",
+     "More harm",
+     "About equal"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "holiday-scam",
+   "topic": "economy",
+   "where": "Cape Town",
+   "short": "Friends lose R40,000 to fake holiday booking",
+   "summary": [
+    "Three friends flew from Bloemfontein to Cape Town for a 25-day stay in Green Point, only to find the place they had paid R40,000 for did not exist. The listing had disappeared from Booking.com, and they had then paid advertisers they found through a Google search.",
+    "Experts warn against paying by bank transfer or crypto, prices that look too good to be true, odd email addresses and pressure to pay fast. Booking.com says it never asks for card details by WhatsApp, SMS or email, and that fake listings are very rare."
+   ],
+   "why": "Scammers target families in December, so knowing the warning signs can save your household real money.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-25-how-to-spot-a-holiday-scam/"
+    }
+   ],
+   "quiz": {
+    "q": "How much money did the friends lose?",
+    "options": [
+     "R4,000",
+     "R400,000",
+     "R40,000"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Have you or your family ever been targeted by a scam?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "beach-rescue-robot",
+   "topic": "tech",
+   "where": "Mossel Bay and SA coast",
+   "short": "Robots and drones join SA lifeguards",
+   "summary": [
+    "Mossel Bay is the first municipality in South Africa to use a remote-controlled water rescue robot. It can travel up to 1km and tow a swimmer back to shore. In a test in KZN, it reached a 'casualty' in about a minute. It runs for about 20 minutes before a long recharge.",
+    "The NSRI is also using a line thrower that can shoot a floating buoy 130m out to sea, plus smartwatch alerts and satellite tracking. Drones that drop floats are being tested too. The NSRI says every tool has limits and people still matter most."
+   ],
+   "why": "Many young people swim at the beach in December, and new tech could help lifeguards reach someone in trouble faster.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-25-drones-robots-and-rescue-tech-the-new-wave-of-beach-safety/"
+    }
+   ],
+   "quiz": {
+    "q": "Which town first used the rescue robot?",
+    "options": [
+     "Mossel Bay",
+     "Durban",
+     "Hermanus"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Would you trust a robot to rescue you at sea?",
+    "options": [
+     "Yes",
+     "No",
+     "Only with a lifeguard too"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "boxing-day-weather",
+   "topic": "environment",
+   "where": "South Africa",
+   "short": "Boxing Day brings heat, hail and fire risk",
+   "summary": [
+    "The South African Weather Service (SAWS) has a level 2 warning for severe thunderstorms with large hail and local flooding over parts of the Northern Cape, North West and Free State. Damaging winds could also spread fires in the Northern Cape.",
+    "Parts of the Eastern Cape and the Central Karoo face extremely hot weather until Sunday, with extreme fire danger in some areas. The sunburn index is very high in the Western Cape and KZN, so sunscreen and shade are a must."
+   ],
+   "why": "If you are outdoors or travelling this weekend, checking SAWS warnings can keep you safe from heat, storms and fires.",
+   "sources": [
+    {
+     "o": "citizen",
+     "name": "The Citizen",
+     "t": "Weather report",
+     "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-26-december-2026/"
+    }
+   ],
+   "quiz": {
+    "q": "What level is the thunderstorm warning?",
+    "options": [
+     "Level 9",
+     "Level 2",
+     "Level 5"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "How do you beat the heat in December?",
+    "options": [
+     "Swimming",
+     "Staying indoors",
+     "Ice cream",
+     "Shade and water"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "us-storms-travel",
+   "topic": "world",
+   "where": "United States",
+   "short": "Storms and floods hit US Christmas travel",
+   "summary": [
+    "Winter storms across the US caused more than 700 flight cancellations and 7,600 delays on Christmas Day. Some areas got heavy snow, while parts of New England were warned of serious river flooding, and people near one river in Connecticut were told to leave their homes.",
+    "Over 200,000 homes and businesses lost power. Two deaths were linked to the storms. More than 121 million Americans were expected to travel over Christmas, and a forecaster said El Nino may have made the rain heavier."
+   ],
+   "why": "El Nino is also shaping our weather this summer, linking storms in the US, floods in Kinshasa and heat in SA.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "Explainer",
+     "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest"
+    }
+   ],
+   "quiz": {
+    "q": "About how many US flights were cancelled on Christmas Day?",
+    "options": [
+     "70",
+     "700",
+     "70,000"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you rather travel by road or plane in bad weather?",
+    "options": [
+     "Road",
+     "Plane",
+     "Stay home"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "raf-ruling",
+   "topic": "justice",
+   "where": "Pretoria",
+   "short": "Court limits Road Accident Fund payout",
+   "summary": [
+    "The High Court in Pretoria ordered the Road Accident Fund (RAF) to pay R26,240, not the R2 million the estate of a crash victim had asked for. The man was hurt in a 2017 crash and later died of natural causes in 2023, before part of his claim was settled.",
+    "The judge said the estate could only claim the wages he actually lost while he was alive, not money he might have earned in future. The RAF did not oppose the case, so the court also ordered it to pay legal costs."
+   ],
+   "why": "The RAF is funded by a levy on every litre of fuel, so how it pays claims affects road users and taxpayers across SA.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-25-court-orders-raf-to-pay-dead-crash-victims-estate-only-r26240-of-r2m-claim/"
+    }
+   ],
+   "quiz": {
+    "q": "How much did the court order the RAF to pay?",
+    "options": [
+     "R26,240",
+     "R2 million",
+     "Nothing"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Was the judge's decision fair?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "cuba-tensions",
+   "topic": "world",
+   "where": "Cuba and the Caribbean",
+   "short": "US warship spotted near Cuba",
+   "summary": [
+    "A US Navy ship was filmed about 12km off Cuba's coast, and Reuters says it checked the video. President Trump said he would decide within weeks whether military action against Cuba is needed, saying Cuba must not have weapons that threaten the US.",
+    "Cuba has promised to resist any attempt to overturn its government and called a neighbour's move 'total submission' to the US. Trinidad and Tobago downgraded ties with Cuba and is pulling its diplomats out. Cubans already face blackouts after the US cut off fuel supplies."
+   ],
+   "why": "Tension between a superpower and a small island nation could affect peace and trade across the world.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount"
+    }
+   ],
+   "quiz": {
+    "q": "Which country is pulling its diplomats out of Cuba?",
+    "options": [
+     "Jamaica",
+     "Trinidad and Tobago",
+     "Mexico"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "How should the US and Cuba solve their dispute?",
+    "options": [
+     "Talks",
+     "Pressure and sanctions",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "qaraqosh-christmas",
+   "topic": "culture",
+   "where": "Qaraqosh, Iraq",
+   "short": "Iraqi town lights Christmas flame again",
+   "summary": [
+    "Christians in Qaraqosh, a town in northern Iraq, held Christmas Eve Mass and lit a Christmas flame at the restored Great al-Tahira Church. This year marks 10 years since the town was liberated from the armed group ISIL.",
+    "Worshippers lit the flame in the same church courtyard where ISIL fighters once burned old manuscripts. For the community, the celebration was a sign that life has returned after years of rebuilding."
+   ],
+   "why": "It shows how communities can rebuild and keep their traditions alive even after war and destruction.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "Video",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226"
+    }
+   ],
+   "quiz": {
+    "q": "How many years since Qaraqosh was liberated?",
+    "options": [
+     "5",
+     "10",
+     "20"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Is it important to rebuild old buildings after war?",
+    "options": [
+     "Yes",
+     "No",
+     "People first, then buildings"
+    ]
+   },
+   "updates": []
+  }
+ ],
+ "glossary": {
+  "ceasefire": "An agreement to stop fighting for a while, often so people can talk about peace.",
+  "induction": "A training course that helps new people learn how to do their job.",
+  "vaccinations": "Jabs that teach your body to fight off a disease before you catch it.",
+  "export controls": "Rules that limit which products a country's companies may sell to other countries.",
+  "liberated": "Set free from people who had taken control by force.",
+  "estate": "Everything a person owned, which is handled for them after they die.",
+  "diplomats": "Officials who represent their country in another country and keep talks going.",
+  "El Nino": "A natural warming of the Pacific Ocean that changes rain and heat patterns around the world."
+ },
+ "games": {
+  "recap": [
+   {
+    "q": "Which race did Clarence Munyai hold the SA record in?",
+    "o": [
+     "100m",
+     "200m",
+     "400m"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which city was hit by deadly floods this week?",
+    "o": [
+     "Lagos",
+     "Nairobi",
+     "Kinshasa"
+    ],
+    "a": 2
+   },
+   {
+    "q": "What do the new US rules want to track?",
+    "o": [
+     "Advanced AI chips",
+     "Cars",
+     "Phone calls"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What share of KZN children miss routine vaccinations?",
+    "o": [
+     "About 1%",
+     "More than 14%",
+     "Half"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Who must attend a five-day course in early 2027?",
+    "o": [
+     "Councillors",
+     "Teachers",
+     "Taxi drivers"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which town first used a water rescue robot?",
+    "o": [
+     "Durban",
+     "Port Nolloth",
+     "Mossel Bay"
+    ],
+    "a": 2
+   }
+  ],
+  "fake": [
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "Mossel Bay replaces all lifeguards with robots from January",
+      "real": false
+     },
+     {
+      "h": "Drones, robots and rescue tech: the new wave of beach safety",
+      "real": true,
+      "o": "TimesLIVE"
+     }
+    ],
+    "tip": "When a story claims something huge changes overnight, look for the official who announced it."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "SAWS to name every heatwave after a Springbok player",
+      "real": false
+     },
+     {
+      "h": "Athlete Clarence Munyai dies on Christmas Eve, aged 28",
+      "real": true,
+      "o": "TimesLIVE"
+     },
+     {
+      "h": "Concerns over 14 percent of children in KZN not receiving routine vaccinations",
+      "real": true,
+      "o": "EWN"
+     }
+    ],
+    "tip": "Fun-sounding headlines spread fast, so check whether the organisation posted it on its own website."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "Vatican to stream Christmas Mass only on TikTok from 2027",
+      "real": false
+     }
+    ],
+    "tip": "If only one unknown site carries a story about a big institution, it is probably not true."
+   }
+  ],
+  "connections": {
+   "groups": [
+    {
+     "name": "Weather warnings",
+     "words": [
+      "HAIL",
+      "FLOOD",
+      "HEAT",
+      "WIND"
+     ],
+     "lvl": 0
+    },
+    {
+     "name": "Athletics words",
+     "words": [
+      "TRACK",
+      "RECORD",
+      "SPRINT",
+      "RELAY"
+     ],
+     "lvl": 1
+    },
+    {
+     "name": "Beach rescue gear",
+     "words": [
+      "ROBOT",
+      "BUOY",
+      "CAMERA",
+      "WATCH"
+     ],
+     "lvl": 2
+    },
+    {
+     "name": "Leaders in this week’s news",
+     "words": [
+      "POPE",
+      "KING",
+      "MAYOR",
+      "GOVERNOR"
+     ],
+     "lvl": 3
+    }
+   ],
+   "note": "Every group links to a story in today’s edition, from Boxing Day weather to Christmas messages."
+  },
+  "word": {
+   "answer": "FLOOD",
+   "hint": "What happens when rivers overflow after days of heavy rain.",
+   "story": "kinshasa-floods",
+   "why": "Floods in Kinshasa killed at least 115 people this week."
+  }
+ }
+}
