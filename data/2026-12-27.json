@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "updated": "2026-12-27T03:40:35.151Z",
+ "updated": "2026-12-27T09:57:43.386Z",
  "top": [
   "proteas-centurion-collapse",
   "dropout-to-phd",
@@ -43,6 +43,12 @@
      "name": "IOL",
      "t": "News report",
      "url": "https://iol.co.za/sport/cricket/proteas/2026-12-26-proteas-left-with-mountain-to-climb-after-centurion-boxing-day-batting-collapse/"
+    },
+    {
+     "o": "vavel",
+     "name": "VAVEL",
+     "t": "Latest update",
+     "url": "https://www.vavel.com/en/cricket/2026/12/27/1285217-south-africa-vs-england-2nd-test-day-2-live-proteas-cricket-scorecard-wickets-and-centurion-upd.html"
     }
    ],
    "quiz": {
@@ -62,7 +68,12 @@
      "No chance"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2026-12-27",
+     "x": "Day two: Kagiso Rabada took two early wickets and England slipped to 63 for 3, still 184 runs behind."
+    }
+   ]
   },
   {
    "id": "dropout-to-phd",
@@ -155,6 +166,12 @@
      "name": "Al Jazeera",
      "t": "News report",
      "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election"
+    },
+    {
+     "o": "france24",
+     "name": "France 24 (AP)",
+     "t": "Latest update",
+     "url": "https://uk.news.yahoo.com/polls-open-serbian-presidential-vote-075449313.html"
     }
    ],
    "quiz": {
@@ -174,7 +191,12 @@
      "Depends"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2026-12-27",
+     "x": "Polls opened at 7am and close at 8pm local time (9pm in SA). Saicic is seen as the clear frontrunner."
+    }
+   ]
   },
   {
    "id": "sudan-ethiopia-border",
@@ -229,6 +251,12 @@
      "name": "Al Jazeera",
      "t": "News report",
      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
+    },
+    {
+     "o": "businessstandard",
+     "name": "Business Standard (PTI)",
+     "t": "Latest update",
+     "url": "https://www.business-standard.com/india-news/sheikh-hasina-to-arrive-in-kolkata-today-security-tightened-along-border-126122700179_1.html"
     }
    ],
    "quiz": {
@@ -248,7 +276,12 @@
      "Never"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2026-12-27",
+     "x": "Hasina is expected in Kolkata today before heading to the border on Monday. India has tightened security at the crossing."
+    }
+   ]
   },
   {
    "id": "uganda-muntu-freed",
