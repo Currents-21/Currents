@@ -1,0 +1,768 @@
+{
+ "date": "2026-12-27",
+ "updated": "2026-12-27T03:40:35.151Z",
+ "top": [
+  "proteas-centurion-collapse",
+  "dropout-to-phd",
+  "ebola-7000-deaths",
+  "serbia-votes-president",
+  "sudan-ethiopia-border"
+ ],
+ "more": [
+  "hasina-return-protests",
+  "uganda-muntu-freed",
+  "paraguay-el-nino-evacuation",
+  "asylum-appeals-backlog",
+  "k9-ogi-finds-girl",
+  "doonside-beach-closed",
+  "russel-molefe-dies",
+  "epl-gambling-sponsor-ban",
+  "woolworths-new-stores",
+  "marsh-psl-record"
+ ],
+ "stories": [
+  {
+   "id": "proteas-centurion-collapse",
+   "topic": "sport",
+   "where": "Centurion, Gauteng",
+   "short": "Proteas bowled out for 247 on Boxing Day",
+   "summary": [
+    "The second Test between South Africa and England started at SuperSport Park on Boxing Day. Captain Temba Bavuma won the toss and chose to bat, but three wickets fell in the first 10 overs. Aiden Markram was bowled for a duck by Ollie Robinson's fourth ball.",
+    "Bavuma fought back with 84, helped by Ryan Rickelton (43) and Marco Jansen (36), but the Proteas were all out for 247. Dan Lawrence took 3 for 24. England, who lead the three-match series 1-0, ended the day on 8 without loss."
+   ],
+   "why": "The Proteas need to win this Test to keep the series alive, and Bavuma's fight shows how one player can steady a team in trouble.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/sport/cricket/2026-12-26-england-seamers-punish-brainless-proteas-top-order/"
+    },
+    {
+     "o": "iol",
+     "name": "IOL",
+     "t": "News report",
+     "url": "https://iol.co.za/sport/cricket/proteas/2026-12-26-proteas-left-with-mountain-to-climb-after-centurion-boxing-day-batting-collapse/"
+    }
+   ],
+   "quiz": {
+    "q": "How many runs did Temba Bavuma score?",
+    "options": [
+     "43",
+     "36",
+     "84"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Can the Proteas still win this Test?",
+    "options": [
+     "Yes, easily",
+     "Maybe",
+     "No chance"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "dropout-to-phd",
+   "topic": "education",
+   "where": "Mthatha, Eastern Cape",
+   "short": "From Grade 9 dropout to PhD lecturer",
+   "summary": [
+    "Lusanda Ncisana grew up in Mthatha's Ngangelizwe township and left school after Grade 9. Two years on he went back, worked for two years, then studied a BSc at the University of Fort Hare. When NSFAS problems blocked his second year, he kept going to classes and asked the Eastern Cape Premier's office for help.",
+    "He later earned a PhD in Crop Science at UKZN, showing that some forage radish types can grow well with much less water. He now lectures at the University of Limpopo. He calls his mindset \"active hope\": believing things can improve, and then acting to make it happen."
+   ],
+   "why": "His story shows that leaving school or hitting money problems doesn't have to end your education, especially if you keep asking for help.",
+   "sources": [
+    {
+     "o": "iol",
+     "name": "IOL",
+     "t": "News report",
+     "url": "https://iol.co.za/news/south-africa/2026-12-26-from-grade-9-dropout-to-phd-how-active-hope-helped-lusanda-ncisana-on-his-educational-journey/"
+    }
+   ],
+   "quiz": {
+    "q": "What did his PhD research study?",
+    "options": [
+     "Radish crops and water",
+     "Solar power",
+     "Ocean fish"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "What helps you most when school gets hard?",
+    "options": [
+     "Family",
+     "Friends",
+     "Teachers",
+     "My own drive"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "ebola-7000-deaths",
+   "topic": "health",
+   "where": "Eastern DR Congo",
+   "short": "Ebola deaths in DR Congo pass 7,000",
+   "summary": [
+    "DR Congo's health ministry said on Saturday that 7,021 people have died from Ebola out of 13,946 confirmed cases. The outbreak was declared in Ituri province in May. It is caused by the rare Bundibugyo virus, which has no approved vaccine or treatment, though a new vaccine is being tested.",
+    "It is now the second-largest Ebola outbreak ever recorded, after West Africa's in 2014 to 2016. Most new cases are in North Kivu, where fighting between the army and rebel groups makes it hard for health workers to reach people. The WHO has called for a ceasefire so they can work safely."
+   ],
+   "why": "Diseases don't stop at borders, and this outbreak shows how war makes it harder to protect people's health across Africa.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
+    }
+   ],
+   "quiz": {
+    "q": "Which virus is causing this outbreak?",
+    "options": [
+     "Zaire virus",
+     "Bundibugyo virus",
+     "Marburg virus"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should SA send more health help to DR Congo?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "serbia-votes-president",
+   "topic": "world",
+   "where": "Serbia",
+   "short": "Serbia votes for a new president today",
+   "summary": [
+    "Serbians vote today in a snap presidential election after Aleksandar Vucic resigned in September. About 6.45 million people can vote. The main candidates are professor Radomir Saicic of the Student List, businessman Bogoljub Karic and interior minister Ivica Dacic. If nobody gets over half the votes, a runoff is likely on 10 January.",
+    "Student-led protests began in 2024 after a railway station roof collapsed in Novi Sad and killed 16 people. In October the Student List won a majority in parliament. Vucic's party, the SNS, is boycotting this vote, saying conditions for a fair election are not in place."
+   ],
+   "why": "In Serbia, protests that began with students grew into a movement that now shapes the country's government.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election"
+    }
+   ],
+   "quiz": {
+    "q": "What started the protests in Serbia?",
+    "options": [
+     "A railway roof collapse",
+     "A football match",
+     "A flood"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should young people get more say in politics?",
+    "options": [
+     "Yes",
+     "No",
+     "Depends"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "sudan-ethiopia-border",
+   "topic": "world",
+   "where": "Sudan-Ethiopia border",
+   "short": "Sudan accuses Ethiopia of helping RSF fighters",
+   "summary": [
+    "Sudan's foreign minister says Ethiopia is attacking Sudan through the Rapid Support Forces (RSF), and called it a \"declaration of war\". Fighting has hit the al-Qallabat border crossing in eastern Sudan, and Sudan has closed it. Hundreds of people fled from a refugee camp area into Ethiopia.",
+    "Ethiopia denies being involved and says it won't let either side use its land. The RSF also says Ethiopia is not involved. Sudan's war between the army and the RSF began in April 2023 and has forced nearly 14 million people from their homes. The UN Security Council meets on Monday."
+   ],
+   "why": "If Sudan's war spreads to its neighbours, more people across Africa could lose their homes and be pushed into crisis.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+    }
+   ],
+   "quiz": {
+    "q": "What does Ethiopia say about the claims?",
+    "options": [
+     "It admits them",
+     "It denies them",
+     "It has said nothing"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should African leaders do more to end Sudan's war?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "hasina-return-protests",
+   "topic": "world",
+   "where": "Bangladesh",
+   "short": "Bangladesh tense before ex-leader Hasina's planned return",
+   "summary": [
+    "Former Bangladesh prime minister Sheikh Hasina, who has lived in India since being forced from power in August 2024, plans to return by land on Monday. Her supporters in the banned Awami League called a two-day \"lockdown\", and police say about 15,000 people gathered in Faridpur. Some protesters blocked roads and set tyres alight.",
+    "The government says she can only come back through extradition to face charges. She was sentenced to death in her absence for crimes against humanity, which she denies. Police and rights groups say at least 26 people have died in political clashes since November."
+   ],
+   "why": "It shows how deeply divided a country can become after a government is pushed out by protests.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
+    }
+   ],
+   "quiz": {
+    "q": "Where has Hasina been living?",
+    "options": [
+     "India",
+     "Pakistan",
+     "UK"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should former leaders face trial in their own country?",
+    "options": [
+     "Always",
+     "Sometimes",
+     "Never"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "uganda-muntu-freed",
+   "topic": "world",
+   "where": "Uganda",
+   "short": "Ugandan opposition leader freed without charge",
+   "summary": [
+    "Gregory Mugisha Muntu, a former head of Uganda's army who now leads the opposition Alliance for National Transformation (ANT), has been released. The military detained him on 15 December over alleged \"subversive activities\". His party says he was freed overnight without charge and is home with his family.",
+    "Muntu helped bring President Yoweri Museveni to power in 1986 but later became a critic. Army chief Muhoozi Kainerugaba, Museveni's son, said Muntu was held on his orders. The military did not immediately comment on why he was released."
+   ],
+   "why": "Whether opposition leaders can speak freely tells us a lot about democracy in our region.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/africa/2026-12-26-detained-former-ugandan-military-chief-and-opposition-leader-released/"
+    }
+   ],
+   "quiz": {
+    "q": "How long was Muntu held?",
+    "options": [
+     "About ten days",
+     "Two years",
+     "One night"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should armies be allowed to detain politicians?",
+    "options": [
+     "Never",
+     "Only with a court order",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "paraguay-el-nino-evacuation",
+   "topic": "environment",
+   "where": "Alberdi, Paraguay",
+   "short": "Paraguay evacuates whole town before floods",
+   "summary": [
+    "Paraguay is evacuating Alberdi, a town of about 7,500 people south of the capital Asuncion. Heavy rain linked to El Niño has pushed the Paraguay River to historic levels, and floodwater threatens the only road out of town. The army and police are helping move people and find them shelter.",
+    "Paraguay declared a \"climate catastrophe\" on 23 December. The government says El Niño has already forced 50,000 people from their homes across the country. The UN expects El Niño, which is causing extreme weather across the Americas, to peak in January."
+   ],
+   "why": "El Niño also affects southern Africa's weather, often bringing drought, so it matters for our water and food too.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding"
+    }
+   ],
+   "quiz": {
+    "q": "Why is Alberdi being evacuated?",
+    "options": [
+     "A volcano",
+     "Rising river water",
+     "A heatwave"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Is SA ready for extreme weather?",
+    "options": [
+     "Yes",
+     "Partly",
+     "No"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "asylum-appeals-backlog",
+   "topic": "justice",
+   "where": "South Africa",
+   "short": "Home Affairs has 137,761 asylum appeals waiting",
+   "summary": [
+    "Home Affairs Minister Leon Schreiber says 137,761 asylum appeals are still waiting to be decided by the Refugee Appeals Authority. Many have waited longer than the normal 180 days. He gave the figures in a written reply to an MK Party MP in Parliament.",
+    "Schreiber said the backlog was once 161,000 cases. To speed things up, the department has brought in advocates in Tshwane, Cape Town and Musina, set targets for appeal members and is moving processes online. It has finalised 4,776 appeal decisions so far."
+   ],
+   "why": "Long waits leave people stuck without certainty, and a fair, quick system matters for everyone living in South Africa.",
+   "sources": [
+    {
+     "o": "iol",
+     "name": "IOL",
+     "t": "News report",
+     "url": "https://iol.co.za/news/south-africa/2026-12-26-home-affairs-faces-backlog-of-137761-asylum-appeals-as-waiting-periods-exceed-180-days/"
+    }
+   ],
+   "quiz": {
+    "q": "How big was the backlog at first?",
+    "options": [
+     "16,100 cases",
+     "161,000 cases",
+     "1.6 million cases"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should government use more tech to clear backlogs?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "k9-ogi-finds-girl",
+   "topic": "justice",
+   "where": "Eastern Cape",
+   "short": "Police dog Ogi finds missing toddler alive",
+   "summary": [
+    "A three-year-old girl who went missing on 22 December in Thafalehashe in the Eastern Cape has been found alive. She had spent two nights outside in heavy rain without food or water. Searchers had been looking for more than 24 hours.",
+    "Then Ogi, a five-year-old Belgian Shepherd from the Mthatha police K9 unit, joined the search with his handler, Sgt Zongezile Katikati. They found her in thick bush in less than an hour. She was weak and confused and was taken to hospital."
+   ],
+   "why": "It's a reminder of how trained police dogs and their handlers save lives, and why a missing child must be reported quickly.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/2026-12-26-k9-tracker-dog-finds-missing-three-year-old-girl-alive-after-two-day-search/"
+    }
+   ],
+   "quiz": {
+    "q": "What breed is Ogi?",
+    "options": [
+     "Labrador",
+     "German Shepherd",
+     "Belgian Shepherd"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Would you like to work with police dogs?",
+    "options": [
+     "Yes!",
+     "Maybe",
+     "No"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "doonside-beach-closed",
+   "topic": "environment",
+   "where": "Durban, KwaZulu-Natal",
+   "short": "Doonside Beach closed after shark nets wash out",
+   "summary": [
+    "eThekwini Municipality has closed Doonside Beach for swimming after strong currents and rough seas washed away its shark nets. The KwaZulu-Natal Sharks Board is on site but hasn't been able to put the nets back yet. Reunion Beach is also closed because of water quality worries.",
+    "Twenty-one other Durban beaches are open from 6am to 6:30pm, including uMhlanga Main, North Beach and Toti Main. The city asks swimmers to stay in marked areas, listen to lifeguards and always keep an eye on children."
+   ],
+   "why": "If you're heading to a KZN beach these holidays, check which ones are safe before you swim.",
+   "sources": [
+    {
+     "o": "iol",
+     "name": "IOL",
+     "t": "News report",
+     "url": "https://iol.co.za/news/south-africa/2026-12-26-ethekwini-municipality-announces-doonside-beach-closure-after-shark-nets-wash-out/"
+    }
+   ],
+   "quiz": {
+    "q": "What washed out the shark nets?",
+    "options": [
+     "Strong currents and rough seas",
+     "A ship",
+     "Sharks"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Beach or pool these holidays?",
+    "options": [
+     "Beach",
+     "Pool",
+     "Neither"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "russel-molefe-dies",
+   "topic": "culture",
+   "where": "Limpopo",
+   "short": "Award-winning journalist Russel Molefe dies at 57",
+   "summary": [
+    "Veteran journalist Russel Molefe died on Christmas Day at Donald Fraser Hospital in Limpopo, aged 57, his family said. They have not yet given a cause of death and asked for privacy.",
+    "Over more than 30 years he worked for the Sowetan, City Press, The New Age, IOL and News24, and was freelancing when he died. He won the SAB Environmental Journalism Award twice and was known for telling the stories of communities, especially in Limpopo."
+   ],
+   "why": "Journalists like Molefe make sure the stories of rural communities are heard, which is how news apps like this one exist.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/2026-12-26-award-winning-journalist-russel-molefe-dies-aged-57/"
+    }
+   ],
+   "quiz": {
+    "q": "Which award did he win twice?",
+    "options": [
+     "A sports award",
+     "An environmental journalism award",
+     "A music award"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you like to be a journalist?",
+    "options": [
+     "Yes",
+     "Maybe",
+     "No"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "epl-gambling-sponsor-ban",
+   "topic": "sport",
+   "where": "United Kingdom",
+   "short": "UK bans unlicensed betting sponsors in Premier League",
+   "summary": [
+    "The British government is banning unlicensed gambling companies from sponsoring Premier League clubs. The ban covers shirts and sleeves, pitch-side boards, stadium signs and naming rights, and it also applies to existing deals. Breaking the rule will be a criminal offence.",
+    "The government says unlicensed firms use famous clubs to look trustworthy, and it wants to protect fans from gambling harm and fraud. Culture secretary Lisa Nandy said it was about making sure \"everyone plays by the rules\"."
+   ],
+   "why": "Many SA teens follow the Premier League, and betting ads on screens can make gambling look normal and harmless when it isn't.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/sport/soccer/2026-12-26-unlicensed-gambling-firms-face-premier-league-sponsorship-ban-from-2027/"
+    }
+   ],
+   "quiz": {
+    "q": "What happens to clubs that break the rule?",
+    "options": [
+     "Nothing",
+     "They lose points",
+     "It is a criminal offence"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Should SA ban betting ads in sport?",
+    "options": [
+     "Yes",
+     "No",
+     "Only near kids"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "woolworths-new-stores",
+   "topic": "economy",
+   "where": "South Africa",
+   "short": "Woolworths revamps stores as grocery battle heats up",
+   "summary": [
+    "Woolworths is rolling out a new store style with more services, like free tailoring for clothes bought in store, beauty treatments and free skin analysis. Food sections get bigger bakeries, cheese and fish counters, and a tasting bar. The first Gauteng Food Emporium, at Dainfern Square, even has a sushi counter.",
+    "The company spent R2.4 billion on its stores and systems in its 2026 financial year. Its food sales rose 5.7% in the year to June. Shops are adding extras like these as competition for richer shoppers gets tougher."
+   ],
+   "why": "How shops compete affects prices, the jobs they create and what's on offer at your local mall.",
+   "sources": [
+    {
+     "o": "iol",
+     "name": "IOL",
+     "t": "News report",
+     "url": "https://iol.co.za/business/economy/2026-12-26-woolworths-gives-its-stores-a-makeover-as-premium-grocery-competition-heats-up/"
+    }
+   ],
+   "quiz": {
+    "q": "How much did Woolworths spend in its 2026 financial year?",
+    "options": [
+     "R24 million",
+     "R2.4 billion",
+     "R240 billion"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Do fancy store extras make you shop somewhere?",
+    "options": [
+     "Yes",
+     "No",
+     "Only low prices matter"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "marsh-psl-record",
+   "topic": "sport",
+   "where": "Pakistan and Australia",
+   "short": "Mitchell Marsh swaps IPL for record PSL deal",
+   "summary": [
+    "Australian T20 captain Mitchell Marsh is leaving India's IPL for Pakistan's PSL. He signed a three-season deal with the Hyderabad Kingsmen worth $8.47 million, about R150 million. Pakistani newspaper Dawn says that makes him the highest-paid player in PSL history.",
+    "Marsh, 35, says the PSL's shorter season gives him more time at home after the birth of his second child. He also wants to play in coming World Cups and maybe the 2028 Los Angeles Olympics. He called the move an amazing opportunity for his family."
+   ],
+   "why": "T20 leagues are changing cricket careers fast, and the money on offer shapes where young players dream of playing.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/sport/cricket/2026-12-26-marsh-leaves-ipl-for-record-847-million-psl-deal/"
+    }
+   ],
+   "quiz": {
+    "q": "Which team did Marsh sign for?",
+    "options": [
+     "Lucknow Super Giants",
+     "Mumbai Indians",
+     "Hyderabad Kingsmen"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Family time or more money?",
+    "options": [
+     "Family time",
+     "More money",
+     "Both!"
+    ]
+   },
+   "updates": []
+  }
+ ],
+ "glossary": {
+  "outbreak": "When a disease suddenly spreads to many people in one area.",
+  "runoff": "A second round of voting between the top two candidates when nobody wins outright.",
+  "boycotting": "Refusing to take part in something as a protest.",
+  "extradition": "When one country officially hands a person over to another country to face charges.",
+  "asylum": "Protection a country gives someone who has fled danger in their home country.",
+  "El Niño": "A natural warming of the Pacific Ocean that changes weather around the world.",
+  "subversive": "Trying to weaken or overthrow a government or system.",
+  "backlog": "A pile of work that has built up and still needs to be done."
+ },
+ "games": {
+  "recap": [
+   {
+    "q": "Who scored 84 for the Proteas on Boxing Day?",
+    "o": [
+     "Aiden Markram",
+     "Temba Bavuma",
+     "Marco Jansen"
+    ],
+    "a": 1
+   },
+   {
+    "q": "How many Ebola deaths has DR Congo now recorded?",
+    "o": [
+     "More than 7,000",
+     "About 700",
+     "About 70,000"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What does Lusanda Ncisana call his mindset?",
+    "o": [
+     "Lucky hope",
+     "Quiet hope",
+     "Active hope"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which party is boycotting Serbia's election?",
+    "o": [
+     "The Student List",
+     "Vucic's SNS",
+     "The Socialist Party"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which weather pattern is flooding Paraguay?",
+    "o": [
+     "El Niño",
+     "La Niña",
+     "A hurricane"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which Durban beach closed after its shark nets washed out?",
+    "o": [
+     "uMhlanga Main",
+     "North Beach",
+     "Doonside"
+    ],
+    "a": 2
+   }
+  ],
+  "fake": [
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Ebola death toll surpasses 7,000 in DR Congo",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "Centurion pitch to be painted blue for the rest of the England series",
+      "real": false
+     },
+     {
+      "h": "England seamers punish brainless Proteas top order",
+      "real": true,
+      "o": "TimesLIVE"
+     }
+    ],
+    "tip": "Real sports stories report what happened on the field; strange rule changes need an official source."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Knysna to give free swimming pools to homes that save the most water",
+      "real": false
+     },
+     {
+      "h": "K9 tracker dog finds missing three-year-old girl alive after two-day search",
+      "real": true,
+      "o": "TimesLIVE"
+     },
+     {
+      "h": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+      "real": true,
+      "o": "Al Jazeera"
+     }
+    ],
+    "tip": "If a story contradicts itself, like giving away pools during water limits, it's probably fake."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Marsh leaves IPL for record $8.47m PSL deal",
+      "real": true,
+      "o": "TimesLIVE"
+     },
+     {
+      "h": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "Premier League to let fans vote on every penalty from 2027",
+      "real": false
+     }
+    ],
+    "tip": "Search the headline: if no trusted outlet reports it, be suspicious."
+   }
+  ],
+  "connections": {
+   "groups": [
+    {
+     "name": "Cricket words",
+     "words": [
+      "WICKET",
+      "BOWLER",
+      "STUMPS",
+      "TOSS"
+     ],
+     "lvl": 0
+    },
+    {
+     "name": "Election words",
+     "words": [
+      "BALLOT",
+      "RUNOFF",
+      "VOTER",
+      "POLL"
+     ],
+     "lvl": 1
+    },
+    {
+     "name": "In today's water stories",
+     "words": [
+      "RIVER",
+      "TANKER",
+      "NETS",
+      "CURRENT"
+     ],
+     "lvl": 2
+    },
+    {
+     "name": "___BOARD",
+     "words": [
+      "SCORE",
+      "SURF",
+      "KEY",
+      "CARD"
+     ],
+     "lvl": 3
+    }
+   ],
+   "note": "Today's stories cover a cricket Test, Serbia's election, floods and Durban's Sharks Board."
+  },
+  "word": {
+   "answer": "EBOLA",
+   "hint": "A dangerous virus spreading in eastern DR Congo.",
+   "story": "ebola-7000-deaths",
+   "why": "The outbreak has now killed more than 7,000 people."
+  }
+ }
+}

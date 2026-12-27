@@ -1,211 +1,136 @@
 {
- "date": "2026-12-26",
- "updated": "2026-12-26T11:57:18+02:00",
+ "date": "2026-12-27",
+ "updated": "2026-12-27T03:40:35.151Z",
  "top": [
-  "munyai-dies",
-  "kinshasa-floods",
-  "ai-chip-bill",
-  "kzn-vaccinations",
-  "councillor-training"
+  "proteas-centurion-collapse",
+  "dropout-to-phd",
+  "ebola-7000-deaths",
+  "serbia-votes-president",
+  "sudan-ethiopia-border"
  ],
  "more": [
-  "finland-russian-missile",
-  "kyiv-truce-ends",
-  "pope-christmas",
-  "king-charles-tech",
-  "holiday-scam",
-  "beach-rescue-robot",
-  "boxing-day-weather",
-  "us-storms-travel",
-  "raf-ruling",
-  "cuba-tensions",
-  "qaraqosh-christmas"
+  "hasina-return-protests",
+  "uganda-muntu-freed",
+  "paraguay-el-nino-evacuation",
+  "asylum-appeals-backlog",
+  "k9-ogi-finds-girl",
+  "doonside-beach-closed",
+  "russel-molefe-dies",
+  "epl-gambling-sponsor-ban",
+  "woolworths-new-stores",
+  "marsh-psl-record"
  ],
  "stories": [
   {
-   "id": "munyai-dies",
+   "id": "proteas-centurion-collapse",
    "topic": "sport",
-   "where": "Johannesburg, South Africa",
-   "short": "SA sprint record holder Clarence Munyai dies",
+   "where": "Centurion, Gauteng",
+   "short": "Proteas bowled out for 247 on Boxing Day",
    "summary": [
-    "Clarence Munyai, who holds South Africa's men's 200m record, has died at the age of 28. His family confirmed that he passed away on Thursday, 24 December. They have not shared a cause of death and have asked for privacy while they plan the funeral.",
-    "Munyai ran 200m in 19.69 seconds at the SA Championships in Pretoria in 2018, and nobody in South Africa has run faster since. He competed at two Olympic Games. His family called him a much-loved son and brother, and the athletics world has shared tributes."
+    "The second Test between South Africa and England started at SuperSport Park on Boxing Day. Captain Temba Bavuma won the toss and chose to bat, but three wickets fell in the first 10 overs. Aiden Markram was bowled for a duck by Ollie Robinson's fourth ball.",
+    "Bavuma fought back with 84, helped by Ryan Rickelton (43) and Marco Jansen (36), but the Proteas were all out for 247. Dan Lawrence took 3 for 24. England, who lead the three-match series 1-0, ended the day on 8 without loss."
    ],
-   "why": "Munyai inspired many young South African runners, and his national record still stands as the target for the next generation of sprinters.",
+   "why": "The Proteas need to win this Test to keep the series alive, and Bavuma's fight shows how one player can steady a team in trouble.",
    "sources": [
     {
      "o": "timeslive",
      "name": "TimesLIVE",
      "t": "News report",
-     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-25-athlete-clarence-munyai-dies-on-christmas-eve-aged-28/"
+     "url": "https://www.timeslive.co.za/sport/cricket/2026-12-26-england-seamers-punish-brainless-proteas-top-order/"
     },
     {
-     "o": "ewn",
-     "name": "EWN",
+     "o": "iol",
+     "name": "IOL",
      "t": "News report",
-     "url": "https://www.ewn.co.za/2026/12/25/sa-mourns-passing-of-athletic-sprinter-clarence-munyai"
+     "url": "https://iol.co.za/sport/cricket/proteas/2026-12-26-proteas-left-with-mountain-to-climb-after-centurion-boxing-day-batting-collapse/"
     }
    ],
    "quiz": {
-    "q": "What is Munyai's 200m record time?",
+    "q": "How many runs did Temba Bavuma score?",
     "options": [
-     "20.01 seconds",
-     "19.69 seconds",
-     "19.19 seconds"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Should SA name a school sports award after him?",
-    "options": [
-     "Yes",
-     "No",
-     "Not sure"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "kinshasa-floods",
-   "topic": "environment",
-   "where": "Kinshasa, DR Congo",
-   "short": "Floods kill at least 115 in Kinshasa",
-   "summary": [
-    "Days of heavy rain caused deadly floods in Kinshasa, the capital of the Democratic Republic of Congo, from Monday to Thursday. Local authorities say at least 115 people died, 12 are missing and about 5,600 households were affected. At least 10 clinics were damaged.",
-    "The Ndjili River and a smaller river overflowed, and walls collapsed in landslides. Kinshasa has nearly 17 million people, and many live along riverbanks because the city has grown fast while drains and roads have not kept up. Forecasters expect heavy rain until at least February."
-   ],
-   "why": "Fast-growing African cities, including ours, face the same mix of heavy storms and weak drainage, so Kinshasa shows why planning matters.",
-   "sources": [
-    {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
-     "t": "News report",
-     "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households"
-    }
-   ],
-   "quiz": {
-    "q": "Which river overflowed in Kinshasa?",
-    "options": [
-     "The Nile",
-     "The Limpopo",
-     "The Ndjili"
+     "43",
+     "36",
+     "84"
     ],
     "a": 2
    },
    "poll": {
-    "q": "Who should do most to prevent city floods?",
+    "q": "Can the Proteas still win this Test?",
     "options": [
-     "Government",
-     "Residents",
-     "Both together"
+     "Yes, easily",
+     "Maybe",
+     "No chance"
     ]
    },
    "updates": []
   },
   {
-   "id": "ai-chip-bill",
-   "topic": "tech",
-   "where": "Washington, USA",
-   "short": "US law to track powerful AI chips",
+   "id": "dropout-to-phd",
+   "topic": "education",
+   "where": "Mthatha, Eastern Cape",
+   "short": "From Grade 9 dropout to PhD lecturer",
    "summary": [
-    "The US Congress has unanimously passed the Export Controls Modernisation Act, and President Donald Trump says he will sign it. The law would make companies add tracking to the most advanced computer chips, check where they end up, and report any that are sent somewhere they should not go.",
-    "Supporters say it stops top AI chips reaching China. China says the US is turning trade and technology into weapons and promised to hit back if it becomes law. Japan and the Netherlands, home to big chip-tool makers, also raised concerns. Fines would rise to $1.2 million."
+    "Lusanda Ncisana grew up in Mthatha's Ngangelizwe township and left school after Grade 9. Two years on he went back, worked for two years, then studied a BSc at the University of Fort Hare. When NSFAS problems blocked his second year, he kept going to classes and asked the Eastern Cape Premier's office for help.",
+    "He later earned a PhD in Crop Science at UKZN, showing that some forage radish types can grow well with much less water. He now lectures at the University of Limpopo. He calls his mindset \"active hope\": believing things can improve, and then acting to make it happen."
    ],
-   "why": "AI chips power the apps and tools teens use every day, and fights over who gets them can change prices and who leads in technology.",
+   "why": "His story shows that leaving school or hitting money problems doesn't have to end your education, especially if you keep asking for help.",
    "sources": [
     {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
-     "t": "Explainer",
-     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+     "o": "iol",
+     "name": "IOL",
+     "t": "News report",
+     "url": "https://iol.co.za/news/south-africa/2026-12-26-from-grade-9-dropout-to-phd-how-active-hope-helped-lusanda-ncisana-on-his-educational-journey/"
     }
    ],
    "quiz": {
-    "q": "What would the law make chipmakers add?",
+    "q": "What did his PhD research study?",
     "options": [
-     "Tracking",
-     "Price tags",
-     "Solar panels"
+     "Radish crops and water",
+     "Solar power",
+     "Ocean fish"
     ],
     "a": 0
    },
    "poll": {
-    "q": "Should countries limit who can buy AI chips?",
+    "q": "What helps you most when school gets hard?",
     "options": [
-     "Yes",
-     "No",
-     "Only in some cases",
-     "Not sure"
+     "Family",
+     "Friends",
+     "Teachers",
+     "My own drive"
     ]
    },
    "updates": []
   },
   {
-   "id": "kzn-vaccinations",
+   "id": "ebola-7000-deaths",
    "topic": "health",
-   "where": "KwaZulu-Natal",
-   "short": "KZN worried as babies miss vaccinations",
+   "where": "Eastern DR Congo",
+   "short": "Ebola deaths in DR Congo pass 7,000",
    "summary": [
-    "KwaZulu-Natal's Health MEC Nomagugu Simelane says more than 14% of children in the province are not getting their routine vaccinations. She spoke while visiting St Mary's Hospital in Pinetown on Christmas Day, where she welcomed some of the 69 babies born in KZN by midday.",
-    "The province's vaccination rate is about 85%, but it wants at least 90%. Simelane said more parents are choosing not to vaccinate and some children miss their scheduled jabs. She warned that unvaccinated children can get diseases that cause serious illness, disability or death."
+    "DR Congo's health ministry said on Saturday that 7,021 people have died from Ebola out of 13,946 confirmed cases. The outbreak was declared in Ituri province in May. It is caused by the rare Bundibugyo virus, which has no approved vaccine or treatment, though a new vaccine is being tested.",
+    "It is now the second-largest Ebola outbreak ever recorded, after West Africa's in 2014 to 2016. Most new cases are in North Kivu, where fighting between the army and rebel groups makes it hard for health workers to reach people. The WHO has called for a ceasefire so they can work safely."
    ],
-   "why": "Vaccines protect whole communities, including younger siblings, and enough people need to be vaccinated to stop dangerous diseases spreading.",
+   "why": "Diseases don't stop at borders, and this outbreak shows how war makes it harder to protect people's health across Africa.",
    "sources": [
     {
-     "o": "ewn",
-     "name": "EWN",
+     "o": "aljazeera",
+     "name": "Al Jazeera",
      "t": "News report",
-     "url": "https://www.ewn.co.za/concerns-over-14-percent-of-children-in-kzn-not-receiving-routine-vaccinations"
+     "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
     }
    ],
    "quiz": {
-    "q": "What vaccination rate does KZN want to reach?",
+    "q": "Which virus is causing this outbreak?",
     "options": [
-     "At least 90%",
-     "75%",
-     "50%"
-    ],
-    "a": 0
-   },
-   "poll": {
-    "q": "Should schools teach more about how vaccines work?",
-    "options": [
-     "Yes",
-     "No",
-     "Not sure"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "councillor-training",
-   "topic": "politics",
-   "where": "South Africa",
-   "short": "New councillors must go back to school",
-   "summary": [
-    "The South African Local Government Association (SALGA) says all new and returning councillors, chosen in November's local government elections, must attend a five-day induction course between January and March 2027. SALGA President Bheke Stofile urged councillors and political parties to take part.",
-    "The course covers ethical leadership, how municipalities are run, budgets and money, planning and holding officials accountable. SALGA pointed to National Treasury figures showing people and businesses owed municipalities R484 billion by March 2026, with most of it unpaid for more than 90 days."
-   ],
-   "why": "Councillors decide on water, roads, rubbish and electricity in your area, so how well they are trained affects daily life.",
-   "sources": [
-    {
-     "o": "sanews",
-     "name": "SAnews",
-     "t": "News report",
-     "url": "https://www.sanews.gov.za/south-africa/councillor-induction-programme-be-implemented-2027"
-    }
-   ],
-   "quiz": {
-    "q": "How long is the councillor course?",
-    "options": [
-     "One day",
-     "Five days",
-     "Six months"
+     "Zaire virus",
+     "Bundibugyo virus",
+     "Marburg virus"
     ],
     "a": 1
    },
    "poll": {
-    "q": "Should councillors pass a test before starting work?",
+    "q": "Should SA send more health help to DR Congo?",
     "options": [
      "Yes",
      "No",
@@ -215,163 +140,71 @@
    "updates": []
   },
   {
-   "id": "kyiv-truce-ends",
+   "id": "serbia-votes-president",
    "topic": "world",
-   "where": "Kyiv, Ukraine",
-   "short": "Missiles hit Kyiv after Christmas truce ends",
+   "where": "Serbia",
+   "short": "Serbia votes for a new president today",
    "summary": [
-    "A 48-hour Christmas ceasefire between Russia and Ukraine, brokered by the US, ended on Friday night. About an hour later, Russian missiles struck Kyiv, Ukraine's capital. The mayor told people to take cover, and there were reports of power and water cuts. Damage and injuries were not yet clear.",
-    "Ukraine had asked to extend the pause to 8 January, but Russia refused. Each side accused the other of breaking the truce. Two more 48-hour pauses are planned, for New Year and for Orthodox Christmas in early January."
+    "Serbians vote today in a snap presidential election after Aleksandar Vucic resigned in September. About 6.45 million people can vote. The main candidates are professor Radomir Saicic of the Student List, businessman Bogoljub Karic and interior minister Ivica Dacic. If nobody gets over half the votes, a runoff is likely on 10 January.",
+    "Student-led protests began in 2024 after a railway station roof collapsed in Novi Sad and killed 16 people. In October the Student List won a majority in parliament. Vucic's party, the SNS, is boycotting this vote, saying conditions for a fair election are not in place."
    ],
-   "why": "Short truces show how hard it is to make peace, and this war affects food and fuel prices around the world, including in SA.",
+   "why": "In Serbia, protests that began with students grew into a movement that now shapes the country's government.",
    "sources": [
     {
      "o": "aljazeera",
      "name": "Al Jazeera",
      "t": "News report",
-     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
-    },
-    {
-     "o": "ap",
-     "name": "AP",
-     "t": "Latest update",
-     "url": "https://www.yahoo.com/news/world/articles/russia-hits-kyiv-missiles-christmas-083247808.html"
+     "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election"
     }
    ],
    "quiz": {
-    "q": "How long did the Christmas ceasefire last?",
+    "q": "What started the protests in Serbia?",
     "options": [
-     "One week",
-     "12 hours",
-     "48 hours"
-    ],
-    "a": 2
-   },
-   "poll": {
-    "q": "Do you think short holiday truces help peace?",
-    "options": [
-     "Yes",
-     "No",
-     "A little",
-     "Not sure"
-    ]
-   },
-   "updates": [
-    {
-     "d": "2026-12-26",
-     "x": "Officials say one person died and 13 were taken to hospital. Water was cut on Kyiv’s left bank and parts of the right bank."
-    }
-   ]
-  },
-  {
-   "id": "pope-christmas",
-   "topic": "culture",
-   "where": "Vatican City",
-   "short": "Pope Leo calls for peace at Christmas",
-   "summary": [
-    "Pope Leo XIV gave his Christmas blessing, called 'Urbi et Orbi', from a balcony at St Peter's Basilica to about 25,000 people. He spoke about suffering in Ukraine, Gaza and Sudan, saying children there face cold, hunger and too little aid.",
-    "Earlier, in his Christmas sermon, he warned about the risks of artificial intelligence. He said technology is only good when people stay at its centre, and criticised societies driven mostly by profit and success."
-   ],
-   "why": "The pope leads more than a billion Catholics, so his words can push world leaders to think about children caught in wars.",
-   "sources": [
-    {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
-     "t": "News report",
-     "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing"
-    }
-   ],
-   "quiz": {
-    "q": "About how many people gathered to hear the pope?",
-    "options": [
-     "25,000",
-     "2,500",
-     "250,000"
+     "A railway roof collapse",
+     "A football match",
+     "A flood"
     ],
     "a": 0
    },
    "poll": {
-    "q": "Should religious leaders speak out about wars?",
+    "q": "Should young people get more say in politics?",
     "options": [
      "Yes",
      "No",
-     "Not sure"
+     "Depends"
     ]
    },
    "updates": []
   },
   {
-   "id": "king-charles-tech",
-   "topic": "tech",
-   "where": "Gloucestershire, UK",
-   "short": "King Charles warns about technology's harm",
+   "id": "sudan-ethiopia-border",
+   "topic": "world",
+   "where": "Sudan-Ethiopia border",
+   "short": "Sudan accuses Ethiopia of helping RSF fighters",
    "summary": [
-    "Britain's King Charles III used his Christmas message to talk about technology. Filmed for the first time at Highgrove, his home in the countryside, he said new technology can do great good but also great harm, and must never outshine the kindness inside people.",
-    "He said qualities like compassion and putting others first are things machines cannot copy. He also spoke about truth, forgiveness and nature, and mentioned a 'complex and troubled world' without naming any conflict."
+    "Sudan's foreign minister says Ethiopia is attacking Sudan through the Rapid Support Forces (RSF), and called it a \"declaration of war\". Fighting has hit the al-Qallabat border crossing in eastern Sudan, and Sudan has closed it. Hundreds of people fled from a refugee camp area into Ethiopia.",
+    "Ethiopia denies being involved and says it won't let either side use its land. The RSF also says Ethiopia is not involved. Sudan's war between the army and the RSF began in April 2023 and has forced nearly 14 million people from their homes. The UN Security Council meets on Monday."
    ],
-   "why": "Two world leaders warned about AI on the same day, showing how big the debate about technology in our lives has become.",
+   "why": "If Sudan's war spreads to its neighbours, more people across Africa could lose their homes and be pushed into crisis.",
    "sources": [
-    {
-     "o": "abcau",
-     "name": "ABC News (Australia)",
-     "t": "News report",
-     "url": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784"
-    },
     {
      "o": "aljazeera",
      "name": "Al Jazeera",
-     "t": "Video",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message"
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
     }
    ],
    "quiz": {
-    "q": "Where was the King's message filmed?",
+    "q": "What does Ethiopia say about the claims?",
     "options": [
-     "Buckingham Palace",
-     "Highgrove",
-     "Windsor Castle"
+     "It admits them",
+     "It denies them",
+     "It has said nothing"
     ],
     "a": 1
    },
    "poll": {
-    "q": "Is technology doing more good or harm?",
-    "options": [
-     "More good",
-     "More harm",
-     "About equal"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "holiday-scam",
-   "topic": "economy",
-   "where": "Cape Town",
-   "short": "Friends lose R40,000 to fake holiday booking",
-   "summary": [
-    "Three friends flew from Bloemfontein to Cape Town for a 25-day stay in Green Point, only to find the place they had paid R40,000 for did not exist. The listing had disappeared from Booking.com, and they had then paid advertisers they found through a Google search.",
-    "Experts warn against paying by bank transfer or crypto, prices that look too good to be true, odd email addresses and pressure to pay fast. Booking.com says it never asks for card details by WhatsApp, SMS or email, and that fake listings are very rare."
-   ],
-   "why": "Scammers target families in December, so knowing the warning signs can save your household real money.",
-   "sources": [
-    {
-     "o": "timeslive",
-     "name": "TimesLIVE",
-     "t": "News report",
-     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-25-how-to-spot-a-holiday-scam/"
-    }
-   ],
-   "quiz": {
-    "q": "How much money did the friends lose?",
-    "options": [
-     "R4,000",
-     "R400,000",
-     "R40,000"
-    ],
-    "a": 2
-   },
-   "poll": {
-    "q": "Have you or your family ever been targeted by a scam?",
+    "q": "Should African leaders do more to end Sudan's war?",
     "options": [
      "Yes",
      "No",
@@ -381,344 +214,439 @@
    "updates": []
   },
   {
-   "id": "beach-rescue-robot",
-   "topic": "tech",
-   "where": "Mossel Bay and SA coast",
-   "short": "Robots and drones join SA lifeguards",
+   "id": "hasina-return-protests",
+   "topic": "world",
+   "where": "Bangladesh",
+   "short": "Bangladesh tense before ex-leader Hasina's planned return",
    "summary": [
-    "Mossel Bay is the first municipality in South Africa to use a remote-controlled water rescue robot. It can travel up to 1km and tow a swimmer back to shore. In a test in KZN, it reached a 'casualty' in about a minute. It runs for about 20 minutes before a long recharge.",
-    "The NSRI is also using a line thrower that can shoot a floating buoy 130m out to sea, plus smartwatch alerts and satellite tracking. Drones that drop floats are being tested too. The NSRI says every tool has limits and people still matter most."
+    "Former Bangladesh prime minister Sheikh Hasina, who has lived in India since being forced from power in August 2024, plans to return by land on Monday. Her supporters in the banned Awami League called a two-day \"lockdown\", and police say about 15,000 people gathered in Faridpur. Some protesters blocked roads and set tyres alight.",
+    "The government says she can only come back through extradition to face charges. She was sentenced to death in her absence for crimes against humanity, which she denies. Police and rights groups say at least 26 people have died in political clashes since November."
    ],
-   "why": "Many young people swim at the beach in December, and new tech could help lifeguards reach someone in trouble faster.",
+   "why": "It shows how deeply divided a country can become after a government is pushed out by protests.",
    "sources": [
     {
-     "o": "timeslive",
-     "name": "TimesLIVE",
+     "o": "aljazeera",
+     "name": "Al Jazeera",
      "t": "News report",
-     "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-25-drones-robots-and-rescue-tech-the-new-wave-of-beach-safety/"
+     "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
     }
    ],
    "quiz": {
-    "q": "Which town first used the rescue robot?",
+    "q": "Where has Hasina been living?",
     "options": [
-     "Mossel Bay",
-     "Durban",
-     "Hermanus"
+     "India",
+     "Pakistan",
+     "UK"
     ],
     "a": 0
    },
    "poll": {
-    "q": "Would you trust a robot to rescue you at sea?",
+    "q": "Should former leaders face trial in their own country?",
     "options": [
-     "Yes",
-     "No",
-     "Only with a lifeguard too"
+     "Always",
+     "Sometimes",
+     "Never"
     ]
    },
    "updates": []
   },
   {
-   "id": "boxing-day-weather",
+   "id": "uganda-muntu-freed",
+   "topic": "world",
+   "where": "Uganda",
+   "short": "Ugandan opposition leader freed without charge",
+   "summary": [
+    "Gregory Mugisha Muntu, a former head of Uganda's army who now leads the opposition Alliance for National Transformation (ANT), has been released. The military detained him on 15 December over alleged \"subversive activities\". His party says he was freed overnight without charge and is home with his family.",
+    "Muntu helped bring President Yoweri Museveni to power in 1986 but later became a critic. Army chief Muhoozi Kainerugaba, Museveni's son, said Muntu was held on his orders. The military did not immediately comment on why he was released."
+   ],
+   "why": "Whether opposition leaders can speak freely tells us a lot about democracy in our region.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/africa/2026-12-26-detained-former-ugandan-military-chief-and-opposition-leader-released/"
+    }
+   ],
+   "quiz": {
+    "q": "How long was Muntu held?",
+    "options": [
+     "About ten days",
+     "Two years",
+     "One night"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should armies be allowed to detain politicians?",
+    "options": [
+     "Never",
+     "Only with a court order",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "paraguay-el-nino-evacuation",
    "topic": "environment",
-   "where": "South Africa",
-   "short": "Boxing Day brings heat, hail and fire risk",
+   "where": "Alberdi, Paraguay",
+   "short": "Paraguay evacuates whole town before floods",
    "summary": [
-    "The South African Weather Service (SAWS) has a level 2 warning for severe thunderstorms with large hail and local flooding over parts of the Northern Cape, North West and Free State. Damaging winds could also spread fires in the Northern Cape.",
-    "Parts of the Eastern Cape and the Central Karoo face extremely hot weather until Sunday, with extreme fire danger in some areas. The sunburn index is very high in the Western Cape and KZN, so sunscreen and shade are a must."
+    "Paraguay is evacuating Alberdi, a town of about 7,500 people south of the capital Asuncion. Heavy rain linked to El Niño has pushed the Paraguay River to historic levels, and floodwater threatens the only road out of town. The army and police are helping move people and find them shelter.",
+    "Paraguay declared a \"climate catastrophe\" on 23 December. The government says El Niño has already forced 50,000 people from their homes across the country. The UN expects El Niño, which is causing extreme weather across the Americas, to peak in January."
    ],
-   "why": "If you are outdoors or travelling this weekend, checking SAWS warnings can keep you safe from heat, storms and fires.",
-   "sources": [
-    {
-     "o": "citizen",
-     "name": "The Citizen",
-     "t": "Weather report",
-     "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-26-december-2026/"
-    }
-   ],
-   "quiz": {
-    "q": "What level is the thunderstorm warning?",
-    "options": [
-     "Level 9",
-     "Level 2",
-     "Level 5"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "How do you beat the heat in December?",
-    "options": [
-     "Swimming",
-     "Staying indoors",
-     "Ice cream",
-     "Shade and water"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "us-storms-travel",
-   "topic": "world",
-   "where": "United States",
-   "short": "Storms and floods hit US Christmas travel",
-   "summary": [
-    "Winter storms across the US caused more than 700 flight cancellations and 7,600 delays on Christmas Day. Some areas got heavy snow, while parts of New England were warned of serious river flooding, and people near one river in Connecticut were told to leave their homes.",
-    "Over 200,000 homes and businesses lost power. Two deaths were linked to the storms. More than 121 million Americans were expected to travel over Christmas, and a forecaster said El Nino may have made the rain heavier."
-   ],
-   "why": "El Nino is also shaping our weather this summer, linking storms in the US, floods in Kinshasa and heat in SA.",
+   "why": "El Niño also affects southern Africa's weather, often bringing drought, so it matters for our water and food too.",
    "sources": [
     {
      "o": "aljazeera",
      "name": "Al Jazeera",
-     "t": "Explainer",
-     "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest"
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding"
     }
    ],
    "quiz": {
-    "q": "About how many US flights were cancelled on Christmas Day?",
+    "q": "Why is Alberdi being evacuated?",
     "options": [
-     "70",
-     "700",
-     "70,000"
+     "A volcano",
+     "Rising river water",
+     "A heatwave"
     ],
     "a": 1
    },
    "poll": {
-    "q": "Would you rather travel by road or plane in bad weather?",
+    "q": "Is SA ready for extreme weather?",
     "options": [
-     "Road",
-     "Plane",
-     "Stay home"
+     "Yes",
+     "Partly",
+     "No"
     ]
    },
    "updates": []
   },
   {
-   "id": "raf-ruling",
+   "id": "asylum-appeals-backlog",
    "topic": "justice",
-   "where": "Pretoria",
-   "short": "Court limits Road Accident Fund payout",
+   "where": "South Africa",
+   "short": "Home Affairs has 137,761 asylum appeals waiting",
    "summary": [
-    "The High Court in Pretoria ordered the Road Accident Fund (RAF) to pay R26,240, not the R2 million the estate of a crash victim had asked for. The man was hurt in a 2017 crash and later died of natural causes in 2023, before part of his claim was settled.",
-    "The judge said the estate could only claim the wages he actually lost while he was alive, not money he might have earned in future. The RAF did not oppose the case, so the court also ordered it to pay legal costs."
+    "Home Affairs Minister Leon Schreiber says 137,761 asylum appeals are still waiting to be decided by the Refugee Appeals Authority. Many have waited longer than the normal 180 days. He gave the figures in a written reply to an MK Party MP in Parliament.",
+    "Schreiber said the backlog was once 161,000 cases. To speed things up, the department has brought in advocates in Tshwane, Cape Town and Musina, set targets for appeal members and is moving processes online. It has finalised 4,776 appeal decisions so far."
    ],
-   "why": "The RAF is funded by a levy on every litre of fuel, so how it pays claims affects road users and taxpayers across SA.",
+   "why": "Long waits leave people stuck without certainty, and a fair, quick system matters for everyone living in South Africa.",
+   "sources": [
+    {
+     "o": "iol",
+     "name": "IOL",
+     "t": "News report",
+     "url": "https://iol.co.za/news/south-africa/2026-12-26-home-affairs-faces-backlog-of-137761-asylum-appeals-as-waiting-periods-exceed-180-days/"
+    }
+   ],
+   "quiz": {
+    "q": "How big was the backlog at first?",
+    "options": [
+     "16,100 cases",
+     "161,000 cases",
+     "1.6 million cases"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should government use more tech to clear backlogs?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "k9-ogi-finds-girl",
+   "topic": "justice",
+   "where": "Eastern Cape",
+   "short": "Police dog Ogi finds missing toddler alive",
+   "summary": [
+    "A three-year-old girl who went missing on 22 December in Thafalehashe in the Eastern Cape has been found alive. She had spent two nights outside in heavy rain without food or water. Searchers had been looking for more than 24 hours.",
+    "Then Ogi, a five-year-old Belgian Shepherd from the Mthatha police K9 unit, joined the search with his handler, Sgt Zongezile Katikati. They found her in thick bush in less than an hour. She was weak and confused and was taken to hospital."
+   ],
+   "why": "It's a reminder of how trained police dogs and their handlers save lives, and why a missing child must be reported quickly.",
    "sources": [
     {
      "o": "timeslive",
      "name": "TimesLIVE",
      "t": "News report",
-     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-25-court-orders-raf-to-pay-dead-crash-victims-estate-only-r26240-of-r2m-claim/"
+     "url": "https://www.timeslive.co.za/news/2026-12-26-k9-tracker-dog-finds-missing-three-year-old-girl-alive-after-two-day-search/"
     }
    ],
    "quiz": {
-    "q": "How much did the court order the RAF to pay?",
+    "q": "What breed is Ogi?",
     "options": [
-     "R26,240",
-     "R2 million",
-     "Nothing"
+     "Labrador",
+     "German Shepherd",
+     "Belgian Shepherd"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Would you like to work with police dogs?",
+    "options": [
+     "Yes!",
+     "Maybe",
+     "No"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "doonside-beach-closed",
+   "topic": "environment",
+   "where": "Durban, KwaZulu-Natal",
+   "short": "Doonside Beach closed after shark nets wash out",
+   "summary": [
+    "eThekwini Municipality has closed Doonside Beach for swimming after strong currents and rough seas washed away its shark nets. The KwaZulu-Natal Sharks Board is on site but hasn't been able to put the nets back yet. Reunion Beach is also closed because of water quality worries.",
+    "Twenty-one other Durban beaches are open from 6am to 6:30pm, including uMhlanga Main, North Beach and Toti Main. The city asks swimmers to stay in marked areas, listen to lifeguards and always keep an eye on children."
+   ],
+   "why": "If you're heading to a KZN beach these holidays, check which ones are safe before you swim.",
+   "sources": [
+    {
+     "o": "iol",
+     "name": "IOL",
+     "t": "News report",
+     "url": "https://iol.co.za/news/south-africa/2026-12-26-ethekwini-municipality-announces-doonside-beach-closure-after-shark-nets-wash-out/"
+    }
+   ],
+   "quiz": {
+    "q": "What washed out the shark nets?",
+    "options": [
+     "Strong currents and rough seas",
+     "A ship",
+     "Sharks"
     ],
     "a": 0
    },
    "poll": {
-    "q": "Was the judge's decision fair?",
+    "q": "Beach or pool these holidays?",
     "options": [
-     "Yes",
-     "No",
-     "Not sure"
+     "Beach",
+     "Pool",
+     "Neither"
     ]
    },
    "updates": []
   },
   {
-   "id": "cuba-tensions",
-   "topic": "world",
-   "where": "Cuba and the Caribbean",
-   "short": "US warship spotted near Cuba",
-   "summary": [
-    "A US Navy ship was filmed about 12km off Cuba's coast, and Reuters says it checked the video. President Trump said he would decide within weeks whether military action against Cuba is needed, saying Cuba must not have weapons that threaten the US.",
-    "Cuba has promised to resist any attempt to overturn its government and called a neighbour's move 'total submission' to the US. Trinidad and Tobago downgraded ties with Cuba and is pulling its diplomats out. Cubans already face blackouts after the US cut off fuel supplies."
-   ],
-   "why": "Tension between a superpower and a small island nation could affect peace and trade across the world.",
-   "sources": [
-    {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
-     "t": "News report",
-     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
-    },
-    {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
-     "t": "News report",
-     "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount"
-    }
-   ],
-   "quiz": {
-    "q": "Which country is pulling its diplomats out of Cuba?",
-    "options": [
-     "Jamaica",
-     "Trinidad and Tobago",
-     "Mexico"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "How should the US and Cuba solve their dispute?",
-    "options": [
-     "Talks",
-     "Pressure and sanctions",
-     "Not sure"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "qaraqosh-christmas",
+   "id": "russel-molefe-dies",
    "topic": "culture",
-   "where": "Qaraqosh, Iraq",
-   "short": "Iraqi town lights Christmas flame again",
+   "where": "Limpopo",
+   "short": "Award-winning journalist Russel Molefe dies at 57",
    "summary": [
-    "Christians in Qaraqosh, a town in northern Iraq, held Christmas Eve Mass and lit a Christmas flame at the restored Great al-Tahira Church. This year marks 10 years since the town was liberated from the armed group ISIL.",
-    "Worshippers lit the flame in the same church courtyard where ISIL fighters once burned old manuscripts. For the community, the celebration was a sign that life has returned after years of rebuilding."
+    "Veteran journalist Russel Molefe died on Christmas Day at Donald Fraser Hospital in Limpopo, aged 57, his family said. They have not yet given a cause of death and asked for privacy.",
+    "Over more than 30 years he worked for the Sowetan, City Press, The New Age, IOL and News24, and was freelancing when he died. He won the SAB Environmental Journalism Award twice and was known for telling the stories of communities, especially in Limpopo."
    ],
-   "why": "It shows how communities can rebuild and keep their traditions alive even after war and destruction.",
+   "why": "Journalists like Molefe make sure the stories of rural communities are heard, which is how news apps like this one exist.",
    "sources": [
     {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
-     "t": "Video",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226"
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/2026-12-26-award-winning-journalist-russel-molefe-dies-aged-57/"
     }
    ],
    "quiz": {
-    "q": "How many years since Qaraqosh was liberated?",
+    "q": "Which award did he win twice?",
     "options": [
-     "5",
-     "10",
-     "20"
+     "A sports award",
+     "An environmental journalism award",
+     "A music award"
     ],
     "a": 1
    },
    "poll": {
-    "q": "Is it important to rebuild old buildings after war?",
+    "q": "Would you like to be a journalist?",
     "options": [
      "Yes",
-     "No",
-     "People first, then buildings"
+     "Maybe",
+     "No"
     ]
    },
    "updates": []
   },
   {
-   "id": "finland-russian-missile",
-   "topic": "world",
-   "where": "Finland",
-   "short": "Finland says it downed a Russian missile",
+   "id": "epl-gambling-sponsor-ban",
+   "topic": "sport",
+   "where": "United Kingdom",
+   "short": "UK bans unlicensed betting sponsors in Premier League",
    "summary": [
-    "Finland’s President Alexander Stubb says the object its fighter jets shot down over central Finland on 23 December was very likely a Russian Kh-101 cruise missile carrying explosives. It flew in from the direction of Russia and was brought down where the risk to people was low.",
-    "Stubb said there was no sign so far that Finland was targeted on purpose. Finland called in Russia’s ambassador to explain, and NATO chief Mark Rutte said the alliance stands with Finland. Russia had not commented."
+    "The British government is banning unlicensed gambling companies from sponsoring Premier League clubs. The ban covers shirts and sleeves, pitch-side boards, stadium signs and naming rights, and it also applies to existing deals. Breaking the rule will be a criminal offence.",
+    "The government says unlicensed firms use famous clubs to look trustworthy, and it wants to protect fans from gambling harm and fraud. Culture secretary Lisa Nandy said it was about making sure \"everyone plays by the rules\"."
    ],
-   "why": "When the Ukraine war spills into a NATO country, the risk of a wider conflict grows, and that could affect the whole world.",
+   "why": "Many SA teens follow the Premier League, and betting ads on screens can make gambling look normal and harmless when it isn't.",
    "sources": [
     {
-     "o": "cbs",
-     "name": "CBS News (AP)",
+     "o": "timeslive",
+     "name": "TimesLIVE",
      "t": "News report",
-     "url": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/"
-    },
-    {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
-     "t": "Background",
-     "url": "https://aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation"
+     "url": "https://www.timeslive.co.za/sport/soccer/2026-12-26-unlicensed-gambling-firms-face-premier-league-sponsorship-ban-from-2027/"
     }
    ],
    "quiz": {
-    "q": "What does Finland think it shot down?",
+    "q": "What happens to clubs that break the rule?",
     "options": [
-     "A weather balloon",
-     "A cruise missile",
-     "A passenger plane"
+     "Nothing",
+     "They lose points",
+     "It is a criminal offence"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Should SA ban betting ads in sport?",
+    "options": [
+     "Yes",
+     "No",
+     "Only near kids"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "woolworths-new-stores",
+   "topic": "economy",
+   "where": "South Africa",
+   "short": "Woolworths revamps stores as grocery battle heats up",
+   "summary": [
+    "Woolworths is rolling out a new store style with more services, like free tailoring for clothes bought in store, beauty treatments and free skin analysis. Food sections get bigger bakeries, cheese and fish counters, and a tasting bar. The first Gauteng Food Emporium, at Dainfern Square, even has a sushi counter.",
+    "The company spent R2.4 billion on its stores and systems in its 2026 financial year. Its food sales rose 5.7% in the year to June. Shops are adding extras like these as competition for richer shoppers gets tougher."
+   ],
+   "why": "How shops compete affects prices, the jobs they create and what's on offer at your local mall.",
+   "sources": [
+    {
+     "o": "iol",
+     "name": "IOL",
+     "t": "News report",
+     "url": "https://iol.co.za/business/economy/2026-12-26-woolworths-gives-its-stores-a-makeover-as-premium-grocery-competition-heats-up/"
+    }
+   ],
+   "quiz": {
+    "q": "How much did Woolworths spend in its 2026 financial year?",
+    "options": [
+     "R24 million",
+     "R2.4 billion",
+     "R240 billion"
     ],
     "a": 1
    },
    "poll": {
-    "q": "How should countries respond when a war spills over their border?",
+    "q": "Do fancy store extras make you shop somewhere?",
     "options": [
-     "Talks",
-     "Stronger defence",
-     "Both",
-     "Not sure"
+     "Yes",
+     "No",
+     "Only low prices matter"
     ]
    },
-   "updates": [],
-   "breaking": true
+   "updates": []
+  },
+  {
+   "id": "marsh-psl-record",
+   "topic": "sport",
+   "where": "Pakistan and Australia",
+   "short": "Mitchell Marsh swaps IPL for record PSL deal",
+   "summary": [
+    "Australian T20 captain Mitchell Marsh is leaving India's IPL for Pakistan's PSL. He signed a three-season deal with the Hyderabad Kingsmen worth $8.47 million, about R150 million. Pakistani newspaper Dawn says that makes him the highest-paid player in PSL history.",
+    "Marsh, 35, says the PSL's shorter season gives him more time at home after the birth of his second child. He also wants to play in coming World Cups and maybe the 2028 Los Angeles Olympics. He called the move an amazing opportunity for his family."
+   ],
+   "why": "T20 leagues are changing cricket careers fast, and the money on offer shapes where young players dream of playing.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/sport/cricket/2026-12-26-marsh-leaves-ipl-for-record-847-million-psl-deal/"
+    }
+   ],
+   "quiz": {
+    "q": "Which team did Marsh sign for?",
+    "options": [
+     "Lucknow Super Giants",
+     "Mumbai Indians",
+     "Hyderabad Kingsmen"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Family time or more money?",
+    "options": [
+     "Family time",
+     "More money",
+     "Both!"
+    ]
+   },
+   "updates": []
   }
  ],
  "glossary": {
-  "ceasefire": "An agreement to stop fighting for a while, often so people can talk about peace.",
-  "induction": "A training course that helps new people learn how to do their job.",
-  "vaccinations": "Jabs that teach your body to fight off a disease before you catch it.",
-  "export controls": "Rules that limit which products a country's companies may sell to other countries.",
-  "liberated": "Set free from people who had taken control by force.",
-  "estate": "Everything a person owned, which is handled for them after they die.",
-  "diplomats": "Officials who represent their country in another country and keep talks going.",
-  "El Nino": "A natural warming of the Pacific Ocean that changes rain and heat patterns around the world.",
-  "cruise missile": "A guided weapon that flies low and steady, like a small plane without a pilot."
+  "outbreak": "When a disease suddenly spreads to many people in one area.",
+  "runoff": "A second round of voting between the top two candidates when nobody wins outright.",
+  "boycotting": "Refusing to take part in something as a protest.",
+  "extradition": "When one country officially hands a person over to another country to face charges.",
+  "asylum": "Protection a country gives someone who has fled danger in their home country.",
+  "El Niño": "A natural warming of the Pacific Ocean that changes weather around the world.",
+  "subversive": "Trying to weaken or overthrow a government or system.",
+  "backlog": "A pile of work that has built up and still needs to be done."
  },
  "games": {
   "recap": [
    {
-    "q": "Which race did Clarence Munyai hold the SA record in?",
+    "q": "Who scored 84 for the Proteas on Boxing Day?",
     "o": [
-     "100m",
-     "200m",
-     "400m"
+     "Aiden Markram",
+     "Temba Bavuma",
+     "Marco Jansen"
     ],
     "a": 1
    },
    {
-    "q": "Which city was hit by deadly floods this week?",
+    "q": "How many Ebola deaths has DR Congo now recorded?",
     "o": [
-     "Lagos",
-     "Nairobi",
-     "Kinshasa"
+     "More than 7,000",
+     "About 700",
+     "About 70,000"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What does Lusanda Ncisana call his mindset?",
+    "o": [
+     "Lucky hope",
+     "Quiet hope",
+     "Active hope"
     ],
     "a": 2
    },
    {
-    "q": "What do the new US rules want to track?",
+    "q": "Which party is boycotting Serbia's election?",
     "o": [
-     "Advanced AI chips",
-     "Cars",
-     "Phone calls"
-    ],
-    "a": 0
-   },
-   {
-    "q": "What share of KZN children miss routine vaccinations?",
-    "o": [
-     "About 1%",
-     "More than 14%",
-     "Half"
+     "The Student List",
+     "Vucic's SNS",
+     "The Socialist Party"
     ],
     "a": 1
    },
    {
-    "q": "Who must attend a five-day course in early 2027?",
+    "q": "Which weather pattern is flooding Paraguay?",
     "o": [
-     "Councillors",
-     "Teachers",
-     "Taxi drivers"
+     "El Niño",
+     "La Niña",
+     "A hurricane"
     ],
     "a": 0
    },
    {
-    "q": "Which town first used a water rescue robot?",
+    "q": "Which Durban beach closed after its shark nets washed out?",
     "o": [
-     "Durban",
-     "Port Nolloth",
-     "Mossel Bay"
+     "uMhlanga Main",
+     "North Beach",
+     "Doonside"
     ],
     "a": 2
    }
@@ -728,113 +656,113 @@
     "mode": "fake",
     "items": [
      {
-      "h": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+      "h": "Ebola death toll surpasses 7,000 in DR Congo",
       "real": true,
       "o": "Al Jazeera"
      },
      {
-      "h": "Mossel Bay replaces all lifeguards with robots from January",
+      "h": "Centurion pitch to be painted blue for the rest of the England series",
       "real": false
      },
      {
-      "h": "Drones, robots and rescue tech: the new wave of beach safety",
+      "h": "England seamers punish brainless Proteas top order",
       "real": true,
       "o": "TimesLIVE"
      }
     ],
-    "tip": "When a story claims something huge changes overnight, look for the official who announced it."
+    "tip": "Real sports stories report what happened on the field; strange rule changes need an official source."
    },
    {
     "mode": "fake",
     "items": [
      {
-      "h": "SAWS to name every heatwave after a Springbok player",
+      "h": "Knysna to give free swimming pools to homes that save the most water",
       "real": false
      },
      {
-      "h": "Athlete Clarence Munyai dies on Christmas Eve, aged 28",
+      "h": "K9 tracker dog finds missing three-year-old girl alive after two-day search",
       "real": true,
       "o": "TimesLIVE"
      },
      {
-      "h": "Concerns over 14 percent of children in KZN not receiving routine vaccinations",
+      "h": "Paraguay announces evacuation of town before anticipated El Nino flooding",
       "real": true,
-      "o": "EWN"
+      "o": "Al Jazeera"
      }
     ],
-    "tip": "Fun-sounding headlines spread fast, so check whether the organisation posted it on its own website."
+    "tip": "If a story contradicts itself, like giving away pools during water limits, it's probably fake."
    },
    {
     "mode": "fake",
     "items": [
      {
-      "h": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+      "h": "Marsh leaves IPL for record $8.47m PSL deal",
+      "real": true,
+      "o": "TimesLIVE"
+     },
+     {
+      "h": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
       "real": true,
       "o": "Al Jazeera"
      },
      {
-      "h": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-      "real": true,
-      "o": "Al Jazeera"
-     },
-     {
-      "h": "Vatican to stream Christmas Mass only on TikTok from 2027",
+      "h": "Premier League to let fans vote on every penalty from 2027",
       "real": false
      }
     ],
-    "tip": "If only one unknown site carries a story about a big institution, it is probably not true."
+    "tip": "Search the headline: if no trusted outlet reports it, be suspicious."
    }
   ],
   "connections": {
    "groups": [
     {
-     "name": "Weather warnings",
+     "name": "Cricket words",
      "words": [
-      "HAIL",
-      "FLOOD",
-      "HEAT",
-      "WIND"
+      "WICKET",
+      "BOWLER",
+      "STUMPS",
+      "TOSS"
      ],
      "lvl": 0
     },
     {
-     "name": "Athletics words",
+     "name": "Election words",
      "words": [
-      "TRACK",
-      "RECORD",
-      "SPRINT",
-      "RELAY"
+      "BALLOT",
+      "RUNOFF",
+      "VOTER",
+      "POLL"
      ],
      "lvl": 1
     },
     {
-     "name": "Beach rescue gear",
+     "name": "In today's water stories",
      "words": [
-      "ROBOT",
-      "BUOY",
-      "CAMERA",
-      "WATCH"
+      "RIVER",
+      "TANKER",
+      "NETS",
+      "CURRENT"
      ],
      "lvl": 2
     },
     {
-     "name": "Leaders in this week’s news",
+     "name": "___BOARD",
      "words": [
-      "POPE",
-      "KING",
-      "MAYOR",
-      "GOVERNOR"
+      "SCORE",
+      "SURF",
+      "KEY",
+      "CARD"
      ],
      "lvl": 3
     }
    ],
-   "note": "Every group links to a story in today’s edition, from Boxing Day weather to Christmas messages."
+   "note": "Today's stories cover a cricket Test, Serbia's election, floods and Durban's Sharks Board."
   },
   "word": {
-   "answer": "FLOOD",
-   "hint": "What happens when rivers overflow after days of heavy rain.",
-   "story": "kinshasa-floods",
-   "why": "Floods in Kinshasa killed at least 115 people this week."
+   "answer": "EBOLA",
+   "hint": "A dangerous virus spreading in eastern DR Congo.",
+   "story": "ebola-7000-deaths",
+   "why": "The outbreak has now killed more than 7,000 people."
   }
  }
 }
