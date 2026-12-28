@@ -1,15 +1,15 @@
 {
  "date": "2026-12-28",
- "updated": "2026-12-28T09:52:46.324Z",
+ "updated": "2026-12-28T14:07:36.075Z",
  "top": [
+  "us-strikes-cuba",
   "tshwane-cable-theft",
   "heatwave-fire-danger",
   "cuba-alzheimers-drug",
-  "lab-diamonds-squeeze",
-  "sa-scientist-measurement"
+  "lab-diamonds-squeeze"
  ],
  "more": [
-  "us-strikes-cuba",
+  "sa-scientist-measurement",
   "serbia-saicic-wins",
   "proteas-fightback",
   "sars-face-check",
@@ -631,7 +631,7 @@
    "short": "US launches strikes on Cuba, Trump says",
    "summary": [
     "US President Donald Trump says the US military carried out 'precision strikes' on Cuba early on Monday, 28 December. He said a military facility and naval shipyard in the Port of Havana were destroyed, claiming Cuba was building attack drones there that could threaten the US. US officials said US F-35 fighter jets hit warehouses they said held Cuban air and underwater drones.",
-    "US officials called it a limited operation with no more strikes planned, but Trump warned of a 'much more powerful' attack if Cuba hits back. Early reports gave no details of any casualties, and Cuba had not yet given a full response. Some US lawmakers say the strikes are illegal without approval from Congress, while others back them."
+    "US officials called it a limited operation with no more strikes planned, but Trump warned of a 'much more powerful' attack if Cuba hits back. Cuba's President Miguel Díaz-Canel called it 'limited but completely unjustified' and said one person was hurt. Several US lawmakers say an attack needed Congress's approval."
    ],
    "why": "This is the first US military attack on Cuba after months of rising tension, and a wider conflict close to the US could shake the whole region and world.",
    "sources": [
@@ -648,10 +648,10 @@
      "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
     },
     {
-     "o": "abc",
-     "name": "ABC News",
-     "t": "Reactions",
-     "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "Latest update",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
     }
    ],
    "quiz": {
@@ -671,7 +671,12 @@
      "Not sure yet"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2026-12-28",
+     "x": "Cuba's president says one person was injured and calls the strikes 'limited but completely unjustified'. Cuba says it broke international law."
+    }
+   ]
   }
  ],
  "glossary": {
