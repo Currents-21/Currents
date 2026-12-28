@@ -1,685 +1,658 @@
 {
- "date": "2026-12-27",
- "updated": "2026-12-27T09:57:43.386Z",
+ "date": "2026-12-28",
+ "updated": "2026-12-28T03:37:50.668Z",
  "top": [
-  "proteas-centurion-collapse",
-  "dropout-to-phd",
-  "ebola-7000-deaths",
-  "serbia-votes-president",
-  "sudan-ethiopia-border"
+  "tshwane-cable-theft",
+  "heatwave-fire-danger",
+  "cuba-alzheimers-drug",
+  "lab-diamonds-squeeze",
+  "sa-scientist-measurement"
  ],
  "more": [
-  "hasina-return-protests",
-  "uganda-muntu-freed",
-  "paraguay-el-nino-evacuation",
-  "asylum-appeals-backlog",
-  "k9-ogi-finds-girl",
-  "doonside-beach-closed",
-  "russel-molefe-dies",
-  "epl-gambling-sponsor-ban",
-  "woolworths-new-stores",
-  "marsh-psl-record"
+  "serbia-saicic-wins",
+  "proteas-fightback",
+  "sars-face-check",
+  "israel-lebanon-strikes",
+  "afghan-pakistan-talks",
+  "coinbase-bug-hack",
+  "dominican-cuba-fuel",
+  "kyiv-power-plant",
+  "haiti-candidates-cut",
+  "smith-csa-claims"
  ],
  "stories": [
   {
-   "id": "proteas-centurion-collapse",
-   "topic": "sport",
-   "where": "Centurion, Gauteng",
-   "short": "Proteas bowled out for 247 on Boxing Day",
+   "id": "tshwane-cable-theft",
+   "topic": "justice",
+   "where": "Laudium, Tshwane",
+   "short": "Armed cable thieves leave Tshwane areas dark",
    "summary": [
-    "The second Test between South Africa and England started at SuperSport Park on Boxing Day. Captain Temba Bavuma won the toss and chose to bat, but three wickets fell in the first 10 overs. Aiden Markram was bowled for a duck by Ollie Robinson's fourth ball.",
-    "Bavuma fought back with 84, helped by Ryan Rickelton (43) and Marco Jansen (36), but the Proteas were all out for 247. Dan Lawrence took 3 for 24. England, who lead the three-match series 1-0, ended the day on 8 without loss."
+    "About 15 armed people allegedly overpowered security guards at the City of Tshwane's Laudium substation and stole hundreds of metres of electricity cable. They also damaged important equipment, leaving parts of the city without power over the festive weekend.",
+    "City spokesperson Oarabile Motabogi said teams were working to reconnect about 19,000 connections, but the job needs extreme caution to keep technicians and equipment safe. The city said it could not yet confirm when power would be fully back."
    ],
-   "why": "The Proteas need to win this Test to keep the series alive, and Bavuma's fight shows how one player can steady a team in trouble.",
+   "why": "Cable theft leaves families, small businesses and clinics without power, and the repairs are paid for with ratepayers' money that could go to other services.",
    "sources": [
     {
      "o": "timeslive",
      "name": "TimesLIVE",
      "t": "News report",
-     "url": "https://www.timeslive.co.za/sport/cricket/2026-12-26-england-seamers-punish-brainless-proteas-top-order/"
-    },
-    {
-     "o": "iol",
-     "name": "IOL",
-     "t": "News report",
-     "url": "https://iol.co.za/sport/cricket/proteas/2026-12-26-proteas-left-with-mountain-to-climb-after-centurion-boxing-day-batting-collapse/"
-    },
-    {
-     "o": "vavel",
-     "name": "VAVEL",
-     "t": "Latest update",
-     "url": "https://www.vavel.com/en/cricket/2026/12/27/1285217-south-africa-vs-england-2nd-test-day-2-live-proteas-cricket-scorecard-wickets-and-centurion-upd.html"
+     "url": "https://www.timeslive.co.za/news/2026-12-27-parts-of-tshwane-without-electricity-after-massive-cable-theft/"
     }
    ],
    "quiz": {
-    "q": "How many runs did Temba Bavuma score?",
+    "q": "About how many connections had to be reconnected?",
     "options": [
-     "43",
-     "36",
-     "84"
-    ],
-    "a": 2
-   },
-   "poll": {
-    "q": "Can the Proteas still win this Test?",
-    "options": [
-     "Yes, easily",
-     "Maybe",
-     "No chance"
-    ]
-   },
-   "updates": [
-    {
-     "d": "2026-12-27",
-     "x": "Day two: Kagiso Rabada took two early wickets and England slipped to 63 for 3, still 184 runs behind."
-    }
-   ]
-  },
-  {
-   "id": "dropout-to-phd",
-   "topic": "education",
-   "where": "Mthatha, Eastern Cape",
-   "short": "From Grade 9 dropout to PhD lecturer",
-   "summary": [
-    "Lusanda Ncisana grew up in Mthatha's Ngangelizwe township and left school after Grade 9. Two years on he went back, worked for two years, then studied a BSc at the University of Fort Hare. When NSFAS problems blocked his second year, he kept going to classes and asked the Eastern Cape Premier's office for help.",
-    "He later earned a PhD in Crop Science at UKZN, showing that some forage radish types can grow well with much less water. He now lectures at the University of Limpopo. He calls his mindset \"active hope\": believing things can improve, and then acting to make it happen."
-   ],
-   "why": "His story shows that leaving school or hitting money problems doesn't have to end your education, especially if you keep asking for help.",
-   "sources": [
-    {
-     "o": "iol",
-     "name": "IOL",
-     "t": "News report",
-     "url": "https://iol.co.za/news/south-africa/2026-12-26-from-grade-9-dropout-to-phd-how-active-hope-helped-lusanda-ncisana-on-his-educational-journey/"
-    }
-   ],
-   "quiz": {
-    "q": "What did his PhD research study?",
-    "options": [
-     "Radish crops and water",
-     "Solar power",
-     "Ocean fish"
-    ],
-    "a": 0
-   },
-   "poll": {
-    "q": "What helps you most when school gets hard?",
-    "options": [
-     "Family",
-     "Friends",
-     "Teachers",
-     "My own drive"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "ebola-7000-deaths",
-   "topic": "health",
-   "where": "Eastern DR Congo",
-   "short": "Ebola deaths in DR Congo pass 7,000",
-   "summary": [
-    "DR Congo's health ministry said on Saturday that 7,021 people have died from Ebola out of 13,946 confirmed cases. The outbreak was declared in Ituri province in May. It is caused by the rare Bundibugyo virus, which has no approved vaccine or treatment, though a new vaccine is being tested.",
-    "It is now the second-largest Ebola outbreak ever recorded, after West Africa's in 2014 to 2016. Most new cases are in North Kivu, where fighting between the army and rebel groups makes it hard for health workers to reach people. The WHO has called for a ceasefire so they can work safely."
-   ],
-   "why": "Diseases don't stop at borders, and this outbreak shows how war makes it harder to protect people's health across Africa.",
-   "sources": [
-    {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
-     "t": "News report",
-     "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
-    }
-   ],
-   "quiz": {
-    "q": "Which virus is causing this outbreak?",
-    "options": [
-     "Zaire virus",
-     "Bundibugyo virus",
-     "Marburg virus"
+     "1,900",
+     "19,000",
+     "190,000"
     ],
     "a": 1
    },
    "poll": {
-    "q": "Should SA send more health help to DR Congo?",
+    "q": "What would best stop cable theft?",
     "options": [
-     "Yes",
-     "No",
-     "Not sure"
+     "More security at substations",
+     "Harsher punishments",
+     "Stopping dodgy scrap metal buyers"
     ]
    },
    "updates": []
   },
   {
-   "id": "serbia-votes-president",
-   "topic": "world",
-   "where": "Serbia",
-   "short": "Serbia votes for a new president today",
-   "summary": [
-    "Serbians vote today in a snap presidential election after Aleksandar Vucic resigned in September. About 6.45 million people can vote. The main candidates are professor Radomir Saicic of the Student List, businessman Bogoljub Karic and interior minister Ivica Dacic. If nobody gets over half the votes, a runoff is likely on 10 January.",
-    "Student-led protests began in 2024 after a railway station roof collapsed in Novi Sad and killed 16 people. In October the Student List won a majority in parliament. Vucic's party, the SNS, is boycotting this vote, saying conditions for a fair election are not in place."
-   ],
-   "why": "In Serbia, protests that began with students grew into a movement that now shapes the country's government.",
-   "sources": [
-    {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
-     "t": "News report",
-     "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election"
-    },
-    {
-     "o": "france24",
-     "name": "France 24 (AP)",
-     "t": "Latest update",
-     "url": "https://uk.news.yahoo.com/polls-open-serbian-presidential-vote-075449313.html"
-    }
-   ],
-   "quiz": {
-    "q": "What started the protests in Serbia?",
-    "options": [
-     "A railway roof collapse",
-     "A football match",
-     "A flood"
-    ],
-    "a": 0
-   },
-   "poll": {
-    "q": "Should young people get more say in politics?",
-    "options": [
-     "Yes",
-     "No",
-     "Depends"
-    ]
-   },
-   "updates": [
-    {
-     "d": "2026-12-27",
-     "x": "Polls opened at 7am and close at 8pm local time (9pm in SA). Saicic is seen as the clear frontrunner."
-    }
-   ]
-  },
-  {
-   "id": "sudan-ethiopia-border",
-   "topic": "world",
-   "where": "Sudan-Ethiopia border",
-   "short": "Sudan accuses Ethiopia of helping RSF fighters",
-   "summary": [
-    "Sudan's foreign minister says Ethiopia is attacking Sudan through the Rapid Support Forces (RSF), and called it a \"declaration of war\". Fighting has hit the al-Qallabat border crossing in eastern Sudan, and Sudan has closed it. Hundreds of people fled from a refugee camp area into Ethiopia.",
-    "Ethiopia denies being involved and says it won't let either side use its land. The RSF also says Ethiopia is not involved. Sudan's war between the army and the RSF began in April 2023 and has forced nearly 14 million people from their homes. The UN Security Council meets on Monday."
-   ],
-   "why": "If Sudan's war spreads to its neighbours, more people across Africa could lose their homes and be pushed into crisis.",
-   "sources": [
-    {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
-     "t": "News report",
-     "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
-    }
-   ],
-   "quiz": {
-    "q": "What does Ethiopia say about the claims?",
-    "options": [
-     "It admits them",
-     "It denies them",
-     "It has said nothing"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Should African leaders do more to end Sudan's war?",
-    "options": [
-     "Yes",
-     "No",
-     "Not sure"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "hasina-return-protests",
-   "topic": "world",
-   "where": "Bangladesh",
-   "short": "Bangladesh tense before ex-leader Hasina's planned return",
-   "summary": [
-    "Former Bangladesh prime minister Sheikh Hasina, who has lived in India since being forced from power in August 2024, plans to return by land on Monday. Her supporters in the banned Awami League called a two-day \"lockdown\", and police say about 15,000 people gathered in Faridpur. Some protesters blocked roads and set tyres alight.",
-    "The government says she can only come back through extradition to face charges. She was sentenced to death in her absence for crimes against humanity, which she denies. Police and rights groups say at least 26 people have died in political clashes since November."
-   ],
-   "why": "It shows how deeply divided a country can become after a government is pushed out by protests.",
-   "sources": [
-    {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
-     "t": "News report",
-     "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
-    },
-    {
-     "o": "businessstandard",
-     "name": "Business Standard (PTI)",
-     "t": "Latest update",
-     "url": "https://www.business-standard.com/india-news/sheikh-hasina-to-arrive-in-kolkata-today-security-tightened-along-border-126122700179_1.html"
-    }
-   ],
-   "quiz": {
-    "q": "Where has Hasina been living?",
-    "options": [
-     "India",
-     "Pakistan",
-     "UK"
-    ],
-    "a": 0
-   },
-   "poll": {
-    "q": "Should former leaders face trial in their own country?",
-    "options": [
-     "Always",
-     "Sometimes",
-     "Never"
-    ]
-   },
-   "updates": [
-    {
-     "d": "2026-12-27",
-     "x": "Hasina is expected in Kolkata today before heading to the border on Monday. India has tightened security at the crossing."
-    }
-   ]
-  },
-  {
-   "id": "uganda-muntu-freed",
-   "topic": "world",
-   "where": "Uganda",
-   "short": "Ugandan opposition leader freed without charge",
-   "summary": [
-    "Gregory Mugisha Muntu, a former head of Uganda's army who now leads the opposition Alliance for National Transformation (ANT), has been released. The military detained him on 15 December over alleged \"subversive activities\". His party says he was freed overnight without charge and is home with his family.",
-    "Muntu helped bring President Yoweri Museveni to power in 1986 but later became a critic. Army chief Muhoozi Kainerugaba, Museveni's son, said Muntu was held on his orders. The military did not immediately comment on why he was released."
-   ],
-   "why": "Whether opposition leaders can speak freely tells us a lot about democracy in our region.",
-   "sources": [
-    {
-     "o": "timeslive",
-     "name": "TimesLIVE",
-     "t": "News report",
-     "url": "https://www.timeslive.co.za/news/africa/2026-12-26-detained-former-ugandan-military-chief-and-opposition-leader-released/"
-    }
-   ],
-   "quiz": {
-    "q": "How long was Muntu held?",
-    "options": [
-     "About ten days",
-     "Two years",
-     "One night"
-    ],
-    "a": 0
-   },
-   "poll": {
-    "q": "Should armies be allowed to detain politicians?",
-    "options": [
-     "Never",
-     "Only with a court order",
-     "Not sure"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "paraguay-el-nino-evacuation",
+   "id": "heatwave-fire-danger",
    "topic": "environment",
-   "where": "Alberdi, Paraguay",
-   "short": "Paraguay evacuates whole town before floods",
+   "where": "Karoo and across SA",
+   "short": "Heatwave and fire danger grip the Karoo",
    "summary": [
-    "Paraguay is evacuating Alberdi, a town of about 7,500 people south of the capital Asuncion. Heavy rain linked to El Niño has pushed the Paraguay River to historic levels, and floodwater threatens the only road out of town. The army and police are helping move people and find them shelter.",
-    "Paraguay declared a \"climate catastrophe\" on 23 December. The government says El Niño has already forced 50,000 people from their homes across the country. The UN expects El Niño, which is causing extreme weather across the Americas, to peak in January."
+    "The South African Weather Service says a heatwave in the Central and Little Karoo will last until Wednesday, with very hot to extremely hot weather in the eastern Cape Winelands. Extremely high fire danger is expected over most of the Northern Cape and Western Cape, and parts of the Eastern Cape.",
+    "Further east it's a different story. A yellow level 2 warning for severe thunderstorms covers Gauteng and parts of North West, Free State, Eastern Cape, KwaZulu-Natal, Mpumalanga and Limpopo, with possible local flooding, small hail and wind damage."
    ],
-   "why": "El Niño also affects southern Africa's weather, often bringing drought, so it matters for our water and food too.",
+   "why": "If you're travelling or outdoors these holidays, drink water, avoid the midday sun, never start fires in the veld, and stay away from flooded roads and rivers.",
    "sources": [
     {
-     "o": "aljazeera",
-     "name": "Al Jazeera",
+     "o": "citizen",
+     "name": "The Citizen",
      "t": "News report",
-     "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding"
+     "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-28-december-2026/"
     }
    ],
    "quiz": {
-    "q": "Why is Alberdi being evacuated?",
+    "q": "Until when is the Karoo heatwave expected to last?",
     "options": [
-     "A volcano",
-     "Rising river water",
-     "A heatwave"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Is SA ready for extreme weather?",
-    "options": [
-     "Yes",
-     "Partly",
-     "No"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "asylum-appeals-backlog",
-   "topic": "justice",
-   "where": "South Africa",
-   "short": "Home Affairs has 137,761 asylum appeals waiting",
-   "summary": [
-    "Home Affairs Minister Leon Schreiber says 137,761 asylum appeals are still waiting to be decided by the Refugee Appeals Authority. Many have waited longer than the normal 180 days. He gave the figures in a written reply to an MK Party MP in Parliament.",
-    "Schreiber said the backlog was once 161,000 cases. To speed things up, the department has brought in advocates in Tshwane, Cape Town and Musina, set targets for appeal members and is moving processes online. It has finalised 4,776 appeal decisions so far."
-   ],
-   "why": "Long waits leave people stuck without certainty, and a fair, quick system matters for everyone living in South Africa.",
-   "sources": [
-    {
-     "o": "iol",
-     "name": "IOL",
-     "t": "News report",
-     "url": "https://iol.co.za/news/south-africa/2026-12-26-home-affairs-faces-backlog-of-137761-asylum-appeals-as-waiting-periods-exceed-180-days/"
-    }
-   ],
-   "quiz": {
-    "q": "How big was the backlog at first?",
-    "options": [
-     "16,100 cases",
-     "161,000 cases",
-     "1.6 million cases"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Should government use more tech to clear backlogs?",
-    "options": [
-     "Yes",
-     "No",
-     "Not sure"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "k9-ogi-finds-girl",
-   "topic": "justice",
-   "where": "Eastern Cape",
-   "short": "Police dog Ogi finds missing toddler alive",
-   "summary": [
-    "A three-year-old girl who went missing on 22 December in Thafalehashe in the Eastern Cape has been found alive. She had spent two nights outside in heavy rain without food or water. Searchers had been looking for more than 24 hours.",
-    "Then Ogi, a five-year-old Belgian Shepherd from the Mthatha police K9 unit, joined the search with his handler, Sgt Zongezile Katikati. They found her in thick bush in less than an hour. She was weak and confused and was taken to hospital."
-   ],
-   "why": "It's a reminder of how trained police dogs and their handlers save lives, and why a missing child must be reported quickly.",
-   "sources": [
-    {
-     "o": "timeslive",
-     "name": "TimesLIVE",
-     "t": "News report",
-     "url": "https://www.timeslive.co.za/news/2026-12-26-k9-tracker-dog-finds-missing-three-year-old-girl-alive-after-two-day-search/"
-    }
-   ],
-   "quiz": {
-    "q": "What breed is Ogi?",
-    "options": [
-     "Labrador",
-     "German Shepherd",
-     "Belgian Shepherd"
+     "Monday",
+     "Sunday",
+     "Wednesday"
     ],
     "a": 2
    },
    "poll": {
-    "q": "Would you like to work with police dogs?",
+    "q": "How do you beat the heat?",
+    "options": [
+     "Swimming",
+     "Staying indoors",
+     "Ice lollies",
+     "Shade and lots of water"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "sa-scientist-measurement",
+   "topic": "tech",
+   "where": "Versailles, France",
+   "short": "SA scientist joins world measurement committee",
+   "summary": [
+    "Dr Jessie Pillay of the National Metrology Institute of South Africa has been elected to the International Committee for Weights and Measures (CIPM) at a conference in Versailles, France. He is the first Black South African on the committee and its second-youngest member ever.",
+    "The CIPM, founded in 1875, looks after the International System of Units, the rules that define things like the metre, kilogram and second. Pillay is the only African among the newly elected members. Another South African, Dr Wynand Louw, has led the committee since 2019."
+   ],
+   "why": "Accurate measurement makes trade, medicine and science work, and this shows young South Africans can reach the very top of world science.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/sa-scientist-elected-prestigious-global-measurement-body"
+    }
+   ],
+   "quiz": {
+    "q": "What does the CIPM look after?",
+    "options": [
+     "The world's system of measurement units",
+     "Olympic timekeeping only",
+     "Global internet speeds"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Would you consider a career in science?",
     "options": [
      "Yes!",
      "Maybe",
-     "No"
+     "Not for me"
     ]
    },
    "updates": []
   },
   {
-   "id": "doonside-beach-closed",
-   "topic": "environment",
-   "where": "Durban, KwaZulu-Natal",
-   "short": "Doonside Beach closed after shark nets wash out",
+   "id": "cuba-alzheimers-drug",
+   "topic": "health",
+   "where": "Havana, Cuba",
+   "short": "Cuba approves its own Alzheimer's medicine",
    "summary": [
-    "eThekwini Municipality has closed Doonside Beach for swimming after strong currents and rough seas washed away its shark nets. The KwaZulu-Natal Sharks Board is on site but hasn't been able to put the nets back yet. Reunion Beach is also closed because of water quality worries.",
-    "Twenty-one other Durban beaches are open from 6am to 6:30pm, including uMhlanga Main, North Beach and Toti Main. The city asks swimmers to stay in marked areas, listen to lifeguards and always keep an eye on children."
+    "Cuba's medicines regulator has given full approval to NeuralCIM, a treatment for mild to moderate Alzheimer's disease made by Havana's Center of Molecular Immunology. Alzheimer's is a brain disease that slowly damages memory and thinking, mostly in older people.",
+    "In a trial of 170 patients, thinking-test scores improved over 48 weeks for those on the drug and got worse for those on a placebo. But the trial was small and funded by the makers, the researchers want longer studies, and the drug is approved only in Cuba."
    ],
-   "why": "If you're heading to a KZN beach these holidays, check which ones are safe before you swim.",
+   "why": "Many South African families care for grandparents with dementia, so new treatments matter, and so does checking how strong the evidence behind them really is.",
    "sources": [
     {
-     "o": "iol",
-     "name": "IOL",
+     "o": "aljazeera",
+     "name": "Al Jazeera",
      "t": "News report",
-     "url": "https://iol.co.za/news/south-africa/2026-12-26-ethekwini-municipality-announces-doonside-beach-closure-after-shark-nets-wash-out/"
+     "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug"
     }
    ],
    "quiz": {
-    "q": "What washed out the shark nets?",
+    "q": "How many patients were in the NeuralCIM trial?",
     "options": [
-     "Strong currents and rough seas",
-     "A ship",
-     "Sharks"
+     "17",
+     "170",
+     "1,700"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should a medicine tested on 170 people be approved?",
+    "options": [
+     "Yes, people need help now",
+     "Only after bigger trials",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "lab-diamonds-squeeze",
+   "topic": "economy",
+   "where": "China and worldwide",
+   "short": "Cheap lab-grown diamonds shake the diamond industry",
+   "summary": [
+    "Diamonds made in factories, mostly in China, now sell for 90% to 95% less than natural stones, compared with about a 10% discount ten years ago, according to a Reuters report. Chinese makers hold about 63% of the world's capacity to produce lab-grown rough diamonds.",
+    "Meanwhile, demand for diamonds in China is about half of what it was in 2021. De Beers, which mines in southern Africa, saw its average price fall 37% in the first nine months of the year, and its owner Anglo American is selling the company."
+   ],
+   "why": "Diamond mining supports jobs in South Africa and our neighbours, so falling prices can hurt workers, mining towns and government income.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE (Reuters)",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/world/2026-12-27-chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry/"
+    }
+   ],
+   "quiz": {
+    "q": "How much cheaper are lab-grown diamonds than natural ones now?",
+    "options": [
+     "About 10%",
+     "About 50%",
+     "90% to 95%"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Would you buy a lab-grown diamond?",
+    "options": [
+     "Yes, cheaper is better",
+     "No, I'd want a natural one",
+     "I don't care about diamonds"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "serbia-saicic-wins",
+   "topic": "world",
+   "where": "Serbia",
+   "short": "Student-backed Saičić wins Serbia's presidency",
+   "summary": [
+    "Radomir Saičić, a 65-year-old chemistry professor backed by Serbia's student movement, won Sunday's presidential election with 86.6% of the vote, according to preliminary results announced by his Student List. His rivals were Socialist Party leader Ivica Dačić and businessman Bogoljub Karić.",
+    "Only about 30% of voters are thought to have voted, and former president Aleksandar Vučić's party boycotted the election. Saičić said everyone who voted wanted a better Serbia. Serbia's president is mostly ceremonial but commands the army and nominates prime ministers."
+   ],
+   "why": "Serbia's student protest movement has now won both parliament and the presidency, showing how much young people can shape their country's politics.",
+   "sources": [
+    {
+     "o": "euronews",
+     "name": "Euronews",
+     "t": "News report",
+     "url": "https://www.euronews.com/2026/12/27/serbias-student-backed-radomir-saicic-claims-decisive-election-victory"
+    },
+    {
+     "o": "france24",
+     "name": "France 24",
+     "t": "News report",
+     "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
+    }
+   ],
+   "quiz": {
+    "q": "What was Saičić's job before the election?",
+    "options": [
+     "Football coach",
+     "Chemistry professor",
+     "Army general"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should young people be more involved in politics?",
+    "options": [
+     "Yes, definitely",
+     "Only by voting",
+     "Not really"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "proteas-fightback",
+   "topic": "sport",
+   "where": "Centurion",
+   "short": "Proteas fight back to lead England",
+   "summary": [
+    "After being bowled out for 247, the Proteas hit back on day two of the second Test at Centurion. Anrich Nortje took 4 for 82 and Kagiso Rabada took three wickets as England were all out for 267, a lead of only 20. Gus Atkinson top-scored with 75.",
+    "In their second innings, South Africa reached 83 for 2 at stumps, a lead of 63, with David Bedingham on 41 and captain Temba Bavuma on 11. England lead the three-match series 1-0, and rain is forecast for Monday and Tuesday."
+   ],
+   "why": "The Proteas must avoid defeat here to keep the series alive, so their top order needs a big day.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-27-proteas-and-england-exchange-blows-in-boxing-day-cricket-test/"
+    }
+   ],
+   "quiz": {
+    "q": "Which Proteas bowler took four wickets?",
+    "options": [
+     "Marco Jansen",
+     "Anrich Nortje",
+     "Aiden Markram"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "How will this Test end?",
+    "options": [
+     "Proteas win",
+     "England win",
+     "Draw (thanks, rain!)"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "sars-face-check",
+   "topic": "tech",
+   "where": "SARS eFiling, nationwide",
+   "short": "SARS adds face scans to protect taxpayers",
+   "summary": [
+    "SARS is asking some taxpayers to prove who they are with a live face scan on eFiling or the SARS MobiApp. It starts with profiles that may have been hit by digital fraud or hacked, and later all eFiling users will be checked in batches.",
+    "The scan includes a liveness check to make sure a real person is in front of the camera. People get three tries; after that the profile is locked for five minutes, with longer waits after more failures. Anyone without a camera phone can use a kiosk at a SARS branch."
+   ],
+   "why": "You'll deal with SARS once you start working, and knowing how digital ID checks work helps protect you from scams and identity theft.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/facial-biometric-verification-strengthens-protection-taxpayer-profiles"
+    }
+   ],
+   "quiz": {
+    "q": "How many tries do taxpayers get before a lock-out?",
+    "options": [
+     "One",
+     "Ten",
+     "Three"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Would you trust a face scan to protect your accounts?",
+    "options": [
+     "Yes",
+     "No",
+     "Depends who keeps the data"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "israel-lebanon-strikes",
+   "topic": "world",
+   "where": "Lebanon",
+   "short": "Israel kills senior Hezbollah commander, strikes Bekaa",
+   "summary": [
+    "Israel says an air strike near Beirut on Saturday night killed Mohammad Ali Sharaf, whom it called Hezbollah's chief of staff, and two others. On Sunday it carried out more air raids in Lebanon's Bekaa Valley, saying it hit Hezbollah facilities, without giving evidence.",
+    "Israeli Prime Minister Gadi Eisenkot said Israel would keep targeting leaders in Gaza and Lebanon. Lebanon's President Joseph Aoun called the attacks a 'dangerous escalation' and a violation of Lebanon's sovereignty. Hezbollah said it would announce its response later."
+   ],
+   "why": "A wider war in the Middle East can push up fuel prices in South Africa and puts millions of ordinary people in danger.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+    }
+   ],
+   "quiz": {
+    "q": "What did Lebanon's president call the attacks?",
+    "options": [
+     "A misunderstanding",
+     "A training exercise",
+     "A dangerous escalation"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "What should other countries do?",
+    "options": [
+     "Push for peace talks",
+     "Stay out of it",
+     "Send peacekeepers"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "afghan-pakistan-talks",
+   "topic": "world",
+   "where": "Afghanistan and Pakistan",
+   "short": "Afghanistan calls Pakistan's demands 'unacceptable'",
+   "summary": [
+    "Afghanistan's Taliban government says it hasn't walked away from talks with Pakistan, but Foreign Minister Amir Khan Muttaqi called Pakistan's demands 'unacceptable'. He welcomed help from Qatar, Turkey and Saudi Arabia to mediate. The neighbours have traded cross-border attacks since late 2025.",
+    "Pakistan accuses Afghanistan of sheltering armed fighters who carry out attacks inside Pakistan, including a 4 December attack on the Reko Diq mine. Kabul denies this and says its land won't be used against any country. The UN has urged both sides to keep talking."
+   ],
+   "why": "Fighting between neighbours hurts trade, travel and ordinary families, and shows why countries that help mediate can make a real difference.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable"
+    }
+   ],
+   "quiz": {
+    "q": "Which countries did Muttaqi welcome as mediators?",
+    "options": [
+     "China, India and Russia",
+     "Qatar, Turkey and Saudi Arabia",
+     "The US, UK and France"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Who is best placed to end conflicts like this?",
+    "options": [
+     "Neighbouring countries",
+     "The UN",
+     "The two countries alone"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "coinbase-bug-hack",
+   "topic": "tech",
+   "where": "United States",
+   "short": "Hackers use bug to take Coinbase company cash",
+   "summary": [
+    "Crypto exchange Coinbase says hackers found a bug in its platform and used it to take some of the company's own money. Coinbase called it 'a small amount' and did not give a figure. An unconfirmed post on X claimed about $80 million was taken.",
+    "Coinbase says customers' money was not affected. Its chief security officer, Jeff Lunglhofer, said the bug has been fixed and the company is going after those responsible and trying to get the money back."
+   ],
+   "why": "Lots of young South Africans are curious about crypto; this is a reminder that even big platforms have weak spots, so never risk money you can't afford to lose.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE (Reuters)",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/world/2026-12-27-coinbase-says-hackers-exploited-bug-to-steal-corporate-cash/"
+    }
+   ],
+   "quiz": {
+    "q": "Was customers' money affected, according to Coinbase?",
+    "options": [
+     "Yes, all of it",
+     "No",
+     "Only in Europe"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you ever buy crypto?",
+    "options": [
+     "Yes",
+     "Maybe one day",
+     "No way"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "dominican-cuba-fuel",
+   "topic": "world",
+   "where": "Dominican Republic and Cuba",
+   "short": "Cuba-bound diesel seized as US pressure grows",
+   "summary": [
+    "With US help, the Dominican Republic seized 10 containers holding about 265,740 litres of diesel from the ship MV Grace, which listed Cuba as its destination. Cuba has severe fuel shortages and long blackouts because the US has blocked nearly all its oil imports this year.",
+    "Cuban President Miguel Díaz-Canel said his country is prepared for a possible US attack and 'there will be no surrender'. US President Donald Trump said he would decide within weeks whether military action against Cuba is needed. Some US lawmakers have warned him against it."
+   ],
+   "why": "A US-Cuba conflict would be a major world crisis, and Cuba's blackouts show how fuel shortages hit ordinary people, something South Africans know from load-shedding.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba"
+    }
+   ],
+   "quiz": {
+    "q": "What was seized from the MV Grace?",
+    "options": [
+     "Sugar",
+     "Diesel",
+     "Cocaine"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "How should the US deal with Cuba?",
+    "options": [
+     "Talks, not force",
+     "Keep up the pressure",
+     "Lift the blockade"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "kyiv-power-plant",
+   "topic": "world",
+   "where": "Kyiv, Ukraine",
+   "short": "Russia strikes Kyiv power plant after Christmas truce",
+   "summary": [
+    "Hours after a 48-hour Christmas ceasefire ended, Russia attacked a power plant in Kyiv. Ukraine's President Volodymyr Zelenskyy says North Korean ballistic missiles were used. Russia's defence ministry said it hit a heat and power plant that it claims supplied Ukraine's military.",
+    "Attacks on Kyiv killed one person and sent 13 to hospital, and the mayor said water was cut in parts of the city. Zelenskyy warned that Russia is stockpiling missiles for a big strike in the last days of the year."
+   ],
+   "why": "Attacks on power and water in winter hit ordinary families hard, and the war still affects food and fuel prices around the world, including here.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant"
+    }
+   ],
+   "quiz": {
+    "q": "How long was the Christmas ceasefire?",
+    "options": [
+     "48 hours",
+     "24 hours",
+     "One week"
     ],
     "a": 0
    },
    "poll": {
-    "q": "Beach or pool these holidays?",
+    "q": "Do short holiday ceasefires help?",
     "options": [
-     "Beach",
-     "Pool",
-     "Neither"
+     "Yes, every pause matters",
+     "No, fighting just restarts",
+     "Not sure"
     ]
    },
    "updates": []
   },
   {
-   "id": "russel-molefe-dies",
-   "topic": "culture",
-   "where": "Limpopo",
-   "short": "Award-winning journalist Russel Molefe dies at 57",
+   "id": "haiti-candidates-cut",
+   "topic": "world",
+   "where": "Haiti",
+   "short": "Haiti leaves 14 hopefuls off presidential list",
    "summary": [
-    "Veteran journalist Russel Molefe died on Christmas Day at Donald Fraser Hospital in Limpopo, aged 57, his family said. They have not yet given a cause of death and asked for privacy.",
-    "Over more than 30 years he worked for the Sowetan, City Press, The New Age, IOL and News24, and was freelancing when he died. He won the SAB Environmental Journalism Award twice and was known for telling the stories of communities, especially in Limpopo."
+    "Haiti's Provisional Electoral Council has approved 19 of 33 people who wanted to run for president, on a first list published on Sunday. Those left off include former president Michel Martelly and former first lady Martine Moïse. The council gave no reasons for the exclusions.",
+    "The list is not final: a definitive one is expected on 18 January. Presidential and parliamentary elections are planned for 18 July 2027, with a possible run-off on 4 October. The excluded candidates could not immediately be reached for comment."
    ],
-   "why": "Journalists like Molefe make sure the stories of rural communities are heard, which is how news apps like this one exist.",
+   "why": "Who is allowed to run in an election, and why, decides whether people trust the result, in Haiti or here at home.",
    "sources": [
     {
      "o": "timeslive",
-     "name": "TimesLIVE",
+     "name": "TimesLIVE (Reuters)",
      "t": "News report",
-     "url": "https://www.timeslive.co.za/news/2026-12-26-award-winning-journalist-russel-molefe-dies-aged-57/"
+     "url": "https://www.timeslive.co.za/news/world/2026-12-27-haiti-excludes-ex-president-michel-martelly-from-2027-election-race/"
     }
    ],
    "quiz": {
-    "q": "Which award did he win twice?",
+    "q": "How many presidential hopefuls were approved?",
     "options": [
-     "A sports award",
-     "An environmental journalism award",
-     "A music award"
+     "19 of 33",
+     "5 of 10",
+     "All 33"
     ],
-    "a": 1
+    "a": 0
    },
    "poll": {
-    "q": "Would you like to be a journalist?",
+    "q": "Should election officials explain why candidates are excluded?",
     "options": [
-     "Yes",
-     "Maybe",
+     "Yes, always",
+     "Only if asked",
      "No"
     ]
    },
    "updates": []
   },
   {
-   "id": "epl-gambling-sponsor-ban",
+   "id": "smith-csa-claims",
    "topic": "sport",
-   "where": "United Kingdom",
-   "short": "UK bans unlicensed betting sponsors in Premier League",
-   "summary": [
-    "The British government is banning unlicensed gambling companies from sponsoring Premier League clubs. The ban covers shirts and sleeves, pitch-side boards, stadium signs and naming rights, and it also applies to existing deals. Breaking the rule will be a criminal offence.",
-    "The government says unlicensed firms use famous clubs to look trustworthy, and it wants to protect fans from gambling harm and fraud. Culture secretary Lisa Nandy said it was about making sure \"everyone plays by the rules\"."
-   ],
-   "why": "Many SA teens follow the Premier League, and betting ads on screens can make gambling look normal and harmless when it isn't.",
-   "sources": [
-    {
-     "o": "timeslive",
-     "name": "TimesLIVE",
-     "t": "News report",
-     "url": "https://www.timeslive.co.za/sport/soccer/2026-12-26-unlicensed-gambling-firms-face-premier-league-sponsorship-ban-from-2027/"
-    }
-   ],
-   "quiz": {
-    "q": "What happens to clubs that break the rule?",
-    "options": [
-     "Nothing",
-     "They lose points",
-     "It is a criminal offence"
-    ],
-    "a": 2
-   },
-   "poll": {
-    "q": "Should SA ban betting ads in sport?",
-    "options": [
-     "Yes",
-     "No",
-     "Only near kids"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "woolworths-new-stores",
-   "topic": "economy",
    "where": "South Africa",
-   "short": "Woolworths revamps stores as grocery battle heats up",
+   "short": "Graeme Smith says board meddled in selections",
    "summary": [
-    "Woolworths is rolling out a new store style with more services, like free tailoring for clothes bought in store, beauty treatments and free skin analysis. Food sections get bigger bakeries, cheese and fish counters, and a tasting bar. The first Gauteng Food Emporium, at Dainfern Square, even has a sushi counter.",
-    "The company spent R2.4 billion on its stores and systems in its 2026 financial year. Its food sales rose 5.7% in the year to June. Shops are adding extras like these as competition for richer shoppers gets tougher."
+    "Former Proteas captain Graeme Smith has claimed that Cricket South Africa board members interfered in World Cup squad selections during his playing days. He made the claims on The Cricket Room podcast with former teammates Dale Steyn and Jacques Kallis.",
+    "Smith said coaches and captains did not always get the final say back then. He praised current Proteas coach Shukri Conrad, saying he now has 'complete control' over the team. These are Smith's own claims about the past."
    ],
-   "why": "How shops compete affects prices, the jobs they create and what's on offer at your local mall.",
+   "why": "Fair and open team selection matters in every sport, from your school's first team to the Proteas.",
    "sources": [
     {
-     "o": "iol",
-     "name": "IOL",
+     "o": "citizen",
+     "name": "The Citizen",
      "t": "News report",
-     "url": "https://iol.co.za/business/economy/2026-12-26-woolworths-gives-its-stores-a-makeover-as-premium-grocery-competition-heats-up/"
+     "url": "https://www.citizen.co.za/news/in-case-you-missed-it-27-december-2026/"
     }
    ],
    "quiz": {
-    "q": "How much did Woolworths spend in its 2026 financial year?",
+    "q": "On which podcast did Smith make his claims?",
     "options": [
-     "R24 million",
-     "R2.4 billion",
-     "R240 billion"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Do fancy store extras make you shop somewhere?",
-    "options": [
-     "Yes",
-     "No",
-     "Only low prices matter"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "marsh-psl-record",
-   "topic": "sport",
-   "where": "Pakistan and Australia",
-   "short": "Mitchell Marsh swaps IPL for record PSL deal",
-   "summary": [
-    "Australian T20 captain Mitchell Marsh is leaving India's IPL for Pakistan's PSL. He signed a three-season deal with the Hyderabad Kingsmen worth $8.47 million, about R150 million. Pakistani newspaper Dawn says that makes him the highest-paid player in PSL history.",
-    "Marsh, 35, says the PSL's shorter season gives him more time at home after the birth of his second child. He also wants to play in coming World Cups and maybe the 2028 Los Angeles Olympics. He called the move an amazing opportunity for his family."
-   ],
-   "why": "T20 leagues are changing cricket careers fast, and the money on offer shapes where young players dream of playing.",
-   "sources": [
-    {
-     "o": "timeslive",
-     "name": "TimesLIVE",
-     "t": "News report",
-     "url": "https://www.timeslive.co.za/sport/cricket/2026-12-26-marsh-leaves-ipl-for-record-847-million-psl-deal/"
-    }
-   ],
-   "quiz": {
-    "q": "Which team did Marsh sign for?",
-    "options": [
-     "Lucknow Super Giants",
-     "Mumbai Indians",
-     "Hyderabad Kingsmen"
+     "Proteas Talk",
+     "Boundary Line",
+     "The Cricket Room"
     ],
     "a": 2
    },
    "poll": {
-    "q": "Family time or more money?",
+    "q": "Who should pick a national team?",
     "options": [
-     "Family time",
-     "More money",
-     "Both!"
+     "The coach and captain",
+     "Independent selectors",
+     "The board"
     ]
    },
    "updates": []
   }
  ],
  "glossary": {
-  "outbreak": "When a disease suddenly spreads to many people in one area.",
-  "runoff": "A second round of voting between the top two candidates when nobody wins outright.",
-  "boycotting": "Refusing to take part in something as a protest.",
-  "extradition": "When one country officially hands a person over to another country to face charges.",
-  "asylum": "Protection a country gives someone who has fled danger in their home country.",
-  "El Niño": "A natural warming of the Pacific Ocean that changes weather around the world.",
-  "subversive": "Trying to weaken or overthrow a government or system.",
-  "backlog": "A pile of work that has built up and still needs to be done."
+  "substation": "A place where electricity is switched and sent on to homes and businesses in an area.",
+  "placebo": "A fake treatment with no medicine in it, used to test whether a real drug actually works.",
+  "liveness check": "A test that makes sure a real, live person is in front of the camera, not a photo or video.",
+  "ceremonial": "Mostly for show and official events, without much day-to-day power.",
+  "boycotted": "Refused to take part in something as a protest.",
+  "mediate": "To help two sides who disagree talk and find a solution.",
+  "ceasefire": "An agreement to stop fighting for a period of time.",
+  "sovereignty": "A country's right to control its own land and make its own decisions."
  },
  "games": {
   "recap": [
    {
-    "q": "Who scored 84 for the Proteas on Boxing Day?",
+    "q": "What did thieves steal from a Tshwane substation?",
     "o": [
-     "Aiden Markram",
-     "Temba Bavuma",
-     "Marco Jansen"
-    ],
-    "a": 1
-   },
-   {
-    "q": "How many Ebola deaths has DR Congo now recorded?",
-    "o": [
-     "More than 7,000",
-     "About 700",
-     "About 70,000"
+     "Electricity cables",
+     "Water pipes",
+     "Traffic lights"
     ],
     "a": 0
    },
    {
-    "q": "What does Lusanda Ncisana call his mindset?",
+    "q": "Where is a heatwave expected to last until Wednesday?",
     "o": [
-     "Lucky hope",
-     "Quiet hope",
-     "Active hope"
+     "Durban",
+     "The Karoo",
+     "Soweto"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is NeuralCIM?",
+    "o": [
+     "A Chinese diamond brand",
+     "A new phone",
+     "A Cuban Alzheimer's medicine"
     ],
     "a": 2
    },
    {
-    "q": "Which party is boycotting Serbia's election?",
+    "q": "Who won Serbia's presidential election?",
     "o": [
-     "The Student List",
-     "Vucic's SNS",
-     "The Socialist Party"
+     "Ivica Dačić",
+     "Radomir Saičić",
+     "Bogoljub Karić"
     ],
     "a": 1
    },
    {
-    "q": "Which weather pattern is flooding Paraguay?",
+    "q": "Who leads the Proteas-England Test series?",
     "o": [
-     "El Niño",
-     "La Niña",
-     "A hurricane"
+     "England",
+     "The Proteas",
+     "It's level"
     ],
     "a": 0
    },
    {
-    "q": "Which Durban beach closed after its shark nets washed out?",
+    "q": "What was Dr Jessie Pillay elected to?",
     "o": [
-     "uMhlanga Main",
-     "North Beach",
-     "Doonside"
+     "Parliament",
+     "FIFA's council",
+     "The world measurement committee (CIPM)"
     ],
     "a": 2
    }
@@ -689,113 +662,113 @@
     "mode": "fake",
     "items": [
      {
-      "h": "Ebola death toll surpasses 7,000 in DR Congo",
+      "h": "Parts of Tshwane without electricity after massive cable theft",
       "real": true,
-      "o": "Al Jazeera"
+      "o": "TimesLIVE"
      },
      {
-      "h": "Centurion pitch to be painted blue for the rest of the England series",
+      "h": "Cape Town to open Africa's first underwater high school next year",
       "real": false
      },
      {
-      "h": "England seamers punish brainless Proteas top order",
+      "h": "Cuba approves homegrown Alzheimer's drug",
       "real": true,
-      "o": "TimesLIVE"
+      "o": "Al Jazeera"
      }
     ],
-    "tip": "Real sports stories report what happened on the field; strange rule changes need an official source."
+    "tip": "Check if other trusted outlets are reporting the same story; a big 'first' that nobody else covers is a red flag."
    },
    {
     "mode": "fake",
     "items": [
      {
-      "h": "Knysna to give free swimming pools to homes that save the most water",
+      "h": "SARS to accept tax returns sent as WhatsApp voice notes",
       "real": false
      },
      {
-      "h": "K9 tracker dog finds missing three-year-old girl alive after two-day search",
+      "h": "Serbia's student-backed Radomir Saičić claims decisive election victory",
       "real": true,
-      "o": "TimesLIVE"
+      "o": "Euronews"
      },
      {
-      "h": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+      "h": "Coinbase says hackers exploited bug to steal corporate cash",
       "real": true,
-      "o": "Al Jazeera"
+      "o": "TimesLIVE"
      }
     ],
-    "tip": "If a story contradicts itself, like giving away pools during water limits, it's probably fake."
+    "tip": "For anything about government services, check the official website (like sars.gov.za) before believing or sharing it."
    },
    {
     "mode": "fake",
     "items": [
      {
-      "h": "Marsh leaves IPL for record $8.47m PSL deal",
-      "real": true,
-      "o": "TimesLIVE"
-     },
-     {
-      "h": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+      "h": "Dominican Republic seizes Cuba-bound fuel shipment",
       "real": true,
       "o": "Al Jazeera"
      },
      {
-      "h": "Premier League to let fans vote on every penalty from 2027",
+      "h": "Proteas and England exchange blows on second day of Boxing Day cricket Test",
+      "real": true,
+      "o": "Daily Maverick"
+     },
+     {
+      "h": "Karoo farmers train sheep to warn them before heatwaves",
       "real": false
      }
     ],
-    "tip": "Search the headline: if no trusted outlet reports it, be suspicious."
+    "tip": "Cute or quirky headlines spread fast; look for a named source and a real news outlet before you share."
    }
   ],
   "connections": {
    "groups": [
     {
-     "name": "Cricket words",
+     "name": "Proteas bowlers at Centurion",
      "words": [
-      "WICKET",
-      "BOWLER",
-      "STUMPS",
-      "TOSS"
+      "NORTJE",
+      "RABADA",
+      "JANSEN",
+      "PATERSON"
      ],
      "lvl": 0
     },
     {
-     "name": "Election words",
+     "name": "Units of measurement",
      "words": [
-      "BALLOT",
-      "RUNOFF",
-      "VOTER",
-      "POLL"
+      "METRE",
+      "KILOGRAM",
+      "SECOND",
+      "KELVIN"
      ],
      "lvl": 1
     },
     {
-     "name": "In today's water stories",
+     "name": "In today's weather warnings",
      "words": [
-      "RIVER",
-      "TANKER",
-      "NETS",
-      "CURRENT"
+      "HAIL",
+      "HEAT",
+      "FIRE",
+      "FLOOD"
      ],
      "lvl": 2
     },
     {
-     "name": "___BOARD",
+     "name": "___ PLANT",
      "words": [
-      "SCORE",
-      "SURF",
-      "KEY",
-      "CARD"
+      "POWER",
+      "HOUSE",
+      "SPIDER",
+      "EGG"
      ],
      "lvl": 3
     }
    ],
-   "note": "Today's stories cover a cricket Test, Serbia's election, floods and Durban's Sharks Board."
+   "note": "Bowlers from Centurion, units from the measurement story, today's weather warnings, and words that go before PLANT (like the Kyiv power plant)."
   },
   "word": {
-   "answer": "EBOLA",
-   "hint": "A dangerous virus spreading in eastern DR Congo.",
-   "story": "ebola-7000-deaths",
-   "why": "The outbreak has now killed more than 7,000 people."
+   "answer": "CABLE",
+   "hint": "Thieves stole hundreds of metres of this from a Tshwane substation.",
+   "story": "tshwane-cable-theft",
+   "why": "Cable theft left about 19,000 connections in Tshwane without power."
   }
  }
 }

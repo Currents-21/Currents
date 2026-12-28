@@ -1,0 +1,774 @@
+{
+ "date": "2026-12-28",
+ "updated": "2026-12-28T03:37:50.668Z",
+ "top": [
+  "tshwane-cable-theft",
+  "heatwave-fire-danger",
+  "cuba-alzheimers-drug",
+  "lab-diamonds-squeeze",
+  "sa-scientist-measurement"
+ ],
+ "more": [
+  "serbia-saicic-wins",
+  "proteas-fightback",
+  "sars-face-check",
+  "israel-lebanon-strikes",
+  "afghan-pakistan-talks",
+  "coinbase-bug-hack",
+  "dominican-cuba-fuel",
+  "kyiv-power-plant",
+  "haiti-candidates-cut",
+  "smith-csa-claims"
+ ],
+ "stories": [
+  {
+   "id": "tshwane-cable-theft",
+   "topic": "justice",
+   "where": "Laudium, Tshwane",
+   "short": "Armed cable thieves leave Tshwane areas dark",
+   "summary": [
+    "About 15 armed people allegedly overpowered security guards at the City of Tshwane's Laudium substation and stole hundreds of metres of electricity cable. They also damaged important equipment, leaving parts of the city without power over the festive weekend.",
+    "City spokesperson Oarabile Motabogi said teams were working to reconnect about 19,000 connections, but the job needs extreme caution to keep technicians and equipment safe. The city said it could not yet confirm when power would be fully back."
+   ],
+   "why": "Cable theft leaves families, small businesses and clinics without power, and the repairs are paid for with ratepayers' money that could go to other services.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/2026-12-27-parts-of-tshwane-without-electricity-after-massive-cable-theft/"
+    }
+   ],
+   "quiz": {
+    "q": "About how many connections had to be reconnected?",
+    "options": [
+     "1,900",
+     "19,000",
+     "190,000"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "What would best stop cable theft?",
+    "options": [
+     "More security at substations",
+     "Harsher punishments",
+     "Stopping dodgy scrap metal buyers"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "heatwave-fire-danger",
+   "topic": "environment",
+   "where": "Karoo and across SA",
+   "short": "Heatwave and fire danger grip the Karoo",
+   "summary": [
+    "The South African Weather Service says a heatwave in the Central and Little Karoo will last until Wednesday, with very hot to extremely hot weather in the eastern Cape Winelands. Extremely high fire danger is expected over most of the Northern Cape and Western Cape, and parts of the Eastern Cape.",
+    "Further east it's a different story. A yellow level 2 warning for severe thunderstorms covers Gauteng and parts of North West, Free State, Eastern Cape, KwaZulu-Natal, Mpumalanga and Limpopo, with possible local flooding, small hail and wind damage."
+   ],
+   "why": "If you're travelling or outdoors these holidays, drink water, avoid the midday sun, never start fires in the veld, and stay away from flooded roads and rivers.",
+   "sources": [
+    {
+     "o": "citizen",
+     "name": "The Citizen",
+     "t": "News report",
+     "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-28-december-2026/"
+    }
+   ],
+   "quiz": {
+    "q": "Until when is the Karoo heatwave expected to last?",
+    "options": [
+     "Monday",
+     "Sunday",
+     "Wednesday"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "How do you beat the heat?",
+    "options": [
+     "Swimming",
+     "Staying indoors",
+     "Ice lollies",
+     "Shade and lots of water"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "sa-scientist-measurement",
+   "topic": "tech",
+   "where": "Versailles, France",
+   "short": "SA scientist joins world measurement committee",
+   "summary": [
+    "Dr Jessie Pillay of the National Metrology Institute of South Africa has been elected to the International Committee for Weights and Measures (CIPM) at a conference in Versailles, France. He is the first Black South African on the committee and its second-youngest member ever.",
+    "The CIPM, founded in 1875, looks after the International System of Units, the rules that define things like the metre, kilogram and second. Pillay is the only African among the newly elected members. Another South African, Dr Wynand Louw, has led the committee since 2019."
+   ],
+   "why": "Accurate measurement makes trade, medicine and science work, and this shows young South Africans can reach the very top of world science.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/sa-scientist-elected-prestigious-global-measurement-body"
+    }
+   ],
+   "quiz": {
+    "q": "What does the CIPM look after?",
+    "options": [
+     "The world's system of measurement units",
+     "Olympic timekeeping only",
+     "Global internet speeds"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Would you consider a career in science?",
+    "options": [
+     "Yes!",
+     "Maybe",
+     "Not for me"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "cuba-alzheimers-drug",
+   "topic": "health",
+   "where": "Havana, Cuba",
+   "short": "Cuba approves its own Alzheimer's medicine",
+   "summary": [
+    "Cuba's medicines regulator has given full approval to NeuralCIM, a treatment for mild to moderate Alzheimer's disease made by Havana's Center of Molecular Immunology. Alzheimer's is a brain disease that slowly damages memory and thinking, mostly in older people.",
+    "In a trial of 170 patients, thinking-test scores improved over 48 weeks for those on the drug and got worse for those on a placebo. But the trial was small and funded by the makers, the researchers want longer studies, and the drug is approved only in Cuba."
+   ],
+   "why": "Many South African families care for grandparents with dementia, so new treatments matter, and so does checking how strong the evidence behind them really is.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug"
+    }
+   ],
+   "quiz": {
+    "q": "How many patients were in the NeuralCIM trial?",
+    "options": [
+     "17",
+     "170",
+     "1,700"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should a medicine tested on 170 people be approved?",
+    "options": [
+     "Yes, people need help now",
+     "Only after bigger trials",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "lab-diamonds-squeeze",
+   "topic": "economy",
+   "where": "China and worldwide",
+   "short": "Cheap lab-grown diamonds shake the diamond industry",
+   "summary": [
+    "Diamonds made in factories, mostly in China, now sell for 90% to 95% less than natural stones, compared with about a 10% discount ten years ago, according to a Reuters report. Chinese makers hold about 63% of the world's capacity to produce lab-grown rough diamonds.",
+    "Meanwhile, demand for diamonds in China is about half of what it was in 2021. De Beers, which mines in southern Africa, saw its average price fall 37% in the first nine months of the year, and its owner Anglo American is selling the company."
+   ],
+   "why": "Diamond mining supports jobs in South Africa and our neighbours, so falling prices can hurt workers, mining towns and government income.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE (Reuters)",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/world/2026-12-27-chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry/"
+    }
+   ],
+   "quiz": {
+    "q": "How much cheaper are lab-grown diamonds than natural ones now?",
+    "options": [
+     "About 10%",
+     "About 50%",
+     "90% to 95%"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Would you buy a lab-grown diamond?",
+    "options": [
+     "Yes, cheaper is better",
+     "No, I'd want a natural one",
+     "I don't care about diamonds"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "serbia-saicic-wins",
+   "topic": "world",
+   "where": "Serbia",
+   "short": "Student-backed Saičić wins Serbia's presidency",
+   "summary": [
+    "Radomir Saičić, a 65-year-old chemistry professor backed by Serbia's student movement, won Sunday's presidential election with 86.6% of the vote, according to preliminary results announced by his Student List. His rivals were Socialist Party leader Ivica Dačić and businessman Bogoljub Karić.",
+    "Only about 30% of voters are thought to have voted, and former president Aleksandar Vučić's party boycotted the election. Saičić said everyone who voted wanted a better Serbia. Serbia's president is mostly ceremonial but commands the army and nominates prime ministers."
+   ],
+   "why": "Serbia's student protest movement has now won both parliament and the presidency, showing how much young people can shape their country's politics.",
+   "sources": [
+    {
+     "o": "euronews",
+     "name": "Euronews",
+     "t": "News report",
+     "url": "https://www.euronews.com/2026/12/27/serbias-student-backed-radomir-saicic-claims-decisive-election-victory"
+    },
+    {
+     "o": "france24",
+     "name": "France 24",
+     "t": "News report",
+     "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
+    }
+   ],
+   "quiz": {
+    "q": "What was Saičić's job before the election?",
+    "options": [
+     "Football coach",
+     "Chemistry professor",
+     "Army general"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should young people be more involved in politics?",
+    "options": [
+     "Yes, definitely",
+     "Only by voting",
+     "Not really"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "proteas-fightback",
+   "topic": "sport",
+   "where": "Centurion",
+   "short": "Proteas fight back to lead England",
+   "summary": [
+    "After being bowled out for 247, the Proteas hit back on day two of the second Test at Centurion. Anrich Nortje took 4 for 82 and Kagiso Rabada took three wickets as England were all out for 267, a lead of only 20. Gus Atkinson top-scored with 75.",
+    "In their second innings, South Africa reached 83 for 2 at stumps, a lead of 63, with David Bedingham on 41 and captain Temba Bavuma on 11. England lead the three-match series 1-0, and rain is forecast for Monday and Tuesday."
+   ],
+   "why": "The Proteas must avoid defeat here to keep the series alive, so their top order needs a big day.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-27-proteas-and-england-exchange-blows-in-boxing-day-cricket-test/"
+    }
+   ],
+   "quiz": {
+    "q": "Which Proteas bowler took four wickets?",
+    "options": [
+     "Marco Jansen",
+     "Anrich Nortje",
+     "Aiden Markram"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "How will this Test end?",
+    "options": [
+     "Proteas win",
+     "England win",
+     "Draw (thanks, rain!)"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "sars-face-check",
+   "topic": "tech",
+   "where": "SARS eFiling, nationwide",
+   "short": "SARS adds face scans to protect taxpayers",
+   "summary": [
+    "SARS is asking some taxpayers to prove who they are with a live face scan on eFiling or the SARS MobiApp. It starts with profiles that may have been hit by digital fraud or hacked, and later all eFiling users will be checked in batches.",
+    "The scan includes a liveness check to make sure a real person is in front of the camera. People get three tries; after that the profile is locked for five minutes, with longer waits after more failures. Anyone without a camera phone can use a kiosk at a SARS branch."
+   ],
+   "why": "You'll deal with SARS once you start working, and knowing how digital ID checks work helps protect you from scams and identity theft.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/facial-biometric-verification-strengthens-protection-taxpayer-profiles"
+    }
+   ],
+   "quiz": {
+    "q": "How many tries do taxpayers get before a lock-out?",
+    "options": [
+     "One",
+     "Ten",
+     "Three"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Would you trust a face scan to protect your accounts?",
+    "options": [
+     "Yes",
+     "No",
+     "Depends who keeps the data"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "israel-lebanon-strikes",
+   "topic": "world",
+   "where": "Lebanon",
+   "short": "Israel kills senior Hezbollah commander, strikes Bekaa",
+   "summary": [
+    "Israel says an air strike near Beirut on Saturday night killed Mohammad Ali Sharaf, whom it called Hezbollah's chief of staff, and two others. On Sunday it carried out more air raids in Lebanon's Bekaa Valley, saying it hit Hezbollah facilities, without giving evidence.",
+    "Israeli Prime Minister Gadi Eisenkot said Israel would keep targeting leaders in Gaza and Lebanon. Lebanon's President Joseph Aoun called the attacks a 'dangerous escalation' and a violation of Lebanon's sovereignty. Hezbollah said it would announce its response later."
+   ],
+   "why": "A wider war in the Middle East can push up fuel prices in South Africa and puts millions of ordinary people in danger.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+    }
+   ],
+   "quiz": {
+    "q": "What did Lebanon's president call the attacks?",
+    "options": [
+     "A misunderstanding",
+     "A training exercise",
+     "A dangerous escalation"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "What should other countries do?",
+    "options": [
+     "Push for peace talks",
+     "Stay out of it",
+     "Send peacekeepers"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "afghan-pakistan-talks",
+   "topic": "world",
+   "where": "Afghanistan and Pakistan",
+   "short": "Afghanistan calls Pakistan's demands 'unacceptable'",
+   "summary": [
+    "Afghanistan's Taliban government says it hasn't walked away from talks with Pakistan, but Foreign Minister Amir Khan Muttaqi called Pakistan's demands 'unacceptable'. He welcomed help from Qatar, Turkey and Saudi Arabia to mediate. The neighbours have traded cross-border attacks since late 2025.",
+    "Pakistan accuses Afghanistan of sheltering armed fighters who carry out attacks inside Pakistan, including a 4 December attack on the Reko Diq mine. Kabul denies this and says its land won't be used against any country. The UN has urged both sides to keep talking."
+   ],
+   "why": "Fighting between neighbours hurts trade, travel and ordinary families, and shows why countries that help mediate can make a real difference.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable"
+    }
+   ],
+   "quiz": {
+    "q": "Which countries did Muttaqi welcome as mediators?",
+    "options": [
+     "China, India and Russia",
+     "Qatar, Turkey and Saudi Arabia",
+     "The US, UK and France"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Who is best placed to end conflicts like this?",
+    "options": [
+     "Neighbouring countries",
+     "The UN",
+     "The two countries alone"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "coinbase-bug-hack",
+   "topic": "tech",
+   "where": "United States",
+   "short": "Hackers use bug to take Coinbase company cash",
+   "summary": [
+    "Crypto exchange Coinbase says hackers found a bug in its platform and used it to take some of the company's own money. Coinbase called it 'a small amount' and did not give a figure. An unconfirmed post on X claimed about $80 million was taken.",
+    "Coinbase says customers' money was not affected. Its chief security officer, Jeff Lunglhofer, said the bug has been fixed and the company is going after those responsible and trying to get the money back."
+   ],
+   "why": "Lots of young South Africans are curious about crypto; this is a reminder that even big platforms have weak spots, so never risk money you can't afford to lose.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE (Reuters)",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/world/2026-12-27-coinbase-says-hackers-exploited-bug-to-steal-corporate-cash/"
+    }
+   ],
+   "quiz": {
+    "q": "Was customers' money affected, according to Coinbase?",
+    "options": [
+     "Yes, all of it",
+     "No",
+     "Only in Europe"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you ever buy crypto?",
+    "options": [
+     "Yes",
+     "Maybe one day",
+     "No way"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "dominican-cuba-fuel",
+   "topic": "world",
+   "where": "Dominican Republic and Cuba",
+   "short": "Cuba-bound diesel seized as US pressure grows",
+   "summary": [
+    "With US help, the Dominican Republic seized 10 containers holding about 265,740 litres of diesel from the ship MV Grace, which listed Cuba as its destination. Cuba has severe fuel shortages and long blackouts because the US has blocked nearly all its oil imports this year.",
+    "Cuban President Miguel Díaz-Canel said his country is prepared for a possible US attack and 'there will be no surrender'. US President Donald Trump said he would decide within weeks whether military action against Cuba is needed. Some US lawmakers have warned him against it."
+   ],
+   "why": "A US-Cuba conflict would be a major world crisis, and Cuba's blackouts show how fuel shortages hit ordinary people, something South Africans know from load-shedding.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba"
+    }
+   ],
+   "quiz": {
+    "q": "What was seized from the MV Grace?",
+    "options": [
+     "Sugar",
+     "Diesel",
+     "Cocaine"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "How should the US deal with Cuba?",
+    "options": [
+     "Talks, not force",
+     "Keep up the pressure",
+     "Lift the blockade"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "kyiv-power-plant",
+   "topic": "world",
+   "where": "Kyiv, Ukraine",
+   "short": "Russia strikes Kyiv power plant after Christmas truce",
+   "summary": [
+    "Hours after a 48-hour Christmas ceasefire ended, Russia attacked a power plant in Kyiv. Ukraine's President Volodymyr Zelenskyy says North Korean ballistic missiles were used. Russia's defence ministry said it hit a heat and power plant that it claims supplied Ukraine's military.",
+    "Attacks on Kyiv killed one person and sent 13 to hospital, and the mayor said water was cut in parts of the city. Zelenskyy warned that Russia is stockpiling missiles for a big strike in the last days of the year."
+   ],
+   "why": "Attacks on power and water in winter hit ordinary families hard, and the war still affects food and fuel prices around the world, including here.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant"
+    }
+   ],
+   "quiz": {
+    "q": "How long was the Christmas ceasefire?",
+    "options": [
+     "48 hours",
+     "24 hours",
+     "One week"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Do short holiday ceasefires help?",
+    "options": [
+     "Yes, every pause matters",
+     "No, fighting just restarts",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "haiti-candidates-cut",
+   "topic": "world",
+   "where": "Haiti",
+   "short": "Haiti leaves 14 hopefuls off presidential list",
+   "summary": [
+    "Haiti's Provisional Electoral Council has approved 19 of 33 people who wanted to run for president, on a first list published on Sunday. Those left off include former president Michel Martelly and former first lady Martine Moïse. The council gave no reasons for the exclusions.",
+    "The list is not final: a definitive one is expected on 18 January. Presidential and parliamentary elections are planned for 18 July 2027, with a possible run-off on 4 October. The excluded candidates could not immediately be reached for comment."
+   ],
+   "why": "Who is allowed to run in an election, and why, decides whether people trust the result, in Haiti or here at home.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE (Reuters)",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/world/2026-12-27-haiti-excludes-ex-president-michel-martelly-from-2027-election-race/"
+    }
+   ],
+   "quiz": {
+    "q": "How many presidential hopefuls were approved?",
+    "options": [
+     "19 of 33",
+     "5 of 10",
+     "All 33"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should election officials explain why candidates are excluded?",
+    "options": [
+     "Yes, always",
+     "Only if asked",
+     "No"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "smith-csa-claims",
+   "topic": "sport",
+   "where": "South Africa",
+   "short": "Graeme Smith says board meddled in selections",
+   "summary": [
+    "Former Proteas captain Graeme Smith has claimed that Cricket South Africa board members interfered in World Cup squad selections during his playing days. He made the claims on The Cricket Room podcast with former teammates Dale Steyn and Jacques Kallis.",
+    "Smith said coaches and captains did not always get the final say back then. He praised current Proteas coach Shukri Conrad, saying he now has 'complete control' over the team. These are Smith's own claims about the past."
+   ],
+   "why": "Fair and open team selection matters in every sport, from your school's first team to the Proteas.",
+   "sources": [
+    {
+     "o": "citizen",
+     "name": "The Citizen",
+     "t": "News report",
+     "url": "https://www.citizen.co.za/news/in-case-you-missed-it-27-december-2026/"
+    }
+   ],
+   "quiz": {
+    "q": "On which podcast did Smith make his claims?",
+    "options": [
+     "Proteas Talk",
+     "Boundary Line",
+     "The Cricket Room"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Who should pick a national team?",
+    "options": [
+     "The coach and captain",
+     "Independent selectors",
+     "The board"
+    ]
+   },
+   "updates": []
+  }
+ ],
+ "glossary": {
+  "substation": "A place where electricity is switched and sent on to homes and businesses in an area.",
+  "placebo": "A fake treatment with no medicine in it, used to test whether a real drug actually works.",
+  "liveness check": "A test that makes sure a real, live person is in front of the camera, not a photo or video.",
+  "ceremonial": "Mostly for show and official events, without much day-to-day power.",
+  "boycotted": "Refused to take part in something as a protest.",
+  "mediate": "To help two sides who disagree talk and find a solution.",
+  "ceasefire": "An agreement to stop fighting for a period of time.",
+  "sovereignty": "A country's right to control its own land and make its own decisions."
+ },
+ "games": {
+  "recap": [
+   {
+    "q": "What did thieves steal from a Tshwane substation?",
+    "o": [
+     "Electricity cables",
+     "Water pipes",
+     "Traffic lights"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Where is a heatwave expected to last until Wednesday?",
+    "o": [
+     "Durban",
+     "The Karoo",
+     "Soweto"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What is NeuralCIM?",
+    "o": [
+     "A Chinese diamond brand",
+     "A new phone",
+     "A Cuban Alzheimer's medicine"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Who won Serbia's presidential election?",
+    "o": [
+     "Ivica Dačić",
+     "Radomir Saičić",
+     "Bogoljub Karić"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Who leads the Proteas-England Test series?",
+    "o": [
+     "England",
+     "The Proteas",
+     "It's level"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What was Dr Jessie Pillay elected to?",
+    "o": [
+     "Parliament",
+     "FIFA's council",
+     "The world measurement committee (CIPM)"
+    ],
+    "a": 2
+   }
+  ],
+  "fake": [
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Parts of Tshwane without electricity after massive cable theft",
+      "real": true,
+      "o": "TimesLIVE"
+     },
+     {
+      "h": "Cape Town to open Africa's first underwater high school next year",
+      "real": false
+     },
+     {
+      "h": "Cuba approves homegrown Alzheimer's drug",
+      "real": true,
+      "o": "Al Jazeera"
+     }
+    ],
+    "tip": "Check if other trusted outlets are reporting the same story; a big 'first' that nobody else covers is a red flag."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "SARS to accept tax returns sent as WhatsApp voice notes",
+      "real": false
+     },
+     {
+      "h": "Serbia's student-backed Radomir Saičić claims decisive election victory",
+      "real": true,
+      "o": "Euronews"
+     },
+     {
+      "h": "Coinbase says hackers exploited bug to steal corporate cash",
+      "real": true,
+      "o": "TimesLIVE"
+     }
+    ],
+    "tip": "For anything about government services, check the official website (like sars.gov.za) before believing or sharing it."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Dominican Republic seizes Cuba-bound fuel shipment",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "Proteas and England exchange blows on second day of Boxing Day cricket Test",
+      "real": true,
+      "o": "Daily Maverick"
+     },
+     {
+      "h": "Karoo farmers train sheep to warn them before heatwaves",
+      "real": false
+     }
+    ],
+    "tip": "Cute or quirky headlines spread fast; look for a named source and a real news outlet before you share."
+   }
+  ],
+  "connections": {
+   "groups": [
+    {
+     "name": "Proteas bowlers at Centurion",
+     "words": [
+      "NORTJE",
+      "RABADA",
+      "JANSEN",
+      "PATERSON"
+     ],
+     "lvl": 0
+    },
+    {
+     "name": "Units of measurement",
+     "words": [
+      "METRE",
+      "KILOGRAM",
+      "SECOND",
+      "KELVIN"
+     ],
+     "lvl": 1
+    },
+    {
+     "name": "In today's weather warnings",
+     "words": [
+      "HAIL",
+      "HEAT",
+      "FIRE",
+      "FLOOD"
+     ],
+     "lvl": 2
+    },
+    {
+     "name": "___ PLANT",
+     "words": [
+      "POWER",
+      "HOUSE",
+      "SPIDER",
+      "EGG"
+     ],
+     "lvl": 3
+    }
+   ],
+   "note": "Bowlers from Centurion, units from the measurement story, today's weather warnings, and words that go before PLANT (like the Kyiv power plant)."
+  },
+  "word": {
+   "answer": "CABLE",
+   "hint": "Thieves stole hundreds of metres of this from a Tshwane substation.",
+   "story": "tshwane-cable-theft",
+   "why": "Cable theft left about 19,000 connections in Tshwane without power."
+  }
+ }
+}
