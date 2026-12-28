@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "updated": "2026-12-28T03:37:50.668Z",
+ "updated": "2026-12-28T09:52:46.324Z",
  "top": [
   "tshwane-cable-theft",
   "heatwave-fire-danger",
@@ -9,6 +9,7 @@
   "sa-scientist-measurement"
  ],
  "more": [
+  "us-strikes-cuba",
   "serbia-saicic-wins",
   "proteas-fightback",
   "sars-face-check",
@@ -229,6 +230,12 @@
      "name": "France 24",
      "t": "News report",
      "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
+    },
+    {
+     "o": "ap",
+     "name": "AP",
+     "t": "Latest update",
+     "url": "https://www.wsls.com/news/world/2026/12/28/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/"
     }
    ],
    "quiz": {
@@ -248,7 +255,12 @@
      "Not really"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2026-12-28",
+     "x": "Early official results confirm Saičić won with about 84.7% of the vote; Dačić got 8.5% and turnout was about 33%."
+    }
+   ]
   },
   {
    "id": "proteas-fightback",
@@ -340,6 +352,12 @@
      "name": "Al Jazeera",
      "t": "News report",
      "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+    },
+    {
+     "o": "sbs",
+     "name": "SBS News",
+     "t": "Latest update",
+     "url": "https://www.sbs.com.au/news/article/israeli-strikes-in-lebanon-escalate-hezbollah-warns-of-retaliation/duue56m1h"
     }
    ],
    "quiz": {
@@ -359,7 +377,12 @@
      "Send peacekeepers"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2026-12-28",
+     "x": "At the commander's funeral, a Hezbollah leader said 'all options' are open. Israel carried out more strikes near Nabi Chit in the Bekaa."
+    }
+   ]
   },
   {
    "id": "afghan-pakistan-talks",
@@ -457,6 +480,12 @@
      "name": "Al Jazeera",
      "t": "News report",
      "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba"
+    },
+    {
+     "o": "pbs",
+     "name": "PBS NewsHour (AP)",
+     "t": "Latest update",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
     }
    ],
    "quiz": {
@@ -476,7 +505,12 @@
      "Lift the blockade"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2026-12-28",
+     "x": "Early on Monday, Trump said US forces had struck a military site and shipyard in Havana. See our breaking story."
+    }
+   ]
   },
   {
    "id": "kyiv-power-plant",
@@ -585,6 +619,56 @@
      "The coach and captain",
      "Independent selectors",
      "The board"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "us-strikes-cuba",
+   "topic": "world",
+   "where": "Havana, Cuba",
+   "breaking": true,
+   "short": "US launches strikes on Cuba, Trump says",
+   "summary": [
+    "US President Donald Trump says the US military carried out 'precision strikes' on Cuba early on Monday, 28 December. He said a military facility and naval shipyard in the Port of Havana were destroyed, claiming Cuba was building attack drones there that could threaten the US. US officials said US F-35 fighter jets hit warehouses they said held Cuban air and underwater drones.",
+    "US officials called it a limited operation with no more strikes planned, but Trump warned of a 'much more powerful' attack if Cuba hits back. Early reports gave no details of any casualties, and Cuba had not yet given a full response. Some US lawmakers say the strikes are illegal without approval from Congress, while others back them."
+   ],
+   "why": "This is the first US military attack on Cuba after months of rising tension, and a wider conflict close to the US could shake the whole region and world.",
+   "sources": [
+    {
+     "o": "pbs",
+     "name": "PBS NewsHour (AP)",
+     "t": "News report",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
+    },
+    {
+     "o": "cbs",
+     "name": "CBS News",
+     "t": "News report",
+     "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+    },
+    {
+     "o": "abc",
+     "name": "ABC News",
+     "t": "Reactions",
+     "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+    }
+   ],
+   "quiz": {
+    "q": "What did Trump say the US strikes on Cuba were aimed at?",
+    "options": [
+     "Cuba's oil refineries",
+     "Cuba's drone and missile programme",
+     "Cuba's airports"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "What should happen next between the US and Cuba?",
+    "options": [
+     "Talks, with other countries helping",
+     "No more strikes, but keep pressure",
+     "Not sure yet"
     ]
    },
    "updates": []
