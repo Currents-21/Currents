@@ -2,7 +2,7 @@
 // -------------------
 // Runs on a schedule (see .github/workflows/daily-news.yml).
 //  * First run of the day (South African time): builds a brand-new edition:
-//    5 top stories + more stories, a question and poll for each, and new games.
+//    10 top stories + more stories, a question and poll for each, and new games.
 //  * Later runs the same day: adds "What's new" updates to today's stories
 //    and up to 2 breaking stories.
 // It reads headlines from the news feeds in feeds.json, asks Claude to write
@@ -109,7 +109,7 @@ ${list}
 ${avoid}
 
 Pick 5 TOP stories and 10 MORE stories for today's edition.
-- The top 5 must mix South African and world news (at least 2 of each) and cover at least 4 different topics. Include at least one lighter or "niche" story (science, culture, sport, tech, animals).
+- The top 10 must mix South African and world news (at least 2 of each) and cover at least 4 different topics. Include at least one lighter or "niche" story (science, culture, sport, tech, animals).
 - Prefer stories covered by several outlets. Group headlines about the same event into one story.
 For every story write:
 {"id": short-kebab-id, "topic", "where": place in a few words, "short": headline in your own words (max 8 words),
@@ -126,7 +126,7 @@ Also write:
    "connections": {"groups":[4 groups of 4 UPPERCASE single words, each {"name","words":[4],"lvl":0..3}], "note": one sentence}. Words must all be different. Link them to this week's news where possible.
    "word": {"answer": a 5-letter UPPERCASE English word linked to a story, "hint": one sentence, "story": that story's id, "why": one sentence explaining the word}
   }
-Return: {"top":[5 ids], "more":[10 ids], "stories":[15 stories], "glossary":{...}, "games":{...}}`;
+Return: {"top":[10 ids], "more":[5 ids], "stories":[15 stories], "glossary":{...}, "games":{...}}`;
   return claude(STYLE, prompt);
 }
 

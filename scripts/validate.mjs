@@ -56,8 +56,8 @@ export function validateEdition(raw, ctx) {
   for (const s of raw.stories || []) { const before = s?.id; const c = cleanStory(s, ctx, used); if (c) { stories.push(c); idMap[before] = c.id; idMap[slug(before)] = c.id; } }
   const ids = new Set(stories.map(s => s.id));
   const pick = l => (l || []).map(id => idMap[id] || id).filter(id => ids.has(id));
-  let top = [...new Set(pick(raw.top))].slice(0, 5);
-  for (const s of stories) if (top.length < 5 && !top.includes(s.id)) top.push(s.id);
+  let top = [...new Set(pick(raw.top))].slice(0, 10);
+  for (const s of stories) if (top.length < 10 && !top.includes(s.id)) top.push(s.id);
   const more = stories.map(s => s.id).filter(id => !top.includes(id));
   if (top.length < 5) throw new Error(`Only ${top.length} usable stories; keeping yesterday's edition.`);
   const glossary = {};

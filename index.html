@@ -1819,9 +1819,9 @@ function topicBar(pt){
   const mine=myTopics(), all=!mine.length || state.everyoneTop;
   const redraw=()=>{ const y=window.scrollY; setView(today(),"today"); window.scrollTo(0,y); };
   const bar=h("div",{class:"topic-bar"},
-    h("div",{class:"tb-head"}, h("b",{}, ic("star"), "Pick the topics you like"), h("small",{}, mine.length?"Your top 5 leans towards these":"Tap a few to make your top 5 yours")),
+    h("div",{class:"tb-head"}, h("b",{}, ic("star"), "Pick the topics you like"), h("small",{}, mine.length?"Your top 10 leans towards these":"Tap a few to make your top 10 yours")),
     h("div",{class:"tb-row"},
-      h("button",{class:"tchip all"+(all?" on":""), onclick:()=>{ if(!mine.length) return; state.everyoneTop=!state.everyoneTop; save(); redraw(); }}, mine.length&&state.everyoneTop?"✓ Everyone's top 5":(mine.length?"Everyone's top 5":"✓ Everything")),
+      h("button",{class:"tchip all"+(all?" on":""), onclick:()=>{ if(!mine.length) return; state.everyoneTop=!state.everyoneTop; save(); redraw(); }}, mine.length&&state.everyoneTop?"✓ Everyone's top 10":(mine.length?"Everyone's top 10":"✓ Everything")),
       ...Object.entries(TOPICS).map(([k,t])=>{ const on=mine.includes(k);
         return h("button",{class:"tchip"+(on?" on":""), style:"--c:"+t.c, onclick:()=>{
           state.interests = on ? mine.filter(x=>x!==k) : [...mine,k]; state.everyoneTop=false; save();
@@ -1831,7 +1831,7 @@ function topicBar(pt){
 }
 function topicsSheet(){
   openSheet(h("h2",{},"Pick your topics"),
-    h("p",{style:"color:var(--muted);margin:0 0 14px"},"Your top 5 will lean towards these. The day's biggest story always stays at number 1, so you never miss the must-know news."),
+    h("p",{style:"color:var(--muted);margin:0 0 14px"},"Your top 10 will lean towards these. The day's biggest story always stays at number 1, so you never miss the must-know news."),
     topicChips(),
     h("button",{class:"share", style:"margin-top:16px", onclick:()=>{ closeSheet(); state.everyoneTop=false; save(); track("topics/"+(myTopics().join("+")||"none"),"Topics: "+(myTopics().map(t=>TOPICS[t].label).join(", ")||"none")); setView(today(),"today"); }},"Done"));
 }
@@ -1839,9 +1839,9 @@ function personalTop(ed){
   const others=(ed.more===null ? STORIES.filter(x=>!ed.top.includes(x.id)).map(x=>x.id) : ed.more);
   const all=[...ed.top, ...others], ints=myTopics();
   if(!ints.length || state.everyoneTop || !ed.top.length) return {top:ed.top, rest:others, personal:false};
-  const pick=[ed.top[0]];
-  for(const id of all){ if(pick.length>=5) break; if(!pick.includes(id) && ints.includes(getStory(id).topic)) pick.push(id); }
-  for(const id of ed.top){ if(pick.length>=5) break; if(!pick.includes(id)) pick.push(id); }
+  const pick=[ed.top[0]], N=Math.max(5, ed.top.length);
+  for(const id of all){ if(pick.length>=N) break; if(!pick.includes(id) && ints.includes(getStory(id).topic)) pick.push(id); }
+  for(const id of ed.top){ if(pick.length>=N) break; if(!pick.includes(id)) pick.push(id); }
   return {top:pick, rest:all.filter(id=>!pick.includes(id)), personal:true};
 }
 
@@ -1867,10 +1867,10 @@ function today(){
       h("b",{}, CHALLENGE.text),
       h("div",{class:"bar"}, h("i",{style:"width:"+(c/CHALLENGE.goal*100)+"%"})),
       h("div",{class:"meta"}, h("span",{}, c+" of "+CHALLENGE.goal+" done"), h("span",{}, c>=CHALLENGE.goal ? CHALLENGE.reward+" earned" : "Reward: "+CHALLENGE.reward))),
-    h("div",{class:"section"}, pt.personal?"Your top 5 currents":(top.length===5?"Today's top 5 currents":"Today's top currents"), h("small",{},"~"+top.length+" min")),
+    h("div",{class:"section"}, pt.personal?"Your top "+top.length+" currents":(top.length>=5?"Today's top "+top.length+" currents":"Today's top currents"), h("small",{},"~"+top.length+" min")),
     myTopics().length
-      ? h("div",{class:"foryou"}, h("span",{}, pt.personal ? "Picked for you: "+myTopics().map(t=>TOPICS[t].label).join(", ") : "Showing everyone's top 5"),
-          h("button",{onclick:()=>{ state.everyoneTop=!state.everyoneTop; save(); setView(today(),"today"); }}, pt.personal?"Everyone's top 5":"My top 5"),
+      ? h("div",{class:"foryou"}, h("span",{}, pt.personal ? "Picked for you: "+myTopics().map(t=>TOPICS[t].label).join(", ") : "Showing everyone's top 10"),
+          h("button",{onclick:()=>{ state.everyoneTop=!state.everyoneTop; save(); setView(today(),"today"); }}, pt.personal?"Everyone's top 10":"My top 10"),
           h("button",{onclick:topicsSheet},"Edit topics"))
       : null,
     h("div",{class:"list"}, top.map((s,i)=>storyItem(s,i))));
