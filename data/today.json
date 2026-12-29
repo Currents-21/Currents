@@ -1,7 +1,8 @@
 {
  "date": "2026-12-29",
- "updated": "2026-12-29T03:35:19.957Z",
+ "updated": "2026-12-29T08:44:48.787Z",
  "top": [
+  "cuba-cuts-us-ties",
   "gbvf-case-backlog",
   "eskom-587-days",
   "guterres-leaves-un",
@@ -10,10 +11,10 @@
   "lightning-football-safety",
   "ai-chip-bill-law",
   "australia-bushfire-risk",
-  "fungi-protein-csir",
-  "hasina-homecoming"
+  "fungi-protein-csir"
  ],
  "more": [
+  "hasina-homecoming",
   "proteas-bedingham-182",
   "nature-index-benin",
   "christmas-babies-gauteng",
@@ -601,6 +602,61 @@
     ]
    },
    "updates": []
+  },
+  {
+   "id": "cuba-cuts-us-ties",
+   "topic": "world",
+   "where": "Havana, Cuba",
+   "short": "Cuba cuts ties with the US after Havana strike",
+   "summary": [
+    "Cuba has ended its diplomatic relations with the United States, a day after US strikes hit a military site and naval shipyard in Havana. Foreign Minister Bruno Rodríguez announced the break on Monday. US President Donald Trump says the site was used to build attack drones that could threaten the US. Cuba denies having any weapons meant for attacking the US, and says one person was injured.",
+    "Cuba has asked for emergency meetings of the UN Security Council and General Assembly, and diplomats told Reuters the Security Council would probably meet on Tuesday. UN chief António Guterres said the attack broke international law. South Africa, China, Russia and Mexico also condemned it, while Argentina's president backed the strikes. Trump has said further military action is still possible."
+   ],
+   "why": "South Africa's government has condemned the strike, and the UN meeting will show whether world powers can calm a conflict that could spread across the region.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE (Reuters)",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/world/2026-12-29-cuba-calls-for-emergency-meeting-of-un-security-council-after-us-strikes/"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "Reactions",
+     "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "Latest update",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
+    }
+   ],
+   "quiz": {
+    "q": "What did Cuba do after the US strike on Havana?",
+    "options": [
+     "Declared war on the US",
+     "Cut diplomatic ties with the US",
+     "Closed its airports"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Can the UN Security Council help calm things between the US and Cuba?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
   }
  ],
  "glossary": {
@@ -611,10 +667,20 @@
   "cruise missile": "A guided weapon that flies low like a small plane to hit a target.",
   "mycelium": "The thin, root-like threads that fungi grow underground or inside food.",
   "El Niño": "A natural warming of the Pacific Ocean that changes weather around the world.",
-  "biodiversity": "The variety of plants, animals and other living things in an area."
+  "biodiversity": "The variety of plants, animals and other living things in an area.",
+  "diplomatic ties": "Official links between two countries, like embassies and ambassadors, that let them talk to each other."
  },
  "games": {
   "recap": [
+   {
+    "q": "Which country cut diplomatic ties with the US after a strike on its capital?",
+    "o": [
+     "Venezuela",
+     "Cuba",
+     "Mexico"
+    ],
+    "a": 1
+   },
    {
     "q": "How many days has SA gone without load shedding?",
     "o": [
