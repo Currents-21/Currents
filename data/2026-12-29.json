@@ -1,0 +1,787 @@
+{
+ "date": "2026-12-29",
+ "updated": "2026-12-29T03:35:19.957Z",
+ "top": [
+  "gbvf-case-backlog",
+  "eskom-587-days",
+  "guterres-leaves-un",
+  "finland-missile-putin",
+  "service-charge-unlawful",
+  "lightning-football-safety",
+  "ai-chip-bill-law",
+  "australia-bushfire-risk",
+  "fungi-protein-csir",
+  "hasina-homecoming"
+ ],
+ "more": [
+  "proteas-bedingham-182",
+  "nature-index-benin",
+  "christmas-babies-gauteng",
+  "joburg-fireworks-rules",
+  "sydney-hobart-winner"
+ ],
+ "stories": [
+  {
+   "id": "gbvf-case-backlog",
+   "topic": "justice",
+   "where": "Pretoria",
+   "short": "Police chase nearly 88,000 unsolved GBV cases",
+   "summary": [
+    "Government gave an update on its fight against gender-based violence and femicide (GBVF). Minister Sindisiwe Chikunga said police have found 87,951 unresolved cases of murder, attempted murder, rape and serious sexual crimes against women and children. About 17,000 are still being investigated and about 70,800 are before the courts.",
+    "Some cases are stuck: nearly 4,000 are waiting for forensic evidence, and more than 2,100 have suspects who have not been arrested yet. Task teams are now focused on 35 police stations with high crime. The plan follows President Ramaphosa's four-point plan, announced in September after a string of murders of women in Ekurhuleni."
+   ],
+   "why": "Many victims wait years for justice, and clearing these cases could help women and children feel safer in their own communities.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/saps-tackling-87-951-unresolved-gbvf-cases"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/28/govt-set-to-update-public-on-response-to-gbvf-crisis"
+    }
+   ],
+   "quiz": {
+    "q": "Roughly how many unresolved GBVF cases did police identify?",
+    "options": [
+     "About 8,800",
+     "About 88,000",
+     "About 880,000"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "What would help GBV victims most?",
+    "options": [
+     "Faster DNA testing",
+     "More arrests",
+     "More support centres",
+     "Teaching respect at school"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "eskom-587-days",
+   "topic": "economy",
+   "where": "South Africa",
+   "short": "Eskom passes 587 days without load shedding",
+   "summary": [
+    "Eskom says South Africa has now gone 587 days in a row without load shedding, since 16 May 2025. Its power stations are working better than they have in six years, and it has about 12,400 MW more electricity than people are using, partly because demand drops over the holidays.",
+    "Eskom has also cut its spending on diesel for emergency generators by about two-thirds, saving roughly R4 billion this year. But it says this won't directly lower electricity prices. Some areas still face 'load reduction' because of illegal connections and unpaid bills, which Eskom wants to end by March 2027."
+   ],
+   "why": "Steady power means you can study, charge your phone and stream without schedules, and it helps businesses create jobs.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/eskom-continues-supply-improvement"
+    }
+   ],
+   "quiz": {
+    "q": "Will Eskom's diesel savings directly lower electricity prices?",
+    "options": [
+     "Yes, from January",
+     "No, Eskom says not directly",
+     "Only in Gauteng"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Do you still worry about load shedding coming back?",
+    "options": [
+     "Yes, a lot",
+     "A little",
+     "Not at all"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "guterres-leaves-un",
+   "topic": "world",
+   "where": "New York, USA",
+   "short": "UN chief Guterres steps down, no successor chosen",
+   "summary": [
+    "António Guterres, the United Nations Secretary-General, steps down on Thursday after ten years in charge. The former Portuguese prime minister is 77. Unusually, the UN Security Council has not been able to agree on who should replace him.",
+    "Until a new leader is picked, Guyanese diplomat Catherine Pollard, who has run the UN's management, will step in as interim head until 28 February. Guterres leaves a UN struggling with money problems, as some countries have not paid their fees. One of his big wins was a 2022 deal to let Ukraine export grain."
+   ],
+   "why": "The UN helps with peace talks, refugees and disaster aid around the world, including in Africa, so who leads it matters for millions of people.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/28/guterres-leaves-behind-weaker-more-divided-un-after-decade-at-helm"
+    }
+   ],
+   "quiz": {
+    "q": "Who will lead the UN for now after Guterres leaves?",
+    "options": [
+     "Catherine Pollard",
+     "Cyril Ramaphosa",
+     "Nobody at all"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should the next UN leader be a woman?",
+    "options": [
+     "Yes",
+     "No",
+     "Doesn't matter, just the best person"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "finland-missile-putin",
+   "topic": "world",
+   "where": "Finland",
+   "short": "Putin admits stray missile over Finland was Russian",
+   "summary": [
+    "Russian President Vladimir Putin has confirmed that a cruise missile Finland shot down last week was Russian. In a phone call with Finnish President Alexander Stubb, Putin said it was 'unintentional' and caused by a 'technical malfunction', and that Russia would investigate.",
+    "Finnish fighter jets shot the missile down over a forest. Stubb called it 'dangerous' and said Russia was responsible. Finland, which joined NATO in 2023, shares a 1,340 km border with Russia. Its air force says it was probably the first time Finland fired at a hostile target inside its borders since World War II."
+   ],
+   "why": "Mistakes like this between Russia and NATO countries can quickly raise tensions, and a wider conflict in Europe would affect prices and trade worldwide.",
+   "sources": [
+    {
+     "o": "ap",
+     "name": "AP (via ABC News)",
+     "t": "News report",
+     "url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568"
+    }
+   ],
+   "quiz": {
+    "q": "What reason did Putin give for the missile entering Finland?",
+    "options": [
+     "A test flight",
+     "A technical malfunction",
+     "Bad weather"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Is a phone call enough after an incident like this?",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "service-charge-unlawful",
+   "topic": "economy",
+   "where": "Cape Town",
+   "short": "Automatic 10% restaurant service charges are illegal",
+   "summary": [
+    "The National Consumer Commission (NCC) says restaurants and bars that automatically add a 10% service charge to your bill are breaking the Consumer Protection Act. This follows a Consumer Tribunal ruling against a restaurant that added the fee. Some places were even adding up to 15%.",
+    "After tip-offs from the public, the NCC inspected restaurants around Cape Town, including in Camps Bay and Sea Point. Some removed the charge and others promised to change their menus. Acting Commissioner Hardin Ratshisusu said the NCC will act against those that keep charging it. Tipping is still allowed, but it's your choice."
+   ],
+   "why": "Knowing your rights as a customer means you don't pay extra without agreeing to it, whether you're out with friends or family.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/ncc-warns-hospitality-sector-automatic-10-service-charges-bills-are-unlawful"
+    }
+   ],
+   "quiz": {
+    "q": "Which law do automatic service charges break, according to the NCC?",
+    "options": [
+     "The Consumer Protection Act",
+     "The Schools Act",
+     "The Tax Act"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "How much do you think is a fair tip?",
+    "options": [
+     "Nothing",
+     "5%",
+     "10%",
+     "15% or more"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "lightning-football-safety",
+   "topic": "sport",
+   "where": "Sekgosese, Limpopo",
+   "short": "Stop play when thunder starts, McKenzie urges",
+   "summary": [
+    "Sports Minister Gayton McKenzie has asked organisers of local football tournaments to put safety first after six footballers died when lightning struck during a match in Limpopo on 23 December. He visited the grieving families in the Sekgosese area on Christmas Day.",
+    "McKenzie said matches should be stopped at the first sound of thunder, just like Premier Soccer League games are paused when lightning makes play unsafe. 'A game can be postponed, but a life can't come back,' he said. Summer is thunderstorm season in much of South Africa."
+   ],
+   "why": "Lots of teens play in holiday tournaments; knowing to get off the field when you hear thunder could save your life.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/28/mckenzie-urges-football-tournament-organisers-to-prioritise-players-safety-after-6-deaths-in-limpopo"
+    }
+   ],
+   "quiz": {
+    "q": "When does McKenzie say a match should be stopped?",
+    "options": [
+     "When it starts raining hard",
+     "At the first sign of thunder",
+     "Only if the referee is hurt"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should local tournaments have a weather safety officer?",
+    "options": [
+     "Yes, always",
+     "Only for big events",
+     "No"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "ai-chip-bill-law",
+   "topic": "tech",
+   "where": "Washington, USA",
+   "short": "US chip limits on China to become law",
+   "summary": [
+    "US President Donald Trump says he will not sign a bill that tightens rules on selling high-end computer chips and chip-making machines to China, but he will let it become law anyway. Congress passed the bill by a big majority earlier this month. It is set to become law on 2 January.",
+    "Trump called the law 'misguided' and said it could hurt US-China relations and American farmers. China said the bill 'severely undermines' ties and threatened to hit back. European partners also don't like it, because it pushes other countries to follow US rules or face punishment."
+   ],
+   "why": "Powerful chips run AI and the phones and games you use, so a tech fight between the US and China could affect prices and what gadgets are available.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/28/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/world/2026-12-28-trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law/"
+    }
+   ],
+   "quiz": {
+    "q": "What will Trump do with the chip bill?",
+    "options": [
+     "Sign it happily",
+     "Let it become law without signing",
+     "Tear it up"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should countries limit selling technology to rivals?",
+    "options": [
+     "Yes, for safety",
+     "No, trade should be free",
+     "Depends on the tech"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "australia-bushfire-risk",
+   "topic": "environment",
+   "where": "Victoria, Australia",
+   "short": "Australia warns of 'catastrophic' bushfire danger",
+   "summary": [
+    "Large parts of southern Australia face 'catastrophic' bushfire risk because of very hot weather and strong winds. Total fire bans are in place in parts of Victoria and South Australia, and people in the most dangerous areas were told to leave their homes. A music festival near Melbourne cancelled its first two days.",
+    "'Fires that start will become really difficult to contain,' said Garry Cook of Victoria's fire service. Officials warn that El Niño, a weather pattern expected to be the strongest on record, could make the fire season worse. In nearby New Zealand, a fire destroyed at least 16 homes over Christmas."
+   ],
+   "why": "South Africa is also dealing with heat and fire warnings this summer, and El Niño affects our rain and farming too.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk"
+    }
+   ],
+   "quiz": {
+    "q": "Which weather pattern could make Australia's fire season worse?",
+    "options": [
+     "El Niño",
+     "Monsoon",
+     "Polar vortex"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Would you leave home if told a fire was coming?",
+    "options": [
+     "Yes, straight away",
+     "Only if I saw smoke",
+     "I'd stay and help"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "fungi-protein-csir",
+   "topic": "tech",
+   "where": "Pretoria",
+   "short": "SA duo turns fungi into future food",
+   "summary": [
+    "South African start-up MycoSure is working with the CSIR, the country's science council, to make protein ingredients from mycelium, the root-like threads that fungi grow. They say it is high in fibre, low in fat, and needs less land and water than meat, with fewer greenhouse gases.",
+    "Experts warn the world could be short of about 250 million tonnes of protein by 2050 as the population grows. MycoSure's founders, two former bankers, are raising money to build what would be Africa's first factory of its kind. CSIR fungi expert Dr Ghaneshree Moonsamy helped design the process."
+   ],
+   "why": "Feeding a growing world without wrecking the planet is a big challenge, and this shows South African science jobs can help solve it.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-28-big-hairy-gnarly-challenge-sa-duo-harness-power-of-fungi-in-race-to-solve-worlds-coming-protein-crisis/"
+    }
+   ],
+   "quiz": {
+    "q": "What part of fungi does MycoSure use?",
+    "options": [
+     "The spores",
+     "The mycelium",
+     "The caps"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you eat a burger made from fungi protein?",
+    "options": [
+     "Yes!",
+     "Maybe once",
+     "No way"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "hasina-homecoming",
+   "topic": "world",
+   "where": "Bangladesh-India border",
+   "short": "Exiled Hasina plans risky return to Bangladesh",
+   "summary": [
+    "Sheikh Hasina, Bangladesh's former prime minister, says she will cross back home from India, where she has lived since a student-led uprising forced her out in August 2024. A Bangladeshi court sentenced her to death last year, in her absence, for crimes against humanity linked to the crackdown on protesters.",
+    "Hasina rejects the charges and calls the trial a joke. Her Awami League party has asked supporters to gather at the border. The government says she will be arrested immediately if she returns. Both countries have sent extra security forces to the Benapole border crossing, and political clashes have turned deadly in recent weeks."
+   ],
+   "why": "It shows how student protests can change a country's leadership, and how hard it can be to heal deep political divisions afterwards.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/28/bangladesh-ex-leader-hasina-pushes-ahead-with-homecoming-plan"
+    }
+   ],
+   "quiz": {
+    "q": "Where has Sheikh Hasina been living since 2024?",
+    "options": [
+     "India",
+     "the UK",
+     "Pakistan"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should leaders accused of crimes face trial even if they've left the country?",
+    "options": [
+     "Yes",
+     "No",
+     "Only with a fair trial they attend"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "proteas-bedingham-182",
+   "topic": "sport",
+   "where": "Centurion",
+   "short": "Bedingham's 182 puts Proteas in charge",
+   "summary": [
+    "David Bedingham hit a career-best 182 on day three of the second Test against England at SuperSport Park in Centurion. It was his second Test century. Captain Temba Bavuma added 56 while batting with a strapped-up hand, and Marco Jansen was not out on 50.",
+    "By the end of the day the Proteas led by 385 runs, putting them in a strong position to win. England won the first Test by 218 runs, so South Africa need a victory here to level the series."
+   ],
+   "why": "A win would level the series and show how the Proteas can bounce back after a heavy defeat.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/sport/cricket/2026-12-28-brilliance-of-bedingham-on-show-in-second-test-against-england/"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/28/south-africa-take-60-run-lead-after-eventful-day-two-of-boxing-day-test"
+    }
+   ],
+   "quiz": {
+    "q": "How many runs did David Bedingham score?",
+    "options": [
+     "82",
+     "128",
+     "182"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Will the Proteas level the series?",
+    "options": [
+     "Yes, easily",
+     "Yes, but close",
+     "No, England will hold on"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "nature-index-benin",
+   "topic": "environment",
+   "where": "Africa",
+   "short": "New UN nature ranking puts Benin second",
+   "summary": [
+    "The UN has launched a new scorecard called the Nature Relationship Index, which rates 152 countries on how well they live with and protect nature. It looks at things like carbon emissions per person and how much important habitat is protected.",
+    "Finland came first with 0.81 out of 1, but Benin in West Africa was a close second with 0.80, and Burkina Faso came eighth. South Africa ranked below Benin, even though it has 263 key biodiversity areas compared with Benin's nine. The world average was 0.59."
+   ],
+   "why": "It shows that richer countries aren't automatically better at protecting nature, and that South Africa has lots of natural treasure to look after.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-28-how-well-do-african-countries-support-nature-a-new-un-index-puts-benin-second-in-the-world/"
+    }
+   ],
+   "quiz": {
+    "q": "Which African country came second in the new nature ranking?",
+    "options": [
+     "Kenya",
+     "Benin",
+     "South Africa"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Is your area doing enough to protect nature?",
+    "options": [
+     "Yes",
+     "No",
+     "I'm not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "christmas-babies-gauteng",
+   "topic": "health",
+   "where": "Gauteng",
+   "short": "Gauteng welcomes 371 Christmas Day babies",
+   "summary": [
+    "Gauteng's public hospitals and clinics welcomed 371 babies on Christmas Day: 193 boys and 178 girls. That's fewer than last year's 428. Chris Hani Baragwanath Hospital in Soweto had the most at an academic hospital, with 29 births.",
+    "Health MEC Faith Mazibuko visited new mothers and thanked health workers who worked through the holiday. She encouraged parents to breastfeed, to use the Road to Health booklet to track their baby's growth and vaccinations, and to register births with Home Affairs before leaving hospital."
+   ],
+   "why": "Health workers keep hospitals running even on holidays, and registering a birth early gives a child their ID and access to services later.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-28-gauteng-welcomed-371-christmas-babies-down-from-last-years-428/"
+    }
+   ],
+   "quiz": {
+    "q": "How many babies were born in Gauteng public facilities on Christmas Day?",
+    "options": [
+     "371",
+     "428",
+     "193"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Would you like to work in a hospital one day?",
+    "options": [
+     "Yes",
+     "Maybe",
+     "No"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "joburg-fireworks-rules",
+   "topic": "culture",
+   "where": "Johannesburg",
+   "short": "Joburg sets fireworks rules for New Year",
+   "summary": [
+    "Johannesburg's emergency services want residents to follow the city's rules on fireworks this New Year. Spokesperson Robert Mulaudzi said fireworks may only be set off in a short window around midnight, and never near petrol stations, hospitals or old-age homes.",
+    "Fireworks must not be given to young children or pointed at animals or buildings. The city will also check shops that sell fireworks, which need safety certificates from emergency services and the police explosives unit, and must store them safely with fire extinguishers nearby."
+   ],
+   "why": "Fireworks can cause burns, fires and terrified pets, so knowing the rules helps you celebrate safely.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/28/joburg-authorities-urge-residents-to-comply-with-by-laws-ahead-of-new-years-celebrations"
+    },
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/comply-fireworks-safety-rules-festive-season"
+    }
+   ],
+   "quiz": {
+    "q": "Where should you never set off fireworks?",
+    "options": [
+     "In an open field",
+     "Near a petrol station",
+     "At an approved venue"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should private fireworks be banned?",
+    "options": [
+     "Yes, for pets' sake",
+     "No, they're fun",
+     "Only allow public shows"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "sydney-hobart-winner",
+   "topic": "sport",
+   "where": "Hobart, Australia",
+   "short": "Tribeca Loyal wins Sydney-Hobart yacht race",
+   "summary": [
+    "The yacht Tribeca Loyal was first across the finish line in this year's Sydney to Hobart race, one of sailing's toughest events. It finished in 2 days, 5 hours and 46 minutes. Skipper Anthony Bell is now a three-time winner, and his crew included Olympic champion Tom Slingsby.",
+    "Very light winds on the first day ruled out a new record. The fastest time is still held by the same boat, back when it was called Comanche, in 2017. The second-placed boat was damaged and even ran out of toilet paper!"
+   ],
+   "why": "It's a reminder that sport isn't just about balls and fields; sailing takes teamwork, science and serious courage.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia"
+    }
+   ],
+   "quiz": {
+    "q": "What did the second-placed boat run out of?",
+    "options": [
+     "Water",
+     "Toilet paper",
+     "Fuel"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you sail for two days straight on the open sea?",
+    "options": [
+     "Yes, adventure!",
+     "Maybe with a pro",
+     "No thanks"
+    ]
+   },
+   "updates": []
+  }
+ ],
+ "glossary": {
+  "femicide": "The killing of women or girls because they are female.",
+  "forensic": "Scientific evidence, like DNA, that is used to solve crimes in court.",
+  "load shedding": "Planned power cuts used when there isn't enough electricity for everyone.",
+  "interim": "Temporary, just until a permanent choice is made.",
+  "cruise missile": "A guided weapon that flies low like a small plane to hit a target.",
+  "mycelium": "The thin, root-like threads that fungi grow underground or inside food.",
+  "El Niño": "A natural warming of the Pacific Ocean that changes weather around the world.",
+  "biodiversity": "The variety of plants, animals and other living things in an area."
+ },
+ "games": {
+  "recap": [
+   {
+    "q": "How many days has SA gone without load shedding?",
+    "o": [
+     "87",
+     "587",
+     "1,000"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Who is stepping down as UN Secretary-General?",
+    "o": [
+     "António Guterres",
+     "Alexander Stubb",
+     "Patrice Motsepe"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which country shot down a stray Russian missile?",
+    "o": [
+     "Poland",
+     "Norway",
+     "Finland"
+    ],
+    "a": 2
+   },
+   {
+    "q": "What does the NCC say about automatic 10% service charges?",
+    "o": [
+     "They're illegal",
+     "They're compulsory",
+     "They're tax"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What is MycoSure making protein from?",
+    "o": [
+     "Insects",
+     "Fungi",
+     "Seaweed"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which yacht won the Sydney-Hobart race?",
+    "o": [
+     "Comanche Star",
+     "InfoTrack",
+     "Tribeca Loyal"
+    ],
+    "a": 2
+   }
+  ],
+  "fake": [
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Eskom continues supply improvement",
+      "real": true,
+      "o": "SAnews"
+     },
+     {
+      "h": "Eskom to give every household free electricity on New Year's Eve",
+      "real": false
+     },
+     {
+      "h": "Gauteng welcomed 371 Christmas babies, down from last year's 428",
+      "real": true,
+      "o": "TimesLIVE"
+     }
+    ],
+    "tip": "If something sounds too good to be true, like free stuff for everyone, check the official website before sharing."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Hangwani Maumela loses bid to stop sale of R10m Ferrari",
+      "real": true,
+      "o": "TimesLIVE"
+     },
+     {
+      "h": "Southern Australia warned of 'catastrophic' bushfire risk",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "Cape Town restaurants ordered to serve free dessert to every customer",
+      "real": false
+     }
+    ],
+    "tip": "Real rulings name who made them and which law they use; vague 'ordered to' claims with no source are a warning sign."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Joburg to replace all New Year fireworks with a giant drone show over Soweto",
+      "real": false
+     },
+     {
+      "h": "Tribeca Loyal wins line honours in the Sydney-Hobart yacht race in Australia",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "Caf chief Motsepe to visit 2027 Afcon co-hosts amid readiness concerns",
+      "real": true,
+      "o": "TimesLIVE"
+     }
+    ],
+    "tip": "A big city announcement would appear on several news sites and the city's own channels, so search before you believe."
+   }
+  ],
+  "connections": {
+   "groups": [
+    {
+     "name": "Cricket words",
+     "words": [
+      "WICKET",
+      "CENTURY",
+      "STUMPS",
+      "INNINGS"
+     ],
+     "lvl": 0
+    },
+    {
+     "name": "Parts of a sailing boat",
+     "words": [
+      "MAST",
+      "HULL",
+      "KEEL",
+      "SAIL"
+     ],
+     "lvl": 1
+    },
+    {
+     "name": "Members of the fungi family",
+     "words": [
+      "MUSHROOM",
+      "YEAST",
+      "MOULD",
+      "TRUFFLE"
+     ],
+     "lvl": 2
+    },
+    {
+     "name": "___LINE",
+     "words": [
+      "DEAD",
+      "HELP",
+      "FINISH",
+      "SKY"
+     ],
+     "lvl": 3
+    }
+   ],
+   "note": "Bedingham's century, the Sydney-Hobart finish line and SA's fungi food all made today's news."
+  },
+  "word": {
+   "answer": "FUNGI",
+   "hint": "Mushrooms and yeast belong to this group of living things.",
+   "story": "fungi-protein-csir",
+   "why": "A South African start-up is turning fungi into protein that could help feed the world."
+  }
+ }
+}
