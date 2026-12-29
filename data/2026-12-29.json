@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "updated": "2026-12-29T08:44:48.787Z",
+ "updated": "2026-12-29T09:52:29.744Z",
  "top": [
   "cuba-cuts-us-ties",
   "gbvf-case-backlog",
@@ -385,6 +385,18 @@
      "name": "EWN",
      "t": "News report",
      "url": "https://www.ewn.co.za/2026/12/28/bangladesh-ex-leader-hasina-pushes-ahead-with-homecoming-plan"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "Latest update",
+     "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile"
+    },
+    {
+     "o": "ap",
+     "name": "AP (via 1News)",
+     "t": "Latest update",
+     "url": "https://1news.co.nz/2026/12/29/ousted-bangladesh-pm-blocked-at-border-as-clashes-turn-deadly"
     }
    ],
    "quiz": {
@@ -404,7 +416,12 @@
      "Only with a fair trial they attend"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2026-12-29",
+     "x": "Hasina was turned back at the border when officials locked the gate. She says she will try again, and several people died in clashes."
+    }
+   ]
   },
   {
    "id": "proteas-bedingham-182",
@@ -428,6 +445,12 @@
      "name": "EWN",
      "t": "News report",
      "url": "https://www.ewn.co.za/2026/12/28/south-africa-take-60-run-lead-after-eventful-day-two-of-boxing-day-test"
+    },
+    {
+     "o": "bbc",
+     "name": "BBC Sport (via Yahoo Sports)",
+     "t": "Latest update",
+     "url": "https://sports.yahoo.com/cricket/articles/england-begin-chase-409-beat-085717205.html"
     }
    ],
    "quiz": {
@@ -447,7 +470,12 @@
      "No, England will hold on"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2026-12-29",
+     "x": "Day four: the Proteas were bowled out for 428, setting England 409 to win, and England lost three early wickets chasing it."
+    }
+   ]
   },
   {
    "id": "nature-index-benin",
@@ -637,6 +665,12 @@
      "name": "Al Jazeera",
      "t": "Latest update",
      "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "Latest update",
+     "url": "https://www.ewn.co.za/2026/12/29/activists-supporters-protest-military-strikes-against-cuba"
     }
    ],
    "quiz": {
@@ -656,7 +690,12 @@
      "Not sure"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2026-12-29",
+     "x": "Cuba's president says Havana will make no concessions under US pressure, and protesters gathered on a Cape Town bridge to oppose the strikes."
+    }
+   ]
   }
  ],
  "glossary": {
