@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "updated": "2026-12-30T09:52:19.000Z",
+ "updated": "2026-12-30T09:57:35.000Z",
  "top": [
   "mozambique-chapel-attack",
   "proteas-level-england",
@@ -279,6 +279,12 @@
      "name": "EWN",
      "t": "News report",
      "url": "https://www.ewn.co.za/2026/12/29/emergency-un-meeting-expected-amid-tensions-over-us-strikes-on-cuba"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "Latest update",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
     }
    ],
    "quiz": {
@@ -298,7 +304,12 @@
      "UN pressure"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2026-12-30",
+     "x": "Trump says Secretary of State Rubio is holding daily talks with Cuban leaders. Cuba’s UN envoy says there have been no talks since the strikes."
+    }
+   ]
   },
   {
    "id": "leverkusen-building-collapse",
@@ -316,6 +327,12 @@
      "name": "Al Jazeera",
      "t": "News report",
      "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse"
+    },
+    {
+     "o": "dw",
+     "name": "DW",
+     "t": "Latest update",
+     "url": "https://uk.news.yahoo.com/eighth-body-uncovered-leverkusen-house-071800172.html"
     }
    ],
    "quiz": {
@@ -335,7 +352,12 @@
      "Not sure"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2026-12-30",
+     "x": "Rescuers have found the last missing person, and the death toll is now eight. Police are investigating whether a blast caused the collapse."
+    }
+   ]
   },
   {
    "id": "iss-pump-spacewalk",
