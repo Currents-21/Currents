@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "updated": "2026-12-30T21:29:34.000Z",
+ "updated": "2026-12-30T21:30:09.000Z",
  "top": [
   "mozambique-chapel-attack",
   "proteas-level-england",
@@ -14,6 +14,7 @@
   "nigeria-fuel-subsidy-pledge"
  ],
  "more": [
+  "sandton-cuba-protest",
   "iss-pump-spacewalk",
   "enalapril-recall",
   "durban-flights-campaign",
@@ -285,12 +286,6 @@
      "name": "Al Jazeera",
      "t": "Latest update",
      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
-    },
-    {
-     "o": "dm",
-     "name": "Daily Maverick",
-     "t": "Latest update",
-     "url": "https://www.dailymaverick.co.za/article/2026-12-30-let-cuba-live-south-africans-demand-action-after-us-strikes/"
     }
    ],
    "quiz": {
@@ -314,10 +309,6 @@
     {
      "d": "2026-12-30",
      "x": "Trump says Secretary of State Rubio is holding daily talks with Cuban leaders. Cuba’s UN envoy says there have been no talks since the strikes."
-    },
-    {
-     "d": "2026-12-30",
-     "x": "Protesters at the US consulate in Sandton called for an end to the Cuba blockade. Some burned US and Israeli flags, which some leaders condemned."
     }
    ]
   },
@@ -678,6 +669,50 @@
     ]
    },
    "updates": []
+  },
+  {
+   "id": "sandton-cuba-protest",
+   "topic": "politics",
+   "where": "Sandton, Johannesburg",
+   "short": "Protest at US consulate in Sandton over Cuba strikes",
+   "summary": [
+    "Solidarity groups, trade unions, student groups and political parties, including the ANC, gathered outside the US Consulate General in Sandton on Wednesday. They were protesting against this week’s US strikes on Cuba and the long-running US trade blockade of the island.",
+    "Speakers called on the US to respect Cuba’s right to run its own affairs, and asked South Africa’s government to use its influence and do more than make statements. Some protesters burned US and Israeli flags, which some leaders at the protest criticised. Police helped manage traffic and keep order. DIRCO, South Africa’s foreign affairs department, has called for urgent UN action."
+   ],
+   "why": "It shows how a conflict far away can spark action at home, and how South Africa is trying to balance its ties with both the US and Cuba.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-30-let-cuba-live-south-africans-demand-action-after-us-strikes/"
+    },
+    {
+     "o": "africanews",
+     "name": "Africanews",
+     "t": "News report",
+     "url": "https://www.africanews.com/2026/12/30/south-africans-rally-in-solidarity-with-cuba-condemn-us-strikes-and-demand-accountability/"
+    }
+   ],
+   "quiz": {
+    "q": "Where did the protest take place?",
+    "options": [
+     "Outside Parliament in Cape Town",
+     "Outside the US Consulate in Sandton",
+     "At the Union Buildings in Pretoria"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should South Africa do more than make statements about the Cuba strikes?",
+    "options": [
+     "Yes, it should do more",
+     "No, statements are enough",
+     "Not sure"
+    ]
+   },
+   "updates": [],
+   "breaking": true
   }
  ],
  "glossary": {
