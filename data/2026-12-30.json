@@ -1,0 +1,788 @@
+{
+ "date": "2026-12-30",
+ "updated": "2026-12-30T03:35:15.000Z",
+ "top": [
+  "proteas-level-england",
+  "fuel-price-january",
+  "fca-ai-agents-banking",
+  "sudan-ethiopia-border",
+  "sa-storms-heatwave"
+ ],
+ "more": [
+  "un-meets-on-cuba",
+  "rand-weakest-level",
+  "nigeria-fuel-subsidy-pledge",
+  "iss-pump-spacewalk",
+  "enalapril-recall",
+  "gauteng-mmc-qualifications",
+  "durban-flights-campaign",
+  "motsepe-afcon-inspection",
+  "leverkusen-building-collapse",
+  "tshwane-new-year-festival"
+ ],
+ "stories": [
+  {
+   "id": "proteas-level-england",
+   "topic": "sport",
+   "where": "Centurion",
+   "short": "Proteas thrash England to level Test series",
+   "summary": [
+    "The Proteas beat England by 191 runs in the second Test at SuperSport Park in Centurion. England needed 409 to win but were bowled out for 217. Kagiso Rabada took four wickets in the second innings, after Anrich Nortje grabbed four in the first.",
+    "David Bedingham's career-best 182 set up the win, with captain Temba Bavuma adding 84 and 50. The three-match series is now level at 1-1, so the final Test in Cape Town will decide the winner. Bavuma said the team will take a lot of confidence into the decider."
+   ],
+   "why": "A home series win against England would be a big moment for SA cricket, and the Newlands decider could inspire young players across the country.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-29-rabada-and-nortje-pace-blows-england-away-as-proteas-pull-level-in-test-series/"
+    },
+    {
+     "o": "news24",
+     "name": "News24",
+     "t": "News report",
+     "url": "https://www.news24.com/sport/cricket/proteas/live-proteas-v-england-2nd-test-20261226/"
+    }
+   ],
+   "quiz": {
+    "q": "By how many runs did the Proteas win?",
+    "options": [
+     "91",
+     "191",
+     "409"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Who will win the Newlands decider?",
+    "options": [
+     "Proteas",
+     "England",
+     "It'll be a draw"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "fuel-price-january",
+   "topic": "economy",
+   "where": "South Africa",
+   "short": "Diesel could get much cheaper in January",
+   "summary": [
+    "The latest Central Energy Fund figures suggest diesel prices could drop sharply in January, with expected over-recoveries of around R2.68 to R2.96 a litre. Petrol is looking better too, with over-recoveries of about 87c a litre for 95 unleaded and 78c for 93.",
+    "But there's a catch. Temporary fuel levy relief ends on 5 January: R1 a litre on petrol and R1.50 on diesel. That could cancel out most of petrol's possible cut. The official new prices take effect on 6 January, so the final numbers could still change."
+   ],
+   "why": "Fuel prices affect taxi fares, school transport and food prices, so a change in January could hit your family's budget as school starts.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/29/fuel-price-outlook-offers-mixed-news-for-motorists-in-january"
+    }
+   ],
+   "quiz": {
+    "q": "When do the new fuel prices take effect?",
+    "options": [
+     "1 January",
+     "6 January",
+     "15 January"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "What should government do when fuel relief ends?",
+    "options": [
+     "Extend the relief",
+     "Let it end",
+     "Only help diesel users"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "fca-ai-agents-banking",
+   "topic": "tech",
+   "where": "United Kingdom",
+   "short": "UK warns: don't give AI bots bank passwords",
+   "summary": [
+    "Britain's Financial Conduct Authority (FCA), which oversees banks and money companies, has warned people not to share banking passwords or login details with AI agents. These are AI tools that can take actions for you, like making payments, instead of just answering questions.",
+    "The FCA found that nearly a third of UK 18- to 24-year-olds have used a personal AI agent. One in eight adults said they'd let one invest money without approving each trade. HSBC has banned customers from letting AI agents into their accounts. 'Check what it can access, set clear limits,' the FCA advised."
+   ],
+   "why": "Young people are the biggest users of AI agents, and handing them your passwords could put your money or your family's accounts at risk.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents"
+    }
+   ],
+   "quiz": {
+    "q": "What did the FCA warn people not to share with AI agents?",
+    "options": [
+     "Photos",
+     "Banking logins",
+     "Music playlists"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you let an AI agent spend money for you?",
+    "options": [
+     "Yes, with limits",
+     "Never",
+     "Only small amounts"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "sudan-ethiopia-border",
+   "topic": "world",
+   "where": "Gedaref, Sudan",
+   "short": "Thousands flee fighting on Sudan-Ethiopia border",
+   "summary": [
+    "More than 3,500 people fled their homes in two days as Sudan's army and the Rapid Support Forces (RSF) fought near Gallabat, close to the Ethiopian border, the UN migration agency says. Thousands more have fled the area since early December. Both sides claim they came out on top.",
+    "Sudan has declared Ethiopia an 'aggressor state', saying it has evidence of support for the RSF. Ethiopia denies the attack came from its land and calls for a ceasefire. UN chief António Guterres warned that a wider war would be devastating for ordinary people."
+   ],
+   "why": "Sudan's war is one of Africa's biggest crises, and a fight between two large neighbours could affect peace and trade across the continent.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+    }
+   ],
+   "quiz": {
+    "q": "Which country has Sudan called an 'aggressor state'?",
+    "options": [
+     "Egypt",
+     "Ethiopia",
+     "Chad"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Who should lead peace efforts in Sudan?",
+    "options": [
+     "African Union",
+     "United Nations",
+     "Neighbouring countries"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "sa-storms-heatwave",
+   "topic": "environment",
+   "where": "Gauteng and Western Cape",
+   "short": "Storms up north, scorching heat down south",
+   "summary": [
+    "The SA Weather Service warned of severe thunderstorms in parts of Gauteng and other provinces this week, with heavy rain that could cause flooding, strong damaging winds, lots of lightning and possible hail. Severe storm alerts cover seven provinces on Wednesday.",
+    "Meanwhile, the Western Cape is baking. A heatwave advisory covers the Central and Little Karoo, lasting until Wednesday, 30 December. Weather experts say hail is quite likely in summer storms, so it's worth keeping an eye on alerts before heading out."
+   ],
+   "why": "Many teens are outdoors over the holidays, so knowing when storms or extreme heat are coming helps you stay safe and plan your day.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/29/severe-thunderstorms-in-place-for-parts-of-gauteng-sa-weather-service"
+    },
+    {
+     "o": "news24",
+     "name": "News24",
+     "t": "News report",
+     "url": "https://www.news24.com/southafrica/weather/wednesdays-weather-severe-thunderstorms-in-7-provinces-heatwave-in-western-cape-20261229/"
+    }
+   ],
+   "quiz": {
+    "q": "Which parts of the Western Cape have a heatwave advisory?",
+    "options": [
+     "Central and Little Karoo",
+     "Cape Town CBD",
+     "West Coast"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "How do you beat the heat?",
+    "options": [
+     "Swimming",
+     "Staying indoors",
+     "Lots of water",
+     "Ice cream"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "rand-weakest-level",
+   "topic": "economy",
+   "where": "Johannesburg",
+   "short": "Rand slips to weakest level this year",
+   "summary": [
+    "The rand briefly hit R17.90 to the US dollar on Monday, its weakest level this year, as investors rushed to the dollar after US military strikes on Cuba. By Tuesday morning it had recovered slightly to about R17.85, helped by firmer prices for the minerals SA sells.",
+    "Economists say the rand was already under pressure. The US raised interest rates soon after SA's Reserve Bank kept its rates unchanged, which makes the dollar more attractive to investors. Worries over chip exports to China have also made markets nervous."
+   ],
+   "why": "A weaker rand makes imported things like phones, games consoles and fuel more expensive for South Africans.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/29/rand-recovers-some-ground-after-sliding-to-its-weakest-level"
+    }
+   ],
+   "quiz": {
+    "q": "What did the rand briefly touch on Monday?",
+    "options": [
+     "R15.90",
+     "R17.90",
+     "R19.90"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Do you notice when prices go up?",
+    "options": [
+     "All the time",
+     "Sometimes",
+     "Not really"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "un-meets-on-cuba",
+   "topic": "world",
+   "where": "New York, USA",
+   "short": "UN meets on Cuba strikes, takes no action",
+   "summary": [
+    "The UN Security Council held an emergency meeting about US strikes on Cuba but took no action, because the US can veto decisions. The US ambassador said Cuba was building up drone technology with Iran's help, close to Florida. Reports said he offered no evidence.",
+    "Cuba said it has no weapons to attack the US and poses no threat. China and Russia condemned the strikes, and UN chief António Guterres said they broke international law, urging everyone to step back. Britain said it had seen no evidence justifying the strikes but did not condemn them."
+   ],
+   "why": "South Africa has called for talks to calm the crisis, and how the UN handles it shows whether big powers can be held to international rules.",
+   "sources": [
+    {
+     "o": "pbs",
+     "name": "PBS NewsHour (AP)",
+     "t": "News report",
+     "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2026/12/29/emergency-un-meeting-expected-amid-tensions-over-us-strikes-on-cuba"
+    }
+   ],
+   "quiz": {
+    "q": "Why could the Security Council not act against the US?",
+    "options": [
+     "The US has a veto",
+     "Cuba left the UN",
+     "The meeting was cancelled"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "What's the best way to end the US-Cuba crisis?",
+    "options": [
+     "Direct talks",
+     "A mediator country",
+     "UN pressure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "leverkusen-building-collapse",
+   "topic": "world",
+   "where": "Leverkusen, Germany",
+   "short": "Building collapses in German city of Leverkusen",
+   "summary": [
+    "A four-storey block of flats collapsed in the early hours of Monday in Leverkusen, a city north of Cologne in western Germany. At least two people died, and several were still missing. Rescuers pulled three people alive from the rubble, and a fourth person got out alone.",
+    "Neighbours reported hearing explosions before the building came down. Police say it's too early to know the cause, and investigators are checking all possibilities."
+   ],
+   "why": "Disasters like this remind us why building safety checks, gas safety and fast emergency services matter in every city, including ours.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse"
+    }
+   ],
+   "quiz": {
+    "q": "Which city is Leverkusen close to?",
+    "options": [
+     "Berlin",
+     "Munich",
+     "Cologne"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Should old buildings be inspected more often?",
+    "options": [
+     "Yes, every year",
+     "Only if there are problems",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "iss-pump-spacewalk",
+   "topic": "tech",
+   "where": "International Space Station",
+   "short": "Astronauts fix space station's broken cooling pump",
+   "summary": [
+    "Astronauts Anil Menon of NASA and Josh Kutryk of the Canadian Space Agency completed a six-and-a-half-hour spacewalk to replace a broken pump on the International Space Station. The pump, which keeps one of two ammonia cooling loops working, failed on 21 December after more than 20 years.",
+    "It was their third spacewalk in about a week. A stuck hose cut one short on Christmas Eve, but engineers found a fix. The seven crew members were never in danger because the second cooling loop kept working. The new system will take a few days to get fully running."
+   ],
+   "why": "It shows how engineers solve real problems 400 km above Earth, a cool example of the science and maths careers open to young people.",
+   "sources": [
+    {
+     "o": "npr",
+     "name": "NPR",
+     "t": "News report",
+     "url": "https://www.kosu.org/science/2026-12-29/spacewalk-to-replace-faulty-pump-on-iss-successful"
+    }
+   ],
+   "quiz": {
+    "q": "What did the astronauts replace?",
+    "options": [
+     "A solar panel",
+     "A cooling pump",
+     "A toilet"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you go on a spacewalk?",
+    "options": [
+     "Absolutely!",
+     "No way",
+     "Maybe one day"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "gauteng-mmc-qualifications",
+   "topic": "politics",
+   "where": "Gauteng metros",
+   "short": "Few Gauteng metro officials qualified for their jobs",
+   "summary": [
+    "A Daily Maverick investigation looked at the new mayoral committee members (MMCs) in Johannesburg, Tshwane and Ekurhuleni. MMCs are like city ministers in charge of areas such as finance or safety. It found few have formal qualifications linked to their portfolios, and many have no public record of their education.",
+    "The report says the posts were used as bargaining chips in coalition deals after the 2026 local elections. Johannesburg had the most verified qualifications. The article did not include responses from the parties or officials named."
+   ],
+   "why": "City leaders decide on things like water, electricity and safety in your area, so their skills affect your daily life.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-29-few-new-officials-for-gautengs-metros-have-portfolio-relevant-qualifications/"
+    }
+   ],
+   "quiz": {
+    "q": "Which three metros were looked at?",
+    "options": [
+     "Durban, Cape Town, Gqeberha",
+     "Johannesburg, Tshwane, Ekurhuleni",
+     "Polokwane, Mbombela, Mahikeng"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should city leaders need qualifications for their portfolio?",
+    "options": [
+     "Yes, always",
+     "Experience matters more",
+     "Both are important"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "durban-flights-campaign",
+   "topic": "economy",
+   "where": "Durban",
+   "short": "Durban pushes for more direct international flights",
+   "summary": [
+    "A group called Durban Direct is campaigning to bring more international airlines to King Shaka International Airport. Right now, Durban has direct flights to places like Dubai, Doha and Addis Ababa, while Cape Town has several daily London flights and routes to New York and Paris.",
+    "London and Paris are top targets. Airlines say new routes depend on enough passengers all year, plus fuel costs and aircraft shortages. A Durban-Mauritius route could be announced early in 2027, and Emirates will use a newer plane on its Dubai route from March."
+   ],
+   "why": "More flights could bring tourists, jobs and business to KwaZulu-Natal, and make it easier and cheaper for families to travel overseas.",
+   "sources": [
+    {
+     "o": "dm",
+     "name": "Daily Maverick",
+     "t": "News report",
+     "url": "https://dailymaverick.co.za/article/2026-12-29-durbans-fight-for-flights-the-campaign-to-make-king-shaka-more-international"
+    }
+   ],
+   "quiz": {
+    "q": "Which destinations are Durban's top targets?",
+    "options": [
+     "London and Paris",
+     "Tokyo and Seoul",
+     "Lagos and Accra"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Where would you fly first?",
+    "options": [
+     "London",
+     "Paris",
+     "Mauritius",
+     "New York"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "enalapril-recall",
+   "topic": "health",
+   "where": "South Africa",
+   "short": "Fake blood pressure pills recalled",
+   "summary": [
+    "SAHPRA, South Africa's medicines regulator, has ordered an urgent recall of Arya Enalapril 5mg and 10mg tablets, used for high blood pressure and heart failure. An investigation found falsified versions circulating, with problems in packaging, strengths and expiry dates.",
+    "The recall reaches all levels, right down to patients. Anyone taking this medicine should speak to their doctor or pharmacist to get safe replacement tablets and keep up their treatment."
+   ],
+   "why": "If an older family member takes blood pressure pills, you can help them check the name on the box and get safe medicine.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/south-africa/sahpra-issues-recall-heart-failure-high-blood-pressure-medication"
+    }
+   ],
+   "quiz": {
+    "q": "What should patients do if they have this medicine?",
+    "options": [
+     "Keep taking it",
+     "Throw it away and stop treatment",
+     "Talk to a pharmacist or doctor"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Do you check medicine packaging?",
+    "options": [
+     "Always",
+     "Sometimes",
+     "Never thought about it"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "tshwane-new-year-festival",
+   "topic": "culture",
+   "where": "Tshwane",
+   "short": "Tshwane throws two-day New Year festival",
+   "summary": [
+    "The City of Tshwane is hosting a New Year festival at Fountains Valley Resort. New Year's Eve has a night event with a countdown to midnight, and 1 January is a daytime family day. Tickets are sold online, and camping packages are available.",
+    "There will be free shuttles from city hubs and free park-and-ride from UNISA Muckleneuk and Sammy Marks. Police and medical teams will be on site, and glass, fireworks and cooler boxes are banned. Parents are asked to keep a close eye on kids."
+   ],
+   "why": "It's a chance to welcome 2027 with music and friends, and the safety rules show how to party responsibly.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://allafrica.com/stories/202612290160.html"
+    }
+   ],
+   "quiz": {
+    "q": "Which of these is banned at the festival?",
+    "options": [
+     "Hats",
+     "Fireworks",
+     "Sunscreen"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "How will you spend New Year's Eve?",
+    "options": [
+     "At a festival",
+     "At home with family",
+     "With friends",
+     "Asleep before midnight!"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "motsepe-afcon-inspection",
+   "topic": "sport",
+   "where": "Kenya, Uganda, Tanzania",
+   "short": "Motsepe to check on Afcon 2027 hosts",
+   "summary": [
+    "CAF president Patrice Motsepe, a South African businessman, will lead an inspection of the three co-hosts of the 2027 Africa Cup of Nations, Kenya, Uganda and Tanzania, in January. There are concerns the countries might not be ready in time.",
+    "The 24-team tournament is set for June and July 2027, with venues including Nairobi, Kampala, Hoima, Dar es Salaam, Arusha and Zanzibar."
+   ],
+   "why": "Bafana Bafana fans will want the tournament to run smoothly, and a South African leads the body in charge of African football.",
+   "sources": [
+    {
+     "o": "africanews",
+     "name": "Africanews",
+     "t": "News report",
+     "url": "https://www.africanews.com/2026/12/29/caf-chief-motsepe-to-head-inspection-of-2027-afcon-hosts/"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/sport/soccer/2026-12-28-caf-chief-motsepe-to-visit-2027-afcon-co-hosts-amid-readiness-concerns/"
+    }
+   ],
+   "quiz": {
+    "q": "How many countries are co-hosting Afcon 2027?",
+    "options": [
+     "Two",
+     "Three",
+     "Four"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "How far will Bafana Bafana go at Afcon 2027?",
+    "options": [
+     "Champions!",
+     "Semi-finals",
+     "Group stage"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "nigeria-fuel-subsidy-pledge",
+   "topic": "world",
+   "where": "Nigeria",
+   "short": "Nigerian candidate promises to bring back fuel subsidies",
+   "summary": [
+    "Nigeria votes for a president on 16 January in what's seen as a tight three-way race between President Bola Tinubu, Atiku Abubakar and Peter Obi. Abubakar, the main opposition candidate, says he'll bring back fuel and electricity subsidies if he wins.",
+    "Tinubu removed fuel subsidies and let the naira currency float, which made prices shoot up. Abubakar says the reforms helped government money at the cost of ordinary people. The report did not include a reply from Tinubu's government. Inflation eased to 14% in November."
+   ],
+   "why": "Nigeria is Africa's most populous country, and its debate over fuel costs is similar to arguments South Africans have about petrol prices.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies"
+    }
+   ],
+   "quiz": {
+    "q": "What does Atiku Abubakar promise to bring back?",
+    "options": [
+     "Fuel subsidies",
+     "A new currency",
+     "Free flights"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should governments pay part of fuel costs?",
+    "options": [
+     "Yes, it helps families",
+     "No, it costs too much",
+     "Only for the poorest"
+    ]
+   },
+   "updates": []
+  }
+ ],
+ "glossary": {
+  "over-recoveries": "When fuel costs less to bring in than its current price, which points to a price cut coming.",
+  "levy": "An extra amount the government adds to a price, like a tax on each litre of fuel.",
+  "heatwave": "A spell of several days that are much hotter than normal for that place.",
+  "AI agents": "AI tools that can do tasks for you, like booking or paying, not just answer questions.",
+  "veto": "The power to block a decision on your own, even if most others agree.",
+  "falsified": "Faked or changed to look real when it isn't.",
+  "subsidies": "Money a government pays to keep the price of something, like fuel, lower for people.",
+  "regulator": "An official body that makes and checks the rules for a whole industry."
+ },
+ "games": {
+  "recap": [
+   {
+    "q": "Where did the Proteas beat England to level the series?",
+    "o": [
+     "Newlands",
+     "Centurion",
+     "Kingsmead"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which fuel could see the biggest price drop in January?",
+    "o": [
+     "Diesel",
+     "Petrol 95",
+     "Paraffin"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What did UK's FCA say not to share with AI agents?",
+    "o": [
+     "Selfies",
+     "Bank logins",
+     "Homework"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which two countries are in a border row over Sudan's war?",
+    "o": [
+     "Sudan and Ethiopia",
+     "Sudan and Kenya",
+     "Egypt and Libya"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Who will inspect the Afcon 2027 hosts?",
+    "o": [
+     "Danny Jordaan",
+     "Patrice Motsepe",
+     "Hugo Broos"
+    ],
+    "a": 1
+   },
+   {
+    "q": "What broke on the International Space Station?",
+    "o": [
+     "A cooling pump",
+     "A window",
+     "The internet"
+    ],
+    "a": 0
+   }
+  ],
+  "fake": [
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Fuel price outlook offers mixed news for motorists in January",
+      "real": true,
+      "o": "EWN"
+     },
+     {
+      "h": "Government to make taxis free for all learners from January",
+      "real": false
+     },
+     {
+      "h": "Rand recovers some ground after sliding to its weakest level",
+      "real": true,
+      "o": "EWN"
+     }
+    ],
+    "tip": "Big promises of free things usually come with an official announcement, so check government websites before sharing."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Astronauts plant the first vegetable garden on the outside of the space station",
+      "real": false
+     },
+     {
+      "h": "UK watchdog warns consumers against sharing bank logins with AI agents",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "Spacewalk to replace faulty pump on ISS successful",
+      "real": true,
+      "o": "NPR"
+     }
+    ],
+    "tip": "If a science story sounds impossible, look for it on a space agency's website or a trusted outlet."
+   },
+   {
+    "mode": "fake",
+    "items": [
+     {
+      "h": "Rabada and Nortje pace blows England away as Proteas pull level in Test series",
+      "real": true,
+      "o": "Daily Maverick"
+     },
+     {
+      "h": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+      "real": true,
+      "o": "Al Jazeera"
+     },
+     {
+      "h": "Newlands Test to be played at night under giant floodlights for the first time",
+      "real": false
+     }
+    ],
+    "tip": "Sports changes this big would be announced by the cricket board and covered everywhere, so check more than one source."
+   }
+  ],
+  "connections": {
+   "groups": [
+    {
+     "name": "Storm warnings",
+     "words": [
+      "HAIL",
+      "LIGHTNING",
+      "FLOOD",
+      "WIND"
+     ],
+     "lvl": 0
+    },
+    {
+     "name": "Fuels",
+     "words": [
+      "PETROL",
+      "DIESEL",
+      "PARAFFIN",
+      "GAS"
+     ],
+     "lvl": 1
+    },
+    {
+     "name": "Currencies",
+     "words": [
+      "RAND",
+      "NAIRA",
+      "DOLLAR",
+      "POUND"
+     ],
+     "lvl": 2
+    },
+    {
+     "name": "Afcon 2027 host cities",
+     "words": [
+      "NAIROBI",
+      "KAMPALA",
+      "ARUSHA",
+      "ZANZIBAR"
+     ],
+     "lvl": 3
+    }
+   ],
+   "note": "All four groups link to this week's news, from storm alerts to fuel prices and Afcon."
+  },
+  "word": {
+   "answer": "STORM",
+   "hint": "Thunder, lightning and heavy rain all rolled into one.",
+   "story": "sa-storms-heatwave",
+   "why": "Severe thunderstorm warnings cover seven provinces this Wednesday."
+  }
+ }
+}
