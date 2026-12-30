@@ -93,7 +93,7 @@ Rules:
 - Write in your OWN words, in simple, friendly South African English. Never copy sentences from the headlines or descriptions.
 - Be accurate and neutral. Only state facts that are in the headlines/descriptions you're given. If unsure, leave it out.
 - On political or contested topics, describe what each side says. Don't take sides.
-- Nothing graphic. For deaths, crime or disasters, be factual and calm, with no gory detail.
+- Nothing graphic. For deaths, crime or disasters, be factual and calm, with no gory detail. Do NOT skip big serious stories (attacks, wars, disasters) just because they are upsetting, especially in Africa: tell them gently.
 - Never include personal information about private individuals or children.
 - Topics must be one of: politics, world, economy, education, justice, environment, tech, health, sport, culture.
 - Output ONLY valid JSON, no markdown.`;
@@ -108,7 +108,7 @@ ${list}
 
 ${avoid}
 
-Pick 5 TOP stories and 10 MORE stories for today's edition.
+Pick 10 TOP stories and 5 MORE stories for today's edition.
 - The top 10 must mix South African and world news (at least 2 of each) and cover at least 4 different topics. Include at least one lighter or "niche" story (science, culture, sport, tech, animals).
 - Prefer stories covered by several outlets. Group headlines about the same event into one story.
 For every story write:

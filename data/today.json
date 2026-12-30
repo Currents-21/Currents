@@ -1,20 +1,21 @@
 {
  "date": "2026-12-30",
- "updated": "2026-12-30T03:35:15.000Z",
+ "updated": "2026-12-30T09:38:56.000Z",
  "top": [
   "proteas-level-england",
   "fuel-price-january",
-  "fca-ai-agents-banking",
+  "mozambique-chapel-attack",
   "sudan-ethiopia-border",
-  "sa-storms-heatwave"
+  "sa-storms-heatwave",
+  "fca-ai-agents-banking",
+  "rand-weakest-level",
+  "gauteng-mmc-qualifications",
+  "un-meets-on-cuba",
+  "nigeria-fuel-subsidy-pledge"
  ],
  "more": [
-  "un-meets-on-cuba",
-  "rand-weakest-level",
-  "nigeria-fuel-subsidy-pledge",
   "iss-pump-spacewalk",
   "enalapril-recall",
-  "gauteng-mmc-qualifications",
   "durban-flights-campaign",
   "motsepe-afcon-inspection",
   "leverkusen-building-collapse",
@@ -602,6 +603,49 @@
     ]
    },
    "updates": []
+  },
+  {
+   "id": "mozambique-chapel-attack",
+   "topic": "world",
+   "where": "Niassa, Mozambique",
+   "short": "Attack on chapel in northern Mozambique",
+   "summary": [
+    "Gunmen attacked a small chapel in Manlia, in Mozambique's northern Niassa province, on 20 December while people were gathered to pray. Police told the AP that 34 people were killed and 16 are still missing. Church leaders say about 700 people fled their homes, many of them women and children.",
+    "Northern Mozambique has faced an armed insurgency since 2017. It started in Cabo Delgado and has spread to nearby provinces, and an Islamic State-linked group has claimed some attacks. No group has been confirmed for this one. Church leaders are asking the government to protect people and for aid to reach families who fled."
+   ],
+   "why": "Mozambique is our neighbour, and violence there forces families from their homes and affects safety and stability across southern Africa.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-28-at-least-34-feared-beheaded-in-mozambique-church-attack-friar-reports/"
+    },
+    {
+     "o": "apny1",
+     "name": "AP (via NY1)",
+     "t": "News report",
+     "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/28/gunmen-kill-at-least-8-in-christmas-day-attack-on-mozambique-market-police-say"
+    }
+   ],
+   "quiz": {
+    "q": "In which Mozambican province was the chapel attacked?",
+    "options": [
+     "Maputo",
+     "Inhambane",
+     "Niassa"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "What should come first for families who fled?",
+    "options": [
+     "Safety and protection",
+     "Food and shelter",
+     "Getting kids back to school"
+    ]
+   },
+   "updates": []
   }
  ],
  "glossary": {
@@ -612,7 +656,8 @@
   "veto": "The power to block a decision on your own, even if most others agree.",
   "falsified": "Faked or changed to look real when it isn't.",
   "subsidies": "Money a government pays to keep the price of something, like fuel, lower for people.",
-  "regulator": "An official body that makes and checks the rules for a whole industry."
+  "regulator": "An official body that makes and checks the rules for a whole industry.",
+  "insurgency": "When an armed group fights against a country's government, often over many years."
  },
  "games": {
   "recap": [
