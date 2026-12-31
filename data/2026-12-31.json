@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "updated": "2026-12-31T03:51:44.129Z",
+ "updated": "2026-12-31T09:52:08.348Z",
  "top": [
   "nsfas-extra-funding",
   "cuba-sa-students",
@@ -92,6 +92,12 @@
      "name": "eNCA (AFP)",
      "t": "News report",
      "url": "https://www.enca.com/news-top-stories/trump-hails-extremely-good-cuba-talks-world-warns-against-more-strikes"
+    },
+    {
+     "o": "reuters",
+     "name": "Reuters",
+     "t": "Latest update",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/31/us-embassy-says-americans-in-cuba-should-consider-departing-the-island"
     }
    ],
    "quiz": {
@@ -111,7 +117,12 @@
      "Let each student decide"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2026-12-31",
+     "x": "The US embassy told Americans in Cuba to keep a low profile and think about leaving. Havana airport is open and some flights have restarted."
+    }
+   ]
   },
   {
    "id": "ukraine-new-year-truce",
@@ -129,6 +140,12 @@
      "name": "AP (via WSLS)",
      "t": "News report",
      "url": "https://www.wsls.com/news/world/2026/12/30/russia-hits-ukrainian-military-and-energy-sites-ahead-of-pow-swap-and-brief-ceasefire/"
+    },
+    {
+     "o": "ap",
+     "name": "AP (via ABC News)",
+     "t": "Latest update",
+     "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131"
     }
    ],
    "quiz": {
@@ -148,7 +165,12 @@
      "Not sure"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2026-12-31",
+     "x": "The two-day New Year truce has started. Each side freed 350 prisoners on Wednesday, with 350 more each due today in Belarus."
+    }
+   ]
   },
   {
    "id": "festive-roads-new-year",
