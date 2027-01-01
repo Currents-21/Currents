@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "updated": "2027-01-01T05:45:00+02:00",
+ "updated": "2027-01-01T11:52:17+02:00",
  "top": [
   "agoa-exit-begins",
   "ramaphosa-new-year-message",
@@ -14,6 +14,7 @@
   "sudan-journalist-killed"
  ],
  "more": [
+  "soweto-explosion",
   "el-nino-dry-2027",
   "artemis-iii-rollout",
   "proteas-newlands-series-decider",
@@ -155,6 +156,18 @@
      "name": "AP (via WSLS)",
      "t": "News report",
      "url": "https://www.wsls.com/news/world/2026/12/31/cuban-military-increases-havana-presence-days-after-trump-ordered-strikes/"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "Latest update",
+     "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "Latest update",
+     "url": "https://www.timeslive.co.za/news/africa/2027-01-01-nigeria-recalls-un-ambassador-over-reported-remarks-on-us-strikes-on-cuba/"
     }
    ],
    "quiz": {
@@ -174,7 +187,16 @@
      "Not sure"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2027-01-01",
+     "x": "On Cuba's 68th revolution anniversary, North Korea's Kim Jong Un wrote to Díaz-Canel urging Cuba to defend its sovereignty."
+    },
+    {
+     "d": "2027-01-01",
+     "x": "Nigeria recalled its UN ambassador, saying his reported criticism of the US strikes on Cuba was not approved by government."
+    }
+   ]
   },
   {
    "id": "mozambique-attacks-outcry",
@@ -604,6 +626,51 @@
      "Flower parade",
      "Fireworks",
      "Both"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "soweto-explosion",
+   "topic": "justice",
+   "where": "Dobsonville, Soweto",
+   "breaking": true,
+   "short": "Deadly explosion damages dozens of Soweto homes",
+   "summary": [
+    "An explosion at a house in Dobsonville, Soweto, this week killed two men and injured six people living next door. About 47 homes nearby were damaged, along with a church. Police do not yet know what caused the blast and are still investigating.",
+    "A man believed to own the house has been arrested after police found suspected stolen cars and unlicensed guns there. Premier Panyaza Lesufi says officials have 14 days to check the damaged homes and decide how to help. Families can get emergency housing for up to 30 days, plus food and counselling support."
+   ],
+   "why": "Many families in Soweto lost safe homes at the start of the year, and the response shows how government is meant to help communities after disasters.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/fatal-soweto-blast-gauteng-govt-moves-to-assess-damage-in-2-weeks"
+    },
+    {
+     "o": "iol",
+     "name": "IOL",
+     "t": "News report",
+     "url": "https://iol.co.za/news/south-africa/2027-01-01-emergency-accommodation-planned-for-families-affected-by-deadly-soweto-explosion/"
+    }
+   ],
+   "quiz": {
+    "q": "How long can affected families stay in emergency housing?",
+    "options": [
+     "Up to 30 days",
+     "Up to one year",
+     "Only one night"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Who should help families after a disaster like this first?",
+    "options": [
+     "Local city council",
+     "Provincial government",
+     "Community and neighbours",
+     "Not sure"
     ]
    },
    "updates": []
