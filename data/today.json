@@ -1,746 +1,692 @@
 {
- "date": "2027-01-01",
- "updated": "2027-01-01T11:52:17+02:00",
+ "date": "2027-01-02",
+ "updated": "2027-01-02T03:35:49.261Z",
  "top": [
-  "agoa-exit-begins",
-  "ramaphosa-new-year-message",
-  "iran-ready-for-war",
-  "mozambique-attacks-outcry",
-  "gauteng-medicine-shortage",
-  "cuba-us-tension",
-  "snapchat-teen-settlement",
-  "new-year-storms-warning",
-  "matric-results-date",
-  "sudan-journalist-killed"
+  "iran-strikes-resume",
+  "zulu-queen-dies",
+  "nsfas-university-protest-fears",
+  "ukraine-truce-breaks",
+  "arthur-sales-dies",
+  "blood-stocks-low",
+  "storm-eric-france",
+  "california-teen-social-media-law",
+  "afcfta-tariff-cuts",
+  "venezuela-machado-protest-call"
  ],
  "more": [
-  "soweto-explosion",
-  "el-nino-dry-2027",
-  "artemis-iii-rollout",
-  "proteas-newlands-series-decider",
-  "tweede-nuwe-jaar-parade",
-  "rose-parade-postponed"
+  "gaza-new-year-deaths",
+  "benni-mccarthy-al-merrikh",
+  "lebanon-hezbollah-protests",
+  "kleinfontein-enclave-row",
+  "jj-gabriel-real-madrid"
  ],
  "stories": [
   {
-   "id": "agoa-exit-begins",
-   "topic": "economy",
-   "where": "South Africa and the US",
-   "short": "South Africa loses its special US trade deal",
-   "summary": [
-    "From today, South Africa is no longer part of AGOA, a US programme that lets some African goods enter America duty-free. President Donald Trump signed the final order on 30 December. Rwanda was also removed. US officials says both countries broke the programme's rules, but it has not given full details.",
-    "Some South African goods will now face a higher tariff, with one expert saying a 12.5% tax could rise to about 15.9%. Clothing, socks, fabrics, citrus, cars and metals could be hit. Trade Minister Parks Tau says SA made generous offers that were not accepted. Government is offering a help desk and worker support."
-   ],
-   "why": "Factories that sell to the US employ thousands of South Africans, so this could affect jobs and prices, possibly for people in your own family.",
-   "sources": [
-    {
-     "o": "dm",
-     "name": "Daily Maverick",
-     "t": "News report",
-     "url": "https://www.dailymaverick.co.za/article/2026-12-31-sa-loses-its-agoa-benefits-in-2027-but-the-trade-door-is-still-open/"
-    }
-   ],
-   "quiz": {
-    "q": "Which other country was removed from AGOA with South Africa?",
-    "options": [
-     "Kenya",
-     "Rwanda",
-     "Ghana"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "What should SA do about losing AGOA?",
-    "options": [
-     "Keep negotiating with the US",
-     "Sell more to other countries",
-     "Both"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "ramaphosa-new-year-message",
-   "topic": "politics",
-   "where": "South Africa",
-   "short": "Ramaphosa calls 2027 a 'year of action'",
-   "summary": [
-    "In his New Year message, President Cyril Ramaphosa admitted that 2026 felt like survival for many South Africans, with unemployment, hunger and high living costs. He said the economy is now in better shape, the energy crisis is mostly behind us and national debt has stabilised.",
-    "He promised up to R1 trillion for infrastructure over three years, including water, roads, rail, schools and clinics, and said jobs for young people must stay central. He also promised stronger action on gender-based violence. His critics often say promises like these have not been delivered before, so 2027 will be a test."
-   ],
-   "why": "Youth unemployment is one of SA's biggest problems, so whether these plans create real jobs matters for your future.",
-   "sources": [
-    {
-     "o": "sanews",
-     "name": "SAnews",
-     "t": "News report",
-     "url": "https://www.sanews.gov.za/south-africa/president-ramaphosa-urges-south-africans-enter-2027-hope-and-determination"
-    },
-    {
-     "o": "ewn",
-     "name": "EWN",
-     "t": "News report",
-     "url": "https://www.ewn.co.za/ramaphosa-weighs-economic-struggles-on-eve-of-2027"
-    }
-   ],
-   "quiz": {
-    "q": "How much did Ramaphosa promise for infrastructure over three years?",
-    "options": [
-     "R10 billion",
-     "R100 billion",
-     "Up to R1 trillion"
-    ],
-    "a": 2
-   },
-   "poll": {
-    "q": "Do you feel hopeful about 2027 for South Africa?",
-    "options": [
-     "Very hopeful",
-     "A little",
-     "Not really"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "iran-ready-for-war",
+   "id": "iran-strikes-resume",
    "topic": "world",
-   "where": "Iran and the US",
-   "short": "Iran says it is 'ready for war' again",
+   "where": "Iran and Israel",
+   "short": "US and Israel strike Iran again",
    "summary": [
-    "Iran's foreign minister, Abbas Araqchi, says his country is more ready for war than ever, as US President Donald Trump considers restarting strikes on Iran. The war began about 10 months ago with US and Israeli strikes. A ceasefire in June collapsed within weeks, and the situation is now a stalemate.",
-    "Trump says he has made no decision yet. Qatar and Oman are holding new talks to try to calm things down. The conflict has caused a global energy crisis, and oil prices jumped almost 7% on reports that new US strikes were possible."
+    "Overnight into Saturday, the United States and Israel launched a new joint attack on Iran, with explosions reported in Tehran, Mashhad and other cities. Israel said it targeted military commanders, missile sites and air defences. Iranian media reported that civilians, including a child, were killed.",
+    "Iran answered by firing missiles at Israel, and some were shot down. Several countries in the region closed their airspace. Iran had just announced plans to host a regional security meeting. The war began in February 2026, and a June ceasefire later fell apart."
    ],
-   "why": "When oil prices rise, petrol, taxi fares and food in South Africa usually get more expensive too.",
+   "why": "A bigger war near the world's main oil routes can push up petrol prices and the cost of living in South Africa.",
    "sources": [
     {
-     "o": "timeslive",
-     "name": "TimesLIVE (Reuters)",
+     "o": "aljazeera",
+     "name": "Al Jazeera",
      "t": "News report",
-     "url": "https://www.timeslive.co.za/news/world/2026-12-31-iran-warns-it-is-ready-for-war-as-trump-weighs-resuming-strikes/"
-    }
-   ],
-   "quiz": {
-    "q": "Which two countries are holding talks to calm things down?",
-    "options": [
-     "Qatar and Oman",
-     "France and Spain",
-     "Brazil and India"
-    ],
-    "a": 0
-   },
-   "poll": {
-    "q": "What's the best way to end a conflict like this?",
-    "options": [
-     "Peace talks",
-     "Pressure from other countries",
-     "The UN stepping in",
-     "Not sure"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "cuba-us-tension",
-   "topic": "world",
-   "where": "Havana, Cuba",
-   "short": "Tanks in Havana after US strike",
-   "summary": [
-    "Cuba's army has put soldiers and tanks on Havana's streets, days after the US struck a naval shipyard on 28 December. One person was hurt. It is the biggest known US military action against Cuba since 1961. President Trump claimed, without showing evidence, that the site held missiles and drones threatening the US.",
-    "Cuba denies this and President Miguel Díaz-Canel called the attack an international crime. Cuba has cut its last diplomatic ties with the US and told American diplomats to leave. Cubans were already facing long blackouts and shortages of food and medicine."
-   ],
-   "why": "South Africa has close ties with Cuba, including students studying there, so rising tension affects South Africans too.",
-   "sources": [
-    {
-     "o": "ap",
-     "name": "AP (via WSLS)",
-     "t": "News report",
-     "url": "https://www.wsls.com/news/world/2026/12/31/cuban-military-increases-havana-presence-days-after-trump-ordered-strikes/"
+     "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
     },
     {
      "o": "aljazeera",
      "name": "Al Jazeera",
-     "t": "Latest update",
-     "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes"
-    },
-    {
-     "o": "timeslive",
-     "name": "TimesLIVE",
-     "t": "Latest update",
-     "url": "https://www.timeslive.co.za/news/africa/2027-01-01-nigeria-recalls-un-ambassador-over-reported-remarks-on-us-strikes-on-cuba/"
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters"
     }
    ],
    "quiz": {
-    "q": "What did the US strike in Havana?",
+    "q": "How did Iran respond to the new strikes?",
     "options": [
-     "A naval shipyard",
-     "A football stadium",
-     "A school"
+     "It fired missiles at Israel",
+     "It closed all its schools",
+     "It signed a peace deal"
     ],
     "a": 0
    },
    "poll": {
-    "q": "Should countries ask for evidence before military action?",
+    "q": "Should world leaders push harder for a ceasefire?",
     "options": [
-     "Always",
-     "Only sometimes",
+     "Yes, urgently",
+     "They are trying already",
      "Not sure"
     ]
    },
-   "updates": [
-    {
-     "d": "2027-01-01",
-     "x": "On Cuba's 68th revolution anniversary, North Korea's Kim Jong Un wrote to Díaz-Canel urging Cuba to defend its sovereignty."
-    },
-    {
-     "d": "2027-01-01",
-     "x": "Nigeria recalled its UN ambassador, saying his reported criticism of the US strikes on Cuba was not approved by government."
-    }
-   ]
+   "updates": []
   },
   {
-   "id": "mozambique-attacks-outcry",
+   "id": "ukraine-truce-breaks",
    "topic": "world",
-   "where": "Northern Mozambique",
-   "short": "World condemns deadly attacks in Mozambique",
+   "where": "Ukraine and Russia",
+   "short": "New Year truce in Ukraine is shaky",
    "summary": [
-    "Leaders around the world have condemned attacks in northern Mozambique over the festive season. Reports say more than 40 people were killed, most of them at a chapel in Niassa province on 20 December, with another attack on Christmas Day in Cabo Delgado. Suspected jihadist fighters linked to Islamic State are blamed.",
-    "The UN Secretary-General said he was appalled, and South Africa called the attacks terrorism. The UN says more than 5,900 people have fled their homes in Niassa, and children make up almost two-thirds of those displaced. They urgently need food, shelter and clean water. The insurgency has gone on since 2017."
+    "Ukraine and Russia agreed to three short two-day pauses in fighting over the holidays. During the second one, over New Year, Ukraine says six civilians were killed and that Russia broke the truce thousands of times. Russia says Ukraine broke it too.",
+    "Even so, most Ukrainians got a short break from daily drone and missile attacks. The UN human rights chief asked both sides to fully respect the pauses. A third pause is due from 5 January, before Orthodox Christmas."
    ],
-   "why": "Mozambique is our neighbour, SA soldiers have served there before, and violence there affects the whole region's safety.",
+   "why": "Even short truces show that pauses are possible, and the war affects food and fuel prices that reach South African families.",
    "sources": [
     {
-     "o": "ewn",
-     "name": "EWN",
+     "o": "aljazeera",
+     "name": "Al Jazeera",
      "t": "News report",
-     "url": "https://www.ewn.co.za/2026/12/31/international-outcry-mounts-over-deadly-mozambique-attacks"
+     "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia"
     },
     {
-     "o": "un",
-     "name": "UN News",
+     "o": "aljazeera",
+     "name": "Al Jazeera",
      "t": "News report",
-     "url": "https://news.un.org/en/story/2026/12/1169098"
+     "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"
     }
    ],
    "quiz": {
-    "q": "In which province was the chapel attacked?",
+    "q": "When is the third holiday pause due to start?",
     "options": [
-     "Maputo",
-     "Gaza",
-     "Niassa"
-    ],
-    "a": 2
-   },
-   "poll": {
-    "q": "Should SA do more to help Mozambique?",
-    "options": [
-     "Yes, send help",
-     "Work through SADC",
-     "Not our job",
-     "Not sure"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "gauteng-medicine-shortage",
-   "topic": "health",
-   "where": "Gauteng",
-   "short": "Gauteng clinics running short of medicines",
-   "summary": [
-    "Gauteng's health department has until mid-January to explain how bad medicine shortages are at its clinics and hospitals. The Human Rights Commission found about 48 kinds of medicine missing at facilities in the West Rand and Ekurhuleni. The department admits seven chronic medicines have less than two months' supply left.",
-    "MPs on the provincial health committee want a report for every clinic, including on ARVs and cancer medicines. The department blames global supply problems, delays at Durban's port and suppliers who didn't deliver. The committee will check its backup plan when it meets in January."
-   ],
-   "why": "Millions of people, including teens with chronic conditions, rely on public clinics for their medicine every month.",
-   "sources": [
-    {
-     "o": "ewn",
-     "name": "EWN",
-     "t": "News report",
-     "url": "https://www.ewn.co.za/2026/12/31/gauteng-health-dept-has-until-mid-jan-to-account-for-full-extent-of-medicine-shortages"
-    }
-   ],
-   "quiz": {
-    "q": "How many chronic medicines have less than two months' supply?",
-    "options": [
-     "Seven",
-     "Two",
-     "Twenty"
-    ],
-    "a": 0
-   },
-   "poll": {
-    "q": "Who should fix medicine shortages fastest?",
-    "options": [
-     "Government",
-     "Suppliers",
-     "Both together"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "snapchat-teen-settlement",
-   "topic": "tech",
-   "where": "United States",
-   "short": "Snapchat pays up and adds teen safety tools",
-   "summary": [
-    "Snap, the company behind Snapchat, has agreed to pay about $350 million to settle claims by 39 US states. The states said the app uses addictive features that can harm children and that the company misled the public about its dangers. Snap did not admit doing anything wrong.",
-    "As part of the deal, parents will be able to switch off 'game-like' features such as Snapstreaks, set time limits and quiet hours. Teens will also get automatic blurring of possibly nude photos. The changes need a court's approval and will roll out in stages, but for now they apply in the US."
-   ],
-   "why": "Lots of SA teens use Snapchat, and this shows governments are starting to push apps to be safer for young people.",
-   "sources": [
-    {
-     "o": "ap",
-     "name": "AP (via MPR News)",
-     "t": "News report",
-     "url": "https://www.mprnews.org/story/2026/12/31/snap-settles-with-dozens-of-states-social-media-faces-growing-pushback-parents-lawmakers"
-    }
-   ],
-   "quiz": {
-    "q": "Which Snapchat feature can parents switch off under the deal?",
-    "options": [
-     "The camera",
-     "Snapstreaks",
-     "Maps"
+     "1 February",
+     "5 January",
+     "25 December"
     ],
     "a": 1
    },
    "poll": {
-    "q": "Should parents be able to turn off Snapstreaks?",
+    "q": "Can short truces lead to lasting peace?",
     "options": [
-     "Yes",
-     "No",
-     "Only for younger teens"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "new-year-storms-warning",
-   "topic": "environment",
-   "where": "KZN, Mpumalanga, Free State, Gauteng",
-   "short": "Stormy, wet start to 2027",
-   "summary": [
-    "The weather service has issued an orange level 5 warning for severe thunderstorms today in western KwaZulu-Natal, parts of Mpumalanga and the north-eastern Free State. Roads, bridges and low-lying areas could flood, with small hail and strong winds. Gauteng, Limpopo and other areas have a lower yellow warning.",
-    "Meanwhile, much of the Northern Cape and parts of other provinces face extremely high fire danger, and the Lowveld could be very hot. Lots of people will be at beaches today, and the NSRI is warning everyone not to mix alcohol and swimming, and to swim only between the flags."
-   ],
-   "why": "If you're travelling or outdoors today, knowing the warnings could keep you and your family safe.",
-   "sources": [
-    {
-     "o": "citizen",
-     "name": "The Citizen",
-     "t": "News report",
-     "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-1-january-2027/"
-    },
-    {
-     "o": "iol",
-     "name": "Cape Times (IOL)",
-     "t": "News report",
-     "url": "https://iol.co.za/capetimes/news/2026-12-31-nsri-warns-against-drinking-and-swimming-as-holidaymakers-head-to-beaches/"
-    }
-   ],
-   "quiz": {
-    "q": "What level of warning is out for western KZN?",
-    "options": [
-     "Yellow level 2",
-     "Orange level 5",
-     "Red level 10"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Do you check the weather before going out?",
-    "options": [
-     "Always",
-     "Sometimes",
-     "Never"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "matric-results-date",
-   "topic": "education",
-   "where": "South Africa",
-   "short": "Matric results land on 12 January",
-   "summary": [
-    "The Class of 2026 will get their matric results on Tuesday, 12 January 2027. The overall national results will be announced a day earlier, on 11 January. Basic Education Minister Siviwe Gwarube confirmed the dates and said marking has finished.",
-    "Learners will get their individual results through their schools and other official channels. The release still needs approval from Umalusi, which checks the quality of the exams. The department says it will protect learners' personal information when results are published."
-   ],
-   "why": "If you or an older sibling wrote matric, this is the date that decides next steps like university, college or NSFAS.",
-   "sources": [
-    {
-     "o": "enca",
-     "name": "eNCA",
-     "t": "News report",
-     "url": "https://www.enca.com/news/matric-results-be-released-12-january"
-    }
-   ],
-   "quiz": {
-    "q": "Which body must approve the matric results?",
-    "options": [
-     "Umalusi",
-     "SARS",
-     "NSFAS"
-    ],
-    "a": 0
-   },
-   "poll": {
-    "q": "Should matric results be published in newspapers?",
-    "options": [
-     "Yes",
-     "No, keep them private",
-     "Only with permission"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "sudan-journalist-killed",
-   "topic": "world",
-   "where": "Gedaref, Sudan",
-   "short": "Al Jazeera cameraman killed in Sudan",
-   "summary": [
-    "Al Jazeera cameraman Eltayib Hassan was killed when a drone struck a hotel in Gedaref, eastern Sudan, where his team had been staying. A Sudanese army source blamed the Rapid Support Forces (RSF), which did not respond to questions. The Committee to Protect Journalists has called for an independent investigation.",
-    "Sudan's war between the army and the RSF began in April 2023. At least 16 journalists and media workers have been killed in it. The UN says violence in Gedaref is forcing more families from their homes, and it is asking for more money for aid."
-   ],
-   "why": "Journalists risk their lives so the world knows what's happening; without them, wars like Sudan's can be forgotten.",
-   "sources": [
-    {
-     "o": "cpj",
-     "name": "Committee to Protect Journalists",
-     "t": "News report",
-     "url": "https://cpj.org/2026/12/al-jazeera-cameraman-eltayib-hassan-killed-in-drone-strike-in-sudan/"
-    },
-    {
-     "o": "un",
-     "name": "UN News",
-     "t": "News report",
-     "url": "https://news.un.org/en/story/2026/12/1169098"
-    }
-   ],
-   "quiz": {
-    "q": "When did Sudan's current war begin?",
-    "options": [
-     "January 2020",
-     "April 2023",
-     "June 2026"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Should journalists be given special protection in wars?",
-    "options": [
-     "Yes",
-     "They already are",
-     "Not sure"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "el-nino-dry-2027",
-   "topic": "environment",
-   "where": "South Africa",
-   "short": "Expert warns of heat and drought in 2027",
-   "summary": [
-    "Climate scientist Professor Roelof Burger of North-West University says South Africa could face more extreme weather in 2027, including heavy rain, drought and heat. A very strong El Niño is peaking now, and February and March could be hot and dry, which may hurt food production.",
-    "He warns of another dry winter, which could mean water problems, especially in Cape Town, where dam levels are more than 10% below normal after two dry winters. He says El Niño is only about 30% of what shapes our weather, though."
-   ],
-   "why": "Drought can mean water restrictions and higher food prices, so saving water now really helps.",
-   "sources": [
-    {
-     "o": "ewn",
-     "name": "EWN",
-     "t": "News report",
-     "url": "https://www.ewn.co.za/2026/12/31/weather-sa-faces-another-worrying-year-as-climate-expert-warns-of-drought-extreme-heat-water-risks"
-    }
-   ],
-   "quiz": {
-    "q": "Which city does the expert worry about most for water?",
-    "options": [
-     "Durban",
-     "Cape Town",
-     "Polokwane"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Does your family try to save water?",
-    "options": [
-     "Yes, a lot",
-     "A little",
-     "Not really"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "artemis-iii-rollout",
-   "topic": "tech",
-   "where": "Florida, USA",
-   "short": "NASA's moon rocket heads to launch pad",
-   "summary": [
-    "NASA has rolled its Artemis III rocket to its launch pad in Florida for a fuelling test on 6 January. Engineers will load it with super-cold fuel to check if new parts fix hydrogen leaks that caused trouble on earlier Artemis flights.",
-    "Artemis III will not land on the Moon. Instead, four astronauts will orbit Earth and test docking with moon landers being built by SpaceX and Blue Origin. NASA hopes to land people on the Moon in 2028."
-   ],
-   "why": "Space missions drive new technology and careers in science and engineering that could be open to you one day.",
-   "sources": [
-    {
-     "o": "cbs",
-     "name": "CBS News",
-     "t": "News report",
-     "url": "https://www.cbsnews.com/news/nasa-moon-rocket-fueling-test/"
-    }
-   ],
-   "quiz": {
-    "q": "Which companies are building the moon landers?",
-    "options": [
-     "SpaceX and Blue Origin",
-     "Apple and Google",
-     "Boeing and Airbus"
-    ],
-    "a": 0
-   },
-   "poll": {
-    "q": "Would you go to the Moon if you could?",
-    "options": [
-     "Yes!",
-     "No way",
+     "Yes, they build trust",
+     "No, fighting just restarts",
      "Maybe"
     ]
    },
    "updates": []
   },
   {
-   "id": "proteas-newlands-series-decider",
-   "topic": "sport",
-   "where": "Newlands, Cape Town",
-   "short": "Proteas ready for Sunday's series decider",
-   "summary": [
-    "The Proteas and England start the third and final Test at Newlands on Sunday, with the series tied 1-1. South Africa won the second Test in Centurion by 191 runs, thanks to David Bedingham's career-best 182 and strong bowling from Kagiso Rabada.",
-    "Coach Shukri Conrad expects a great contest but has warned his team about slow starts, after they lost the first Test. England are thinking of changes, with Jamie Smith under pressure after scoring only nine runs in two innings."
-   ],
-   "why": "A series win against England on home soil in the famous New Year's Test would be a big moment for SA cricket.",
-   "sources": [
-    {
-     "o": "timeslive",
-     "name": "TimesLIVE",
-     "t": "News report",
-     "url": "https://www.timeslive.co.za/sport/cricket/2026-12-29-series-tied-but-proteas-still-have-room-for-improvement/"
-    },
-    {
-     "o": "sowetan",
-     "name": "Sowetan",
-     "t": "News report",
-     "url": "https://www.sowetan.co.za/sport/2026-12-31-england-ponder-changes-for-series-deciding-third-test-against-proteas/"
-    }
-   ],
-   "quiz": {
-    "q": "What is the series score before Newlands?",
-    "options": [
-     "2-0 to SA",
-     "1-1",
-     "2-0 to England"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Who will win the Newlands Test?",
-    "options": [
-     "Proteas",
-     "England",
-     "It'll be a draw"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "tweede-nuwe-jaar-parade",
+   "id": "zulu-queen-dies",
    "topic": "culture",
-   "where": "Cape Town",
-   "short": "Klopse parade goes ahead, CBD march cancelled",
+   "where": "KwaZulu-Natal",
+   "short": "Zulu royal family mourns Queen Ntokozo",
    "summary": [
-    "Cape Town's famous Tweede Nuwe Jaar street parade will go ahead on Saturday, 2 January, from 11am along Somerset Road and Green Point Main Road. It is free to watch. The Kaapse Klopse Karnival Association is organising it.",
-    "But a separate march through the city centre by another group, the Cape Town Minstrel Carnival Association, has been cancelled. The city went to court because the group did not get the right permits and road closures, and both sides agreed to a court order."
+    "Queen Ntokozo kaMayisela, the first wife of Zulu King Misuzulu kaZwelithini, has died. President Cyril Ramaphosa said he was saddened and phoned the king on New Year's Day to offer his condolences to the royal household and the Mayisela family.",
+    "Her death comes just days after the king's younger brother, Prince Lungelo kaZwelithini, died in a hospital in Eswatini. The royal family has asked the public to respect its privacy while it mourns."
    ],
-   "why": "The Klopse carnival is a colourful part of Cape Town's history and heritage that many families treasure.",
+   "why": "The Zulu monarchy is an important part of South African culture and history, with millions of people following the royal family.",
    "sources": [
     {
-     "o": "timeout",
-     "name": "Time Out Cape Town",
+     "o": "sanews",
+     "name": "SAnews",
      "t": "News report",
-     "url": "https://www.timeout.com/cape-town/news/tweede-nuwe-jaar-2027-green-point-parade-goes-ahead-cbd-march-cancelled-123126"
+     "url": "https://www.sanews.gov.za/south-africa/president-ramaphosa-saddened-passing-queen-ntokozo-kamayisela"
     }
    ],
    "quiz": {
-    "q": "When is the Tweede Nuwe Jaar parade?",
+    "q": "Who was Queen Ntokozo kaMayisela?",
     "options": [
-     "2 January",
-     "31 December",
-     "14 February"
+     "A minister",
+     "A judge",
+     "King Misuzulu's first wife"
     ],
-    "a": 0
+    "a": 2
    },
    "poll": {
-    "q": "Have you ever watched the Klopse parade?",
+    "q": "How should the public respond when a well-known family is grieving?",
     "options": [
-     "Yes, live",
-     "On TV or online",
-     "Not yet"
-    ]
-   },
-   "updates": []
-  },
-  {
-   "id": "rose-parade-postponed",
-   "topic": "culture",
-   "where": "Pasadena, USA",
-   "short": "Famous US flower parade delayed by storm",
-   "summary": [
-    "For the first time in its 137-year history, America's Rose Parade has been postponed because of weather. The New Year's Day parade of flower-covered floats in Pasadena, California, moves to Saturday, 2 January.",
-    "A powerful storm fed by an 'atmospheric river' has brought days of heavy rain and dangerous flooding to Southern California. Organisers said going ahead on Friday was not safe. The big Rose Bowl college football game is still on."
-   ],
-   "why": "It's a reminder that extreme weather is changing even the world's oldest traditions.",
-   "sources": [
-    {
-     "o": "weather",
-     "name": "The Weather Channel",
-     "t": "News report",
-     "url": "https://weather.com/2026/12/31/news/weather/rose-parade-postponed"
-    }
-   ],
-   "quiz": {
-    "q": "How old is the Rose Parade?",
-    "options": [
-     "37 years",
-     "137 years",
-     "237 years"
-    ],
-    "a": 1
-   },
-   "poll": {
-    "q": "Would you rather watch a flower parade or fireworks?",
-    "options": [
-     "Flower parade",
-     "Fireworks",
+     "Give them privacy",
+     "Send kind messages",
      "Both"
     ]
    },
    "updates": []
   },
   {
-   "id": "soweto-explosion",
-   "topic": "justice",
-   "where": "Dobsonville, Soweto",
-   "breaking": true,
-   "short": "Deadly explosion damages dozens of Soweto homes",
+   "id": "arthur-sales-dies",
+   "topic": "sport",
+   "where": "Pretoria and Cape Town",
+   "short": "Sundowns striker Arthur Sales dies",
    "summary": [
-    "An explosion at a house in Dobsonville, Soweto, this week killed two men and injured six people living next door. About 47 homes nearby were damaged, along with a church. Police do not yet know what caused the blast and are still investigating.",
-    "A man believed to own the house has been arrested after police found suspected stolen cars and unlicensed guns there. Premier Panyaza Lesufi says officials have 14 days to check the damaged homes and decide how to help. Families can get emergency housing for up to 30 days, plus food and counselling support."
+    "Mamelodi Sundowns have announced that their Brazilian forward Arthur Sales has died, aged 24. He was badly injured in a training session in Cape Town on 19 December and had been in intensive care since then.",
+    "The club said it was deeply saddened and asked for privacy for his family. The Premier Soccer League also sent condolences. Sundowns' league match against Stellenbosch was postponed after his injury. He joined the club from Belgian side Lommel in 2024."
    ],
-   "why": "Many families in Soweto lost safe homes at the start of the year, and the response shows how government is meant to help communities after disasters.",
+   "why": "It is a sad reminder of how much teams and fans care about players, and that safety in sport matters at every level.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/sport/soccer/2027-01-01-sa-football-rocked-by-death-of-sundowns-striker-arthur-sales/"
+    },
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2027/01/01/sundowns-mourn-arthur-sales-after-player-dies-following-training-ground-incident"
+    }
+   ],
+   "quiz": {
+    "q": "Which country was Arthur Sales from?",
+    "options": [
+     "Belgium",
+     "Brazil",
+     "South Africa"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "How should football honour a player who has died?",
+    "options": [
+     "A minute's silence",
+     "Wearing black armbands",
+     "Retiring his shirt number",
+     "All of these"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "nsfas-university-protest-fears",
+   "topic": "education",
+   "where": "South Africa",
+   "short": "Fears of protests as varsity year starts",
+   "summary": [
+    "Experts warn that protests could disrupt the start of 2027 at South Africa's 26 public universities. NSFAS, the student funding scheme, got more than 1.4 million applications, but says its budget of about R52.5 billion is not enough to fund every student who qualifies.",
+    "First-time applicants are most at risk. NSFAS hopes to give new applicants provisional answers by 10 January, and the higher education minister plans to report back on 18 January. A student union has threatened to shut down all public universities."
+   ],
+   "why": "If you finish matric soon or are already studying, NSFAS decisions could affect whether and when you can start at university.",
+   "sources": [
+    {
+     "o": "news24",
+     "name": "News24",
+     "t": "News report",
+     "url": "https://www.news24.com/southafrica/education/we-are-exceptionally-afraid-protests-could-derail-2027-start-at-sas-26-universities-20270101/"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-23-nsfas-crisis-could-spark-university-shutdowns-as-students-risk-losing-places-in-2027-expert-warns/"
+    }
+   ],
+   "quiz": {
+    "q": "Which students are most at risk of missing NSFAS funding?",
+    "options": [
+     "Final-year students",
+     "Postgraduates",
+     "First-time applicants"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Who should pay more for university in SA?",
+    "options": [
+     "Government",
+     "Businesses",
+     "Families who can afford it",
+     "A mix"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "storm-eric-france",
+   "topic": "environment",
+   "where": "France",
+   "short": "Storm Eric cuts power to 550,000 homes",
+   "summary": [
+    "A powerful storm called Eric hit France on New Year's Day, leaving more than 550,000 households without electricity. Winds of over 100 km/h were expected in many areas, roads flooded and trains across the country were delayed or cancelled.",
+    "Officials in the Gironde region called the rain, wind and coastal flooding \"unprecedented\". A few people were injured. The prime minister urged people to be very careful, and drivers were told to stay off the roads until Sunday."
+   ],
+   "why": "Scientists say warming can make some storms stronger, and South Africa is facing its own stormy, hot start to the year.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power"
+    }
+   ],
+   "quiz": {
+    "q": "About how many French households lost power?",
+    "options": [
+     "550,000",
+     "5,000",
+     "55 million"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Is your family prepared for a big storm or power cut?",
+    "options": [
+     "Yes, we have a plan",
+     "Sort of",
+     "Not really"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "california-teen-social-media-law",
+   "topic": "tech",
+   "where": "California, USA",
+   "short": "Judge lets California curb addictive apps",
+   "summary": [
+    "A US judge has refused a request by Google, Meta and TikTok to block a new California law. It stops platforms from giving under-16s \"psychologically exploitative\" features, such as personalised recommendation feeds and autoplay, that can keep people scrolling.",
+    "The companies argue the law forces them to show content the state's way instead of letting parents decide. The judge said they were unlikely to win that argument. The law took effect on 1 January, but Google and Meta plan to appeal."
+   ],
+   "why": "Many SA teens use the same apps, and rules made in California often shape how these apps are designed everywhere.",
+   "sources": [
+    {
+     "o": "reuters",
+     "name": "Reuters (via AOL)",
+     "t": "News report",
+     "url": "https://www.aol.com/articles/judge-rejects-google-meta-tiktok-225222000.html"
+    }
+   ],
+   "quiz": {
+    "q": "Which feature does the California law target?",
+    "options": [
+     "Dark mode",
+     "Autoplay",
+     "Emojis"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should South Africa limit addictive app features for under-16s?",
+    "options": [
+     "Yes",
+     "No",
+     "Let parents decide"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "blood-stocks-low",
+   "topic": "health",
+   "where": "South Africa",
+   "short": "Blood bank asks donors to step up",
+   "summary": [
+    "The South African National Blood Service says it has only about three days of blood in stock, but it needs at least five. It warns things could get worse in the first two weeks of January, when hospitals get busy again after the holidays.",
+    "If stocks do not recover, some non-emergency operations could be delayed. SANBS is asking healthy people, including those who have not donated in a while, to give blood. You can find a donor site on its website."
+   ],
+   "why": "In South Africa you can donate blood from age 16, so many teens can help save lives in a crisis like this.",
+   "sources": [
+    {
+     "o": "sanews",
+     "name": "SAnews",
+     "t": "News report",
+     "url": "https://www.sanews.gov.za/node/86578"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/news/south-africa/2026-12-30-blood-stocks-are-at-three-days-five-required/"
+    }
+   ],
+   "quiz": {
+    "q": "How many days of blood stock does SANBS aim to have?",
+    "options": [
+     "One",
+     "Five",
+     "Thirty"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you donate blood when you are old enough?",
+    "options": [
+     "Yes",
+     "Maybe",
+     "No, needles scare me"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "afcfta-tariff-cuts",
+   "topic": "economy",
+   "where": "South Africa",
+   "short": "Lower duties on some African imports",
+   "summary": [
+    "From 1 January, South Africa cut customs duties on a new batch of goods imported from other African countries under the African Continental Free Trade Area (AfCFTA). SARS published the new rates, which cover products such as some steel, fish, chemicals and plastics.",
+    "The idea is to make trade between African countries cheaper and easier. The changes come at the same time as South Africa loses its special trade deal with the United States, so African markets are becoming more important."
+   ],
+   "why": "More trade within Africa could mean new jobs and cheaper goods, and it shapes the economy your generation will work in.",
+   "sources": [
+    {
+     "o": "sars",
+     "name": "SARS",
+     "t": "Official notice",
+     "url": "https://www.sars.gov.za/latest-news/legal-counsel-secondary-legislation-tariff-amendments-2026-64/"
+    },
+    {
+     "o": "steelorbis",
+     "name": "SteelOrbis",
+     "t": "News report",
+     "url": "https://www.steelorbis.com/steel-news/latest-news/s-africa-sets-reduced-import-tariffs-on-steel-products-under-afcfta-from-january-2027-1492510.htm"
+    }
+   ],
+   "quiz": {
+    "q": "What does AfCFTA aim to do?",
+    "options": [
+     "Make trade between African countries easier",
+     "Create one African currency",
+     "Ban imports from Europe"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should SA focus more on trade with Africa?",
+    "options": [
+     "Yes",
+     "No, with the whole world",
+     "Both equally"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "venezuela-machado-protest-call",
+   "topic": "world",
+   "where": "Venezuela",
+   "short": "Machado calls protests for an election date",
+   "summary": [
+    "Venezuelan opposition leader Maria Corina Machado has asked supporters to protest on 23 January to demand a date for a presidential election this year. Interim president Delcy Rodriguez has promised elections but has not given a timetable.",
+    "Rodriguez took over after US forces seized former president Nicolas Maduro nearly a year ago. The US has said Venezuela is not yet ready for a vote. Machado, who returned from exile in October, was left out of recent government-opposition talks."
+   ],
+   "why": "It is a live example of people pushing for the right to vote, something South Africans fought hard for.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections"
+    }
+   ],
+   "quiz": {
+    "q": "What are Machado's supporters asked to demand?",
+    "options": [
+     "Lower taxes",
+     "A presidential election date",
+     "A new flag"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Is peaceful protest a good way to push for elections?",
+    "options": [
+     "Yes",
+     "Talks work better",
+     "Both are needed"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "gaza-new-year-deaths",
+   "topic": "world",
+   "where": "Gaza",
+   "short": "Deadly start to 2027 in Gaza",
+   "summary": [
+    "Israeli attacks in Gaza killed more than a dozen Palestinians, including children, at the start of the new year, according to local officials quoted by Al Jazeera. This is despite a ceasefire signed in October 2025.",
+    "Gaza's health ministry says more than 1,800 Palestinians have been killed since the ceasefire began. Israel says seven soldiers have been killed in that time. Israel's defence minister says Hamas must disarm and that Israel will have a \"free hand\" after 15 April."
+   ],
+   "why": "South Africa took Israel to the International Court of Justice over Gaza, so this conflict is closely followed here.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children"
+    }
+   ],
+   "quiz": {
+    "q": "When was the Gaza ceasefire signed?",
+    "options": [
+     "October 2025",
+     "January 2027",
+     "March 2020"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Who should do more to make the Gaza ceasefire hold?",
+    "options": [
+     "Israel",
+     "Hamas",
+     "World powers",
+     "All of them"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "benni-mccarthy-al-merrikh",
+   "topic": "sport",
+   "where": "Sudan",
+   "short": "Benni McCarthy takes over Sudanese giants",
+   "summary": [
+    "Bafana Bafana legend Benni McCarthy is the new head coach of Al Merrikh, one of Sudan's biggest football clubs. He reportedly signed a one-year deal with the option of another year.",
+    "McCarthy left his job coaching Kenya's national team, the Harambee Stars, to take the role. Before that he was an attacking coach at Manchester United. He is still South Africa's top goalscorer for the national team."
+   ],
+   "why": "It shows South African coaches are in demand across Africa and beyond.",
    "sources": [
     {
      "o": "ewn",
      "name": "EWN",
      "t": "News report",
-     "url": "https://www.ewn.co.za/fatal-soweto-blast-gauteng-govt-moves-to-assess-damage-in-2-weeks"
+     "url": "https://www.ewn.co.za/2027/01/01/new-year-new-job-for-benni-mccarthy-as-he-takes-charge-of-sudanese-giants-al-merrikh"
     },
     {
-     "o": "iol",
-     "name": "IOL",
+     "o": "timeslive",
+     "name": "TimesLIVE",
      "t": "News report",
-     "url": "https://iol.co.za/news/south-africa/2027-01-01-emergency-accommodation-planned-for-families-affected-by-deadly-soweto-explosion/"
+     "url": "https://www.timeslive.co.za/sport/soccer/2027-01-01-benni-mccarthy-lands-job-in-sudan/"
     }
    ],
    "quiz": {
-    "q": "How long can affected families stay in emergency housing?",
+    "q": "Which team did McCarthy coach before Al Merrikh?",
     "options": [
-     "Up to 30 days",
-     "Up to one year",
-     "Only one night"
+     "Kaizer Chiefs",
+     "Kenya's national team",
+     "Real Madrid"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you like to see Benni coach Bafana one day?",
+    "options": [
+     "Yes!",
+     "No",
+     "Maybe"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "jj-gabriel-real-madrid",
+   "topic": "sport",
+   "where": "Madrid, Spain",
+   "short": "Teen star JJ Gabriel joins Real Madrid",
+   "summary": [
+    "Sixteen-year-old winger JJ Gabriel has joined Real Madrid's youth academy from Manchester United. British media reported that he signed a three-year deal, and United are expected to get a big fee.",
+    "Gabriel joined United's academy at just 10 years old, but asked to leave in September. He announced his exit about a month before Real Madrid confirmed the move."
+   ],
+   "why": "Top clubs now fight over teenagers, which shows how early talent is spotted, and the pressure young players face.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/sport/soccer/2027-01-01-teenager-jj-gabriel-joins-real-madrid-after-manchester-united-exit/"
+    }
+   ],
+   "quiz": {
+    "q": "How old is JJ Gabriel?",
+    "options": [
+     "16",
+     "21",
+     "12"
     ],
     "a": 0
    },
    "poll": {
-    "q": "Who should help families after a disaster like this first?",
+    "q": "Should teen players move abroad so young?",
     "options": [
-     "Local city council",
-     "Provincial government",
-     "Community and neighbours",
+     "Yes, for the chance",
+     "No, too much pressure",
+     "Depends on the player"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "lebanon-hezbollah-protests",
+   "topic": "world",
+   "where": "Beirut, Lebanon",
+   "short": "Hezbollah supporters protest in Beirut",
+   "summary": [
+    "Supporters of the Lebanese group Hezbollah blocked roads in Beirut on New Year's Eve, protesting against government steps to limit the group's weapons and military activity. The army says 24 soldiers and security officers were hurt and two people were arrested.",
+    "The protests followed a government decision to put 13 people on trial over smuggled explosives. Hezbollah says these were meant for use against Israeli forces in southern Lebanon. Its leader has promised more demonstrations."
+   ],
+   "why": "Whether Hezbollah disarms affects the chances of peace between Lebanon and Israel and across the region.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "News report",
+     "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters"
+    }
+   ],
+   "quiz": {
+    "q": "How many soldiers and security officers were hurt?",
+    "options": [
+     "4",
+     "240",
+     "24"
+    ],
+    "a": 2
+   },
+   "poll": {
+    "q": "Should armed groups hand their weapons to the state?",
+    "options": [
+     "Yes",
+     "No",
      "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "kleinfontein-enclave-row",
+   "topic": "politics",
+   "where": "East of Pretoria",
+   "short": "Row inside Afrikaner-only Kleinfontein grows",
+   "summary": [
+    "Kleinfontein, an Afrikaner-only settlement east of Pretoria set up in 1992, faces anger from some of its own residents. They complain about high levies and poor services, and one long-time resident has taken it to court.",
+    "The board chairperson admits there is \"much we can improve on\" and says it is trying to make the settlement legal. Tshwane lists Kleinfontein as one of 17 illegal settlements, and talks about formalising it are continuing."
+   ],
+   "why": "It raises big questions about land, the law and whether a community can live apart in a democracy built on equality.",
+   "sources": [
+    {
+     "o": "ewn",
+     "name": "EWN",
+     "t": "News report",
+     "url": "https://www.ewn.co.za/2027/01/01/afrikaner-only-enclave-faces-wrath-from-tshwane-residents"
+    }
+   ],
+   "quiz": {
+    "q": "How does Tshwane currently list Kleinfontein?",
+    "options": [
+     "As a national park",
+     "As an illegal settlement",
+     "As a new city"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Should communities be allowed to live separately by culture?",
+    "options": [
+     "Yes",
+     "No",
+     "It's complicated"
     ]
    },
    "updates": []
   }
  ],
  "glossary": {
-  "duty-free": "When goods can be sold into another country without paying extra import tax.",
-  "tariff": "A tax a country charges on goods brought in from other countries.",
-  "infrastructure": "The basic things a country needs to work, like roads, water pipes, rail and power lines.",
-  "ceasefire": "An agreement between sides in a war to stop fighting for a while.",
-  "insurgency": "A long-running armed rebellion against a government.",
-  "displaced": "Forced to leave your home because of danger, like war or floods.",
-  "El Niño": "A natural warming of the Pacific Ocean that changes weather around the world, often bringing drought to southern Africa.",
-  "atmospheric river": "A long, narrow band of very wet air in the sky that can dump huge amounts of rain."
+  "truce": "An agreement to stop fighting for a while, often for a set time.",
+  "condolences": "Words of sympathy you offer someone when a person close to them has died.",
+  "NSFAS": "The National Student Financial Aid Scheme, which pays university and college costs for students from poorer families.",
+  "customs duties": "Taxes a country charges on goods brought in from other countries.",
+  "interim": "Temporary, filling a role until a permanent arrangement is made.",
+  "autoplay": "When an app starts the next video by itself, without you tapping anything.",
+  "unprecedented": "Never happened before, or at least never this badly.",
+  "levies": "Regular fees residents pay for shared services like water, security or roads."
  },
  "games": {
   "recap": [
    {
-    "q": "Which US trade deal did SA leave today?",
+    "q": "Which two countries launched new strikes on Iran?",
     "o": [
-     "AGOA",
-     "NATO",
-     "BRICS"
+     "The US and Israel",
+     "France and Spain",
+     "Russia and China"
     ],
     "a": 0
    },
    {
-    "q": "When do matrics get their results?",
+    "q": "Which club did Arthur Sales play for?",
     "o": [
-     "5 January",
-     "12 January",
-     "1 February"
-    ],
-    "a": 1
-   },
-   {
-    "q": "What did Ramaphosa call 2027?",
-    "o": [
-     "A year of rest",
-     "A year of action",
-     "A year of change"
-    ],
-    "a": 1
-   },
-   {
-    "q": "Which app agreed to a $350m settlement in the US?",
-    "o": [
-     "TikTok",
-     "Instagram",
-     "Snapchat"
+     "Orlando Pirates",
+     "Kaizer Chiefs",
+     "Mamelodi Sundowns"
     ],
     "a": 2
    },
    {
-    "q": "Where is the Proteas' deciding Test?",
+    "q": "What did Storm Eric cut off for 550,000 French homes?",
     "o": [
-     "Kingsmead",
-     "Newlands",
-     "Wanderers"
+     "Water",
+     "Electricity",
+     "Internet only"
     ],
     "a": 1
    },
    {
-    "q": "Why was the Rose Parade postponed?",
+    "q": "Which scheme funds poorer students at SA universities?",
     "o": [
-     "A storm",
-     "A strike",
-     "A power cut"
+     "SASSA",
+     "NSFAS",
+     "SANBS"
+    ],
+    "a": 1
+   },
+   {
+    "q": "On what date has Machado called protests in Venezuela?",
+    "o": [
+     "23 January",
+     "1 May",
+     "16 June"
     ],
     "a": 0
+   },
+   {
+    "q": "Which club has JJ Gabriel joined?",
+    "o": [
+     "Barcelona",
+     "Real Madrid",
+     "Al Merrikh"
+    ],
+    "a": 1
    }
   ],
   "fake": [
@@ -748,113 +694,113 @@
     "mode": "fake",
     "items": [
      {
-      "h": "Matric results to be released on 12 January",
+      "h": "France reels as 'unprecedented' Storm Eric leaves 550,000 without power",
       "real": true,
-      "o": "eNCA"
+      "o": "Al Jazeera"
      },
      {
-      "h": "Joburg to swap New Year fireworks for a giant laser show from 2028",
+      "h": "Cape Town penguins get their own traffic lights at Boulders Beach",
       "real": false
      },
      {
-      "h": "Iran warns it is 'ready for war' as Trump weighs resuming strikes",
+      "h": "Teenager JJ Gabriel joins Real Madrid after Manchester United exit",
       "real": true,
       "o": "TimesLIVE"
      }
     ],
-    "tip": "Search for the headline on a trusted news site; if no one else is reporting it, be careful."
+    "tip": "If a cute story only appears on one random page and no big outlet has it, be suspicious."
    },
    {
     "mode": "fake",
     "items": [
      {
-      "h": "Newlands to let fans bowl one over during lunch on day one",
+      "h": "New law lets SA pupils vote on their school holiday dates",
       "real": false
      },
      {
-      "h": "Series tied, but Proteas still have room for improvement",
+      "h": "Ukraine reports six civilians killed during new year truce with Russia",
       "real": true,
-      "o": "TimesLIVE"
+      "o": "Al Jazeera"
      },
      {
-      "h": "Cities urge residents to follow fireworks regulations ahead of NYE celebrations",
+      "h": "Benni McCarthy lands job in Sudan",
       "real": true,
-      "o": "EWN"
+      "o": "TimesLIVE"
      }
     ],
-    "tip": "Fun, too-good-to-be-true stories are often made up, so look for a named source."
+    "tip": "Check official sites, like the Department of Basic Education, before believing big news about school rules."
    },
    {
     "mode": "fake",
     "items": [
      {
-      "h": "NASA moon rocket rolled out for launch pad fueling test",
+      "h": "Venezuelan opposition leader Machado calls for protests demanding elections",
       "real": true,
-      "o": "CBS News"
+      "o": "Al Jazeera"
      },
      {
-      "h": "Gauteng Health Dept has until mid-Jan to account for full extent of medicine shortages",
+      "h": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
       "real": true,
-      "o": "EWN"
+      "o": "Reuters"
      },
      {
-      "h": "Scientists find Cape Town seagulls prefer slap chips to fish",
+      "h": "Record 10,000 swimmers brave Muizenberg at midnight to welcome 2027",
       "real": false
      }
     ],
-    "tip": "Real news usually tells you who said it and where; fake stories are often vague."
+    "tip": "Exact-sounding numbers can be made up too; look for the same figure in at least two trusted outlets."
    }
   ],
   "connections": {
    "groups": [
     {
-     "name": "Countries in today's world news",
+     "name": "Storm Eric brought these",
      "words": [
-      "CUBA",
-      "IRAN",
-      "SUDAN",
-      "MOZAMBIQUE"
+      "WIND",
+      "RAIN",
+      "SNOW",
+      "HAIL"
      ],
      "lvl": 0
     },
     {
-     "name": "Cricket words",
+     "name": "Football words from today's stories",
      "words": [
-      "WICKET",
-      "BOUNDARY",
-      "OVER",
-      "INNINGS"
+      "STRIKER",
+      "WINGER",
+      "COACH",
+      "ACADEMY"
      ],
      "lvl": 1
     },
     {
-     "name": "Wild weather",
+     "name": "Parts of university life",
      "words": [
-      "THUNDER",
-      "HAIL",
-      "FLOOD",
-      "DROUGHT"
+      "FEES",
+      "CAMPUS",
+      "LECTURE",
+      "RESIDENCE"
      ],
      "lvl": 2
     },
     {
-     "name": "___ year",
+     "name": "___ BANK",
      "words": [
-      "LEAP",
-      "GAP",
-      "SCHOOL",
-      "LIGHT"
+      "BLOOD",
+      "CENTRAL",
+      "FOOD",
+      "PIGGY"
      ],
      "lvl": 3
     }
    ],
-   "note": "Lots of today's news is about the weather, world conflicts and the big Newlands Test."
+   "note": "Blood bank and central bank both appeared in today's news, from SANBS to the Beirut protests."
   },
   "word": {
-   "answer": "STORM",
-   "hint": "Something the weather service has warned about in KZN and Mpumalanga today.",
-   "story": "new-year-storms-warning",
-   "why": "Severe thunderstorms could cause flooding on New Year's Day."
+   "answer": "BLOOD",
+   "hint": "SANBS says stocks of this are down to about three days.",
+   "story": "blood-stocks-low",
+   "why": "South Africa's blood service is asking healthy people to donate as hospitals get busy in January."
   }
  }
 }
