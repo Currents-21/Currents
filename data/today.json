@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "updated": "2027-01-02T03:35:49.261Z",
+ "updated": "2027-01-02T09:26:09.121Z",
  "top": [
   "iran-strikes-resume",
   "zulu-queen-dies",
@@ -18,7 +18,11 @@
   "benni-mccarthy-al-merrikh",
   "lebanon-hezbollah-protests",
   "kleinfontein-enclave-row",
-  "jj-gabriel-real-madrid"
+  "jj-gabriel-real-madrid",
+  "kashmir-avalanche-gurez",
+  "ecuador-military-plane-crash",
+  "us-bans-chinese-cars",
+  "ai-encryption-warning"
  ],
  "stories": [
   {
@@ -620,6 +624,161 @@
     ]
    },
    "updates": []
+  },
+  {
+   "id": "kashmir-avalanche-gurez",
+   "topic": "environment",
+   "where": "India",
+   "short": "Avalanches kill dozens in Kashmir valley",
+   "summary": [
+    "Huge avalanches have buried homes in the remote Gurez valley in Indian-administered Kashmir, close to the border with Pakistan. The area got its heaviest snow in about ten years, and villages were cut off from phone networks for days, so news of the disaster was slow to get out.",
+    "By New Year's Day officials had counted more than 70 people dead across several villages, with about ten still missing. Air force helicopters and rescue teams have helped dozens of people get out, but heavy snow and bad weather keep slowing the search."
+   ],
+   "why": "It shows how dangerous extreme weather can be for far-off mountain villages, where help and news take much longer to arrive.",
+   "sources": [
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "Live updates",
+     "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir"
+    },
+    {
+     "o": "thewire",
+     "name": "The Wire",
+     "t": "News report",
+     "url": "https://m.thewire.in/article/environment/thirteen-killed-in-fresh-kashmir-avalanche-as-gurez-toll-hits-72"
+    }
+   ],
+   "quiz": {
+    "q": "What caused the deadly avalanches in the Gurez valley?",
+    "options": [
+     "The heaviest snow in about ten years",
+     "An earthquake",
+     "A volcano"
+    ],
+    "a": 0
+   },
+   "poll": {
+    "q": "Should governments spend more on warning systems for remote areas?",
+    "options": [
+     "Yes, definitely",
+     "Maybe",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "ecuador-military-plane-crash",
+   "topic": "world",
+   "where": "Ecuador",
+   "short": "Military plane crashes into buildings in Ecuador",
+   "summary": [
+    "A small Ecuadorian Air Force plane crashed while landing at the airport in Cuenca, a city in the south of the country, on 30 December. The plane went off the runway, broke through the airport wall and hit buildings in a business area, starting a big fire.",
+    "Two air force crew members were killed and others were hurt. Five crew were on board. City officials said the pilots had reported a total loss of flight controls just before the crash, and an investigation is under way. Firefighters got the fire under control."
+   ],
+   "why": "Air crash investigations help make flying safer for everyone, because lessons from one accident are shared around the world.",
+   "sources": [
+    {
+     "o": "cbs",
+     "name": "CBS News",
+     "t": "News report",
+     "url": "https://www.cbsnews.com/news/ecuador-military-plane-crash-building-deaths"
+    }
+   ],
+   "quiz": {
+    "q": "In which Ecuadorian city did the military plane crash?",
+    "options": [
+     "Quito",
+     "Cuenca",
+     "Guayaquil"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Do you feel safe flying?",
+    "options": [
+     "Yes",
+     "A bit nervous",
+     "I've never flown"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "us-bans-chinese-cars",
+   "topic": "economy",
+   "where": "USA",
+   "short": "US bans Chinese cars until at least 2042",
+   "summary": [
+    "US President Donald Trump has signed a law that bans Chinese-made cars from being sold in the United States until at least 2042. Big Chinese trucks and buses are banned until 2032, and the US Commerce Department can make the ban last even longer.",
+    "Supporters, including big carmakers like GM and Toyota, say it protects American jobs and stops Chinese cars from collecting data on US drivers. Critics say it keeps out cheap, good-quality electric cars. China strongly objected, because selling cars abroad is a big part of its economy."
+   ],
+   "why": "Chinese car brands are growing fast in South Africa, so fights between the US and China over cars can change which cars end up on our roads and what they cost.",
+   "sources": [
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "News report",
+     "url": "https://www.timeslive.co.za/motoring/2026-12-31-trump-bans-chinese-cars-from-us-until-2042/"
+    }
+   ],
+   "quiz": {
+    "q": "Until what year does the new US law ban Chinese cars?",
+    "options": [
+     "2030",
+     "2042",
+     "2100"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "Would you buy a Chinese-made car?",
+    "options": [
+     "Yes",
+     "Maybe",
+     "No",
+     "Not sure"
+    ]
+   },
+   "updates": []
+  },
+  {
+   "id": "ai-encryption-warning",
+   "topic": "tech",
+   "where": "USA",
+   "short": "US warns AI could weaken online security",
+   "summary": [
+    "Several US government agencies, including the National Security Agency (NSA) and the White House cyber office, have warned that new breakthroughs in AI could one day crack some of the encryption that keeps the internet safe. Encryption is the maths that scrambles your messages, passwords and bank details so strangers can't read them.",
+    "The agencies said there is no immediate danger of attacks, but the risk is growing faster than expected. They want companies to switch soon to newer, stronger kinds of encryption, because experts say changes like this usually take many years."
+   ],
+   "why": "Almost everything you do on your phone, from WhatsApp to online banking, depends on encryption staying strong.",
+   "sources": [
+    {
+     "o": "cnn",
+     "name": "CNN",
+     "t": "News report",
+     "url": "https://kesq.com/money/cnn-business-consumer/2026/12/30/ai-advances-could-weaken-internet-encryption-us-agencies-warn/"
+    }
+   ],
+   "quiz": {
+    "q": "What does encryption do?",
+    "options": [
+     "Makes phones charge faster",
+     "Scrambles data so strangers can't read it",
+     "Deletes old messages"
+    ],
+    "a": 1
+   },
+   "poll": {
+    "q": "How much do you trust apps to keep your messages private?",
+    "options": [
+     "A lot",
+     "A little",
+     "Not at all"
+    ]
+   },
+   "updates": []
   }
  ],
  "glossary": {
@@ -630,7 +789,9 @@
   "interim": "Temporary, filling a role until a permanent arrangement is made.",
   "autoplay": "When an app starts the next video by itself, without you tapping anything.",
   "unprecedented": "Never happened before, or at least never this badly.",
-  "levies": "Regular fees residents pay for shared services like water, security or roads."
+  "levies": "Regular fees residents pay for shared services like water, security or roads.",
+  "avalanche": "A huge mass of snow and ice that suddenly slides down a mountain.",
+  "encryption": "Scrambling information with maths so only the right person can read it."
  },
  "games": {
   "recap": [
