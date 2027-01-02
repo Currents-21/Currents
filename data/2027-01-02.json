@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "updated": "2027-01-02T09:26:09.121Z",
+ "updated": "2027-01-02T09:52:11.386Z",
  "top": [
   "iran-strikes-resume",
   "zulu-queen-dies",
@@ -47,6 +47,18 @@
      "name": "Al Jazeera",
      "t": "News report",
      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters"
+    },
+    {
+     "o": "aljazeera",
+     "name": "Al Jazeera",
+     "t": "Latest update",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"
+    },
+    {
+     "o": "ap",
+     "name": "AP",
+     "t": "Latest update",
+     "url": "https://www.wsls.com/news/world/2027/01/02/the-latest-iran-war-reignited-with-new-strikes-from-us-and-israel/"
     }
    ],
    "quiz": {
@@ -66,7 +78,16 @@
      "Not sure"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2027-01-02",
+     "x": "Iran hit back at US and Israeli targets around the region, including Saudi Arabia, the UAE, Qatar and Kuwait. Its president promised a \"crushing\" response."
+    },
+    {
+     "d": "2027-01-02",
+     "x": "Iran says its Fordo nuclear site was struck but there is no radiation risk. It has asked for an emergency UN Security Council meeting."
+    }
+   ]
   },
   {
    "id": "ukraine-truce-breaks",
@@ -721,6 +742,12 @@
      "name": "TimesLIVE",
      "t": "News report",
      "url": "https://www.timeslive.co.za/motoring/2026-12-31-trump-bans-chinese-cars-from-us-until-2042/"
+    },
+    {
+     "o": "timeslive",
+     "name": "TimesLIVE",
+     "t": "Latest update",
+     "url": "https://www.timeslive.co.za/news/2027-01-01-china-vows-retaliation-over-us-law-banning-chinese-cars/"
     }
    ],
    "quiz": {
@@ -741,7 +768,12 @@
      "Not sure"
     ]
    },
-   "updates": []
+   "updates": [
+    {
+     "d": "2027-01-02",
+     "x": "China says it will \"resolutely\" hit back with countermeasures against the ban, but has not yet said what they will be."
+    }
+   ]
   },
   {
    "id": "ai-encryption-warning",
